@@ -1,0 +1,5784 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0196 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0164 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/school-business/faculty",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 14:48:45 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          },
+          {
+           "text": "Adjunct Professors",
+           "url": "https://www.stevens.edu/school-business/adjunct-professors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/adjunct-professors",
+             "anchor_text": "Adjunct Professors"
+            }
+           ]
+          },
+          {
+           "text": "Emeriti Faculty",
+           "url": "https://www.stevens.edu/school-business/emeriti-faculty",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/emeriti-faculty",
+             "anchor_text": "Emeriti Faculty"
+            }
+           ]
+          },
+          {
+           "text": "Program Directors",
+           "url": "https://www.stevens.edu/school-business/program-directors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/program-directors",
+             "anchor_text": "Program Directors"
+            }
+           ]
+          },
+          {
+           "text": "Board of Advisors",
+           "url": "https://www.stevens.edu/school-business/board-advisors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/board-advisors",
+             "anchor_text": "Board of Advisors"
+            }
+           ]
+          },
+          {
+           "text": "Board of Advisors - Information Systems & Analytics Area",
+           "url": "https://www.stevens.edu/school-business/information-systems-and-analytics-area-board-of-advisors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/information-systems-and-analytics-area-board-of-advisors",
+             "anchor_text": "Board of Advisors - Information Systems & Analytics Area"
+            }
+           ]
+          },
+          {
+           "text": "Board of Advisors - Finance",
+           "url": "https://www.stevens.edu/school-business/finance-programs/board-of-advisors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/finance-programs/board-of-advisors",
+             "anchor_text": "Board of Advisors - Finance"
+            }
+           ]
+          },
+          {
+           "text": "Board of Advisors - Management",
+           "url": "https://www.stevens.edu/school-business/management/board-of-advisors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/management/board-of-advisors",
+             "anchor_text": "Board of Advisors - Management"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/school-business/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": null,
+        "secondary_topic": [
+         {
+          "h_title": "School of Business Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Full-Time Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Aleksi Aaltonen",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Aleksi Aaltonen",
+            "url": "https://www.stevens.edu/profile/aaaltone",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/aaaltone",
+              "anchor_text": "Aleksi Aaltonen"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 616",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Cherif Amirat",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Senior Lecturer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 404",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Eunkyung An",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Eunkyung An",
+            "url": "https://www.stevens.edu/profile/ean2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/ean2",
+              "anchor_text": "Eunkyung An"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 515A",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Zvi Aronson",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Zvi Aronson",
+            "url": "https://www.stevens.edu/profile/zaronson",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/zaronson",
+              "anchor_text": "Zvi Aronson"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 418",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Suman Banerjee",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Suman Banerjee",
+            "url": "https://www.stevens.edu/profile/sbanerj2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/sbanerj2",
+              "anchor_text": "Suman Banerjee"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 638",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Cristiano Bellavitis",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 417",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "James Biagi",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "James Biagi",
+            "url": "https://www.stevens.edu/profile/jbiagi",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jbiagi",
+              "anchor_text": "James Biagi"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 424",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Stefano Bonini",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Stefano Bonini",
+            "url": "https://www.stevens.edu/profile/sbonini",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/sbonini",
+              "anchor_text": "Stefano Bonini"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor & Director of International Partnerships of the School of Business",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 425",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Dragos Bozdog",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Dragos Bozdog",
+            "url": "https://www.stevens.edu/profile/dbozdog",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dbozdog",
+              "anchor_text": "Dragos Bozdog"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor and Deputy Director of the Hanlon Financial Systems Laboratories (HFSL)",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 609",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "George Calhoun",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professor, Director of the Quantitative Finance (QF) Program, and Director of the Hanlon Financial Systems Center (HFSC)",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 608",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Jing Chen",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jing Chen",
+            "url": "https://www.stevens.edu/profile/jchen4",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jchen4",
+              "anchor_text": "Jing Chen"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 414",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Violet Chen",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Violet Chen",
+            "url": "https://www.stevens.edu/profile/vchen3",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/vchen3",
+              "anchor_text": "Violet Chen"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 646",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Arion Cheong",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Arion Cheong",
+            "url": "https://www.stevens.edu/profile/acheong",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/acheong",
+              "anchor_text": "Arion Cheong"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 415E",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Zhenyu Cui",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Zhenyu Cui",
+            "url": "https://www.stevens.edu/profile/zcui6",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/zcui6",
+              "anchor_text": "Zhenyu Cui"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 545",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Douglas Cumming",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Douglas Cumming",
+            "url": "https://www.stevens.edu/profile/dcumming",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dcumming",
+              "anchor_text": "Douglas Cumming"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor & Steven Shulman '62 Endowed Chair for Business Leadership",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 427",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Mahmoud Daneshmand",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Mahmoud Daneshmand",
+            "url": "https://www.stevens.edu/profile/mdaneshm",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/mdaneshm",
+              "anchor_text": "Mahmoud Daneshmand"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 303B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Gert-Jan de Vreede",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Dean of the School of Business",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 408A",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Peter Dominick",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Peter Dominick",
+            "url": "https://www.stevens.edu/profile/pdominic",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/pdominic",
+              "anchor_text": "Peter Dominick"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 421",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Zachary Feinstein",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Zachary Feinstein",
+            "url": "https://www.stevens.edu/profile/zfeinste",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/zfeinste",
+              "anchor_text": "Zachary Feinstein"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor and Co-Director of PhD Programs",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 635",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Michael Frank",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Michael Frank",
+            "url": "https://www.stevens.edu/profile/mfrank",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/mfrank",
+              "anchor_text": "Michael Frank"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor and Director of the Master's Program in Information Systems",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 423",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Pranav Garg",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Pranav Garg",
+            "url": "https://www.stevens.edu/profile/pgarg3",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/pgarg3",
+              "anchor_text": "Pranav Garg"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 412",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Dennis Glacken",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Dennis Glacken",
+            "url": "https://www.stevens.edu/profile/dglacken",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dglacken",
+              "anchor_text": "Dennis Glacken"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 519",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Anand Goel",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Anand Goel",
+            "url": "https://www.stevens.edu/profile/agoel2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/agoel2",
+              "anchor_text": "Anand Goel"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 620",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Yanru Han",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Yanru Han",
+            "url": "https://www.stevens.edu/profile/yhan47",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/yhan47",
+              "anchor_text": "Yanru Han"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 315E",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Emmanuel Hatzakis",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Emmanuel Hatzakis",
+            "url": "https://www.stevens.edu/profile/ehatzaki",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/ehatzaki",
+              "anchor_text": "Emmanuel Hatzakis"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor, Finance and Financial Engineering",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 610",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Justine Herve",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Justine Herve",
+            "url": "https://www.stevens.edu/profile/jherve",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jherve",
+              "anchor_text": "Justine Herve"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 403",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jonathan Kaufman",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jonathan Kaufman",
+            "url": "https://www.stevens.edu/profile/jkaufma1",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jkaufma1",
+              "anchor_text": "Jonathan Kaufman"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 429",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Jinwoo Kim",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jinwoo Kim",
+            "url": "https://www.stevens.edu/profile/jkim11",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jkim11",
+              "anchor_text": "Jinwoo Kim"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 510A",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Joon Ho Kong",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Joon Ho Kong",
+            "url": "https://www.stevens.edu/profile/jkong4",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jkong4",
+              "anchor_text": "Joon Ho Kong"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 606",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Choudur Lakshminarayan",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Choudur Lakshminarayan",
+            "url": "https://www.stevens.edu/profile/lchoudur",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/lchoudur",
+              "anchor_text": "Choudur Lakshminarayan"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 515E",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Thomas Lechler",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Thomas Lechler",
+            "url": "https://www.stevens.edu/profile/tlechler",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/tlechler",
+              "anchor_text": "Thomas Lechler"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 636",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Chihoon Lee",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Chihoon Lee",
+            "url": "https://www.stevens.edu/profile/clee4",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/clee4",
+              "anchor_text": "Chihoon Lee"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 543",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Jingrui Li",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jingrui Li",
+            "url": "https://www.stevens.edu/profile/jli264",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jli264",
+              "anchor_text": "Jingrui Li"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 606",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Aron Lindberg",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Aron Lindberg",
+            "url": "https://www.stevens.edu/profile/alindber",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/alindber",
+              "anchor_text": "Aron Lindberg"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 631",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Yu Liu",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Yu Liu",
+            "url": "https://www.stevens.edu/profile/yliu350",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/yliu350",
+              "anchor_text": "Yu Liu"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 315B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Donald Lombardi",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Donald Lombardi",
+            "url": "https://www.stevens.edu/profile/dlombar1",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dlombar1",
+              "anchor_text": "Donald Lombardi"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 420",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Thomas Lonon",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 544",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Foad Mahdavi Pajouh",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Foad Mahdavi Pajouh",
+            "url": "https://www.stevens.edu/profile/fmahdav1",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/fmahdav1",
+              "anchor_text": "Foad Mahdavi Pajouh"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 627",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Frank Manzi",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Frank Manzi",
+            "url": "https://www.stevens.edu/profile/fmanzi",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/fmanzi",
+              "anchor_text": "Frank Manzi"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Senior Lecturer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 415B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jorge Medina",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jorge Medina",
+            "url": "https://www.stevens.edu/profile/jmedina3",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jmedina3",
+              "anchor_text": "Jorge Medina"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Senior Lecturer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 405",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Katia Meggiorin",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Katia Meggiorin",
+            "url": "https://www.stevens.edu/profile/kmeggior",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/kmeggior",
+              "anchor_text": "Katia Meggiorin"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 315C",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Somayeh Moazeni",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Somayeh Moazeni",
+            "url": "https://www.stevens.edu/profile/smoazeni",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/smoazeni",
+              "anchor_text": "Somayeh Moazeni"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 626",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ann Mooney Murphy",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Ann Mooney Murphy",
+            "url": "https://www.stevens.edu/profile/amooney",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/amooney",
+              "anchor_text": "Ann Mooney Murphy"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 639",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Joseph Morabito",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Joseph Morabito",
+            "url": "https://www.stevens.edu/profile/jmorabit",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jmorabit",
+              "anchor_text": "Joseph Morabito"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 419",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Papa Momar Ndiaye",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Papa Momar Ndiaye",
+            "url": "https://www.stevens.edu/profile/pndiaye",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/pndiaye",
+              "anchor_text": "Papa Momar Ndiaye"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 536",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Hyewon Oh",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Hyewon Oh",
+            "url": "https://www.stevens.edu/profile/hoh",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/hoh",
+              "anchor_text": "Hyewon Oh"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 510B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Sveinn Olafsson",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Sveinn Olafsson",
+            "url": "https://www.stevens.edu/profile/solafsso",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/solafsso",
+              "anchor_text": "Sveinn Olafsson"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 625",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Sibel Ozgen Novelli",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Sibel Ozgen Novelli",
+            "url": "https://www.stevens.edu/profile/sozgenno",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/sozgenno",
+              "anchor_text": "Sibel Ozgen Novelli"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 628",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Sohyun Park",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Sohyun Park",
+            "url": "https://www.stevens.edu/profile/spark4",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/spark4",
+              "anchor_text": "Sohyun Park"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 415A",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Dan Pirjol",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Dan Pirjol",
+            "url": "https://www.stevens.edu/profile/dpirjol",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dpirjol",
+              "anchor_text": "Dan Pirjol"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 303C",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Gregory Prastacos",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Gregory Prastacos",
+            "url": "https://www.stevens.edu/profile/gprastac",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/gprastac",
+              "anchor_text": "Gregory Prastacos"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 604",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Kevin Ryan",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Kevin Ryan",
+            "url": "https://www.stevens.edu/profile/kryan",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/kryan",
+              "anchor_text": "Kevin Ryan"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 415",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Joelle Saad-Lessler",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Joelle Saad-Lessler",
+            "url": "https://www.stevens.edu/profile/jsaadles",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jsaadles",
+              "anchor_text": "Joelle Saad-Lessler"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor & Associate Dean for Undergraduate Studies, School of Business",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 408",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Gaurav Sabnis",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Gaurav Sabnis",
+            "url": "https://www.stevens.edu/profile/gsabnis",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/gsabnis",
+              "anchor_text": "Gaurav Sabnis"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 407",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Majeed Simaan",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Majeed Simaan",
+            "url": "https://www.stevens.edu/profile/msimaan",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/msimaan",
+              "anchor_text": "Majeed Simaan"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 629",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Jordan Suchow",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jordan Suchow",
+            "url": "https://www.stevens.edu/profile/jsuchow",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jsuchow",
+              "anchor_text": "Jordan Suchow"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 634",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Chuyi Sun",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Chuyi Sun",
+            "url": "https://www.stevens.edu/profile/csun15",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/csun15",
+              "anchor_text": "Chuyi Sun"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 515B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jingyi Sun",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jingyi Sun",
+            "url": "https://www.stevens.edu/profile/jsun54",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jsun54",
+              "anchor_text": "Jingyi Sun"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 624",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Jose Tribo",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jose Tribo",
+            "url": "https://www.stevens.edu/profile/jtribo",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jtribo",
+              "anchor_text": "Jose Tribo"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor and Co-Director of PhD Programs",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 637",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Alkiviadis Vazacopoulos",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Alkiviadis Vazacopoulos",
+            "url": "https://www.stevens.edu/profile/avazacop",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/avazacop",
+              "anchor_text": "Alkiviadis Vazacopoulos"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 303D",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ye Wang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Ye Wang",
+            "url": "https://www.stevens.edu/profile/ywang15",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/ywang15",
+              "anchor_text": "Ye Wang"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 411",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ying Wu",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Ying Wu",
+            "url": "https://www.stevens.edu/profile/ywu4",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/ywu4",
+              "anchor_text": "Ying Wu"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 422A",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ryan Wynne",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Ryan Wynne",
+            "url": "https://www.stevens.edu/profile/rwynne",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/rwynne",
+              "anchor_text": "Ryan Wynne"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Teaching Assistant Professor and Director of MS in Accounting and Analytics",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 415C",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Haoying Xu",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Haoying Xu",
+            "url": "https://www.stevens.edu/profile/hxu62",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/hxu62",
+              "anchor_text": "Haoying Xu"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 647",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Bei Yan",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Bei Yan",
+            "url": "https://www.stevens.edu/profile/byan7",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/byan7",
+              "anchor_text": "Bei Yan"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 632",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Steve Yang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Steve Yang",
+            "url": "https://www.stevens.edu/profile/syang14",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/syang14",
+              "anchor_text": "Steve Yang"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 602",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Zonghao Yang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Zonghao Yang",
+            "url": "https://www.stevens.edu/profile/zyang99",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/zyang99",
+              "anchor_text": "Zonghao Yang"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Kenneth J. Altorfer Academic Complex 515F",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Denghui Zhang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Denghui Zhang",
+            "url": "https://www.stevens.edu/profile/dzhang42",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/dzhang42",
+              "anchor_text": "Denghui Zhang"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 645",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Wei Zheng",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Wei Zheng",
+            "url": "https://www.stevens.edu/profile/wzheng11",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/wzheng11",
+              "anchor_text": "Wei Zheng"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor & Endowed Richard R. Roscitt Chair in Leadership",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 422",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Michael zur Muehlen",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Michael zur Muehlen",
+            "url": "https://www.stevens.edu/profile/mmuehlen",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/mmuehlen",
+              "anchor_text": "Michael zur Muehlen"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Dean of Graduate Studies and Associate Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 406",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Research Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ionut Florescu",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Ionut Florescu",
+            "url": "https://www.stevens.edu/profile/ifloresc",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/ifloresc",
+              "anchor_text": "Ionut Florescu"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Research Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 603",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Edward Friedman",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus - Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Charles Koeller",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jeffrey Nickerson",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Jeffrey Nickerson",
+            "url": "https://www.stevens.edu/profile/jnickers",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/jnickers",
+              "anchor_text": "Jeffrey Nickerson"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus - Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Arthur Shapiro",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus Professor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Edward Stohr",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Edward Stohr",
+            "url": "https://www.stevens.edu/profile/estohr",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/estohr",
+              "anchor_text": "Edward Stohr"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus - Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct Faculty",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Uday Adusumilli",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct BIA 562-ONL-Z3",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Christopher Asakiewicz",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Christopher Asakiewicz",
+            "url": "https://www.stevens.edu/profile/casakiew",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/casakiew",
+              "anchor_text": "Christopher Asakiewicz"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Igor Axenov",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ivan Bakrac",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Mansoor Basha",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Alfred Bentley",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Thomas Brantle",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "John Cardillo",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Director of Professional Advancement",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 401K",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Donna Chlopak",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Martin Cohen",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Khashayar Dehnad",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Liliana Delman",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Director of Student Culture and Belonging",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "University Center Complex UC-214",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Anthony Diaco",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 433B",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Rebecca Diamond",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Director of Corporate Engagement",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 401L",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Richard Dool",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Juan Eroles",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ethan Fang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Simon Firestone",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "David Fuller",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Frank Gallucci",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct-WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Igor Gavrilov",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Wajahat Gilani",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Steven Gogel",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WN",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Mario Gonzalez-Corzo",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Spring 25 SSB UG Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Brian Gunning",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Senior Writer for Business, Finance, and Technology",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 401C",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Venu Guntupalli",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Anuja Gupta",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Michael Guthammar",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Lindsay Hartelius",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Director of Undergraduate Outreach, Reputation, and Alumni Affairs",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 401I",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Mark Hefter",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Joelle Hinds",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Theresa Howard",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Spring 25 SSB UG Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Wayne Huang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Zachory Huxford",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Corporate Outreach Manager",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 401M",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Sujatha Iyer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Vasilis Katsikiotis",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Sarah Kerin",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Sanjiv Koshal",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Dinesh Kumar",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Robert Lechich",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Eric Levine",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Michele Lewski",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Gerry Libby",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jeremy Livingston",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Chief Information Security Officer and Deputy CIO",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": [
+           {
+            "text": "Samuel C. Williams Library B09",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Edward Loeser",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Data Engineer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 109",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Yee Han Look",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jordan Low",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct BIA 610-ONL-Z",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Nicole Malantchouk",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Director of Student Success",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Peirce Hall 308E",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Alan Maltz",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Mahima Mathur",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Amit Matta",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Caitlin McClure",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "William McGraw",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Brian Mueller",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Mark Nestler",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct-WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Seyed Mohammad Nikouei",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Scott Omelianuk",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Thomas Oser",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Alexandros Panayides",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Tyler Allen Penny",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Writing Consultant (Tutor)",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Kidde Hall 219",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Alicia Pieracini",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Group Exercise Instructor",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Anand Rai",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Kalim Rayburn",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WN",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Farid Razzak",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct BIA667-ONL-Z",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Justin Ribeiro",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Alexis Rittenberger",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct BIA 568-WS & WS1",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Rossano Rossi",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Denise Rotatori",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct MGT 675WN",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Brian Rothschild",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Dean and Senior Director of Management Programs",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 405",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Narcyz Roztocki",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jacopo Saccheri",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 607",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Yanyn San Luis",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patricia Saporito",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "David Stahl",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Shobhit Thapar",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Kal Vadasz",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 433G",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Kai Wang",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct MIS 676-ONL-Z",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Stephen White",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct - WebCampus",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jay Woodruff",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Zheng Xing",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Systems Administrator",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Babbio Center 430",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Amihai Zeltzer",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Adjunct",
+          "main_title": "School of Business Faculty",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "+12012165423",
+          "+12012168642",
+          "+12012165425",
+          "+12012165032",
+          "+12012163689",
+          "+12012165035",
+          "+12012163528",
+          "+12012163527",
+          "+12012168160",
+          "+12012168062",
+          "+12012163521",
+          "+12012163640",
+          "+12012163726",
+          "+12012165542",
+          "+12012168565",
+          "+12012168071",
+          "+12012165414",
+          "+12012168049",
+          "+12012163406",
+          "+12012163374",
+          "+12012165421",
+          "+12012165674",
+          "+12012165557",
+          "+12012163641",
+          "+12012168937",
+          "+12012163713",
+          "+12012163615",
+          "+12012163661",
+          "+12012168174",
+          "+12012163812",
+          "+12012163666",
+          "+12012163391",
+          "+12012163375",
+          "+12012165661",
+          "+12012163705",
+          "+12012163339",
+          "+12012163711",
+          "+12012168359",
+          "+12012168575",
+          "+12012168723",
+          "+12012165056",
+          "+12012165304",
+          "+12012168047",
+          "+12012163649",
+          "+12012163534",
+          "+12012163467",
+          "+12012165615",
+          "+12012168076",
+          "+12012168366",
+          "+12012165565",
+          "+12012163345",
+          "+12012163463",
+          "+12012165418",
+          "+12012165547",
+          "+12012165428",
+          "+12012163410",
+          "+12012163486",
+          "+12012163373",
+          "+12012163790",
+          "+12012163510",
+          "+12012163626",
+          "+12012163476",
+          "+12012163795",
+          "+12012163394",
+          "+12012165403",
+          "+12012163499",
+          "+12012165376",
+          "+12012168293",
+          "+12012165452",
+          "+12012163753",
+          "+12012168124",
+          "+12012168915",
+          "+12012168012",
+          "+12012165487",
+          "+12012163574",
+          "+12012165624",
+          "+12012165602",
+          "+12012165278",
+          "+12012168204",
+          "+12012165643",
+          "+12012163525",
+          "+12012163752",
+          "+12012163596",
+          "+12012168254",
+          "+12012165693",
+          "+12012163677",
+          "+12012163561",
+          "+12012163498"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

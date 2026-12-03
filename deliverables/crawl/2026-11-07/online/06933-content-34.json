@@ -1,0 +1,439 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0166 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0137 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/data-science-masters-for-ai-future/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:54:27 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Other Programs",
+           "url": "https://online.stevens.edu/topics/uncategorized/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/uncategorized/",
+             "anchor_text": "Other Programs"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "According to the World Economic Forum’s 2023 Future of Jobs Report, 75% of companies plan to adopt artificial intelligence technologies within the next five years. This increased interest in AI is driving rising demand for highly skilled data scientists and AI developers.",
+            "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2023/digest/",
+            "urls": [
+             {
+              "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2023/digest/",
+              "anchor_text": "75% of companies plan to adopt artificial intelligence technologies"
+             }
+            ]
+           },
+           {
+            "text": "In line with this trend, McKinsey’s State of AI report notes that 33% of organizations hired AI data scientists in 2022. However, qualified professionals in this field remain scarce, with 78% of survey respondents reporting that hiring AI data scientists was either “very” or “somewhat difficult.”",
+            "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-2022-and-a-half-decade-in-review",
+            "urls": [
+             {
+              "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-2022-and-a-half-decade-in-review",
+              "anchor_text": "33% of organizations hired AI data scientists"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The AI Revolution: What Lies Ahead",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "With AI adoption more than doubling since 2017, artificial intelligence is beginning to impact nearly every industry. While the most common uses of AI include speech recognition tools such as Apple’s Siri and Amazon’s Alexa, organizations also use AI technology to improve processes and lower operational costs.",
+            "url": "https://www.technologyreview.com/2023/09/20/1079506/make-machine-learning-work-for-you/",
+            "urls": [
+             {
+              "url": "https://www.technologyreview.com/2023/09/20/1079506/make-machine-learning-work-for-you/",
+              "anchor_text": "AI adoption more than doubling since 2017"
+             }
+            ]
+           },
+           {
+            "text": "The healthcare sector, for instance, is testing AI’s effectiveness in diagnosing diseases and automating tedious tasks. Studies show that machine learning can help detect diseases on X-rays, and chatbots can provide general health information to patients. As artificial intelligence continues to advance, AI technology could transform the patient journey by helping doctors review literature faster, optimize treatment plans and monitor symptoms through wearable technology.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409602/",
+            "urls": [
+             {
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409602/",
+              "anchor_text": "machine learning can help detect diseases"
+             },
+             {
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10367431/",
+              "anchor_text": "chatbots can provide general health information"
+             },
+             {
+              "url": "https://www2.deloitte.com/us/en/pages/life-sciences-and-health-care/articles/future-of-artificial-intelligence-in-health-care.html",
+              "anchor_text": "AI technology could transform the patient journey"
+             }
+            ]
+           },
+           {
+            "text": "In the supply chain industry, AI is becoming increasingly essential. According to an IBM survey, 88% of the highest-performing supply chain organizations have concluded that AI is inevitable in their industry. Supply chain organizations are actively using AI to perform tasks, including quality checks, inventory management and warehouse logistics.",
+            "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/cognitivesupplychain",
+            "urls": [
+             {
+              "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/cognitivesupplychain",
+              "anchor_text": "AI is inevitable in their industry"
+             },
+             {
+              "url": "https://www.computer.org/publications/tech-news/trends/ai-revolutionizing-supply-chain",
+              "anchor_text": "quality checks, inventory management and warehouse logistics"
+             }
+            ]
+           },
+           {
+            "text": "AI job openings should continue to grow as artificial intelligence becomes more ingrained in workplace operations. Lightcast reports that AI job opportunities increased by 22% between 2019 and 2022 alone, further underscoring the need for skilled workers with AI expertise to fill jobs across industries.",
+            "url": "https://lightcast.io/resources/blog/global-ai-skills-jobs",
+            "urls": [
+             {
+              "url": "https://lightcast.io/resources/blog/global-ai-skills-jobs",
+              "anchor_text": "AI job opportunities increased by 22% between 2019 and 2022"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Intersection of Data Science and Artificial Intelligence",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Companies are collecting more data than ever before and need skilled data scientists who can organize and analyze it. Because most data in the internet age is unstructured, it cannot be easily arranged in a spreadsheet or database. Data collected, such as emails, audio files, videos, and blog entries typically consists of large files stored in multiple locations. As a result, extracting insights is challenging and time-consuming work.",
+            "url": "https://www.statista.com/statistics/871513/worldwide-data-created/",
+            "urls": [
+             {
+              "url": "https://www.statista.com/statistics/871513/worldwide-data-created/",
+              "anchor_text": "collecting more data than ever before"
+             },
+             {
+              "url": "https://online.stevens.edu/blog/your-data-science-resume/",
+              "anchor_text": "most data in the internet age is unstructured"
+             }
+            ]
+           },
+           {
+            "text": "AI can analyze large, unorganized datasets much faster than humans, expediting raw data analysis processes. Data scientists use advanced AI-driven analytics methods, such as machine learning, natural language processing (NLP) and neural networks to detect patterns and drive more effective decision-making.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274472/",
+            "urls": [
+             {
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8274472/",
+              "anchor_text": "advanced AI-driven analytics methods"
+             }
+            ]
+           },
+           {
+            "text": "A recent Salesforce survey showed that 57% of senior IT leaders believe generative AI will help their organization take better advantage of data. To effectively perform specific tasks and use AI technology for data analysis, professionals need a strong mathematics and data science background, including proficiency in Python, R, SQL, probability, statistics, and linear algebra.",
+            "url": "https://partners.wsj.com/salesforce/how-generative-ai-will-revolutionize-customer-service/",
+            "urls": [
+             {
+              "url": "https://partners.wsj.com/salesforce/how-generative-ai-will-revolutionize-customer-service/",
+              "anchor_text": "57% of senior IT leaders"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How an M.Eng. in Applied Data Science Can Help",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data science employment is expected to grow 35% by 2032. An M.Eng. in Applied Data Science is a degree program that can provide professionals an edge in a rapidly growing field. In an M.Eng. in Applied Data Science program, students gain technical, analytical and practical skills they can apply to solving problems in data science jobs in any industry. Most M.Eng. in Applied Data Science programs teach mathematics, programming and data visualization concepts to build a cross-disciplinary skill set.",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "Data science employment is expected to grow 35% by 2032"
+             },
+             {
+              "url": "https://online.stevens.edu/blog/real-life-data-science-masters-degree/",
+              "anchor_text": "data science jobs"
+             },
+             {
+              "url": "https://online.stevens.edu/blog/outlook-for-data-science-occupations/",
+              "anchor_text": "M.Eng. in Applied Data Science programs"
+             }
+            ]
+           },
+           {
+            "text": "Earning an M.Eng. in Applied Data Science also provides a foundation for career success in an increasingly AI-driven world. Machine learning, neural networks and natural language processing (NLP) expertise is in high demand. Students learn about all of these topics in an M.Eng. in Applied Data Science program, such as the one offered by Stevens.",
+            "url": "https://lightcast.io/resources/blog/global-ai-skills-jobs",
+            "urls": [
+             {
+              "url": "https://lightcast.io/resources/blog/global-ai-skills-jobs",
+              "anchor_text": "in high demand"
+             }
+            ]
+           },
+           {
+            "text": "With highly desirable skills and a master’s degree, you will be better equipped to land the job and six-figure salary you want. When searching for the right program, consider how factors such as the program curriculum, faculty and alumni network can help you reach your professional goals.",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "six-figure salary"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Find an Industry-Aligned Curriculum",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "When researching M.Eng. in Applied Data Science programs, consider which options are aligned with current industry trends and offer hands-on training in data science methodologies. The Stevens Online M.Eng. in Applied Data Science curriculum, for example, covers topics related to artificial intelligence, including applied machine learning, deep learning and NLP.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens Online M.Eng. in Applied Data Science curriculum"
+             }
+            ]
+           },
+           {
+            "text": "“Applied Machine Learning” helps students understand how to design machine learning algorithms and systems that automatically learn, improve and accumulate knowledge with experience - a required skill when working with AI. By designing their own algorithms, students learn how to apply them to solve real-world problems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In “Deep Learning,” students gain knowledge of the most fundamental and powerful machine learning methods with real-world applications such as object recognition, pattern recognition, machine translation, self-driving cars, recommender systems, and more. Through their coursework, students practice implementation and programming using Python, TensorFlow and Keras.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Consider the Value of the Network",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Fellow students and alumni offer additional key connections that can help you prepare for the future of artificial intelligence. As you navigate your job search and industry challenges after graduation, you can lean on your network for support.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In the Stevens online M.Eng. in Applied Data Science program, students form lasting bonds with their classmates through group projects and live class discussions. Former Stevens online M.Eng. in Applied Data Science students work for prestigious organizations such as Amazon, Disney Streaming Services and Bank of America.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens online M.Eng. in Applied Data Science program"
+             }
+            ]
+           },
+           {
+            "text": "AI will continue to revolutionize the data science field for years to come, helping data scientists extract better insights, faster. To stay competitive in this rapidly evolving landscape, companies need highly adaptable employees who can use AI to analyze and interpret large datasets.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Future-focused M.Eng. in Applied Data Science programs, like the Stevens Online M.Eng. in Applied Data Science, can get you one step closer to becoming the candidate employers want to hire. With a focus on innovation, the Stevens Online M.Eng. in Applied Data Science curriculum is influenced by the corporate headquarters and bustling tech startups in nearby New York City. As a remote learner, you can benefit from these insights, no matter where you are located.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens Online M.Eng. in Applied Data Science"
+             }
+            ]
+           },
+           {
+            "text": "Stevens M.Eng. in Applied Data Science students earn their degree part time in two years or less, 100% online. Housed within the math department, the program emphasizes foundational data science mathematics to ensure students are equipped with the skills needed to support informed decision-making and quickly respond to accelerated technological changes.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As you consider the M.Eng. in Applied Data Science program that is right for you, attend admission events and meet people affiliated with each program. Stevens offers virtual events, where you can speak to admissions staff and current students to learn more about the program and gain insight into the online student experience.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "virtual events"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore Stevens programs?",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Look for a Program Taught by Faculty Experts",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "main_title": "How Can an M.Eng. in Applied Data Science Prepare You for the Future of Artificial Intelligence?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

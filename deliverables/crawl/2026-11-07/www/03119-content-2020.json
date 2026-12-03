@@ -1,0 +1,1358 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0454 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0410 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/news/duck-diaries-stories-from-abroad",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 16:40:26 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Duck Diaries: Stories from Abroad",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Studying abroad is a dynamic opportunity that adds another dimension to the unique Stevens experience. Explore highlights of our students’ journeys abroad and learn how these transformative experiences helped to enrich their cultural understanding and broaden their perspectives.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "From Prague and Italy to Seoul and Costa Rica, Stevens students traveled across the globe to study abroad. Read excerpts from their student essays showcasing the profound impact of their journeys and immersion in new cultures and experiences.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Carlihanny Sanchez, Class of 2026, computer science major",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Embarking on my first journey to Europe was a thrilling endeavor. Prague, the enchanting capital of the Czech Republic, became not just a destination but a profound cultural immersion.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Central to this experience was the Czech language class, which not only enriched my linguistic skills but also served as a gateway to understanding the city and its people.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "From the moment I arrived in Prague, I was captivated by its rich history and vibrant atmosphere. The city's architecture, blending medieval charm with elegance, created a picturesque backdrop for my cultural exploration. I felt as though I was inside a page of a storybook. Every cobblestone street seemed to whisper tales of the past, inviting me to delve deeper into its mysteries. I wanted to become a part of the city and discover every hidden gem. I spent countless days getting lost in its magic, wandering from store to store, exploring all of its unique novelties.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Czech language class, led by an exceptional professor, became the cornerstone of my experience. The immersive experience extended beyond the classroom, as I embraced every opportunity to immerse myself in Prague's cultural tapestry. From attending local festivals and concerts to exploring museums and art galleries, each moment presented a chance to deepen my understanding of Czech identity and heritage. I had the privilege of attending a four-season orchestra that took place in a beautiful cathedral.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "My time in Prague left an indelible mark on my heart, igniting a desire to return and further immerse myself in the city's dynamic atmosphere. Beyond the enchanting façade of tourist attractions lies a world waiting to be explored—a world of career opportunities, cultural exchange and personal growth.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Bryan Villalta, Class of 2024, mechanical engineering major",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "When I arrived in Florence, I was in awe. I was just looking outside the window of the car, and I couldn’t believe I was actually in Italy. My program was based in Florence, which is a city with a lot of history. Florence is the birthplace of the Renaissance. It is filled with art museums, such as the Uffizi and the Accademia Gallery, and there is even art out in the public. In the Piazza della Signoria, there are statues outdoors for the public to see. It's as if the art is part of the city, and it shows the importance of art in the city.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The class I took was “Cultural Introduction to Italy.” I enjoyed learning about Italian culture. It was extremely interesting, especially being in the actual country because I was able to see what I was learning about as soon as I stepped outside of the classroom. It was as if the city was a classroom, and it made it feel as if I wasn’t taking a class but exploring a culture.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Exploring Florence and Italy was amazing. Navigating a foreign environment encouraged independence and resilience. Overcoming challenges, such as adapting to a new lifestyle, strengthened my interpersonal and intercultural skills. This experience has instilled in me a deep appreciation for diverse perspectives, fostering a global mindset that I will carry forward in both my personal and professional endeavors.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Even though I study engineering, this mindset is important because of how connected the world is today. This transformative experience has not only enriched my academic journey but has left an indelible mark on my identity and aspirations.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Nataly Jimenez Cruz, Class of 2025, computer science major",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "After a very long 16-hour flight, two-hour wait in the airport and a one-hour drive to Korea University’s Anam International House, I was ready to begin the next three weeks of what I had not known at the time, would be one of the most influential times of my life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I had made my first few friends from my TEAN (The Education Abroad Network) program, and we decided to get breakfast at Ediya Cafe, a Sanrio-based cafe near campus. We spoke about what classes we were taking at Korea University. We decided to go to Gangnam, one of the most trendy places to visit in Seoul. Riding on the Seoul Metro was daunting at first, but luckily someone in our group had been to South Korea before and taught us how it worked in order to arrive at Gangnam. We arrived at the famous Starfield Coex Mall, the largest underground shopping mall in all of Asia. By the entrance was an iconic statue of hands representing the Gangnam Style dance. The mall had a beautiful two-story library, with shelves reaching the ceiling of the mall and a large Christmas tree placed right at the center.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "On New Year’s Eve, TEAN rented out traditional hanboks for our group to wear and walk around the Gyeongbokgung Palace. I chose a beautiful maroon skirt covered with gold-patterned snowflakes and a white and gold jacket. At the palace, all around, the scenes were jaw-dropping, and the various structures felt like I was amidst Korean history. It had snowed the day before, so the entire landmark was covered in snow, feeling like a winter wonderland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "On the last day, Korea University had invited us to a graduation ceremony in the grand Inchon Memorial Hall. During the ceremony, I looked back at everything, the new food I tried, new places and music I discovered, the friends I had made, the sights I had seen. Korea had become a part of me and my journey in life. I made tons of new memories that will stay with me forever, created connections and friendships, and was able to adjust to an unfamiliar but beautiful culture, perceiving life in a new way.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Samuel Franco, Class of 2025, electrical engineering major",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "One of the highlights of my time in Costa Rica was the exploration of the Tenorio Volcano National Park, a hike in an area called Cerro de la Muerte. The park, located in the Guanacaste volcanic mountain range, was both a tourist attraction as well as a sanctuary for regional wildlife. The guide took us through this incredibly thick and rough trail, no more than two feet wide at all times. The trail was also very muddy, and it felt like we were just traversing through the midst of the forest. After hours of hiking, we finally made it to the top where we were able to see the most beautiful view of one of Costa Rica's mountain ranges.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Costa Rica's economic dependency, primarily on fertile land and rainfall, became a focal point during my research on the country's ecological landscape. The reliance on crops like coffee and pineapples for export, coupled with the impact of climate change on these crops, demonstrated the vulnerability of the economy. The intricacies between environmental conditions and economic prosperity became more and more clear the more I researched.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "My time in Costa Rica was also enriched by cultural immersion. By exploring local cuisines, such as the traditional dishes of Casado and especially Gallo Pinto (rice and beans), I was able to gain a deeper understanding of the amiableness of the people. Through this immersion, the spirit of Pura Vida, the Costa Rican philosophy of a pure and simple life, resonated deeply. The emphasis on peace, environmental consciousness and community harmony became palpable in every interaction, leaving an indelible mark on my understanding of cultural values.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "This journey has broadened my understanding of the complexities and interconnections of culture and nature and has also instilled a profound appreciation for Costa Rica's commitment to environmental conservation and global cooperation. Reflecting on the beautiful views, I realized that this experience has not only expanded my knowledge but has also left quite a mark on my world view. Costa Rica, with its rich biodiversity, warm hospitality and cultural richness, has become a memory and experience that I won't soon forget as I hope to revisit again one day.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "PRAGUE",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "ITALY",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "SEOUL",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "COSTA RICA",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Related Stories",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Stevens News",
+          "main_title": "Duck Diaries: Stories from Abroad",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

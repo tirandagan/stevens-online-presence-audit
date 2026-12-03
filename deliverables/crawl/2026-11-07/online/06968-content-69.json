@@ -1,0 +1,222 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0183 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0108 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:41 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ CPE News",
+           "url": "https://online.stevens.edu/topics/cpe-news/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/cpe-news/",
+             "anchor_text": "CPE News"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List",
+          "main_title": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology has been named one of America’s best colleges in TIME's inaugural 2026–2027 list, and ranked No. 30 among 500 institutions nationwide.",
+            "url": "https://time.com/article/2026/08/25/americas-best-colleges-2027/",
+            "urls": [
+             {
+              "url": "https://time.com/article/2026/08/25/americas-best-colleges-2027/",
+              "anchor_text": "TIME's inaugural 2026–2027 list"
+             }
+            ]
+           },
+           {
+            "text": "This ranking, developed in partnership with data research firm Statista, places Stevens among the top 6% of the colleges and universities evaluated in the U.S. and makes it one of only two New Jersey institutions in the top 30.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "TIME's methodology takes a data-driven approach and evaluates institutions across three pillars: student outcomes, learning environment, and attractiveness. Scores across each pillar are combined to determine a final ranking. This methodology particularly prioritizes student outcomes and the value students receive from their education in relation to its cost. It also considers elements such as the quality of the learning environment and the resources available to students.",
+            "url": "https://time.com/article/2026/08/25/americas-best-colleges-2027-methodology/",
+            "urls": [
+             {
+              "url": "https://time.com/article/2026/08/25/americas-best-colleges-2027-methodology/",
+              "anchor_text": "TIME's methodology"
+             }
+            ]
+           },
+           {
+            "text": "As student outcomes make up 75% of the overall score, the ranking highlights the importance TIME places on students’ achievements during college and after graduation. \"This recognition by TIME affirms the value of a Stevens education — grounded in technology, enriched by mentorship and experiential learning and focused on turning knowledge into impact,\" said Stevens President Nariman Farvardin.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For working professionals, Stevens’ national recognition offers another reason to explore the university’s approach to education. The Stevens College of Professional Education brings Stevens faculty expertise and applied learning to people balancing their studies with work and other responsibilities.",
+            "url": "https://online.stevens.edu/about/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/about/",
+              "anchor_text": "Stevens College of Professional Education"
+             }
+            ]
+           },
+           {
+            "text": "Through flexible online master’s degrees and graduate certificates in computer science, engineering management, business analytics and artificial intelligence, CPE offers opportunities to deepen technical knowledge and build skills for professional practice. For learners considering their next step, these programs provide a way to pursue a Stevens education while continuing their careers.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "computer science"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-management/",
+              "anchor_text": "engineering management"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-business-analytics-ai/",
+              "anchor_text": "business analytics and artificial intelligence"
+             }
+            ]
+           },
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Read the original announcement from Stevens Institute of Technology.",
+            "url": "https://www.stevens.edu/news/stevens-named-among-americas-best-colleges-in-times-inaugural-ranking",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/news/stevens-named-among-americas-best-colleges-in-times-inaugural-ranking",
+              "anchor_text": "original announcement from Stevens Institute of Technology"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore Stevens programs?",
+          "main_title": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": null,
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

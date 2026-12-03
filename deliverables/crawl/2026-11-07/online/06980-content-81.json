@@ -1,0 +1,434 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0175 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0144 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/why-an-mscs-is-better-than-moocs/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:55:47 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Mastering Computer Science",
+           "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+             "anchor_text": "Mastering Computer Science"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "In 2011, two Stanford University professors launched a first-of-its-kind free online course in artificial intelligence. The response was extraordinary; more than 58,000 learners enrolled within the first month. Other institutions soon followed suit, and before long, these courses had acquired a distinctive moniker: Massive Open Online Courses, or MOOCs for short.",
+            "url": "https://www.classcentral.com/report/mooc-hype-year-1/",
+            "urls": [
+             {
+              "url": "https://www.classcentral.com/report/mooc-hype-year-1/",
+              "anchor_text": "free online course in artificial intelligence"
+             },
+             {
+              "url": "https://www.theatlantic.com/technology/archive/2012/07/overblown-claims-of-failure-watch-how-not-to-gauge-the-success-of-online-courses/260159/",
+              "anchor_text": "58,000 learners enrolled"
+             }
+            ]
+           },
+           {
+            "text": "Observers dubbed 2012 “ the year of the MOOC,” with one MOOC provider approaching the two million student mark. Then momentum stalled to the extent that Inside Higher Ed proclaimed the death of MOOCs in 2017.",
+            "url": "https://www.nytimes.com/2012/11/04/education/edlife/massive-open-online-courses-are-multiplying-at-a-rapid-pace.html",
+            "urls": [
+             {
+              "url": "https://www.nytimes.com/2012/11/04/education/edlife/massive-open-online-courses-are-multiplying-at-a-rapid-pace.html",
+              "anchor_text": "the year of the MOOC"
+             },
+             {
+              "url": "https://www.insidehighered.com/blogs/just-visiting/moocs-are-dead-whats-next-uh-oh",
+              "anchor_text": "the death of MOOCs"
+             }
+            ]
+           },
+           {
+            "text": "The COVID-19 pandemic brought MOOCs back to life. In response to lockdowns and social distancing measures, universities and colleges worldwide embraced online learning tools and platforms, leading to a proliferation of virtual classrooms, webinars and digital resources. This paradigm shift created new opportunities for online students seeking a university degree.",
+            "url": "https://www.weforum.org/agenda/2021/06/covid-19-is-ending-the-stigma-of-online-learning-higher-education-workplace-candidate-evaluation-future-of-work/",
+            "urls": [
+             {
+              "url": "https://www.weforum.org/agenda/2021/06/covid-19-is-ending-the-stigma-of-online-learning-higher-education-workplace-candidate-evaluation-future-of-work/",
+              "anchor_text": "brought MOOCs back to life"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Promise of MOOCs",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "MOOCs aim to democratize education by breaking down multiple barriers and providing access to high-quality content from renowned institutions to anyone with an internet connection. This educational model captivated educators and learners alike.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MOOCs boast many appealing attributes, including:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Accessibility: Anyone with access to the internet can participate in a MOOC, eliminating geographical and financial barriers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Affordability: MOOCs promised to offer free enrollment, making high-quality education available to those who cannot afford tuition fees.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Flexibility: Learners can study from anywhere, at any time, allowing them to balance education with work or family commitments.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scalability: MOOCs are designed to be massive, which means vast numbers of students can take the same course, as opposed to the limited seats available in traditional programs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Challenges quickly emerged. MOOCs caught on primarily with affluent students, widening a learning gulf they were intended to narrow. Additionally, the lack of student-instructor interaction resulted in weak student engagement and high dropout rates. In 2014, MOOC completion rates hovered around 7.5%.",
+            "url": "https://www.nytimes.com/2012/11/04/education/edlife/massive-open-online-courses-are-multiplying-at-a-rapid-pace.html",
+            "urls": [
+             {
+              "url": "https://www.nytimes.com/2012/11/04/education/edlife/massive-open-online-courses-are-multiplying-at-a-rapid-pace.html",
+              "anchor_text": "Challenges quickly emerged"
+             },
+             {
+              "url": "https://computinged.wordpress.com/2015/11/25/no-rich-child-left-behind-why-moocs-are-not-working/",
+              "anchor_text": "affluent students"
+             },
+             {
+              "url": "https://www.researchgate.net/profile/Martin-Ebner-3/publication/306127713_MOOCs_completion_rates_and_possible_methods_to_improve_retention-A_literature_review/links/57bb349c08aefea8f0f44ce9/MOOCs-completion-rates-and-possible-methods-to-improve-retention-A-literature-review.pdf",
+              "anchor_text": "hovered around 7.5%"
+             }
+            ]
+           },
+           {
+            "text": "Even so, MOOC advocates felt that the potential for MOOCs to transform education outweighed their challenges, which they hoped to resolve in the long run.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Decline of MOOCs",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Despite the initial hype, early issues persisted, and overall, MOOCs fell short of their purported mission of transforming education. While all MOOC content, assignments and certificates were initially free, providers soon moved certificates and graded assignments behind a paywall, excluding those who could not afford tertiary education. For-fee MOOCs chiefly attracted professional learners taking courses to advance their careers.",
+            "url": "https://www.insidehighered.com/digital-learning/article/2019/01/16/study-offers-data-show-moocs-didnt-achieve-their-goals",
+            "urls": [
+             {
+              "url": "https://www.insidehighered.com/digital-learning/article/2019/01/16/study-offers-data-show-moocs-didnt-achieve-their-goals",
+              "anchor_text": "fell short of their purported mission"
+             },
+             {
+              "url": "https://www.classcentral.com/report/moocs-find-audience-professional-learners-universities/",
+              "anchor_text": "professional learners"
+             }
+            ]
+           },
+           {
+            "text": "Researchers tested various student interventions targeted at improving MOOC completion rates. Strategies included “plan-making” interventions that prompted students to describe when and how they would complete the required coursework for the entire course. While this strategy slightly increased students’ engagement during the first few weeks of a course, the benefits soon dissipated.",
+            "url": "https://www.pnas.org/doi/10.1073/pnas.1921417117",
+            "urls": [
+             {
+              "url": "https://www.pnas.org/doi/10.1073/pnas.1921417117",
+              "anchor_text": "tested various student interventions"
+             }
+            ]
+           },
+           {
+            "text": "Another intervention focused on “value-relevance” - asking students to indicate important values and write about how taking the course reflects and reinforces what is most important to them. Overall, these strategies had little to no effect. Students still typically stop taking MOOC courses after their first year.",
+            "url": "https://www.science.org/doi/10.1126/science.aav7958",
+            "urls": [
+             {
+              "url": "https://www.science.org/doi/10.1126/science.aav7958",
+              "anchor_text": "typically stop taking MOOC courses"
+             }
+            ]
+           },
+           {
+            "text": "The value of MOOC credentials also drew scrutiny. In many instances, MOOC students receive a completion certificate from the instructor rather than from an accredited institution.",
+            "url": "https://www.insidehighered.com/news/2012/01/24/stanford-open-course-instructors-spin-profit-company",
+            "urls": [
+             {
+              "url": "https://www.insidehighered.com/news/2012/01/24/stanford-open-course-instructors-spin-profit-company",
+              "anchor_text": "value of MOOC credentials"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Status of MOOCs Today",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "A decade after their introduction, various for-profit companies still actively create MOOCs. MOOCs typically fall into three categories:",
+            "url": "https://www.classcentral.com/report/mooc-stats-2021/",
+            "urls": [
+             {
+              "url": "https://www.classcentral.com/report/mooc-stats-2021/",
+              "anchor_text": "for-profit companies"
+             }
+            ]
+           },
+           {
+            "text": "Free introductory-level courses available to a massive global audience: These courses align with the initial goal of MOOCs: to make fundamental knowledge and skills available to anyone with an internet connection. Open enrollment allows thousands or even millions of learners to participate simultaneously. These courses typically do not offer formal certifications or credits.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MOOCs supporting alternative credentials : Some MOOC providers collaborate with industry partners to offer specialized programs that lead to alternative credentials such as nano degrees, MicroMasters or certificates of completion. These MOOCs provide learners with practical skills and knowledge relevant to specific industries or professions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MOOCs leading to a conventional degree: More universities and institutions have started offering MOOCs that lead to traditional degrees, such as the MSCS. Learners typically follow a structured curriculum, complete assignments and exams, and earn the same degree as on-campus students.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "For Professional Growth, Massive Open Online Courses Cannot Replace the Online MSCS at Stevens",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Are you looking to begin or advance your computer science career? You may be considering MOOC degree-granting or alternative credential programs. If so, it’s worth comparing the benefits of these options with online degree programs offered by institutions of higher learning, such as the Stevens Online M.S. in Computer Science.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "Stevens Online M.S. in Computer Science"
+             }
+            ]
+           },
+           {
+            "text": "Unlike MOOCs, the Stevens Online MSCS program allows you to a learn from and interact with our renowned faculty who are National Science Foundation (NSF) CAREER winners and researchers and consult for companies such as Microsoft, IBM, Google, Bell Labs and other top industry firms.",
+            "url": "https://online.stevens.edu/online-learning-experience/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-learning-experience/",
+              "anchor_text": "Online MSCS program"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "faculty"
+             }
+            ]
+           },
+           {
+            "text": "Also unlike MOOC courses, in the Stevens Online M.S. in Computer Science program, you have the opportunity to forge close ties with your fellow students because you will engage with them frequently - in class and online study groups - and over a long duration. These connections with your peers can add significantly to your professional network and benefit your life and career for years to come.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Stevens Online MSCS program has a notable track record of preparing students for tech careers at companies such as Google and Meta, which can pay around $200,000. The Stevens Online MSCS degree also opens doors at companies beyond the tech sector, including Bank of America and JPMorgan Chase, both of which have employed Stevens MSCS alumni. While many people who have completed MOOCs believe that the experience had value, surveys of hiring managers state that while they view MOOCs positively, they still prefer hiring candidates holding traditional degrees. Indeed, 97% of Online MSCS graduates in the Stevens Class of 2021 accepted job offers within three months of graduating.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "track record"
+             },
+             {
+              "url": "https://www.businessinsider.com/ai-engineer-developer-salary-jobs-2023-6",
+              "anchor_text": "can pay around $200,000"
+             },
+             {
+              "url": "https://hbr.org/2015/09/whos-benefiting-from-moocs-and-why",
+              "anchor_text": "people who have completed MOOCs"
+             },
+             {
+              "url": "https://journals.sagepub.com/doi/full/10.1177/2332858420973577",
+              "anchor_text": "still prefer hiring candidates holding traditional degrees"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "97% of Online MSCS graduates"
+             }
+            ]
+           },
+           {
+            "text": "If you are interested in finding out more about the Stevens Online MSCS degree program, reach out to our admissions team today.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "reach out to our admissions team"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Computer Science?",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "main_title": "Massive Open Online Courses (MOOCs) Are No Match for an Online M.S. in Computer Science",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

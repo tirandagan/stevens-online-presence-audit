@@ -1,0 +1,388 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0158 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0120 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/how-to-balance-a-full-time-job-and-an-online-mscs/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:54:53 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Mastering Computer Science",
+           "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+             "anchor_text": "Mastering Computer Science"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The computer science job market is growing rapidly; the U.S. Bureau of Labor Statistics projects 26% employment growth for software developers and 23% growth for computer research scientists between 2022 and 2032. Candidates looking to enter or advance in this competitive job market can improve their prospects with a computer science master’s degree, an advanced credential that signals aptitude in foundational principles and advanced applications.",
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+              "anchor_text": "26% employment growth for software developers"
+             },
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+              "anchor_text": "23% growth for computer research scientists"
+             }
+            ]
+           },
+           {
+            "text": "Online programs provide many advantages. Even so, balancing work and study commitments has its challenges. This article explores the benefits of an online MSCS and suggests ways students who are full-time workers can manage their time effectively.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Discover the Benefits of Online Learning for Working Professionals",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Flexibility: Many online programs deliver course content as flexible, on-demand content with academic pacing, enabling students to study when convenient.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Accessibility: Online students can study from anywhere, eliminating the need to relocate or commute to campus.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Continued professional development: Online students can pursue their degrees while continuing their careers, using their income to offset costs. They may also benefit from opportunities to apply what they learn to their professional lives.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tailored education: Some programs feature customizable options, allowing students to tailor their education to fit their interests and career goals. The Online MSCS at Stevens offers two tracks, traditional and advanced, for students at different career stages.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "traditional and advanced"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Online education has grown increasingly popular because it offers several advantages:",
+            "url": "https://www.mckinsey.com/industries/education/our-insights/demand-for-online-education-is-growing-are-providers-ready",
+            "urls": [
+             {
+              "url": "https://www.mckinsey.com/industries/education/our-insights/demand-for-online-education-is-growing-are-providers-ready",
+              "anchor_text": "Online education has grown increasingly popular"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "How to Balance a Full-Time Job and a Computer Science Master’s Degree",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Balancing a full-time job and earning a master’s degree is manageable with the right strategies. Thousands of students manage it every year. Here’s how you can, too:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Manage your time: Use a planner to track your classes, projects, work commitments and family obligations, and create a study schedule to ensure you meet your deadlines.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Set realistic goals: Break large assignments into smaller tasks, prioritize these tasks and set attainable goals to complete each component.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Limit distractions: Distractions during study time adversely impact exam results. Find a quiet place to study and ask your family to respect your study time.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8108503/",
+            "urls": [
+             {
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8108503/",
+              "anchor_text": "Distractions during study time"
+             }
+            ]
+           },
+           {
+            "text": "Communicate with your employer: Many employers support continuing education with flexible or remote work options. Many even offer a tuition assistance benefit, yet another reason to let your employer know you’re studying part time.",
+            "url": "https://www.cnbc.com/2023/05/26/many-companies-offer-tuition-assistance-for-workers-to-go-to-college.html",
+            "urls": [
+             {
+              "url": "https://www.cnbc.com/2023/05/26/many-companies-offer-tuition-assistance-for-workers-to-go-to-college.html",
+              "anchor_text": "tuition assistance benefit"
+             }
+            ]
+           },
+           {
+            "text": "Use support services: Most universities provide resources to support online students. Stevens maintains an academic support center that includes workshops and tutoring services.",
+            "url": "https://www.stevens.edu/academic-support-center",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academic-support-center",
+              "anchor_text": "academic support center"
+             }
+            ]
+           },
+           {
+            "text": "Connect with your peers. Programs with a cohort model, like Stevens’ Online MSCS, promote collaboration and foster support and camaraderie. Gaining Technical Depth at Stevens: Overview of the Online MSCS Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Students in the Stevens Online MSCS program choose from two academic tracks. The Traditional Coursework track includes foundational courses tailored for those looking to pivot from non-computing backgrounds. The Advanced Coursework track is designed for those with undergraduate degrees in computing disciplines and for computing professionals. Both tracks provide opportunities to customize the degree with additional coursework in artificial intelligence and machine learning, business intelligence and analytics, and software development.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "choose from two academic tracks"
+             }
+            ]
+           },
+           {
+            "text": "Through class discussions and projects, students deepen their understanding of computer science principles. The program’s cohort model means students progress through the program together, often forming lasting professional bonds. The faculty includes thought leaders and industry insiders.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens’ Online MSCS graduates gain the technical depth and specialized skills to make informed decisions, solve complex challenges and drive innovation. With 97% of alumni securing job offers within three months of graduation, the Online MSCS can be your gateway to a rewarding career in computer science.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "97% of alumni securing job offers"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Advance Your Earning Potential in a Growing Field",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens’ Online MSCS helps students advance by emphasizing collaboration and fostering a systemic approach to computer science that promotes lifelong learning. A seven-time winner of the 21st Century Award for Best Practices in Distance Learning, Stevens boasts a history of delivering quality online programs. The program’s supportive environment enables students to reach their goals while maintaining professional momentum.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Computer science mastery leads to diverse career paths, high demand and competitive salaries. Computer scientists earn a median income of $136,620. Factors including professional experience, location and company size can impact that figure significantly.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "diverse career paths"
+             },
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+              "anchor_text": "Computer scientists earn a median income of $136,620. Factors including"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Achieve Your Degree Without Stalling Your Career",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "A master’s in computer science can lead to management and leadership roles, higher pay and new careers. Online programs offer flexibility, accessibility and professional advancement, valuable features for those looking to pivot careers. Balancing work and school isn’t easy but many, many students manage it. You can succeed with the right strategies. As an Online MSCS student at Stevens, you’ll have the added support of your cohort and faculty. If you’re unsure whether the program is right for you, read our article exploring the question, “ Who is a good fit for Stevens’ Online MSCS?.”",
+            "url": "https://online.stevens.edu/blog/computer-science-salary-outlook/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/computer-science-salary-outlook/",
+              "anchor_text": "higher pay"
+             },
+             {
+              "url": "https://online.stevens.edu/blog/stevens-institute-master-of-computer-science-program-who-is-a-good-fit/",
+              "anchor_text": "Who is a good fit for Stevens’ Online MSCS?"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Ready to take the next step? Schedule a call with an enrollment advisor for personalized advice, or start your application.",
+            "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+            "urls": [
+             {
+              "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+              "anchor_text": "Schedule a call with an enrollment advisor"
+             },
+             {
+              "url": "https://gradadmissions.stevens.edu/apply/?pk=GRNP",
+              "anchor_text": "start your application"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Computer Science?",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "main_title": "Learn While You Earn: How to Balance a Full-Time Job and an Online MSCS",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

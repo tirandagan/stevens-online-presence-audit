@@ -1,0 +1,848 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "1.8948 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072105-2176-0275-0000-ec074892b6dd",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "1.8880 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/allrise"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.99.194",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "html",
+       "status_code": 200,
+       "location": null,
+       "url": "https://give.stevens.edu/2026-all-rise-challenge",
+       "meta": {
+        "title": "2026 All Rise Challenge · GiveCampus",
+        "charset": 65001,
+        "follow": true,
+        "generator": null,
+        "htags": {
+         "h1": [
+          "2026 All Rise Challenge"
+         ],
+         "h2": [
+          "The ALL RISE Challenge",
+          "Teams 🦆",
+          "Donors and Leaderboards 🎉",
+          "Advocates 📣",
+          "Donor's Personal Video"
+         ],
+         "h3": [
+          "Lead.",
+          "Achieve.",
+          "Succeed.",
+          "Tom and Claudia Corcoran ’67",
+          "Community Advocates",
+          "Anonymous",
+          "Deb and John Maddison",
+          "Tom and Anne Ambrose",
+          "Tom and Anne Ambrose",
+          "Anonymous",
+          "Anonymous",
+          "Mary Anne Cannon",
+          "Anonymous"
+         ]
+        },
+        "description": "Help Stevens student-athletes lead, achieve and succeed by giving to the All Rise Challenge!",
+        "favicon": "https://givecampus.s3-accelerate.amazonaws.com/uploads/school/StevensInstituteofTechnology/square_16_by_16_Stevens-Primary-logo_4C-RGB.png",
+        "meta_keywords": null,
+        "canonical": null,
+        "internal_links_count": 59,
+        "external_links_count": 63,
+        "inbound_links_count": 0,
+        "images_count": 5,
+        "images_size": 0,
+        "scripts_count": 20,
+        "scripts_size": 0,
+        "stylesheets_count": 0,
+        "stylesheets_size": 0,
+        "title_length": 36,
+        "description_length": 92,
+        "render_blocking_scripts_count": 11,
+        "render_blocking_stylesheets_count": 0,
+        "cumulative_layout_shift": 0,
+        "meta_title": null,
+        "content": {
+         "plain_text_size": 3175,
+         "plain_text_rate": 0.0111858793686584,
+         "plain_text_word_count": 539,
+         "automated_readability_index": 17.644153992395438,
+         "coleman_liau_readability_index": 11.55939163498099,
+         "dale_chall_readability_index": 12.107234980988594,
+         "flesch_kincaid_readability_index": 33.68580085551335,
+         "smog_readability_index": 17.553077303434723,
+         "description_to_content_consistency": 0.8666666746139526,
+         "title_to_content_consistency": 0.800000011920929,
+         "meta_keywords_to_content_consistency": null
+        },
+        "deprecated_tags": [
+         "center"
+        ],
+        "duplicate_meta_tags": [
+         "description",
+         "viewport",
+         "robots"
+        ],
+        "spell": null,
+        "social_media_tags": {
+         "og:title": "2026 All Rise Challenge",
+         "og:description": "Help Stevens Ducks lead in their community, achieve in the classroom and succeed in competition!",
+         "og:site_name": "GiveCampus",
+         "og:type": "givecampus:campaign",
+         "og:url": "https://give.stevens.edu/2026-all-rise-challenge",
+         "og:image": "https://dlmrue3jobed1.cloudfront.net/uploads/project/share_image/83404/facebook_small_All_Rise_Challenge_Share.png",
+         "og:image:secure_url": "https://dlmrue3jobed1.cloudfront.net/uploads/project/share_image/83404/facebook_small_All_Rise_Challenge_Share.png",
+         "og:image:width": "600",
+         "og:image:height": "315",
+         "fb:app_id": "718886991465639",
+         "twitter:card": "summary_large_image",
+         "twitter:site": "@givecampus",
+         "twitter:title": "2026 All Rise Challenge",
+         "twitter:description": "Help Stevens Ducks lead in their community, achieve in the classroom and succeed in competition!",
+         "twitter:image": "https://dlmrue3jobed1.cloudfront.net/uploads/project/share_image/83404/twitter_large_All_Rise_Challenge_Share.png",
+         "twitter:widgets:csp": "on"
+        }
+       },
+       "page_timing": {
+        "time_to_interactive": 137,
+        "dom_complete": 137,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 6,
+        "time_to_secure_connection": 35,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 96,
+        "duration_time": 137,
+        "fetch_start": 0,
+        "fetch_end": 137
+       },
+       "onpage_score": 97.07,
+       "total_dom_size": 283879,
+       "custom_js_response": null,
+       "custom_js_client_exception": null,
+       "resource_errors": {
+        "errors": [
+         {
+          "line": 710,
+          "column": 454,
+          "message": "Bogus comment detected.",
+          "status_code": 501
+         },
+         {
+          "line": 714,
+          "column": 431,
+          "message": "Bogus comment detected.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1458,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1466,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1538,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1597,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1621,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1627,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1633,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 1639,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2124,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2132,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2204,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2263,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2287,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2293,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2299,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2305,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2816,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2824,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2896,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2955,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2979,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2985,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2991,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 2997,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3509,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3517,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3589,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3648,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3672,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3678,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3684,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 3690,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4215,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4223,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4295,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4354,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4378,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4384,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4390,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4396,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4917,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4925,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 4997,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5056,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5080,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5086,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5092,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5098,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5596,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5604,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5676,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5735,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5759,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5765,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5771,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 5777,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6286,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6294,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6366,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6425,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6449,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6455,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6461,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6467,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6950,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 6958,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7030,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7089,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7113,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7119,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7125,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7131,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7615,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7623,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7695,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7754,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7778,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7784,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7790,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 7796,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8301,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8309,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8381,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8440,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8464,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8470,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8476,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 8482,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9001,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9009,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9081,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9140,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9164,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9170,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9176,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9182,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9683,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         },
+         {
+          "line": 879,
+          "column": 9691,
+          "message": "An illegal element has been detected in a table.",
+          "status_code": 501
+         }
+        ],
+        "warnings": [
+         {
+          "line": 1,
+          "column": 143,
+          "message": "Has node with more than 60 childs.",
+          "status_code": 1
+         },
+         {
+          "line": 0,
+          "column": 0,
+          "message": "Has more that 1500 nodes.",
+          "status_code": 2
+         }
+        ]
+       },
+       "broken_resources": false,
+       "broken_links": false,
+       "duplicate_title": false,
+       "duplicate_description": false,
+       "duplicate_content": false,
+       "click_depth": 0,
+       "size": 283879,
+       "encoded_size": 0,
+       "total_transfer_size": 0,
+       "fetch_time": "2026-11-07 21:05:18 +00:00",
+       "cache_control": {
+        "cachable": true,
+        "ttl": 0
+       },
+       "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": true,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": true,
+        "low_content_rate": true,
+        "high_content_rate": false,
+        "low_character_count": false,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": false,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": true,
+        "duplicate_meta_tags": true,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": true,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": true,
+        "flash": false,
+        "frame": true,
+        "lorem_ipsum": false,
+        "seo_friendly_url_characters_check": true,
+        "seo_friendly_url_dynamic_check": true,
+        "seo_friendly_url_keywords_check": true,
+        "seo_friendly_url_relative_length_check": true
+       },
+       "content_encoding": "gzip",
+       "media_type": "text/html",
+       "server": "cloudflare",
+       "is_resource": false,
+       "url_length": 48,
+       "relative_url_length": 24,
+       "last_modified": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

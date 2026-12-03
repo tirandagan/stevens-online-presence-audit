@@ -1,0 +1,38 @@
+# command: curl -sS -I -L --max-redirs 5 --max-time 20 -A AIMH-checklist-lookup/1.0 (member-approved one-off HEAD request) https://stevens.edu/
+# time_utc: 2026-11-08T02:32:32Z
+
+HTTP/2 302 
+date: Sun, 08 Nov 2026 02:32:32 GMT
+content-type: text/html; charset=UTF-8
+location: https://www.stevens.edu/
+strict-transport-security: max-age=15552000
+x-content-type-options: nosniff
+expect-ct: max-age=86400, enforce
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+server: cloudflare
+cf-ray: a5712af4de436422-EWR
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Sun, 08 Nov 2026 02:32:32 GMT
+content-type: text/html; charset=utf-8
+cache-control: public, max-age=0, must-revalidate
+x-xss-protection: 1; mode=block
+server: cloudflare
+strict-transport-security: max-age=15552000
+x-matched-path: /
+x-powered-by: Next.js
+x-vercel-cache: HIT
+x-vercel-id: iad1::iad1::qzvdl-1794105152862-0f7368988cf4
+cf-cache-status: BYPASS
+x-content-type-options: nosniff
+expect-ct: max-age=86400, enforce
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: SAMEORIGIN
+cf-ray: a5712af54c9b266b-EWR
+alt-svc: h3=":443"; ma=86400
+
+
+# exit: 0

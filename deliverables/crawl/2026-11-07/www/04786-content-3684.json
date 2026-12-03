@@ -1,0 +1,1565 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0166 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0132 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/news/time-now",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 15:45:51 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Time is Now: Coming Together for a Greener Future",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "These students come from across the U.S. and around the world, representing different areas of study and life experiences. They are all driven by a desire to make a better world. They follow in the footsteps of generations of Stevens alumni who have pursued solutions to environmental problems. Stevens graduates have gone on to work with the U.S. Environmental Protection Agency and various state and municipal environmental protection agencies, playing a role in creating and enforcing clean air and water regulations. (The first commissioner of the New Jersey Department of Environmental Protection was a Stevens graduate, Richard Sullivan ’49.) They have become entrepreneurs, creating companies that are exploring options for renewable energy. They work for companies that specialize in green solutions or environmental remediation, or they are working to bring sustainable practices to their corporations. In 2015, a team of Stevens students made history when they built SU+RE House — the sustainable and resilient solar house that captured first place in the U.S. Department of Energy Solar Decathlon and is now on permanent display at Liberty Science Center, educating the public about the need for housing that will combat future storms.",
+            "url": "https://www.stevens.edu/research-entrepreneurship/solar-decathlon",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/research-entrepreneurship/solar-decathlon",
+              "anchor_text": "SU+RE House"
+             }
+            ]
+           },
+           {
+            "text": "When it comes to environmental solutions, a new generation of students knows they can’t do it alone. “It’s not something that one generation is going to change,” says Abigail Circelli ’21. “This is a worldwide issue that needs to be addressed by everyone.” The Indicator ’s discussion with these students — along with stories that highlight the important work of Stevens students, alumni, faculty and staff seeking environmental solutions — appears below and in the full spring/summer 2020 issue.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Abigail Circelli"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A Forum for Their Thoughts",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "On February 19, 2020, The Stevens Indicator invited a diverse group of undergraduate and graduate students, recommended by their professors and peers, to a panel discussion on the current state of our planet. We asked what keeps them up at night, and what gives them hope; how they feel about past environmental stewardship; and how they plan to pursue their careers in a way that may make a difference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "What we found was some anxiety, much urgency, and a great sense of purpose and faith in what they — and all individuals — can do. Among them: a future vaccine developer; two researchers exploring solar energy; a Ph.D. candidate devoted to reducing fossil fuel consumption; two engineers combatting the damage of sea level rise; a sustainability management wizard; a nuclear energy advocate and a civil engineer seeking to improve water quality for communities in need.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Drives Them",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Antony Cruz ’21 has an unabashed love of his hometown of Jersey City, New Jersey, and an eye for justice.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Antony Cruz"
+             }
+            ]
+           },
+           {
+            "text": "Growing up, he was keenly aware of the struggles of poor and working-class people. Living in a city with a proud past, he also saw the legacy of its industrial history in neighborhood lots and ballfields shuttered because of chromium contamination. But it was really the Flint, Michigan, water crisis — in which the city’s drinking water became contaminated with lead after officials switched to a cheaper option of obtaining improperly treated water from the corrosive Flint River — that compelled him on his career path.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“I just remember being very angry at that fact, that a mistake like that could happen just for profit’s sake,” he says. “I feel I needed to do something about it, and that’s why I chose civil engineering. I felt that those mistakes could be stopped by people who care.”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sarah Chan ’20 M.Eng. ’21 poured through books like The Sixth Extinction: An Unnatural History by Elizabeth Kolbert in high school. This early experience, among others — from studying abroad and experiencing the natural beauty of Norway to seeing sea level rise near her hometown of Port Jefferson Station, New York — drive her, as she studies environmental engineering and ocean engineering.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Sarah Chan"
+             }
+            ]
+           },
+           {
+            "text": "A high school service trip to Haiti left a lasting impression on Alex Dubro M.S. ’20, who just earned his master’s in sustainability management. One moment that shaped him: children bathing in water that was clearly unsafe for drinking or swimming. “I am driven because I want to make the world better, and this experience put that into vivid, more strategic words for me,” he says. “Rather than say ‘let’s change the world,’ I can now come up with a waste management plan.”",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Alex Dubro"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Causes for Concern",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Air pollution, waste management, sea level rise, a lack of strong international cooperation — all weigh on these students’ minds when they think about environmental issues. The world’s continued reliance on fossil fuels and the harm caused by fossil fuel emissions was cited often.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "According to the World Health Organization, an estimated 4.3 million premature deaths worldwide in 2016 were due to exposure to outdoor air pollution. Emissions from industry, vehicles, power generation, building heating systems and agriculture/waste incineration, among other sources, produce a complex mix of air pollutants, with fine particulate matter having the greatest effect on human health.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“I’d just like to see people be less tentative about green technologies,” says Dylan Moon ’ 21, a science, technology and society major. “The current way we’re doing things is making huge numbers of people and animals suffer.”",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Dylan Moon ’"
+             }
+            ]
+           },
+           {
+            "text": "Changing human behavior and social values is the most difficult change to make but can have the greatest impact, says Saeed Vasebi Ph.D. ’20, whose research focuses on automated vehicles and technologies to reduce greenhouse gas emissions. If driving passenger cars — a major contributor to greenhouse gases in the U.S. — were to become less accepted socially and the use of public transportation socially preferred, the shift in behavior would create a major positive impact, he says.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Saeed Vasebi"
+             }
+            ]
+           },
+           {
+            "text": "“If we decide to use our cars at least 20, 30 percent less, it’s going to be a huge change in the market. If we feel shame for leaving our lights on or our office heating or cooling systems on during the night, we can make a big change.”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Perhaps Vasebi’s greatest worry, however, is the urgent need for international cooperation to combat climate change. “All of the nations — at least most of the nations — should collaborate on this. And looking at the possibility of collaboration sometime soon, I’m not thinking that it’s going to happen, at least by government. And that’s a serious concern.”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sarah Chan, meanwhile, worries about sea level rise. One reason? It’s hitting close to home.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Sarah Chan"
+             }
+            ]
+           },
+           {
+            "text": "“I’m from Long Island so I basically live at sea level,” she says. “Sea level rise is going to displace so many people.” According to NASA, the melting of ice sheets in Greenland and Antarctica has accelerated in the last decade, leading to global sea level rise and a continued threat to coastal and low-lying communities. Indeed, global sea level rose about 8 inches in the last century. The rate in the last two decades, however, is nearly double that of the last century, according to Proceedings of the National Academy of Sciences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Taylor Zimmerman M.Eng. ’20, who earned her master’s in coastal engineering, spoke of her fear that environmental action has tended to be reactive. “I would say that what keeps me up at night is what the future looks like if no changes are made … so I think that what makes me hopeful is seeing companies and people doing things proactively to help prevent and mitigate problems before it’s too late.”",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Taylor Zimmerman"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Reconciling Innovation and Environmentalism",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Publications from The New Republic to The Wall Street Journal have reported a generational divide between young and older people when it comes to attitudes toward climate change, with younger people feeling a much greater sense of urgency to address a crisis they believe will affect them during their lifetimes.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A CBS News Poll in September 2019 found that the majority of Americans believe that climate change is a serious problem though younger people are more likely to think so. Among Americans ages 18-29, 70% say that climate change is a serious problem, while that number drops to 58% for people age 65 and older. The same poll found that 63% of Americans under 40 blame older generations “a lot” or “some” for climate change.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "But among most students in this Stevens group, there was an acknowledgement that society has, throughout history, industrialized without knowing the absolute effect, and that some great technological advances have come with an environmental price. Indeed, the planet’s average surface temperature has risen about 1.62 degrees Fahrenheit since the late 19th century, “a change driven largely by increased carbon dioxide and other human-made emissions into the atmosphere,” according to NASA and the National Oceanic and Atmospheric Administration. Most of the warming, though, has occurred over the last 35 years, with the five warmest years on record taking place since 2010; 2016 meanwhile, was the warmest year on record.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "These students spoke less of blame and more of a need for a combined sense of purpose among the generations to combat vexing environmental challenges. Environmental engineering major Victoria Stabile ’20 M.Eng. ’20 gave the example of chlorofluorocarbons, once found in aerosol sprays, refrigerators and other products. The damage to the ozone layer was not well known until the 1970s. But nations came together to later ban their use.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Victoria Stabile"
+             }
+            ]
+           },
+           {
+            "text": "There was an acknowledgement of modern technology’s ability to solve problems that seemed intractable in the past. And previous generations made this possible.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“What they were doing was getting us ahead,” says chemical engineering major Abigail Circelli. “Now we have to make another historic revolution as well,” she says — the development of green energy and sustainable practices.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Abigail Circelli"
+             }
+            ]
+           },
+           {
+            "text": "Dongrun Ju ’21, who grew up in China, said that her father’s generation faced possible hunger and worked hard to survive, advancing technology. But this brought its own set of environmental problems. Noting that each generation learns from the one before it, she is confident that her generation will innovate to find solutions.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Dongrun Ju"
+             }
+            ]
+           },
+           {
+            "text": "Citing March for Our Lives and other social movements, Antony Cruz places most of his faith in the younger generation to become leaders in climate activism. “The youth are always the people who create revolutions … people who felt very passionate about something they believe in.”",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Antony Cruz"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A Tempered Optimism",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Can individuals make a difference? Most of these Stevens students ardently believe so. They are encouraged by recent actions by individuals, by some companies, by communities — large and small — to confront environmental challenges. And many say that individuals can’t rely on the government to take the lead.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Several students noted a plastic bag ban that has gone into effect in communities across the country, as an example of people making a difference when united in a cause. These students are also optimistic about the power of social media to drive awareness of environmental issues to a young audience. From Snapchat and Instagram to YouTube, young people communicate and consume news from a variety of online platforms.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sarah Chan mentioned a popular YouTube video that shows a plant-based water pod that allows you to consume the water and dispose of the container — all in one bite. “There are a lot of memes on climate change, and it really makes a big impact because it brings awareness to the younger generation who really scroll through social media every single day,” she says.",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Sarah Chan"
+             }
+            ]
+           },
+           {
+            "text": "The redeeming power of technology and the chance for science to make a difference was mentioned again and again.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“I feel that research can just change everything in such a great way; there’s such impactful information that people are producing every single year, it’s constantly making the planet better,” says Abigail Circelli, who has done solar energy research at Stevens. “And I feel like I want to be part of that so bad.”",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Abigail Circelli,"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Student Profiles",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Abigail Circelli ’21",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Abigail Circelli ’21"
+             }
+            ]
+           },
+           {
+            "text": "Antony Cruz ’21",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Antony Cruz ’21"
+             }
+            ]
+           },
+           {
+            "text": "Sarah Chan ’20",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Sarah Chan ’20"
+             }
+            ]
+           },
+           {
+            "text": "Alex Dubro M.S. ’20",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Alex Dubro M.S. ’20"
+             }
+            ]
+           },
+           {
+            "text": "Dylan Moon ’21",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Dylan Moon ’21"
+             }
+            ]
+           },
+           {
+            "text": "Saeed Vasebi Ph.D. ’20",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Saeed Vasebi Ph.D. ’20"
+             }
+            ]
+           },
+           {
+            "text": "Taylor Zimmerman M.Eng. ’20",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Taylor Zimmerman M.Eng. ’20"
+             }
+            ]
+           },
+           {
+            "text": "Victoria Stabile ’20 M.Eng. ’20",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Victoria Stabile ’20 M.Eng. ’20"
+             }
+            ]
+           },
+           {
+            "text": "Dongrun Ju ’21",
+            "url": "https://www.stevens.edu/node/327671",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/node/327671",
+              "anchor_text": "Dongrun Ju ’21"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Related Stories",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Stevens News",
+          "main_title": "The Time is Now: Coming Together for a Greener Future",
+          "author": "Stevens Institute of Technology",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

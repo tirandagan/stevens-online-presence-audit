@@ -1,0 +1,2212 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0187 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0145 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/lcormack",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:39:25 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Research",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Lindsey Cormack is an associate professor of Political Science at Stevens Institute of Technology. She has authored two books, How to Raise a Citizen (And Why it’s Up to You to Do It) and Congress and U.S. Veterans: From the GI Bill to the VA Crisis. She created and maintains the digital database of all official Congress-to-constituent e-newsletters at www.dcinbox.com. She earned her PhD in Government from New York University. She currently serves as the Secretary for Manhattan Community Board 8.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Her research has been published in Political Behavior, Congress & the Presidency, Legislative Studies Quarterly, Political Science Research and Methods, American Politics Research, Politics & Policy, Politics Groups & Identities, Politics & Gender, The Journal of Gender Studies, Energy Economics, The Legislative Scholar as well as in popular outlets including the Bloomberg Businesswire, The New York Times, The Washington Post, FiveThirtyEight, ProPublica, Roll Call, The New York Post, NBC News, the LSE USCentre, and The Hill, The Conversation, The San Francisco Chronicle, and more.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "While at NYU, Cormack worked with former Governor David A. Paterson as an educational liaison and adjunct instructor. Prior to joining Stevens, she taught at Yeshiva University.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Promotion & Tenure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Senate Parliamentarian Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Computing Faculty Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "QSS Area Coordinator Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sigma Phi Epsilon Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board of Trustees Academic and Student Affairs Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "QSS Hiring Committee Chair Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10-Year Strategic Plan Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee on Committees Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board of Trustees Facilities Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(2) Lead on the ALL IN Campus Democracy Challenge at the request of President Nariman Farvardin Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee on Committes Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Hiring Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Transfer advisor Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IGNITE Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Major Advisor Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Community Board 8 Secretary of Community Board 8",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Legislative Studies Quarterly Journal Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Government That Doesn’t Suck Co-Host",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Constitution Center Civic Parenting — Co-host/collaborator",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Center for the Study of Democratic Politics Princeton School of Public and International Affairs Conference Host",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Science Foundation Served as a reviewer and panelist for the National Science Foundation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academic Advisory Board Member for McGraw-Hill texts on American politics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editor of The Innovation Journal - ISSN 1715-3816",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Midwest Political Science Association Chair for the Political Communication section for the 2020 Midwest Political Science Association Annual Meeting",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Southern Political Science Association Pi Sigma Alpha Award Committee Southern Political Science Association Pi Sigma Alpha Award Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulted on the American Contacts Congress project for Allison-Bunnell (AB) Consulting",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Judicial Delegate",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3Streams Editor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2024. Cormack, Lindsey. How to Raise a Citizen (And Why It’s Up to You to Do It). Jossey-Bass an imprint of Wiley",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018. Cormack, Lindsey. Congress and US Veterans: From the GI Bill to the VA Crisis. Praeger: ABC-CLIO.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2026. Cormack, Lindsey “Voices of Influence: Outside Interests and Surrogate Representation” in Divided Nation Analyzing Policy, Behavior, and Institutional Challenges in Modern American Democracy Edited by: Jamie L. Carson and Ryan D. Williamson De Gruyter",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023. Chapter 4, “ Voicing Support for Black Lives Matter in Congress and Its Impact on the 2020 House Elections ” in Identity Politics in US National Elections Edited by Tauna S. Sisco, Jennifer C. Lucas, and Christopher J. Galdieri. Palgrave",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017. Book Preface. Today's Environmental Issues: Democrats and Republicans Edited by Teri J. Walker, ABC-CLIO",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Writings - published journal articles in refereed journals",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2026. Cormack, Lindsey. \"More Chances, Fewer Problems? Revisiting Ranked Choice Voting Errors in New York City.\" American Politics Research",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024. Green, John, Kelsey Shoub, Rachel Blum, and Lindsey Cormack. “Cross-Platform Partisan Positioning in Congressional Speech” Political Research Quarterly",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024. Cormack, Lindsey, and Jeff Gulati. \"Black lives matter messaging across multiple congressional communication mediums.\" Politics, Groups, and Identities : 1-25.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023. Gulati, Jeff, and Lindsey Cormack. \"Voicing Support for Black Lives Matter in Congress and Its Impact on the 2020 House Elections.\" In Identity Politics in US National Elections, pp. 41-63. Cham: Springer International Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024. Cormack, Lindsey. \"More Choices, More Problems? Ranked Choice Voting Errors in New York City.\" American Politics Research : 1532673X231220640.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023. Blum, Rachel, Lindsey Cormack, and Kelsey Shoub. \" Conditional Congressional communication: how elite speech varies across medium.\" Political Science Research and Methods 11, no. 2 (2023): 394-401.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022. Lindsey Cormack & Kirsten Meidlinger. “Congressional Communicationin a Pandemic: “Follow the Leader” Politics and Responsive Representation.” Congress & the Presidency, DOI: 10.1080/07343469.2021.1955037",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022. Marin Hellwege, Julia, and Lindsey Cormack. \" Writing “Home” in a Pandemic: The Prevalence of Gendered Topics in Congressional COVID-19 Communications.\" The Forum, vol. 20, no. 2, pp. 293-310.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022. Cormack, Lindsey, and Kristyn L. Karl. \"Why Women Earn High Marks: Examining the Role of Partisanship and Gender in Political Evaluations.\" Politics & Gender, 1-30.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021. Cormack, Lindsey. \" Strength in numbers: The forces of constituency size, legislator identity, and institutional position on veterans’ representation.\" Social Science Quarterly 102, no. 6 (2021): 2849-2862.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021. Brown, Heath, and Lindsey Cormack. \"Angry about Fraud: How Congress Took up Trump’s Claims of Fraud.\" The Forum, vol. 19, no. 1, 77-95. De Gruyter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021. Karl, Kristyn L., and Lindsey Cormack. \"Big Boys Don’t Cry: Evaluations of Politicians Across Issue, Gender, and Emotion.\" Political Behavior, 1-22.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021. Cormack, Lindsey, and Heath Brown. \"A decade of congressional efforts to conduct and communicate oversight of Medicare and Medicaid.\" Public Policy & Aging Report 31, no. 2: 47-52.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019. Cormack, Lindsey. \"Leveraging Peer‐to‐Peer Connections to Increase Voter Participation in Local Elections.\" Politics & Policy 47, no. 2: 248-266",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018. Cormack, Lindsey. “Gender and Vote Revelation Strategy in Congress” Special Issue: Celebrating the Centenary of Women’s Suffrage in Britain and Ireland Journal of Gender Studies 24(5), 1-15",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017. Afkhami, Mohamad, Lindsey Cormack, and Hamed Ghoddusi. \"Google search keywords that best predict energy price volatility.\" Energy Economics 67: 17-27.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017. Cormack, Lindsey. \"DCinbox—Capturing every congressional constituent e-newsletter from 2009 onwards.\" The Legislative Scholar 2, no. 1: 27-34.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016. Cormack, Lindsey. \"Extremity in congress: communications versus votes.\" Legislative Studies Quarterly 41, no. 3: 575-603.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015. Cormack, Lindsey. \"Gender and vote revelation strategy in the United States Congress.\" Journal of Gender Studies 25, no. 6: 626-640.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Writings - published books",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Book Chapters",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "APSA – American Political Science Association Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PolNet – Chair of the Political Networks Political Ties Award Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NYCDH – New York City Digital Humanities Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPSA – Southern Political Science Association Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Jack Miller Center Civic Innovator ($10,000) 2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAL Research Seed Grant ($4,000) 2017-2018",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2025). How to Raise a Citizen (And Why It’s Up to You to Do It). Updated paperback edition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2025). How to Raise a Citizen (And Why It’s Up to You to Do It) - The Updated Paperback. Wiley.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). How to Raise a Citizen (And Why It’s Up to You to Do It). Jossey-Bass an imprint of Wiley.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2018). Congress and U.S. Veterans: From the GI Bill to the VA Crisis. New York, NY: Praeger.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://www.amazon.com/Congress-U-S-Veterans-Crisis-Conflict/dp/1440858365.",
+            "url": "https://www.amazon.com/Congress-U-S-Veterans-Crisis-Conflict/dp/1440858365",
+            "urls": [
+             {
+              "url": "https://www.amazon.com/Congress-U-S-Veterans-Crisis-Conflict/dp/1440858365",
+              "anchor_text": "https://www.amazon.com/Congress-U-S-Veterans-Crisis-Conflict/dp/1440858365"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. N.; Gulati, J. (2023). Voicing Support for Black Lives Matter in Congress and Its Impact on the 2020 House Elections. Identity Politics in US National Elections . Palgrave.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2026). More Chances, Fewer Problems? Revisiting Ranked Choice Voting Errors in New York City. American Politics Research (3 ed., vol. 54).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). Black lives matter messaging across multiple congressional communication mediums. Politics, Groups, and Identities (pp. 1-25). Politics, Groups, and Identities.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). Cross-Platform Partisan Positioning in Congressional Speech. Political Research Quarterly. Political Research Quarterly .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). More Choices, More Problems? Ranked Choice Voting Errors in New York City. American Politics Research (3 ed., vol. 52, pp. 306-319). SAGE Publications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). Conditional Congressional communication: how elite speech varies across medium (2 ed., vol. 11, pp. 394-401). Political Science Research and Methods .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2021). Strength in numbers: The forces of constituency size, legislator identity, and institutional position on veterans’ representation. Social Science Quarterly (6 ed., vol. 102, pp. 2849-2862). Wiley.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marin Hellwege, J.; Cormack, L.. Writing “Home” in a Pandemic: The Prevalence of Gendered Topics in Congressional COVID-19 Communications. Women, Politics & Policy. Women, Politics & Policy.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Brown, H.; Cormack, L. (2021). Angry about Fraud: How Congress Took up Trump’s Claims of Fraud. The Forum (1 ed., vol. 19, pp. 77-95). De Gruyter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L.; , K. M.. Congressional Communication in a Pandemic: Follow the Leader Politics and Responsive Representation. Congress & The Presidency. Taylor & Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Karl, K.; Cormack, L. (2021). Big Boys Don’t Cry: Evaluations of Politicians Across Issue, Gender, and Emotion. Political Behavior.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L.; Karl, K. (2021). Why Women Earn High Marks: Examining the Role of Partisanship and Gender in Political Evaluations. . Politics & Gender.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L.; Blum, R.; Shoub, K.. Conditional Congressional Communication: How Elite Speech Varies Across Medium. Political Science Research and Methods.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L.; Brown, H. (2021). A Decade of Congressional Efforts to Conduct and Communicate Oversight of Medicare and Medicaid. The Gerontological Society of America: Public Policy & Aging Report (2 ed., vol. 31, pp. 47-52).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2019). Leveraging Peer-to-Peer Connections to Increase Voter Participation in Local Elections. Politics & Policy (2 ed., vol. 47, pp. 248-266).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://www.tandfonline.com/doi/full/10.1080/21565503.2023.2265896.",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/21565503.2023.2265896",
+            "urls": [
+             {
+              "url": "https://www.tandfonline.com/doi/full/10.1080/21565503.2023.2265896",
+              "anchor_text": "https://www.tandfonline.com/doi/full/10.1080/21565503.2023.2265896"
+             }
+            ]
+           },
+           {
+            "text": "https://journals.sagepub.com/doi/abs/10.1177/10659129241236685?journalCode=prqb.",
+            "url": "https://journals.sagepub.com/doi/abs/10.1177/10659129241236685?journalCode=prqb",
+            "urls": [
+             {
+              "url": "https://journals.sagepub.com/doi/abs/10.1177/10659129241236685?journalCode=prqb",
+              "anchor_text": "https://journals.sagepub.com/doi/abs/10.1177/10659129241236685?journalCode=prqb"
+             }
+            ]
+           },
+           {
+            "text": "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/conditional-congressional-communication-how-elite-speech-varies-across-medium/55843048FF94951843F5982B0F528DA4.",
+            "url": "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/conditional-congressional-communication-how-elite-speech-varies-across-medium/55843048FF94951843F5982B0F528DA4",
+            "urls": [
+             {
+              "url": "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/conditional-congressional-communication-how-elite-speech-varies-across-medium/55843048FF94951843F5982B0F528DA4",
+              "anchor_text": "https://www.cambridge.org/core/journals/political-science-research-and-methods/article/conditional-congressional-communication-how-elite-speech-varies-across-medium/55843048FF94951843F5982B0F528DA4"
+             }
+            ]
+           },
+           {
+            "text": "https://link.springer.com/article/10.1007/s11109-021-09727-5.",
+            "url": "https://link.springer.com/article/10.1007/s11109-021-09727-5",
+            "urls": [
+             {
+              "url": "https://link.springer.com/article/10.1007/s11109-021-09727-5",
+              "anchor_text": "https://link.springer.com/article/10.1007/s11109-021-09727-5"
+             }
+            ]
+           },
+           {
+            "text": "https://www.cambridge.org/core/journals/politics-and-gender/article/abs/why-women-earn-high-marks-examining-the-role-of-partisanship-and-gender-in-political-evaluations/21119FD492E54FC801DD68AA9250C1D1.",
+            "url": "https://www.cambridge.org/core/journals/politics-and-gender/article/abs/why-women-earn-high-marks-examining-the-role-of-partisanship-and-gender-in-political-evaluations/21119FD492E54FC801DD68AA9250C1D1",
+            "urls": [
+             {
+              "url": "https://www.cambridge.org/core/journals/politics-and-gender/article/abs/why-women-earn-high-marks-examining-the-role-of-partisanship-and-gender-in-political-evaluations/21119FD492E54FC801DD68AA9250C1D1",
+              "anchor_text": "https://www.cambridge.org/core/journals/politics-and-gender/article/abs/why-women-earn-high-marks-examining-the-role-of-partisanship-and-gender-in-political-evaluations/21119FD492E54FC801DD68AA9250C1D1"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1111/polp.12297.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/polp.12297",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/polp.12297",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1111/polp.12297"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Magazine/Trade Publication",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2024). How to Talk to Your Children About Politics, Abortion and America’s Future. The Good Men Project.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). How to Talk to Your Children About Politics, Abortion and America’s Future. The 74.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). We can and must start early and teach students to become active citizens. The Hechinger Report.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). (6) Opinion: Use the presidential election to teach kids about politics — not partisanship . MarketWatch.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). How to Ensure Your College-Bound Kids Get to the Voting Booth. Parenting Teens & Tweens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). (10) How to Get Teens Engaged in Politics and Motivated to Vote. Parenting Teens & Tweens.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://parentingteensandtweens.com/making-sure-your-teen-can-vote/.",
+            "url": "https://parentingteensandtweens.com/making-sure-your-teen-can-vote/",
+            "urls": [
+             {
+              "url": "https://parentingteensandtweens.com/making-sure-your-teen-can-vote/",
+              "anchor_text": "https://parentingteensandtweens.com/making-sure-your-teen-can-vote/"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Newsletter",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2025). DCinbox Insights. Substack.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). (11) I’ve been studying congressional emails to constituents for 15 years − and found these 4 trends after scanning 185,222 of them. The Conversation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). The Politically Feasible Path to Federal Legalization of Psychedelics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). Word Choice Matters: How Congressional Republicans are Fueling Political Dysfunction.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://medium.com/3streams/veterans-the-politically-feasible-path-to-federal-legalization-of-psychedelics-229c139cb352.",
+            "url": "https://medium.com/3streams/veterans-the-politically-feasible-path-to-federal-legalization-of-psychedelics-229c139cb352",
+            "urls": [
+             {
+              "url": "https://medium.com/3streams/veterans-the-politically-feasible-path-to-federal-legalization-of-psychedelics-229c139cb352",
+              "anchor_text": "https://medium.com/3streams/veterans-the-politically-feasible-path-to-federal-legalization-of-psychedelics-229c139cb352"
+             }
+            ]
+           },
+           {
+            "text": "https://medium.com/3streams/word-choice-matters-how-congressional-republicans-are-fueling-political-dysfunction-af540f3f623e.",
+            "url": "https://medium.com/3streams/word-choice-matters-how-congressional-republicans-are-fueling-political-dysfunction-af540f3f623e",
+            "urls": [
+             {
+              "url": "https://medium.com/3streams/word-choice-matters-how-congressional-republicans-are-fueling-political-dysfunction-af540f3f623e",
+              "anchor_text": "https://medium.com/3streams/word-choice-matters-how-congressional-republicans-are-fueling-political-dysfunction-af540f3f623e"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Newspaper Article",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2026). America’s 250th Is an Invitation to Help Kids Understand Exactly What This Country Is All About. New York Post.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2025). Your kids are inheriting this democracy. Are you teaching them how it works? . USA Today.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). How can individual action keep democracy alive?. Washington Post.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). Teaching kids to be better citizens should start at home . The Hill.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). Civics education can help reduce US political polarization. The Kansas City Star.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2024). This Election Season, Parents Should Embrace Talking Politics with Their Kids . The New Jersey Globe.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2019). Veterans and the Republican Party? The contrast between cultural narratives and partisan ideology. The New Jersey Star Ledger. New Jersey.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://nypost.com/2026/06/28/opinion/nows-the-time-to-find-out-what-kids-think-about-amercas-founding/.",
+            "url": "https://nypost.com/2026/06/28/opinion/nows-the-time-to-find-out-what-kids-think-about-amercas-founding/",
+            "urls": [
+             {
+              "url": "https://nypost.com/2026/06/28/opinion/nows-the-time-to-find-out-what-kids-think-about-amercas-founding/",
+              "anchor_text": "https://nypost.com/2026/06/28/opinion/nows-the-time-to-find-out-what-kids-think-about-amercas-founding/"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Other",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2023). Can Artificial Intelligence be Regulated?. The Times of India.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). . Niskanen Center.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). Biden faces 'grim' prospects with new divided Congress. UPI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2020). Voting By Mail This November: Could It Work? How Prepared Are We?. NEWS POINTS – Stevens Announcements CAMPUS & COMMUNITY.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms.",
+            "url": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms",
+            "urls": [
+             {
+              "url": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms",
+              "anchor_text": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms"
+             }
+            ]
+           },
+           {
+            "text": "https://www.niskanencenter.org/how-congress-communicates/.",
+            "url": "https://www.niskanencenter.org/how-congress-communicates/",
+            "urls": [
+             {
+              "url": "https://www.niskanencenter.org/how-congress-communicates/",
+              "anchor_text": "https://www.niskanencenter.org/how-congress-communicates/"
+             }
+            ]
+           },
+           {
+            "text": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/.",
+            "url": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/",
+            "urls": [
+             {
+              "url": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/",
+              "anchor_text": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "quoted in this work",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2023). Can Artificial Intelligence be Regulated?. The Times of India.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cormack, L. (2023). Biden faces 'grim' prospects with new divided Congress. UPI.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms.",
+            "url": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms",
+            "urls": [
+             {
+              "url": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms",
+              "anchor_text": "https://timesofindia.indiatimes.com/videos/international/can-artificial-intelligence-be-regulated/videoshow/99675688.cms"
+             }
+            ]
+           },
+           {
+            "text": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/.",
+            "url": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/",
+            "urls": [
+             {
+              "url": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/",
+              "anchor_text": "https://www.upi.com/Top_News/US/2023/01/03/Congress-Biden-divided-government/3581672309881/"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "HHS 355 U.S. Foreign Relations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HHS 371 Modern US Presidency and the Legislative Process",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HSS 360 Public Policy Analysis",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HSS 127 Introduction to Political Science I: National Government",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HSS 128 Introduction to Political Science II: Judicial Process",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAL 510 Foundations of Technology and Policy",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "HSS 363 Judicial Process",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HSS 379 International Politics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAL 498 Thesis Preparation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAL 499 Senior Thesis",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Lindsey Cormack",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor of Political Science",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "School of Humanities, Arts and Social Sciences",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Morton 318",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8245",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "DCinbox on X",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Invited Podcast",
+          "main_title": "Lindsey Cormack",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cormack, L. (2023). . Niskanen Center.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://www.niskanencenter.org/how-congress-communicates/.",
+            "url": "https://www.niskanencenter.org/how-congress-communicates/",
+            "urls": [
+             {
+              "url": "https://www.niskanencenter.org/how-congress-communicates/",
+              "anchor_text": "https://www.niskanencenter.org/how-congress-communicates/"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012163735",
+          "+12012163735"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

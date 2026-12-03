@@ -1,0 +1,278 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0129 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0094 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/the-agentic-shift-reliable-ai-architecture/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:56 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ AI & Emerging Technology",
+           "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+             "anchor_text": "AI & Emerging Technology"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The artificial intelligence landscape is undergoing a fundamental transition. We are moving from stateless, prompt-based interactions to stateful, autonomous agentic systems. This evolution, often termed the Agentic Shift, represents a departure from viewing Large Language Models (LLMs) as solitary oracles to treating them as cognitive engines within broader, engineered systems.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Limitations of Single-Turn AI",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "For the past several years, the dominant interaction model with Generative AI has been the single-turn or stateless exchange. In this paradigm, a user provides a prompt, and the model returns a completion. While effective for summarization, creative writing, and basic code generation, this approach hits a glass ceiling of complexity when applied to enterprise-grade problem solving.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Single-turn LLM calls are inherently brittle. They rely heavily on the user's ability to provide perfect context in a single window and the model's ability to reason without intermediate verification. When a single LLM attempts to solve a multifaceted problem, it often fails to maintain coherence across sub-tasks or hallucinates details due to context dilution.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The core problem driving the industry today is that while LLMs are reasoning engines, they are not autonomous agents by default. They lack episodic memory, the ability to retain state across distinct actions. They lack self-correction, the capacity to recognize an error in output and iteratively refine it. And they struggle with tool orchestration, the dynamic ability to select, execute, and validate inputs from external software tools.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "From Workflows to Agents",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The industry is shifting from Workflows to Agents. It is critical to distinguish between these two concepts. Workflows operate on predefined code paths where control flow moves from step A to B to C in a rigid, prescriptive manner. They break when inputs deviate from expectations, and the LLM serves merely as a processor within the structure.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Agents, by contrast, feature dynamic decision-making by the LLM itself. They are adaptive, replanning based on context. The LLM becomes the director of the process rather than just a component within it. This makes agents ideal for complex, ambiguous problem solving where the path forward cannot be predetermined.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Modern architectures are adopting compound AI systems where autonomy is bounded by reliability patterns. This shift mirrors the transition in distributed computing from monolithic applications to microservices, where specialized components communicate to achieve a larger goal.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Systems Engineering as the Bedrock of AI",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The central thesis emerging from industry research is that the magic of AI agents arises not from the intelligence of the model itself, but from the systems engineering architecture that surrounds it. Reliability in AI will not come from a better model. It will come from the implementation of control theory principles into the cognitive workflow.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Specifically, we are moving from a probabilistic era of AI, where we hope the model gets it right, to a deterministic wrapper era, where systems ensure that the probabilistic output is verified, critiqued, and refined before execution. This requires feedback loops, state machines, and evaluator-optimizer patterns.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "This thesis aligns with the academic focus of institutions like Stevens Institute of Technology, where the convergence of Systems Engineering through the Systems Engineering Research Center (SERC) and Artificial Intelligence through the Stevens Institute for Artificial Intelligence (SIAI) creates the necessary theoretical framework for managing complex, adaptive systems.",
+            "url": "https://www.stevens.edu/",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/",
+              "anchor_text": "Stevens Institute of Technology"
+             },
+             {
+              "url": "https://www.stevens.edu/stevens-institute-for-artificial-intelligence",
+              "anchor_text": "Stevens Institute for Artificial Intelligence (SIAI)"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Looking Forward",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The future belongs to AI Engineers who are, in reality, Systems Architects capable of designing the constraints and channels through which cognitive energy flows. The Agentic Shift of 2026 represents the maturation of Generative AI. We are moving past the novelty of chatting with a bot to the engineering reality of orchestrating a system.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For engineering leaders and architects aiming to build resilient AI infrastructures, the message is clear: invest in architecture, not just model size. The technology is ready. The challenge now is building the systems that make it reliable.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Business Analytics & AI?",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "main_title": "The Agentic Shift: Why Reliable AI Depends on Architecture, Not Bigger Models",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

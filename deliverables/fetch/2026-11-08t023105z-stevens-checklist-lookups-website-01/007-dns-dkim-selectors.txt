@@ -1,0 +1,40 @@
+# DKIM TXT lookups for common selector names under _domainkey.stevens.edu, via public resolver 8.8.8.8
+# time_utc: 2026-11-08T02:32:43Z
+
+# command: dig @8.8.8.8 TXT google._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 47481
+google._domainkey.stevens.edu. 600 IN	TXT	"v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAltvfP9bmcKMX/lXwXP4AMMtdjO/kTX3u05h8cq5mKaIE/bzFePkH33wYAOauEPdEsYiCRx4wxNTGsgjkDFAw+S5qluq1/hu9Jnl/SghBUIQjrSzVQr7v0RhUH+LLGPC75ef11D6kgG1D4E0U3xck3+/6uFr/iENlYHN3h+Pf2qT1r75ofdObzJhUvYvLWnDG8" "RH6PI5FY+wf88H+qjUYVSw5LNlneyuWNoH1G+QjWcjsR2rpPFmBeoUpMX1/NeS2pShK8EDi6IdtpSEQFYmg1jn6OKEhya3quv0FISRk6HVhY0swvaEhJyl+HCHrtmFkHYBPkxoF1288uF8ANcJXqQIDAQAB"
+
+# command: dig @8.8.8.8 TXT selector1._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 39434
+selector1._domainkey.stevens.edu. 600 IN CNAME	selector1-stevens-edu._domainkey.stevens0.onmicrosoft.com.
+selector1-stevens-edu._domainkey.stevens0.onmicrosoft.com. 3600	IN TXT "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCk/JSw4q2rARSBhh/vPn1mOmDpitEG2PsUz59tT0jt5R4QAsvKyaJAmtdnBQXtxZiVakZDTeIKY9gpZ4lvL0o7FSNeUsxZHkQZoLkN+f6q6Zipdag9zIS+R0a9DC2AmIqKX6g14TkIxOprJgAvlD57nCGyX8Lio4pVfFLK6lCYTwIDAQAB; n=1024,1452130342,1" "467855142"
+
+# command: dig @8.8.8.8 TXT selector2._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 16919
+selector2._domainkey.stevens.edu. 600 IN CNAME	selector2-stevens-edu._domainkey.stevens0.onmicrosoft.com.
+
+# command: dig @8.8.8.8 TXT default._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 51607
+
+# command: dig @8.8.8.8 TXT k1._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 5811
+
+# command: dig @8.8.8.8 TXT s1._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 22613
+s1._domainkey.stevens.edu. 600	IN	CNAME	s1._domainkey.technolutions.net.
+s1._domainkey.technolutions.net. 86400 IN CNAME	s1.domainkey.u511372.wl.sendgrid.net.
+s1.domainkey.u511372.wl.sendgrid.net. 1800 IN TXT "k=rsa; t=s; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA1CJ6+q+N264DhEGxi92ISXCkZT+f06yc1eGBSwtRDqew9YFF9HoanGe8uEoPsUZhxP7dIIxktbM+/k4CnSgowyP+a82oMp/IzNueGSmN/mBD+v2NzYGctHBAQirflHsXncWhyW1vIJwB5YUoxqNHIGn+fI0EDyGl9bxBdP6CCaSUumGF3o95CWKuQa8N7LSikzVjN" "TBs1MQ0zIzUaDtP8Oejbai3x+Gallld+4jL9PkBIzzsH7tt1XjWSBcKVUBSjwBvkdohwdLHreNxHkV1wtmvhDzbnf5RSsd9i9wYYzzgmb8pJ/w58YyaEpVMieV5mgxFjD3x8mXUICC3e3dEBwIDAQAB"
+
+# command: dig @8.8.8.8 TXT s2._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 47920
+s2._domainkey.stevens.edu. 600	IN	CNAME	s2._domainkey.technolutions.net.
+s2._domainkey.technolutions.net. 86400 IN CNAME	s2.domainkey.u511372.wl.sendgrid.net.
+s2.domainkey.u511372.wl.sendgrid.net. 1800 IN TXT "k=rsa; t=s; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDTUzQVpQ1SATUnikEo0S3AEJl3+2Q5ygaEhH44gXT175xTyqMXwmS09OkVX7RP11M0ZW55c3v+adhzNNrAQhD3aZnAJ2Wnedsf+aRH6IvBkCx6jAcD90jR739ua+3SZR+8sbgcBj83CjBm7Em1sSSb3mcVgmTwc0EKaTQwbk49YwIDAQAB"
+
+# command: dig @8.8.8.8 TXT dkim._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40960
+
+# command: dig @8.8.8.8 TXT mail._domainkey.stevens.edu +noall +answer +comments
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 162
+mail._domainkey.stevens.edu. 600 IN	TXT	"k=rsa;p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDeMVIzrCa3T14JsNY0IRv5/2V1/v2itlviLQBwXsa7shBD6TrBkswsFUToPyMRWC9tbR/5ey0nRBH0ZVxp+lsmTxid2Y2z+FApQ6ra2VsXfbJP3HE6wAO0YTVEJt1TmeczhEd2Jiz/fcabIISgXEdSpTYJhb0ct0VJRxcg4c8c7wIDAQAB"

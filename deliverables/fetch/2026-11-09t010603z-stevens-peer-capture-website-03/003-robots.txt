@@ -1,0 +1,106 @@
+#Add Robots Exclusion Commands for www below this line
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: SemanticScholarBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+#Baiduspider
+User-agent: Baiduspider
+Disallow: /
+
+#Yandex
+User-agent: Yandex
+Disallow: /
+
+User-Agent: trendictionbot
+Disallow: /
+
+User-Agent: WinHTTP Example/1.0
+Disallow: /
+
+
+
+User-agent: *
+Disallow: /study/business-administration-accounting-mba
+Disallow: /study/computational-finance-ms
+Disallow: /study/construction-management-ms
+Disallow: /study/criminal-justice-ms
+Disallow: /study/engineering-management-me
+Disallow: /study/engineering-phd
+Disallow: /study/entrepreneurship-and-innovative-ventures-ms
+Disallow: /study/facility-management-ms
+Disallow: /study/health-care-finance-adv-cert
+Disallow: /study/health-informatics-ms
+Disallow: /study/health-systems-management-ms
+Disallow: /study/human-resource-development-ms
+Disallow: /study/industrial-and-systems-engineering-me
+Disallow: /study/integrative-design-ms
+Disallow: /study/management-ms
+Disallow: /study/media-arts-and-technology-ms
+Disallow: /study/microelectronics-manufacturing-engineering-me
+Disallow: /study/networking-and-systems-administration-ms
+Disallow: /study/non-toxic-printmaking-adv-cert
+Disallow: /study/print-and-graphic-media-science-ms
+Disallow: /study/school-psychology-ms
+Disallow: /study/school-psychology-adv-cert
+Disallow: /study/service-leadership-and-innovation-ms
+Disallow: /study/sustainable-engineering-ms
+Disallow: /study/sustainable-engineering-me
+Disallow: /study/telecommunications-engineering-technology-ms
+Disallow: /study/applied-technical-leadership-bs
+Disallow: /study/business-administration-international-business-bs
+Disallow: /study/dietetics-and-nutrition-bs
+Disallow: /study/electrical-mechanical-engineering-technology-bs
+Disallow: /study/journalism-bs
+Disallow: /study/mechatronics-engineering-certificate
+Disallow: /study/new-media-marketing-bs
+Disallow: /study/print-and-graphic-media-technology-bs
+Disallow: /study/public-policy-bs
+Disallow: /study/quality-management-certificate
+Disallow: /study/web-and-mobile-computing-bs
+Disallow: /study/curriculum/
+Disallow: /commencement/book/
+Disallow: /academicaffairs/commencement/book/
+Disallow: /cos/satoshi-takahashi
+Disallow: /cos/old
+Disallow: /directory*
+Disallow: /ntid/educationalmaterials
+Disallow: /cla/modernlanguages/
+Disallow: /blog/
+Disallow: /its/old
+Disallow: /its/new
+Disallow: /dubai/new
+Disallow: /dubai/old
+Disallow: /facilitiesmanagement/buildings-maps
+Disallow: /facilitiesmanagement/building*
+
+#allow the RIT Stormcrawler and Google
+User-agent: RIT Storm Crawler
+User-agent: Googlebot
+User-agent: google
+Disallow: /ntid/educationalmaterials
+Disallow: /controller/newsite
+
+#allow the Siteimprove crawler
+User-agent: SiteimproveBot
+Disallow:
+User-agent: SiteimproveBot-Crawler
+Disallow:
+
+User-agent: AHC/1.0
+Disallow: /
+User-agent: AHC/2.0
+Disallow: /
+User-agent: AHC/2.1
+Disallow: /
+
+#Removal of /~w-* URLS from search indexes
+#We can't do this globally, since many sites are broken and use these URLs publically
+Disallow: /~w-home/
+Disallow: /~w-oce/
+Disallow: /~pltw/
+Disallow: /~w-cosold/

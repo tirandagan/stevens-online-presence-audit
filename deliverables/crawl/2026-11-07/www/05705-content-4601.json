@@ -1,0 +1,2192 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0168 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0135 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/kpochira",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:36:54 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Professor and Department Chair",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Systems Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Babbio Center 508",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8315",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (1993) Drexel University (Mechanical Engineering and Mechanics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1988) Indian Insititute of Technology (IIT), Kanpur (Solid Mechanics and Design)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.E. (1986) National Institute of Technology (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Design of cyber-physical systems. Uncertainty Quantification in Engineering materials . High fidelity simulations with multi-physics, Differentiable surrogates, AI/ML frameworks for characterization and quantification of uncertainty in structure responses.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "My research focuses on:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Optimal design and configuration of complex cyber-physical systems guided by simulations, AL/ML methods, data, and physical/digital prototypes.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Design and insertion of new material systems for use in harsh/extreme environments",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Google Scholar: Click here",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Professor of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Director, Prototype Object Fabrication (PROOF) Laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Associate Dean for Undergraduate Studies [2017-2022]",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Founding Director[2016-2022] , Innovation, Design, and Entrepreneurship at Stevens (IDEaS)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Director [2005-2012], Design and Manufacturing Institute",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Associate Professor, Department of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Assistant Professor, Department of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Research Associate, Design and Manufacturing Institute, Stevens Institute of Technology, Hoboken, NJ 07030",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Postdoctoral Fellow, Center for Composite Materials, University of Delaware, Newark DE",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Programmer Analyst-II, Tata Engineering, Jamshedpur, India, 1988",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Engineer Trainee, Ind-Suzuki, Bangalore, India, 1986",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Current Positions :",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Positions Held:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Industrial Experience:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens President's AI Vision and Strategy Working Group Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academic Appeals Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "VP Enrollment Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ABET visit Coordination Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Undergraduate Curriculum Committee (UGCC) Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mathematics Department Chair Search Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Undergraduate Curriculum Revision Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "American Society for Composites Series Editor, Technical Conference Proceedings",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Soceity for Composites Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ABET ABET Program Evaluator (ME and Similar Programs)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Society for Composites 2020-2021 President; 2021-22: Past President",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Most Mondays, Tuesdays and Thursdays - Email to set up the time.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2011 Provost’s Award for Academic Entrepreneurship and Enterprise Development",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2022 Distinguished Alumnus Award for Professional Achievement,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Institute of Technology, Warangal, India",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022 Excellence in All We Do, Employee Recognition, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022 Fellow, American Society of Mechanical Engineer (ASME)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021 Fellow, American Society for Composites (ASC)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021 Inaugural Schaefer School Doctoral Advisor Award,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021 Inaugural Schaefer School Research Funding Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019 Master of Engineering (Honoris Causa), Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2014 Alexander Crombie Humphrey’s Distinguished Associate Professor Teaching Award, Stevens",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2008 National Academy of Sciences Fellowship to attend IUTAM, Adelaide, AU",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1998 Harvey N. Davis Distinguished Teaching Assistant Professor award, Stevens",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "IISE – Institute of Industrial and Systems Engineers Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASC – American Society for Composites Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME – American Society for Mechanical Engineers Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "INCOSE – International Council on Systems Engineering Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Society for Engineering Eduction – American Society for Engineering Education (ASEE) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AAAS – American Association for Advancement of Science Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "(U.S. Patent Application 16/929,982, 2021) Gebre, B.A. and Pochiraju, K., Magnetically Coupled Ball Drive for Actuation of Spherical Surfaces.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(US Patent #8462681, 2013) Pochiraju, K., Gebre, B., & Men, H. Method and apparatus for adaptive transmission of sensor data with latency controls.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(US Patent #9322646, 2016) Pochiraju, K., Men, H., B. Gebre, Adaptive mechanism control and scanner positioning for improved three-dimensional laser scanning Adaptive mechanism control and scanner positioning for improved three-dimensional laser scanning",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(PCT - WO06107664, 2006 - US 20130054187 A1) Zhu, Z., Cui, H., Pochiraju, K. Flexible parallel manipulator for nano-, meso-or macro-positioning with multi-degrees of freedom",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Pitz, E.; Pochiraju, K. (2022). AI/ML for Quantification and Calibration of Property Uncertainty in Composites. Machine Learning Applied to Composite Materials (pp. 45--76). Springer Nature Singapore Singapore.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Co-Editor for Conference Proceedings",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Pochiraju, K. (2020). Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials. Lancaster, PA: DESTech Publications, Inc..",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials.",
+            "url": "https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials",
+              "anchor_text": "Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Mariana Hernandez Rocha, Aytac Teker, Mohamed Eraky, Andy Li; , Biruk Gebre, Damiano Zanotto, Kishore Pochiraju (2026). Optimized Design Workflow for Patient-Customized Composite. Design and Analysis of Composites: Proceedings of the American Society for Composites 39th Technical Conference, Volume 1 (vol. 1, pp. 145).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schmidt, H. M.; Li, A.; Teker, A.; Rocha, M. H.; Gebre, B.; Nolan, K. J.; Pochiraju, K.; Zanotto, D. (2025). Digital design workflow for individualized 2-dof ankle exoskeletons. 2025 International Conference On Rehabilitation Robotics (ICORR) (pp. 1--6).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, A.; Li, H.; Teker, A.; Rocha, M. H.; Gebre, B. A.; Nolan, K. J.; Pochiraju, K.; Zanotto, D. (2025). Reinforcement Learning Assist-As-Needed Control Promotes Recovery of Walking Speed Following Ankle Weight Perturbations. 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 46-51). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rocha, M. H.; Teker, A.; Pochiraju, K. (2025). GENERATIVE DESIGN OF COMPOSITE WEARABLE DEVICES. Iccm International Conferences on Composite Materials.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schmidt, H. M.; Li, A.; Teker, A.; Rocha, M. H.; Gebre, B.; Nolan, K. J.; Pochiraju, K.; Zanotto, D. (2025). Digital Design Workflow for Individualized 2-DOF Ankle Exoskeletons. IEEE International Conference on Rehabilitation Robotics (pp. 1823-1828).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teker, A.; Pitz, E.; Pochiraju, K. (2023). Experimental Calibration of Randomness in Additively Manufactured Continuously Reinforced Composites. Proceedings of the American Society for Composites - 37th Technical Conference, ASC 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E.; Rooney, S.; Pochiraju, K. (2023). Modeling and calibration of uncertainty in material properties of additively manufactured composites. 36th Technical Conference of the American Society for Composites 2021: Composites Ingenuity Taking on Challenges in Environment-Energy-Economy, ASC 2021 (vol. 1, pp. 236-255). Destech Publishers15.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Narain, S.; Chee, D.; Iyer, P.; Mak, E.; Valdez, R.; Zhu, M.; Jha, N.; Fisac, J.; Hsu, K. C.; Terway, P.; Pochiraju, K.; Englot, B.; Pitz, E.; Rooney, S.; Huang, Y. (2023). AIMED: AI-Mediated Exploration of Design: An Experience Report. ACM International Conference Proceeding Series (pp. 136-140).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gebre, B. A.; Nogueira, R.; Patidar, S.; Belle-Isle, R.; Nolan, K. J.; Pochiraju, K.; Zanotto, D. (2022). Efficient Digital Modeling and Fabrication Workflow for Individualized Ankle Exoskeletons. 2021 ASME International Mechanical Engineering Congress and Exposition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Pochiraju, K. (2022). STEREOLITHOGRAPHY PRINTING AND SINTERING OF SILICON CARBIDE (SIC) CERAMICS VIA OXIDATION-BONDING. ASME International Mechanical Engineering Congress and Exposition, Proceedings (IMECE) (vol. 2-A).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rooney, S.; Pitz, E.; Pochiraju, K. (2022). Surrogates for Computationally Expensive and Failure-Prone Simulators. Proceedings - 4th Workshop on Design Automation for CPS and IoT, DESTION 2022 (pp. 1-6).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Clavijo, S. F.; Pochiraju, K. (2021). Virtual Elevator Pitch: Disruption or Opportunity?. 2021 ASEE Virtual Annual Conference Content Access.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rooney, S. P.; Pitz, E.; Pochiraju, K. (2021). Detection of jamming and filament breakage in FDM using vibration of feeder stepper. ASME International Mechanical Engineering Congress and Exposition, Proceedings (IMECE) (vol. 3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Payne, N.; Pochiraju, K. (2020). A constitutive model for materials with transversely isotropic strain locking microstructures. Proceedings of the American Society for Composites - 35th Technical Conference, ASC 2020 (pp. 238-267).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E. J.; Rooney, S.; Pochiraju, K. (2020). Stochastic modelling of additively manufactured structures using a neural network for identification of random field parameters. Proceedings of the American Society for Composites - 35th Technical Conference, ASC 2020 (pp. 1885-1899).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Burns, M.; Zavoda, Z.; Nataraj, R.; Pochiraju, K.; Vinjamuri, R. (2020). HERCULES: A Three Degree-of-Freedom Pneumatic Upper Limb Exoskeleton for Stroke Rehabilitation (pp. 4959-4962). 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC), Montreal, QC, Canada,.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Clavijo, S.; Wade, M.; Pochiraju, K. (2020). Insights About an Academic Elevator Pitch Competition in Undergraduate Engineering Curricula (Paper ID #30657 ed.). 2020 ASEE Virtual Annual Conference Content Access.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McQuien, J. S.; Hoos, K. H.; Pochiraju, K.; , D. M.; Iarve , E. V. (2020). Coupled Simulation of Hydrothermal Aging Effects on Residual Strength of Open Hole Composite Laminates. AIAA Scitech 2020 Forum.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rooney, S.; Pochiraju, K. (2019). Simulations of online non-destructive acoustic diagnosis of 3D-printed parts using air-coupled ultrasonic transducers. ASME International Mechanical Engineering Congress and Exposition, Proceedings (IMECE) (vol. 2A-2019). ASME.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E. J.; Pochiraju, K. (2019). Quasi Monte Carlo simulations for stochastic failure analysis in composites. Proceedings of the American Society for Composites - 34th Technical Conference, ASC 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pochiraju, K.; Clavijo, S. (2019). An Analysis of Freshman Teamwork Experiences in Required Design and Entrepreneurial Thinking Project-Based Learning Courses. Tampa, FL: ASEE 126th Annual Conference and Exposition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Pochiraju, K. (2019). Additively manufactured silica matrix composite structures. Proceedings of the American Society for Composites - 34th Technical Conference, ASC 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Pochiraju, K. (2019). Effect of moisture on the mechanical properties of additively manufactured PLA, ABS and PLA/SiC composites. ASME International Mechanical Engineering Congress and Exposition, Proceedings (IMECE) (vol. 2A-2019).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vitoroulis, N. E.; Zhang, C.; Pochiraju, K. (2018). Academic practice/Design interventions: An activity-based design course for conceptualizing failure and factor of safety. ASEE Annual Conference and Exposition, Conference Proceedings (vol. 2018).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Clavijo, S. F.; Brunell, L.; Sheppard, K.; Pochiraju, K. (2018). Teaching entrepreneurial thinking through a companion course for all types of capstone senior design projects. ASEE Annual Conference and Exposition, Conference Proceedings (vol. 2018).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Payne, N.; Pochiraju, K. (2018). Mechanics of edge-cracking and toughness determination for strain-locking composite materials. 33rd Technical Conference of the American Society for Composites 2018 (vol. 1, pp. 577-591).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gebre, B. A.; Pochiraju, K. (2018). Modeling and machine learning aided analysis of a claw-less magnetically coupled ball drive design. Proceedings of the ASME Design Engineering Technical Conference (vol. 5B-2018).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Besser, R.; Fisher, F.; Choi, C.; Shi, Y.; Cappelleri, D.; Pochiraju, K.; Sun, H.; Voiculescu, I.; Lin, Q.; Attinger, D. (2010). 2010 Metro Area MEMS/NEMS Workshop: NanoManufacturing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jang, S.; Du, S.; Pochiraju, K.; Manoochehri, S. (2010). Simulation and experimental studies of electrothermal behaviors of microwire initiators for fusing applications. Proceedings of the ASME Design Engineering Technical Conference (vol. 4, pp. 827-832).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, D.; Tumkor, S.; Manoochehri, S.; Pochiraju, K. (2010). Fabrication of polymeric and polymeric nano-composite MEMS structures. ASME International Mechanical Engineering Congress and Exposition, Proceedings (PART A ed., vol. 12, pp. 309-313).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yu, C.; Pochiraju, K.; Manoochehri, S. (2009). Pultrusion process analysis using knowledge-based system. 2008 Proceedings of the ASME International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, DETC 2008 (PART A ed., vol. 1, pp. 35-42).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hadim, H.; Pochiraju, K.; Chassapis, C.; Vaccari, D.; Sheppard, K.; Korfiatis, G. (2005). Mechanical engineering program assessment in the Schaefer school of engineering at Stevens Institute of Technology. ASEE Annual Conference and Exposition, Conference Proceedings (pp. 10199-10215).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sheppard, K.; Korfiatis, G.; Manoochehri, S.; Nastasi, J.; Pochiraju, K.; McGrath, E.; Dominick, P.; Aronson, Z. (2004). Preparing engineering students for the international virtual workplace. Proceedings of the Fifth International Conference on Information Technology Based Higher Education and Training, ITHET 2004 (pp. 365-370).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sheppard, K.; Korfiatis, G.; Manoochehri, S.; Pochiraju, K.; McGrath, E.; Dominick, P.; Aronson, Z. (2004). The role of virtual student design teams in engineering education for the \"new workplace\". ASEE Annual Conference Proceedings (pp. 12341-12357).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Esche, S.; Pochiraju, K.; Chassapis, C. (2001). Implementation of assessment procedures into the mechanical engineering curriculum. ASEE Annual Conference Proceedings (pp. 5523-5538).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, L. Q.; Pochiraju, K.; Chassapis, C.; Manoochehri, S. (1996). Optimal design of cooling system for injection molding. Annual Technical Conference - ANTEC, Conference Proceedings (vol. 1, pp. 714-718).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://peer.asee.org/insights-about-an-academic-elevator-pitch-competition-in-undergraduate-engineering-curricula.",
+            "url": "https://peer.asee.org/insights-about-an-academic-elevator-pitch-competition-in-undergraduate-engineering-curricula",
+            "urls": [
+             {
+              "url": "https://peer.asee.org/insights-about-an-academic-elevator-pitch-competition-in-undergraduate-engineering-curricula",
+              "anchor_text": "https://peer.asee.org/insights-about-an-academic-elevator-pitch-competition-in-undergraduate-engineering-curricula"
+             }
+            ]
+           },
+           {
+            "text": "https://www.asee.org/public/conferences/140/papers/27270/view.",
+            "url": "https://www.asee.org/public/conferences/140/papers/27270/view",
+            "urls": [
+             {
+              "url": "https://www.asee.org/public/conferences/140/papers/27270/view",
+              "anchor_text": "https://www.asee.org/public/conferences/140/papers/27270/view"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Conference Proceeding",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Pochiraju, K.; Gupta, N. (2020). Preface. Proceedings of the American Society for Composites - 35th Technical Conference, ASC 2020 (pp. XX).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Rocha, M. H.; Teker, A.; Li, A.; Gebre, B.; Zanotto, D.; Pochiraju, K. (2026). Automated parametric design framework for patient-customized wearable devices. International Journal on Interactive Design and Manufacturing (IJIDeM) (pp. 1--19). Springer Paris Paris.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teker, A.; Pochiraju, K. (2026). Uncertainty quantification of load-unload tensile response of continuous fiber additively manufactured composites. Composites Part B: Engineering (pp. 113696). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teker, A.; Pochiraju, K. (2026). Uncertainty quantification of load–unload tensile response of continuous fiber additively manufactured composites. Composites Part B Engineering (vol. 322).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rocha, M. H.; Teker, A.; Li, A.; Gebre, B.; Zanotto, D.; Pochiraju, K. (2026). Automated parametric design framework for patient-customized wearable devices. International Journal on Interactive Design and Manufacturing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rooney, S.; Pitz, E.; Pochiraju, K. (2025). AutoML-driven diagnostics of the feeder motor in fused filament fabrication machines from direct current signals. Journal of Intelligent Manufacturing (3 ed., vol. 36, pp. 1999--2016). Springer US New York.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Terway, P.; Jha, N.; Pochiraju, K. (2024). Process–Material–Performance Trade-off Exploration of Materials Sintering with Machine Learning Models. Integrating Materials and Manufacturing Innovation (4 ed., vol. 13, pp. 927-941).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E.; Pochiraju, K. (2024). A neural network transformer model for composite microstructure homogenization. Engineering Applications of Artificial Intelligence (vol. 134).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Lin, X.; Hernandez-Rocha, M.; Narain, S.; Pochiraju, K.; Englot, B. (2024). Mission-Oriented Gaussian Process Motion Planning for UUVs Over Complex Seafloor Terrain and Current Flows. IEEE Robotics and Automation Letters (2 ed., vol. 9, pp. 1780-1787).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rooney, S.; Pitz, E.; Pochiraju, K. (2024). AutoML-driven diagnostics of the feeder motor in fused filament fabrication machines from direct current signals. Journal of Intelligent Manufacturing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E.; Pochiraju, K. (2023). A Neural Network Transformer Model for Composite Microstructure Homogenization. arXiv preprint arXiv:2304.07877.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E.; Rooney, S.; Pochiraju, K. (2023). Estimation of spatial uncertainty in material property distributions within heterogeneous structures using optimized convolutional neural networks. Engineering Applications of Artificial Intelligence (vol. 117, pp. 105603). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Oh, L.; Pitz, E.; Pochiraju, K. (2023). Spindle Condition Monitoring With a Smart Vibration Sensor and an Optimized Deep Neural Network. Journal of Nondestructive Evaluation, Diagnostics and Prognostics of Engineering Systems (2 ed., vol. 6, pp. 021003). American Society of Mechanical Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Narain, S.; Mak, E.; Chee, D.; Englot, B.; Pochiraju, K.; Jha, N. K.; Narayan, K. (2022). Fast Design Space Exploration of Nonlinear Systems: Part I. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (9 ed., vol. 41, pp. 2970-2983). Institute of Electrical and Electronics Engineers (IEEE).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Pochiraju, K. (2022). Simulation of shrinkage during sintering of additively manufactured silica green bodies. Additive Manufacturing (vol. 56).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pitz, E. J.; Pochiraju, K. (2022). Quantifying Uncertainty of Damage in Composites Using a Quasi Monte Carlo Technique. Journal of Verification, Validation and Uncertainty Quantification (1 ed., vol. 7).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, W.; Pochiraju, K. (2022). Shape recovery of polymers with inclusions under multi-axial stress. Journal of Thermoplastic Composite Materials.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Narain, S.; Mak, E.; Chee, D.; Englot, B.; Pochiraju, K.; Jha, N. K.; Narayan, K. (2021). Fast Design Space Exploration of Nonlinear Systems: Part I. arXiv preprint arXiv:2104.01747.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Payne, N.; Pochiraju, K. (2021). A constitutive model for materials with directionally strain locking microstructures. Journal of Composite Materials.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kakanuru, P.; Pochiraju, K. (2020). Moisture Ingress and Degradation of Additively Manufactured PLA, ABS and PLA/SiC Composite Parts. Additive Manufacturing (vol. 36).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gebre, B. A.; Pochiraju, K. (2019). Machine Learning Aided Design and Analysis of a Novel Magnetically Coupled Ball Drive. IEEE/ASME Transactions on Mechatronics (5 ed., vol. 24, pp. 1942-1953).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Payne, N.; Pochiraju, K. (2019). Methodologies for constitutive model parameter identification for strain locking materials. Mechanics of Materials (vol. 134, pp. 30-37). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, W.; Wu, N.; Pochiraju, K. (2018). Shape recovery characteristics of SiC/C/PLA composite filaments and 3D printed parts. Composites Part A: Applied Science and Manufacturing (vol. 108, pp. 1--11). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, W.; Pochiraju, K. (2018). A methodology for the prediction of back-pressure induced stall in eductor-jet pumps. International Journal of Refrigeration (vol. 95, pp. 165-174). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nie, M.; Kalyon, D.; Pochiraju, K.; Fisher, F. (2017). A controllable way to measure the interfacial strength between carbon nanotube and polymer using a nanobridge structure. Carbon (vol. 116, pp. 510-517).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, K. M.; Pochiraju, K.; Chassapis, C.; Manoochehri, S. (2002). Rapid manufacturability evaluation of die-cast components. Concurrent Engineering Research and Applications (1 ed., vol. 10, pp. 67-74).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, L. Q.; Pochiraju, K.; Chassapis, C.; Manoochehri, S. (1998). A computer-aided optimization approach for the design of injection mold cooling systems. Journal of Mechanical Design, Transactions of the ASME (2 ed., vol. 120, pp. 165-174).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pochiraju, K.; Chassapis, C.; Manoochehri, S. (1998). Multidisciplinary parametric design optimization for enhancing the affordability of molded composites. Journal of Thermoplastic Composite Materials (4 ed., vol. 11, pp. 364-392).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Skourlis, T. P.; Pochiraju, K.; Chassapis, C.; Manoochehri, S. (1998). Structure-modulus relationships for injection-molded long fiber-reinforced polyphthalamides. Composites Part B: Engineering (3 ed., vol. 29, pp. 309-319).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, L. Q.; Pochiraju, K.; Chassapis, C.; Manoochehri, S. (1996). Three-dimensional transient mold cooling analysis based on galerkin finite element formulation with a matrix-free conjugate gradient technique. International Journal for Numerical Methods in Engineering (18 ed., vol. 39, pp. 3049-3064).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Other",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Gebre, B.; Pochiraju, K. (2025). Magnetically coupled ball device for actuation of spherical surfaces.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gebre, B. A.; Pochiraju, K. (2021). Magnetically Coupled Ball Drive for Actuation of Spherical Surfaces.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Narain, S.; Mak, E.; Chee, D.; Huster, T.; Cohen, J.; Pochiraju, K.; Englot, B.; Jha, N. K.; Narayan, K. (2020). Robot Design With Neural Networks, MILP Solvers and Active Learning. arXiv preprint arXiv:2010.09842.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pochiraju, K. (2020). Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials. Lancaster, PA: DESTech Publications, Inc..",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pochiraju, K.; Gupta, N. (2020). Preface. Proceedings of the American Society for Composites - 35th Technical Conference, ASC 2020 (pp. XX).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials.",
+            "url": "https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials",
+              "anchor_text": "Proceedings of the American Society for Composites—Thirty-Fifth Technical Conference on Composite Materials"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Patent Application",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Gebre, B. A.; Pochiraju, K. (2021). Magnetically Coupled Ball Drive for Actuation of Spherical Surfaces.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Public Preprint",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Narain, S.; Mak, E.; Chee, D.; Huster, T.; Cohen, J.; Pochiraju, K.; Englot, B.; Jha, N. K.; Narayan, K. (2020). Robot Design With Neural Networks, MILP Solvers and Active Learning. arXiv preprint arXiv:2010.09842.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Report",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Blackburn, M.; Verma, D.; Dillon-Merrill, R.; Blake, R.; Bone, M.; Chell, B.; Dove, R.; Dzielski, J.; Grogan, P.; Hoffenson, S.; Hole, E.; Jones, R.; Kruse, B.; Pochiraju, K.; Snyder, C.; Cloutier, R.; Grosse, I.; Hagedorn, T. (2018). Transforming Systems Engineering through Model-Centric Engineering (SERC-2017-TR-111 ed.). SERC.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ME 635: Modeling and Simulation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME 520: Design and Analysis of Composite Materials",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Kishore Pochiraju",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Kishore Pochiraju",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168053",
+          "+12012168053"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

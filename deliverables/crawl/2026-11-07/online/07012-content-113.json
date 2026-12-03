@@ -1,0 +1,179 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.2270 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.2217 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/topics/cpe-news/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:56:06 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "CPE News",
+          "main_title": "CPE News",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "News from the Stevens College of Professional Education, along with university recognition that matters to our community. This is where we share rankings and awards, new program launches, partnerships, and milestones that matter to online learners and the employers who sponsor them.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Explore what these stories mean for your education and career, whether you are starting a new path, building your skills, or supporting your team's learning.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Categories:",
+          "main_title": "CPE News",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List",
+          "main_title": "CPE News",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List",
+            "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+              "anchor_text": "Stevens Ranks No. 30 in TIME’s Inaugural America’s Best Colleges List"
+             }
+            ]
+           },
+           {
+            "text": "September 9, 2026",
+            "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+              "anchor_text": "September 9, 2026"
+             }
+            ]
+           },
+           {
+            "text": "By Stevens CPE",
+            "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+              "anchor_text": "By Stevens CPE"
+             }
+            ]
+           },
+           {
+            "text": "Stevens ranks No. 30 in TIME’s inaugural America’s Best Colleges list, recognizing student outcomes and the value of a Stevens education.",
+            "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/stevens-time-americas-best-colleges-ranking/",
+              "anchor_text": "Stevens ranks No. 30 in TIME’s inaugural America’s Best Colleges list, recognizing student outcomes and the value of a Stevens education."
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.8165 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072106-2176-0275-0000-65265210cfb3",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.8069 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/campus-life/health-wellness"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.141.170",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "html",
+       "status_code": 200,
+       "location": null,
+       "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+       "meta": {
+        "title": "Student Support Services and Wellness | Stevens Institute of Technology",
+        "charset": 65001,
+        "follow": true,
+        "generator": null,
+        "htags": {
+         "h1": [
+          "Student Support",
+          "Meet the Staff",
+          "Seal of Prevention"
+         ],
+         "h2": [
+          "Gabrielle Guider Gallagher\nDirector of Student Support",
+          "Worried about someone?",
+          "Student Wellness and Support Offices",
+          "Stevens Mental Health Video",
+          "Have more questions about Student Support?"
+         ],
+         "h3": [
+          "Student Health Services",
+          "Student Counseling and Psychological Services",
+          "Disability Services"
+         ]
+        },
+        "description": "Get academic, personal, and wellness support through student services at Stevens Institute of Technology.",
+        "favicon": "https://www.stevens.edu/favicon/favicon-32x32.png",
+        "meta_keywords": null,
+        "canonical": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+        "internal_links_count": 102,
+        "external_links_count": 13,
+        "inbound_links_count": 0,
+        "images_count": 8,
+        "images_size": 0,
+        "scripts_count": 16,
+        "scripts_size": 0,
+        "stylesheets_count": 0,
+        "stylesheets_size": 0,
+        "title_length": 71,
+        "description_length": 105,
+        "render_blocking_scripts_count": 0,
+        "render_blocking_stylesheets_count": 10,
+        "cumulative_layout_shift": 0,
+        "meta_title": null,
+        "content": {
+         "plain_text_size": 4630,
+         "plain_text_rate": 0.028930809750245257,
+         "plain_text_word_count": 679,
+         "automated_readability_index": 14.542037973171993,
+         "coleman_liau_readability_index": 16.03982326951399,
+         "dale_chall_readability_index": 8.979637925406998,
+         "flesch_kincaid_readability_index": 28.733545754885995,
+         "smog_readability_index": 15.192953256957555,
+         "description_to_content_consistency": 0.9285714030265808,
+         "title_to_content_consistency": 1,
+         "meta_keywords_to_content_consistency": null
+        },
+        "deprecated_tags": null,
+        "duplicate_meta_tags": null,
+        "spell": null,
+        "social_media_tags": {
+         "twitter:card": "summary_large_image",
+         "twitter:site": "@FollowStevens",
+         "twitter:creator": "@FollowStevens",
+         "og:type": "website",
+         "og:locale": "en_US",
+         "og:site_name": "Stevens Institute of Technology",
+         "og:title": "Student Support Services and Wellness",
+         "og:description": "Get academic, personal, and wellness support through student services at Stevens Institute of Technology.",
+         "og:url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support"
+        }
+       },
+       "page_timing": {
+        "time_to_interactive": 21,
+        "dom_complete": 21,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 6,
+        "time_to_secure_connection": 14,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 1,
+        "duration_time": 21,
+        "fetch_start": 0,
+        "fetch_end": 21
+       },
+       "onpage_score": 95.24,
+       "total_dom_size": 160082,
+       "custom_js_response": null,
+       "custom_js_client_exception": null,
+       "resource_errors": {
+        "errors": null,
+        "warnings": [
+         {
+          "line": 1,
+          "column": 32,
+          "message": "Has node with more than 60 childs.",
+          "status_code": 1
+         }
+        ]
+       },
+       "broken_resources": false,
+       "broken_links": false,
+       "duplicate_title": false,
+       "duplicate_description": false,
+       "duplicate_content": false,
+       "click_depth": 0,
+       "size": 160082,
+       "encoded_size": 0,
+       "total_transfer_size": 0,
+       "fetch_time": "2026-11-07 21:06:42 +00:00",
+       "cache_control": {
+        "cachable": true,
+        "ttl": 0
+       },
+       "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": true,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": true,
+        "no_encoding_meta_tag": false,
+        "no_h1_tag": false,
+        "https_to_http_links": false,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": true,
+        "low_content_rate": true,
+        "high_content_rate": false,
+        "low_character_count": false,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": true,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": false,
+        "duplicate_title_tag": false,
+        "no_image_alt": true,
+        "no_image_title": true,
+        "no_description": false,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": true,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false,
+        "seo_friendly_url_characters_check": true,
+        "seo_friendly_url_dynamic_check": true,
+        "seo_friendly_url_keywords_check": true,
+        "seo_friendly_url_relative_length_check": true
+       },
+       "content_encoding": "br",
+       "media_type": "text/html",
+       "server": "cloudflare",
+       "is_resource": false,
+       "url_length": 75,
+       "relative_url_length": 52,
+       "last_modified": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "3.3205 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072148-2176-0495-0000-b14994350f64",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "3.3147 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing",
+    "live"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/gpep"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 21:48:28 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": null,
+        "main_topic": [
+         {
+          "h_title": "Cookies are required",
+          "main_title": "Cookies are required",
+          "author": null,
+          "language": null,
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Cookies are disabled on your browser. Please enable Cookies and refresh this page.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The page has timed out",
+          "main_title": "Cookies are required",
+          "author": null,
+          "language": null,
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "If this page does not reload automatically, please refresh your browser.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": null,
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

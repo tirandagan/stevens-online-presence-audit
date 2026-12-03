@@ -1,0 +1,32 @@
+--- revisions/ai-visibility-plan-addendum-01-first.md	2026-11-08 20:05:33
++++ ai-visibility-plan-addendum-01.md	2026-11-08 20:11:53
+@@ -11,8 +11,8 @@
+ ## What happened on the first attempt
+ 
+ - [RAW] The run started on 2026-11-09 and stopped itself under stopping rule 6, after 3 paid calls and a ledger total of $0.0048. Locator: `ai-visibility-run/20261109T0040Z/run-log.md`, the line beginning "STOP: e3-q19-r1".
+-- [RAW] E3 was charged $0.0012 on `task_post` and $0.0012 on `task_get/advanced`. E1 and E2 were each charged $0.0012 on `task_post` and $0 on collection. Locator: `ai-visibility-run/20261109T0040Z/ledger.csv`, rows labelled `e1-q19-r1`, `e2-q19-r1` and `e3-q19-r1`.
+-- [FETCH] The saved page gives $0.0012 per task for one results page in the Standard queue (P5:221, P5:242, P5:244). Why the collection was charged is no data. This corrects provider fact F8 of the plan for E3: collection does add a charge there.
++- [RAW] E3 was charged $0.0012 on `task_post` and $0.0012 on `task_get/advanced`. E1 and E2 were each charged $0.0012 on `task_post` and $0 on collection. Locator: `ai-visibility-run/20261109T0040Z/ledger.csv`, submit rows labelled `e1-q19-r1.post`, `e2-q19-r1.post` and `e3-q19-r1.post`, and collection rows labelled `e1-q19-r1`, `e2-q19-r1` and `e3-q19-r1`.
++- [FETCH] The saved page gives $0.0012 per task for one results page in the Standard queue (P5:221, P5:242, P5:244). Why the collection was charged is no data. This corrects two provider facts of the plan for E3. F8: collection does add a charge there. F6: the check that `priority: 1` selected the Standard queue is, for E3, that the submission is charged no more than $0.0012 and the response echoes priority 1, not the $0.0012 total. [RAW] Both held on the first attempt (ledger row `e3-q19-r1.post`; `raw/e3-q19-r1.json`, `data.priority`). $0.0024 is also the page's Priority queue price (P5:225), so the two should not be confused.
+ - [RAW] Each of the three answers was collected and saved, and each echoed United States and English. Locator: `ai-visibility-run/20261109T0040Z/raw/`.
+ 
+ ## Amended figures
+@@ -31,12 +31,12 @@
+ ## How the run continues
+ 
+ - **Same folder, separate files.** The first attempt's files stay as they are in `ai-visibility-run/20261109T0040Z/`. The continuation adds `run-2.py`, `run-log-2.md`, `ledger-2.csv` and `manifest-2.sha256` there, and its responses go in the same `raw/` folder. `manifest-2.sha256` lists the SHA-256 of every other file in the folder, including the first attempt's.
+-- **Starting balance.** Rule 3 applies as written, with one change: the balance must be at least the $3.6752 still allowed.
+-- **The running total starts at $0.0048** and may not pass $3.68. Rule 6 applies with that figure.
+-- **Pilot.** The E1, E2 and E3 pilot calls are done and are not repeated. The pilot is now the E4 call for stevens.edu on `chat_gpt`, with the checks in rule 4, and then a balance reconciliation. Its maximum is $0.20.
+-- **Rate check.** Rule 4's approved rate for E3 becomes $0.0024, counting the submit and the collection together. E1 and E2 stay at $0.0012.
+-- **Time.** Rules 5 and 7 apply unchanged. The first attempt's questions came back in about five minutes, but the plan's limit of up to about three hours still stands.
++- **Starting balance.** Rule 3 applies as written, with two changes: the balance must be at least the $3.6752 still allowed, and it must equal $37.496696, which is the $37.501496 read before the first paid call less the $0.0048 reported. If it does not, the run stops. This reconciles the first attempt.
++- **The running total starts at $0.0048** and may not pass $3.68. Rule 6 applies with that figure. Rule 5's final check becomes: the balance has fallen from $37.501496 by exactly the ledger total across both attempts, and by no more than $3.68.
++- **Pilot.** The E1, E2 and E3 pilot calls are done and are not repeated. The pilot is now the E4 call for stevens.edu on `chat_gpt`, with the checks in rule 4, and then a balance reconciliation. Its maximum is $0.20, so a stop there leaves at most $0.2048 spent across both attempts; that figure replaces the $0.2036 in provider fact F11.
++- **Rate check.** Rule 4's approved rate for E3 becomes $0.0024, counting the submit and the collection together, with the submit alone no more than $0.0012. E1 and E2 stay at $0.0012.
++- **Time.** Rules 5 and 7 apply unchanged. [RAW] The first attempt's three questions were all collected within about five minutes of being submitted (`ledger.csv`, 00:34:15Z to 00:39:21Z). [INFER] The plan's limit of up to about three hours still stands, because a full block may take longer.
+ 
+ ## Approval
+ 
+-The member, in chat on 2026-11-09: "Yes to $3.68. Update the Google AI Mode price in ai-visibility-plan.md, run the quick check, and finish the paid DataForSEO run." The approval is recorded with `team-record.py approve-external` for this addendum at its own SHA-256, with `--action` naming both files and `--expires` at most 7 days after the member's words. The earlier approval of the plan alone does not cover the amended maximum.
++The member, in chat on 2026-11-09: "Yes to $3.68. Update the Google AI Mode price in ai-visibility-plan.md, run the quick check, and finish the paid DataForSEO run." The approval is recorded with `team-record.py approve-external` for this addendum at its own SHA-256, with `--action` naming both files and `--expires` at most 7 days after the member's words. The member gave these words before this addendum existed and before its check, as an instruction to run the check and then finish, so the approval is recorded as given in advance and conditional on that check passing. The earlier approval of the plan alone does not cover the amended maximum.

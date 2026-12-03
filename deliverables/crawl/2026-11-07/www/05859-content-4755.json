@@ -1,0 +1,2566 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0240 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0181 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/yhuang5",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:30:30 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": null,
+        "main_topic": [
+         {
+          "h_title": "Research",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "My research interest is on developing advanced quantum technology and systems of strong practical relevance, with focus on mass-producible, highly-integrated, turn-key, and room-temperature quantum devices. The ongoing research projects our Laboratory for Quantum Enhanced Systems and Technology (QuEST) include the following:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum Processing on Chip",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum Solutions to Cyberthreats",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum and photonic AI",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum remote sensing and metrology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For more details, please visit www.questlab.us.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Quantum-Enhanced Biomedical Imaging",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Center for Quantum Science and Engineering Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Research Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Search Committee for Tenure Stream Faculty Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teaching Assistant Professor Search Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for Vice Provost for Research and Innovation Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Chair for Graduate Programs Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employee Award Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employee Awards Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Graduate Program Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Human Resource Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lecturer Search Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Search Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "“ART-020: Quantum Technologies for Armament Systems,” DoD (2021–2023).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Quantum Parametric Mode Sorting (QPMS) Lidar,” NASA through Ball Aerospace (2022-2023)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"Nonlinear-Optical Pseudo Atoms on Chip,\" DoD (2021-2024)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"OP: Collaborative Research: Quantum Zeno Photonics on Chip,\" NSF (2015-2018).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"Persistent Maritime Quantum Key Distribution,\" ONR (2015-2018).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"RAISE-EQuIP: A Chip-integrated Platform for Photon-Efficient Quantum",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"EFRI ACQUIRE: Development of Heterogenous Platform for Chip-Based Quantum Information Applications,\" NSF (2016-2021).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"Collaborative Research: Parity-Time Symmetry and Anti-Symmetry in Quantum Optics,\" NSF (2018-2022).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Communications,\" NSF (2018-2022)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "“METHODS, PROTOCOLS, AND APPARATUSES OF QUANTUM PHYSICAL UN-CLONABLE FUNCTIONS,” US 63/224,820.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"Devices and methods for giant single-photon nonlinearities,” US Patent Application 63/075,004.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"SYSTEMS AND METHODS FOR QUANTUM-SECURED, PRIVATE-PRESERVINGCOMPUTATIONS,” PCT/US 2020/056160.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Devices and methods for low voltage optical modulation,” US 63/021,012.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Super Ising Emulator with Multi-Body Interactions and All-to-All Connections,” US Patent Application 63/021,012.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“DISCRIMINATIVE REMOTE SENSING AND SURFACE PROFILING BASED ON SUPERRADIANT PHOTONIC BACKSCATTERING,” U.S. Patent 10,535,974.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“QUANTUM MEASUREMENT VIA MODE MATCHED PHOTON CONVERSION,” US Patent 10/935,379.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“CHIP-INTEGRATED DEVICE AND METHODS FOR GENERATING RANDOM NUMBERS THAT IS RECONFIGURABLE AND PROVIDES GENUINENESS VERIFICA-TION,” US Patent 16/624,768.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Miri, M.; Rupert, J.; Nguyen, L.; Dyk, W.; Wu, S.; Vrahoretis, N.; Huang, I.; Begliarbekov, M.; Chancellor, N.; Chukwu, U.; others (2025). Entropy computing: efficient optimization in an open quantum photonic system. Quantum Computing, Communication, and Simulation V (pp. PC133910S).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mitchell, B. O.; Zeng, X.; Hu, Y.; Lu, X.; Stamnes, K.; Huang, Y.; Weimer, C.; Lee, J. (2025). Improving the Retrieval of Wintertime Snow Depth and LAI through the Synergy of ICESat-2, GEDI, MODIS, and Surface-Based Measurements. 105th Annual AMS Meeting 2025 (vol. 105, pp. 451321).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y. M.; Huang, Y. (2025). Video Physics-Informed Masked Autoencoder for High-Speed Single-Photon Imaging of Dynamic 3D scenes. CLEO: Applications and Technology (pp. AA133\\_5).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y. M.; Huang, Y. (2024). Biharmonic Inpainting for Sparse Single-Photon 3D Scene Reconstruction. Laser Science (pp. JTu4A--40).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sua, Y. M.; Zheng, Z.; Zhu, S.; Huang, Y.; Yang, F. (2024). CLOUDSYMP Development of a High Resolution Time-Correlated Single Photon Lidar for Cloud Chamber Observations at the Centimeter Scale. 104th AMS Annual Meeting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mitchell, B. O.; Zeng, X.; Hu, Y.; Lu, X.; Stamnes, K.; Huang, Y.; Weimer, C.; Lee, J. (2024). Deriving Snow Depth from ICESat-2 Lidar Multiple Scattering Measurements: Understanding the Performance. 104th AMS Annual Meeting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y. M.; Huang, Y. (2024). Inpainting sparse scenes through physics aware transformers for single-photon LiDAR. Unconventional Optical Imaging IV (vol. 12996, pp. 110--114).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stamnes, K.; Li, W.; Stamnes, S.; Hu, Y.; Zhou, Y.; Chen, N.; Fan, Y.; Hamre, B.; Lu, X.; Huang, Y.; others (2024). Lidar Propagation in a Coupled Atmosphere-Surface System: Solution including Multiple Scattering Effects. 104th AMS Annual Meeting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Weimer, C. S.; Lee, J.; Ruppert, L.; Applegate, J.; Hu, Y.; Sua, Y. M.; Huang, Y.; Stamnes, K.; Zeng, X. (2024). New Lidar Techniques for Measurement of Snow Properties. AGU Fall Meeting Abstracts (vol. 2024, pp. NS22A--06).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sua, Y. M.; Zhu, S.; Zheng, Z.; Huang, Y.; Yang, F. (2023). Development of a high resolution time-correlated single photon lidar for cloud chamber observations at the centimeter scale. AGU Fall Meeting Abstracts (vol. 2023, pp. A06--07).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yang, F.; Sua, Y. M.; Louridas, A.; Lamer, K.; Zhu, Z.; Luke, E. P.; Huang, Y.; Kollias, P.; Vogelmann, A. M.; McComiskey, A. C. (2023). Development of A Time-Gated, Time-Correlated Single-Photon-Counting Lidar to Observe Atmospheric Clouds at Submeter Resolution. AGU Fall Meeting Abstracts (2435 ed., vol. 2023, pp. A31E--2435).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, C.; Zhu, S.; Ma, Z.; Li, Z.; Sua, Y. M.; Huang, Y. (2023). Doubly Phase Matched Wavelength Conversion in Thin-film Lithium Niobate Nanowaveguides. CLEO: Science and Innovations (pp. STu3N--2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, Z.; Sua, Y. M.; Zhu, S.; Rehain, P.; Huang, Y. (2023). Elasticity-based Image Reconstruction with Photon Counting. Laser Science (pp. JM4A--88).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, Z.; Chen, J.; Garikapati, M.; Li, Z.; Tang, C.; Sua, Y. M.; Huang, Y. (2023). Few Photon Generation on Chip. Frontiers in Optics (pp. FW5E--4).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tafone, D.; McEvoy, L.; Sua, Y. M.; Rehain, P.; Huang, Y. (2023). Material recognition using time of flight Lidar surface analysis. Quantum Sensing, Imaging, and Precision Metrology (vol. 12447, pp. 40--44).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Y.; Huo, T.; Du, H.; Huang, Y. (2023). Raman Spectroscopy with Single Photon Counting. Laser Science (pp. JM7A--120).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, L.; Kumar, S.; Huang, Y. (2023). Single Photon Compressive Sensing. Frontiers in Optics (pp. FM1B--3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Thomas, M.; Huang, Y. (2023). Single Pixel Image Reconstruction Using Nonlinear Optics and Neural Networks. Laser Science (pp. JM7A--126).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y. M.; Huang, Y. (2023). Sparse Single Photon Reconstruction through Masked Autoencoder. Frontiers in Optics (pp. JW4A--86).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Y.; Huo, T.; Du, H.; Huang, Y. (2023). Raman Spectroscopy with Single Photon Counting. Laser Science Ls 2023 in Proceedings Frontiers in Optics Laser Science 2023 Fio Ls Part of Frontiers in Optics Laser Science 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Y.; Huo, T.; Du, H.; Huang, Y. (2023). Raman Spectroscopy with Single Photon Counting. Frontiers in Optics Proceedings Frontiers in Optics Laser Science 2023 Fio Ls 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Y.; Huo, T.; Du, H.; Huang, Y. (2023). Raman Spectroscopy with Single Photon Counting. Laser Applications Conference Lac 2023 in Proceedings Laser Congress 2023 Assl Lac Part of Laser Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, L.; Kumar, S.; Huang, Y. (2023). Single Photon Compressive Sensing. Frontiers in Optics Proceedings Frontiers in Optics Laser Science 2023 Fio Ls 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Thomas, M.; Huang, Y. (2023). Single Pixel Image Reconstruction Using Nonlinear Optics and Neural Networks. Laser Applications Conference Lac 2023 in Proceedings Laser Congress 2023 Assl Lac Part of Laser Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Thomas, M.; Huang, Y. (2023). Single Pixel Image Reconstruction Using Nonlinear Optics and Neural Networks. Frontiers in Optics Proceedings Frontiers in Optics Laser Science 2023 Fio Ls 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Thomas, M.; Huang, Y. (2023). Single Pixel Image Reconstruction Using Nonlinear Optics and Neural Networks. Laser Science Ls 2023 in Proceedings Frontiers in Optics Laser Science 2023 Fio Ls Part of Frontiers in Optics Laser Science 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Sua, Y. M.; Ramanathan, J.; Hu, Y.; Huang, Y. (2022). Atmospheric Oxygen Absorption Measurement around 770 nm Using Solar Photon Counting and Integrated Lithium Niobate Nanophotonics. Frontiers in Optics (pp. JW4A--52).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhu, S.; Sua, Y. M.; Bu, T.; Huang, Y. (2022). Compressive Non-line-of-sight Imaging using a Convolutional Neural Network. Laser Science (pp. JW4A--69).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Z.; Bu, T.; Qu, C.; Huang, Y. (2022). Phase transitions in nonlinear optical Ising machine. Laser Science (pp. JW5B--27).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lee, J.; Weimer, C. S.; Applegate, J.; Walters, B.; Sua, Y. M.; Zhu, S.; Huang, Y.; Stamnes, K.; Hu, Y.; Zeng, X.; others (2022). Quantum Parametric Mode Sorting Lidar for Measurement of Snow Properties. AGU Fall Meeting Abstracts (vol. 2022, pp. C41D--01).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Z.; Bu, T.; Qu, C.; Huang, Y. (2022). Phase transitions in nonlinear optical Ising machine. Optics Infobase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Sua, Y. M.; Chen, J.; Ramanathan, J.; Tang, C.; Hu, Y.; Huang, Y. (2021). Atmospheric Carbon Dioxide Absorption Measurement using Integrated Lithium Niobate Nanophotonics. CLEO: Applications and Technology (pp. AW2S--5).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhu, S.; Sua, Y. M.; Rehain, P.; Huang, Y. (2021). Non-line-of-sight imaging with picosecond optical-gated single photon detection. CLEO: Science and Innovations (pp. STu2F--1).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Bu, T.; Zhang, H.; Huang, I.; Huang, Y. (2021). Single-Pixel Image Classification via Nonlinear Optics and Deep Neural Network. CLEO: QELS\\_Fundamental Science (pp. AW3E--3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Huang, Y. (2020). A Super Ising Machine with All-to-All Two-body and Four-body Interactions. CLEO: Science and Innovations (pp. JM4G--3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, Z.; Chen, J.; Sua, Y. M.; Li, Z.; Tang, C.; Huang, Y. (2020). Efficient Photon Pair Generation in Thin-film Lithium Niobate Microring Resonators. Quantum 2.0 (pp. QM6B--2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Jin, M.; Bu, T.; Kumar, S.; Huang, Y. (2020). Efficient Reservoir Computing using FPGA and Electro-optic Modulation. Frontiers in Optics (pp. JM6B--20).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Huang, Y. (2020). Large-scale Ising Emulator with All-to-All Connected Four-Body Interactions. Frontiers in Optics (pp. JM6A--26).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fan, H.; Chen, J.; Zhao, Z.; Wen, J.; Huang, Y. (2020). Observation of Anti-parity-time Symmetry on Chip. Frontiers in Optics (pp. FTu8E--6).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Sua, Y. M.; Ma, Z.; Huang, Y. (2020). Phase-sensitive amplification in nanophotonic periodically poled lithium niobate waveguides. CLEO: Science and Innovations (pp. SM3L--5).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sua, Y. M.; Zhu, S.; Rehain, P.; Tafone, D.; Muthuswamy, B.; Ramanathan, J.; Dickson, I.; Huang, Y. (2020). Quantum 3D imaging through multiscattering media of 10 optical depth. Ocean Sensing and Monitoring XII (vol. 11420, pp. 1142009).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Ma, Z.; Sua, Y. M.; Huang, Y. (2019). Efficient quasi-phase-matched frequency conversion in a lithium niobate racetrack microresonator. Conference on Coherence and Quantum Optics (pp. W5A--11).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Huang, Y. (2019). Mode-selective image upconversion through turbulence. Frontiers in Optics $+$ Laser Science APS/DLS. Frontiers in Optics $+$ Laser Science APS/DLS (pp. JW3A.46). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rehain, P.; Sua, Y. M.; Zhu, S.; Dickson, I.; Muthuswamy, B.; Ramanathan, J.; Shahverdi, A.; Huang, Y. (2019). Noise-tolerant 3D Imaging. CLEO: Applications and Technology (pp. JTh5A--10).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://www.osapublishing.org/abstract.cfm?URI=FiO-2019-JW3A.46.",
+            "url": "http://www.osapublishing.org/abstract.cfm?URI=FiO-2019-JW3A.46",
+            "urls": [
+             {
+              "url": "http://www.osapublishing.org/abstract.cfm?URI=FiO-2019-JW3A.46",
+              "anchor_text": "http://www.osapublishing.org/abstract.cfm?URI=FiO-2019-JW3A.46"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Behrenfeld, M.; Hu, Y.; Koren, I.; Zeng, X.; Bisson, K.; Brunke, M.; Lu, X.; Weimer, C.; Jin, M.; Knepp, T.; others (2026). Arctic summer cloud optical properties and annual sea-ice retreat. EarthArXiv.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Du, Y.; Zhang, J.; Mart\\'\\inez, Daniel L\\'opez; Izadi, M.; Huang, Y. (2026). Decoherence-induced Multiphoton Interference. arXiv preprint arXiv:2604.05422.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "L\\'opez, Daniel; Khan, U.; Izadi, M.; Du, Y.; Dangi, N.; Kumar, S.; Huang, Y. (2026). Nonlinear photonic neural network with frequency comb lines. Optics Letters (9 ed., vol. 51, pp. 2404--2407). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Kumar, S.; Katidis, M.; Musa, K.; Huang, Y.; Qu, C. (2026). Optical Hopfield neural networks with enhanced storage capacity. Optics Letters (2 ed., vol. 51, pp. 417--420). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Khan, U.; Kumar, S.; Lopez, D.; Deng, S.; Garikapati, M.; Huang, Y. (2026). Precise Photon Arrival Time Measurement via Time to Frequency Demultiplexing. arXiv preprint arXiv:2606.15030.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Izadi, M.; Martinez, D. L.; Pandurangi, U.; Deng, S.; Kumar, S.; Huang, Y. (2026). Calibration of photon-number-resolving parallel SNSPDs via loss-swept coherent states and natural parameter estimation. Optics Continuum (9 ed., vol. 5, pp. 3064-3078).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "López, D.; Khan, U.; Izadi, M.; Du, Y.; Dangi, N.; Kumar, S.; Huang, Y. (2026). Nonlinear photonic neural network with frequency comb lines. Optics Letters (9 ed., vol. 51, pp. 2404-2407).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Kumar, S.; Katidis, M.; Musa, K.; Huang, Y.; Qu, C. (2026). Optical Hopfield neural networks with enhanced storage capacity. Optics Letters (2 ed., vol. 51, pp. 417-420).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "VAN DIEDENHOVEN, B.; EMDE, C.; Stamnes, K.; KINDERVATTER, T.; Li, W.; CHEN, N.; Huang, Y.; HU, Y.; WEIMER, C.; ZENG, X.; others (2025). A Diurnal Cycle in the Energetics and Efficiencies of Tropical Cyclones......................",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J.; Li, Z.; Inman, M.; Ma, Z.; Tang, Y.; Huang, Y. (2025). All-optical crossbar switching on chip. Optics Letters (4 ed., vol. 50, pp. 1357--1360). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kindervatter, T.; Li, W.; Chen, N.; Huang, Y.; Hu, Y.; Stamnes, S.; Lu, X.; Hamre, B\\orge; Stamnes, J. J.; Tanikawa, T.; others (2025). Average optical path length estimation in a slab of arbitrary finite thickness. Frontiers in Remote Sensing (vol. 6, pp. 1565245). Frontiers Media SA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Musa, K.; Kumar, S.; Katidis, M.; Huang, Y. (2025). Dense Associative Memory in a Nonlinear Optical Hopfield Neural Network. arXiv preprint arXiv:2506.07849.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Inman, M.; Ma, Z.; Li, Z.; Huang, Y. (2025). Efficient Light Generation in Ultraviolet-A Band on Chip. arXiv preprint arXiv:2504.07009.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, F.; Bu, T.; Huang, Y. (2025). Enhanced Multistep Prediction of Multivariate Market Indices Using Weighted Optical Reservoir Computing. International Journal of Computational Intelligence Systems (1 ed., vol. 18, pp. 180). Springer Netherlands Dordrecht.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nguyen, L.; Miri, M.; Rupert, R. J.; Dyk, W.; Wu, S.; Vrahoretis, N.; Huang, I.; Begliarbekov, M.; Chancellor, N.; Chukwu, U.; others (2025). Entropy computing, a paradigm for optimization in open photonic systems. Communications Physics (1 ed., vol. 8, pp. 411). Nature Publishing Group UK London.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramanathan, J.; Garikapati, M.; Jalata, I.; Kadrollimath, C.; Mahamuni, P.; Hoffman, D.; Satyanand, P.; Vrahoretis, N.; Sua, Y. M.; Huang, Y. (2025). Material recognition using single photon vibrometer. Optics Express (13 ed., vol. 33, pp. 27003--27013). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Hu, Y. (2025). Noise Reversal by Entropy Quantum Computing. arXiv preprint arXiv:2502.08591.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huo, T.; Li, Y.; Andreescu, S.; Huang, Y.; Du, H. (2025). Quantitative Measurements of PFAS at Femtomole Concentrations via Integrated SERS and Single Photon Detection Methods.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Garikapati, M.; Ramanathan, J.; Sua, Y. M.; Huang, Y. (2025). Video-rate voxel scanning LiDAR. Optics Continuum (1 ed., vol. 4, pp. 14--22). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Du, Y.; Sua, Y. M.; Kumar, S.; Zhang, J.; Li, X.; Hu, Y.; Ghuman, P.; Huang, Y. (2025). Chip-integrated spectroscopy capable of temperature retrieval. Scientific Reports (1 ed., vol. 15).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Du, H.; Huo, T.; Li, Y.; Kumar, K.; Andreescu, S.; Huang, Y. (2025). Quantitative Measurements of PFAS at Femtomole Concentrations via Integrated SERS and Single Photon Detection Methods. RSC Advances (vol. 15, pp. 38494–38501).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stamnes, K.; Kindervatter, T.; Li, W.; Chen, N.; Huang, Y.; Hu, Y.; Stamnes, S.; Lu, X.; Hamre, B.; Tanikawa, T.; Lee, J.; Weimer, C.; Zeng, X.; Gatebe, \\Charles K.\\; Stamnes, \\Jakob J.\\ (2025). Two-Stream Approximation in Radiative Transfer: Average Optical Pathlength Estimation. Journal of the Atmospheric Sciences (5 ed., vol. 82, pp. 943--953).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kindervatter, T.; Li, W.; Chen, N.; Huang, Y.; Hu, Y.; Stamnes, S.; Lu, X.; Hamre, B.; Stamnes, J. J.; Tanikawa, T.; Lee, J.; Weimer, C.; Zeng, X.; Gatebe, C. K.; Stamnes, K. (2025). Average optical path length estimation in a slab of arbitrary finite thickness. Frontiers in Remote Sensing (vol. 6).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, C.; Nie, M.; Chen, J.; Ma, Z.; Li, Z.; Xie, Y.; Sua, Y. M.; Huang, S.; Huang, Y. (2024). Broadband frequency comb generation through cascaded quadratic nonlinearity in thin-film lithium niobate microresonators. Optics Letters (9 ed., vol. 49, pp. 2449--2452). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tang, C.; Nie, M.; Chen, J.; Ma, Z.; Sua, Y.; Sua, Y. (2024). Broadband frequency comb generation through cascaded quadratic nonlinearity in thin-film lithium niobate microresonators. Optics Letters (9 ed., vol. 49, pp. 2449-2452). Fort Lee: Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Du, Y.; Sua, Y. M.; Kumar, S.; Zhang, J.; Li, X.; Hu, Y.; Ghuman, P.; Huang, Y. (2024). Chip-integrated Spectroscopy Capable of Temperature Retrieval. arXiv preprint arXiv:2410.23966.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nguyen, L.; Miri, M.; Rupert, R. J.; Dyk, W.; Wu, S.; Vrahoretis, N.; Huang, I.; Begliarbekov, M.; Chancellor, N.; Chukwu, U.; others (2024). Entropy Computing: A Paradigm for Optimization in an Open Quantum System. arXiv preprint arXiv:2407.04512.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, L.; Kumar, S.; Garikapati, M.; Huang, Y. (2024). First Photon Machine Learning. arXiv preprint arXiv:2410.17471.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, Z.; Chen, J.; Garikapati, M.; Li, Z.; Tang, C.; Sua, Y.; Huang, Y. (2024). Highly efficient and pure few-photon source on chip. Physical Review Applied (4 ed., vol. 20, pp. 044033). Fort Lee: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Chen, J.; Sua, Y.; Ma, Z.; Tang, C.; Huang, Y. (2024). Invertible all-optical logic gate on chip. Optics Letters (12 ed., vol. 49, pp. 3388--3391). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Chen, J.; Sua, Y.; Ma, Z.; Tang, C.; Huang, Y. (2024). Invertible all-optical logic gate on chip. Optics Letters (12 ed., vol. 49, pp. 3388-3391). Fort Lee: Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Garikapati, M.; Huang, Y.; Sua, Y. M.; Ramanathan, J. (2024). Noise Resistant Voxel Scanning LiDAR. Optica Open.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, L.; Kumar, S.; Sua, Y. M.; Huang, Y. (2024). Noise-resilient single-pixel compressive sensing with single photon counting. Communications Physics (1 ed., vol. 7, pp. 110). Nature Publishing Group UK London.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "li, L.; Kumar, S.; Sua, Y.; Huang, Y. (2024). Noise-resilient single-pixel compressive sensing with single photon counting. Communications Physics (119 ed., vol. 7). London: Nature Publishing .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, Z.; Meng Sua, Y.; Zhu, S.; Rehain, P.; Huang, Y. (2024). Non-contact elasticity contrast imaging using photon counting. Journal of Biomedical Optics (7 ed., vol. 29, pp. 076003--076003). Society of Photo-Optical Instrumentation Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, Z.; Sua, Y.; Zhu, S.; Rehain, P.; Huang, Y. (2024). Non-contact elasticity contrast imaging using photon counting. Journal of Biomedical Optics (7 ed., vol. 29, pp. 076003). HOBOKEN: Society of Photo-Optical Instrumentation Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Chen, J.; Ma, Z.; Tang, C.; Sua, Y. M.; Huang, Y. (2024). Parametric all-optical modulation on a chip. Physical Review Applied (6 ed., vol. 21, pp. 064049). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Chen, J.; Ma, Z.; Tang, C.; Sua, Y.; Sua, Y. (2024). Parametric all-optical modulation on a chip. Physical Review Applied (6 ed., vol. 21, pp. 064049). Fort Lee: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Y.; Kumar, S.; Huo, T.; Du, H.; Huang, Y. (2024). Photon counting Raman spectroscopy: a benchmarking study vs surface plasmon enhancement. Optics Express (10 ed., vol. 32, pp. 16657--16669). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y. M.; Huang, Y. (2024). Physics-Informed Masked Autoencoder for Active Sparse Imaging.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McEvoy, L.; Tafone, D.; Sua, Y.; Huang, Y. (2024). Physics-Informed Masked Autoencoder for active sparse imaging. Scientific Reports (1 ed., vol. 14, pp. 20078). Fort Lee: Nature Publishing Group .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Katidis, M.; Musa, K.; Kumar, S.; Li, Z.; Long, F.; Qu, C.; Huang, Y. (2024). Robust pattern retrieval in an optical Hopfield neural network. Optics Letters (1 ed., vol. 50, pp. 225--228). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Darji, I.; Kumar, S.; Huang, Y. (2024). Robust super-resolution classifier by nonlinear optics. Optics Letters (19 ed., vol. 49, pp. 5419--5422). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, L.; Thomas, M.; Kumar, S.; Huang, Y. (2024). Single-pixel compressive imaging via single photon counting. Optics Continuum (7 ed., vol. 3, pp. 1254--1264). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tafone, D.; McEvoy, L.; Meng Sua, Y.; Huang, Y. (2024). Surface roughness metrology with a raster scanning single photon LiDAR. Applied Optics (30 ed., vol. 63, pp. 7917--7922). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yang, F.; Sua, Y. M.; Louridas, A.; Lamer, K.; Zhu, Z.; Luke, E.; Huang, Y.; Kollias, P.; Vogelmann, A. M.; McComiskey, A. (2023). A Time-Gated, Time-Correlated Single-Photon-Counting Lidar to Observe Atmospheric Clouds at Submeter Resolution. Remote Sensing (6 ed., vol. 15, pp. 1500). MDPI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhu, S.; Sua, Y. M.; Bu, T.; Huang, Y. (2023). Compressive Non-Line-of-Sight Imaging with Deep Learning. Physical Review Applied (3 ed., vol. 19, pp. 034090). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, Z.; Chen, J.; Garikapati, M.; Li, Z.; Tang, C.; Sua, Y. M.; Huang, Y. (2023). Highly efficient and pure few-photon source on chip. Physical Review Applied (4 ed., vol. 20, pp. 044033). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stamnes, K.; Li, W.; Stamnes, S.; Hu, Y.; Zhou, Y.; Chen, N.; Fan, Y.; Hamre, B\\orge; Lu, X.; Huang, Y.; others (2023). Laser light propagation in a turbid medium: solution including multiple scattering effects. The European Physical Journal D (6 ed., vol. 77, pp. 110). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hu, Y.; Lu, X.; Zeng, X.; Gatebe, C.; Fu, Q.; Yang, P.; Weimer, C.; Stamnes, S.; Baize, R.; Omar, A.; others (2023). Linking lidar multiple scattering profiles to snow depth and snow density: An analytical radiative transfer analysis and the implications for remote sensing of snow. Frontiers in Remote Sensing (vol. 4, pp. 1202234). Frontiers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Li, L.; Kumar, S.; Sua, Y. M. (2023). Noise-Resilient Single-Pixel Compressive Sensing with Single Photon Counting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Z.; Bu, T.; Qu, C.; Huang, Y. (2023). Observation of distinct phase transitions in a nonlinear optical Ising machine. Communications Physics (1 ed., vol. 6, pp. 31). Nature Publishing Group UK London.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Zheng, Z.; Sua, Y. M.; Zhu, S.; Rehain, P. (2023). Photon Counting Elastography. Optica Open.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jin, M.; MacFarlane, N.; Ma, Z.; Sua, Y. M.; Foster, M.; Huang, Y.; Foster, A. (2023). Photon-pair generation in a heterogeneous nanophotonic chip. ACS Photonics (6 ed., vol. 10, pp. 1962--1968). American Chemical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jin, M.; MacFarlane, N.; Ma, Z.; Sua, Y. M.; Foster, M.; Huang, Y.; Foster, A. (2023). Photon-Pair Generation in a Heterogeneous Nanophotonic Chip. ACS Photonics. ACS Publications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Garikapati, M.; Kumar, S.; Zhang, H.; Sua, Y. M.; Huang, Y. (2023). Programmable Spatiotemporal Quantum Parametric Mode Sorter. Physical Review Applied (4 ed., vol. 19, pp. 044070). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thomas, M.; Kumar, S.; Huang, Y. (2023). Single-pixel image reconstruction using coherent nonlinear optics. Optics Letters (16 ed., vol. 48, pp. 4320--4323). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tafone, D.; McEvoy, L.; Sua, Y. M.; Rehain, P.; Huang, Y. (2023). Surface material recognition through machine learning using time of flight LiDAR. Optics Continuum (8 ed., vol. 2, pp. 1813--1824). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Li, Z.; Bu, T.; Qu, C.; Huang, Y. (2023). Observation of distinct phase transitions in a nonlinear optical Ising machine. Communications Physics (1 ed., vol. 6).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stamnes, K.; Li, W.; Stamnes, S.; Hu, Y.; Zhou, Y.; Chen, N.; Fan, Y.; Hamre, B\\orge; Lu, X.; Huang, Y.; others (2022). A novel approach to solve forward/inverse problems in remote sensing applications. Frontiers in Remote Sensing (vol. 3, pp. 1025447). Frontiers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bu, T.; Zhang, H.; Kumar, S.; Jin, M.; Kumar, P.; Huang, Y. (2022). Efficient optical reservoir computing for parallel data processing. Optics Letters (15 ed., vol. 47, pp. 3784--3787). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Sua, Y. M.; Zhu, S.; Huang, Y. (2022). Near-infrared 3D imaging with upconversion detection. Photonics Research (12 ed., vol. 10, pp. 2760--2767). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Sua, Y. M.; Hu, Y.; Ramanathan, J.; Huang, Y. (2022). Oxygen A-band absorption spectroscopy with solar photon counting and lithium niobate nanophotonic circuits. Frontiers in Remote Sensing (vol. 3, pp. 1064244). Frontiers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jin, M.; MacFarlane, N.; Ma, Z.; Sua, Y.; Foster, M. A.; Huang, Y.; Foster, A. C. (2022). Photon-pair generation in a heterogeneous silicon photonic chip. arXiv preprint arXiv:2208.13955.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bu, T.; Zhang, H.; Kumar, S.; Jin, M.; Kumar, P.; Huang, Y. (2022). Efficient optical reservoir computing for parallel data processing. Optics Letters (15 ed., vol. 47, pp. 3784-3787).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nguyen, L.; Ramanathan, J.; Wang, M. M.; Sua, Y. M.; Huang, Y. (2021). A trustless decentralized protocol for distributed consensus of public quantum random numbers. arXiv preprint arXiv:2108.12038.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Sua, Y. M.; Chen, J.; Ramanathan, J.; Tang, C.; Li, Z.; Hu, Y.; Huang, Y. (2021). Carbon-dioxide absorption spectroscopy with solar photon counting and integrated lithium niobate micro-ring resonator. Applied Physics Letters (17 ed., vol. 118, pp. 171103). AIP Publishing LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jin, M.; Chen, J.; Sua, Y.; Kumar, P.; Huang, Y. (2021). Efficient electro-optical modulation on thin-film lithium niobate. Optics Letters (8 ed., vol. 46, pp. 1884--1887). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Tang, C.; Jin, M.; Li, Z.; Ma, Z.; Fan, H.; Kumar, S.; Sua, Y. M.; Huang, Y. (2021). Efficient Frequency Doubling with Active Stabilization on Chip. arXiv preprint arXiv:2103.00309.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Tang, C.; Jin, M.; Li, Z.; Ma, Z.; Fan, H.; Kumar, S.; Sua, Y. M.; Huang, Y. (2021). Efficient frequency doubling with active stabilization on chip. Laser \\& Photonics Reviews (11 ed., vol. 15, pp. 2100091).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Jin, M.; Bu, T.; Kumar, S.; Huang, Y. (2021). Efficient reservoir computing using field programmable gate array and electro-optic modulation. OSA Continuum (3 ed., vol. 4, pp. 1086--1098). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Asawa, K.; Kumar, S.; Huang, Y.; Choi, C. (2021). Guiding light via slippery liquid-infused porous surfaces. Applied Physics Letters (9 ed., vol. 118, pp. 091602). AIP Publishing LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Maruca, S.; Rehain, P.; Sua, Y. M.; Zhu, S.; Huang, Y. (2021). Non-invasive single photon imaging through strongly scattering media. Optics Express (7 ed., vol. 29, pp. 9981--9990). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Li, Z.; Ma, Z.; Tang, C.; Fan, H.; Sua, Y. M.; Huang, Y.; others (2021). Photon Conversion and Interaction on Chip.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Li, Z.; Ma, Z.; Tang, C.; Fan, H.; Sua, Y. M.; Huang, Y. (2021). Photon Conversion and Interaction on Chip. arXiv preprint arXiv:2105.00275.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fan, H.; Ma, Z.; Chen, J.; Li, Z.; Tang, C.; Sua, Y.; Huang, Y. (2021). Photon Conversion in Thin-film Lithium Niobate Nanowaveguides: A Noise Analysis. arXiv preprint arXiv:2102.07044.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fan, H.; Ma, Z.; Chen, J.; Li, Z.; Tang, C.; Sua, Y. M.; Huang, Y. (2021). Photon conversion in thin-film lithium niobate nanowaveguides: a noise analysis. JOSA B (7 ed., vol. 38, pp. 2172--2179). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhu, S.; Sua, Y. M.; Hu, Y.; Weimer, C.; Ma, Z.; Zheng, Z.; Rehain, P.; Stamnes, K.; Zhou, Y.; Lee, J. H.; others (2021). Quantum parametric mode sorting: a case study on small angle scattering. JOSA B (10 ed., vol. 38, pp. D15--D21). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Bu, T.; Zhang, H.; Huang, I.; Huang, Y. (2021). Robust and efficient single-pixel image classification with nonlinear optics. Optics Letters (8 ed., vol. 46, pp. 1848--1851). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. (2021). Single photon imaging and sensing of highly obscured objects around the corner (vol. 29, pp. 40865). Optics Express .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhu, S.; Sua, Y. M.; Rehain, P.; Huang, Y. (2021). Single photon imaging and sensing of obscured objects around the corner. arXiv preprint arXiv:2106.08210.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rehain, P.; Ramanathan, J.; Sua, Y. M.; Zhu, S.; Tafone, D.; Huang, Y. (2021). Single-Photon Vibrometry. arXiv preprint arXiv:2103.04771.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tafone, D.; Huang, I.; Rehain, P.; Zhu, S.; Sua, Y. M.; Huang, Y. (2021). Single-point material recognition by quantum parametric mode sorting and photon counting. Applied Optics (14 ed., vol. 60, pp. 4109--4112). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Kumar, P.; Garikapati, M.; Sua, Y. M.; Huang, Y. (2021). Spatiotemporal mode-selective quantum frequency converter. Physical Review A (2 ed., vol. 104, pp. 023506). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Kumar, P.; Garikapati, M.; Sua, Y. M.; Huang, Y. (2021). Time-Spatial Mode Selective Quantum Frequency Converter. arXiv preprint arXiv:2105.14160.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Bu, T.; Zhang, H.; Huang, I.; Huang, Y. (2021). Robust and efficient single-pixel image classification with nonlinear optics. Optics Letters (8 ed., vol. 46, pp. 1848-1851).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Asawa, K.; Kumar, S.; Huang, Y.; Choi, C. H. (2021). Guiding light via slippery liquid-infused porous surfaces. Applied Physics Letters (9 ed., vol. 118).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Huang, Y. (2020). A Super-resolution Optical Classifier with High Photon Efficiency. arXiv preprint arXiv:2006.16713.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fan, H.; Chen, J.; Zhao, Z.; Wen, J.; Huang, Y. (2020). Anti-Parity-Time Symmetry in Passive Nanophotonics. arXiv preprint arXiv:2003.11151.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fan, H.; Chen, J.; Zhao, Z.; Wen, J.; Huang, Y. (2020). Antiparity-time symmetry in passive nanophotonics. ACS Photonics (11 ed., vol. 7, pp. 3035--3041). American Chemical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Tang, C.; Ma, Z.; Li, Z.; Sua, Y. M.; Huang, Y. (2020). Efficient and highly tunable second-harmonic generation in Z-cut periodically poled lithium niobate nanowaveguides. Optics Letters (13 ed., vol. 45, pp. 3789--3792). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Huang, Y. (2020). Large-scale Ising emulation with four body interaction and all-to-all connections. Communications Physics (1 ed., vol. 3, pp. 1--9). Nature Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rehain, P.; Sua, Y. M.; Zhu, S.; Dickson, I.; Muthuswamy, B.; Ramanathan, J.; Shahverdi, A.; Huang, Y. (2020). Noise-tolerant single photon sensitive three-dimensional imager. Nature Communications (1 ed., vol. 11, pp. 1--7). Nature Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bu, T.; Kumar, S.; Zhang, H.; Huang, I.; Huang, Y. (2020). Single-pixel pattern recognition with coherent nonlinear optics. Optics Letters (24 ed., vol. 45, pp. 6771--6774). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Huang, Y. (2020). Super-resolution optical classifier with high photon efficiency. Optics Letters (18 ed., vol. 45, pp. 4968--4971). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Tang, C.; Ma, Z.; Li, Z.; Sua, Y. M.; Huang, Y. (2020). Ultra-efficient and highly-tunable second-harmonic generation in Z-cut periodically poled lithium niobate nanowaveguides. arXiv preprint arXiv:2004.02056.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, Z.; Chen, J.; Li, Z.; Tang, C.; Sua, Y. M.; Fan, H.; Huang, Y. (2020). Ultrabright Quantum Photon Sources on Chip. Physical Review Letters (26 ed., vol. 125, pp. 263602). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, I.; Huang, Y. (2019). Counteracting quantum decoherence with optimized disorder in discrete-time quantum walks. Journal of Modern Optics (16 ed., vol. 66, pp. 1652-1657). Taylor & Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, H.; Kumar, S.; Huang, Y. (2019). Mode Selective Image Upconversion over Turbulence. arXiv preprint arXiv:1907.08715.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. (2019). Naturally Phase Matched Lithium Niobate Nanocircuits for Integrated Nonlinear Photonics. OSA Continuum (vol. 1, pp. 229). Hoboken: OSA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tudor, S. F.; Chatterjee, R.; Nguyen, L.; Huang, Y. (2019). Quantum systems for Monte Carlo methods and applications to fractional stochastic processes. Physica A: Statistical Mechanics and its Applications (vol. 534, pp. 121901).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Silver, M.; Huang, Y.; Langrock, C.; Fejer, M. M.; Kumar, P.; Kanter, G. S. (2019). Three-Signal Temporal-Mode Selective Upconversion Demultiplexing. IEEE Photonics Technology Letters (21 ed., vol. 31, pp. 1749--1752). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, J.; Ma, Z.; Sua, Y. M.; Li, Z.; Tang, C.; Huang, Y. (2019). Ultra-efficient frequency conversion in quasi-phase-matched lithium niobate microrings. Optica (9 ed., vol. 6, pp. 1244--1245). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jin, M.; Chen, J.; Sua, Y. M.; Huang, Y. (2019). High-extinction electro-optic modulation on lithium niobate thin film. Opt. Lett. (5 ed., vol. 44, pp. 1265--1268). OSA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Maruca, S.; Huang, Y. (2019). Mode-selective image upconversion. Opt. Lett. (1 ed., vol. 44, pp. 98--101). OSA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shahverdi, A.; Sua, Y. M.; Dickson, I.; Garikapati, M.; Huang, Y. (2018). Mode selective up-conversion detection for LIDAR applications. Opt. Express (12 ed., vol. 26, pp. 15914--15923). OSA.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-9-2449.",
+            "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-9-2449",
+            "urls": [
+             {
+              "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-9-2449",
+              "anchor_text": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-9-2449"
+             }
+            ]
+           },
+           {
+            "text": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.20.044033.",
+            "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.20.044033",
+            "urls": [
+             {
+              "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.20.044033",
+              "anchor_text": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.20.044033"
+             }
+            ]
+           },
+           {
+            "text": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-12-3388.",
+            "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-12-3388",
+            "urls": [
+             {
+              "url": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-12-3388",
+              "anchor_text": "https://opg.optica.org/ol/abstract.cfm?uri=ol-49-12-3388"
+             }
+            ]
+           },
+           {
+            "text": "https://www.nature.com/articles/s42005-024-01603-y.",
+            "url": "https://www.nature.com/articles/s42005-024-01603-y",
+            "urls": [
+             {
+              "url": "https://www.nature.com/articles/s42005-024-01603-y",
+              "anchor_text": "https://www.nature.com/articles/s42005-024-01603-y"
+             }
+            ]
+           },
+           {
+            "text": "https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-29/issue-7/076003/Non-contact-elasticity-contrast-imaging-using-photon-counting/10.1117/1.JBO.29.7.076003.full.",
+            "url": "https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-29/issue-7/076003/Non-contact-elasticity-contrast-imaging-using-photon-counting/10.1117/1.JBO.29.7.076003.full",
+            "urls": [
+             {
+              "url": "https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-29/issue-7/076003/Non-contact-elasticity-contrast-imaging-using-photon-counting/10.1117/1.JBO.29.7.076003.full",
+              "anchor_text": "https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-29/issue-7/076003/Non-contact-elasticity-contrast-imaging-using-photon-counting/10.1117/1.JBO.29.7.076003.full"
+             }
+            ]
+           },
+           {
+            "text": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.21.064049.",
+            "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.21.064049",
+            "urls": [
+             {
+              "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.21.064049",
+              "anchor_text": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.21.064049"
+             }
+            ]
+           },
+           {
+            "text": "https://www.nature.com/articles/s41598-024-71095-x.",
+            "url": "https://www.nature.com/articles/s41598-024-71095-x",
+            "urls": [
+             {
+              "url": "https://www.nature.com/articles/s41598-024-71095-x",
+              "anchor_text": "https://www.nature.com/articles/s41598-024-71095-x"
+             }
+            ]
+           },
+           {
+            "text": "Dept. of Physic & Eng. Phys., Stevens Institute of Technology, 524 River St, Burchard Bldg, Rm 713.",
+            "url": "https://www.stevens.edu/profile/Dept.%20of%20Physic%20&%20Eng.%20Phys.,%20Stevens%20Institute%20of%20Technology,%20524%20River%20St,%20%20Burchard%20Bldg,%20Rm%20713",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/profile/Dept.%20of%20Physic%20&%20Eng.%20Phys.,%20Stevens%20Institute%20of%20Technology,%20524%20River%20St,%20%20Burchard%20Bldg,%20Rm%20713",
+              "anchor_text": "Dept. of Physic & Eng. Phys., Stevens Institute of Technology, 524 River St, Burchard Bldg, Rm 713"
+             }
+            ]
+           },
+           {
+            "text": "http://www.sciencedirect.com/science/article/pii/S037843711931115X.",
+            "url": "http://www.sciencedirect.com/science/article/pii/S037843711931115X",
+            "urls": [
+             {
+              "url": "http://www.sciencedirect.com/science/article/pii/S037843711931115X",
+              "anchor_text": "http://www.sciencedirect.com/science/article/pii/S037843711931115X"
+             }
+            ]
+           },
+           {
+            "text": "http://www.opticsexpress.org/abstract.cfm?URI=oe-26-12-15914.",
+            "url": "http://www.opticsexpress.org/abstract.cfm?URI=oe-26-12-15914",
+            "urls": [
+             {
+              "url": "http://www.opticsexpress.org/abstract.cfm?URI=oe-26-12-15914",
+              "anchor_text": "http://www.opticsexpress.org/abstract.cfm?URI=oe-26-12-15914"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Other",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Huang, Y.; Sua, Y.; Rehain, P.; Zhu, S.; Tafone, D.; RAMANATHAN, J. (2026). Method and system for non-interferometric quantum photonics vibrometry.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Huang, Y.; BU, T. (2026). Super ising emulator with multi-body interactions and all-to-all connections.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; SUA, Y. M.; ZHANG, J.; Chen, J.; RAMANATHAN, J. (2026). System and methods for gas spectroscopic sensing with photon counting and tunable integrated photonic filters.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; SUA, Y. M.; Chen, J.; others (2025). Devices and methods for low voltage optical modulation. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Nguyen, L. T. (2024). Methods, protocols, and apparatuses of quantum physical unclonable functions. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Sua, Y.; Rehain, P.; Zhu, S.; Tafone, D.; Ramanathan, J. (2023). APPROACHES, APPARATUSES, AND METHODS FOR NON-INTERFEROMETRIC QUANTUM PHOTONICS VIBROMETRY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Nguyen, L. T. (2023). Systems and methods for quantum-secured, private-preserving computations.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Chen, J. (2023). Devices and methods for giant single-photon nonlinearities. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, S.; Zhang, H.; Huang, Y.; Ting, B. (2023). Super ising emulator with multi-body interactions and all-to-all connections.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Sua, Y. M.; Zhang, J.; Chen, J.; Ramanathan, J. (2023). System and methods for gas spectroscopic sensing with photon counting and tunable integrated photonic filters. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; Sua, Y. M.; Chen, J.; Nguyen, L. T. (2021). Chip-integrated device and methods for generating random numbers that is reconfigurable and provides genuineness verification. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y.; SUA, Y. M.; SHAHVERDI, A. (2021). Approaches, apparatuses and methods for lidar applications based on-mode-selective frequency conversion. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. (2021). Discriminative remote sensing and surface profiling based on superradiant photonic backscattering. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. (2021). Method and apparatus for quantum measurement via mode matched photon conversion. Google Patents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. (2020). Discriminative remote sensing and surface profiling based on superradiant photonic backscattering. Google Patents.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Yuping Huang",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "© 2026 Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Make a Gift",
+            "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+            "urls": [
+             {
+              "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+              "anchor_text": "Make a Gift"
+             }
+            ]
+           },
+           {
+            "text": "Log In",
+            "url": "https://login.stevens.edu/",
+            "urls": [
+             {
+              "url": "https://login.stevens.edu/",
+              "anchor_text": "Log In"
+             }
+            ]
+           },
+           {
+            "text": "Academics at Stevens",
+            "url": "https://www.stevens.edu/academics/academics-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academics-at-stevens",
+              "anchor_text": "Academics at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Find Your Program",
+            "url": "https://www.stevens.edu/academics/program-finder",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/program-finder",
+              "anchor_text": "Find Your Program"
+             }
+            ]
+           },
+           {
+            "text": "Our Schools",
+            "url": "https://www.stevens.edu/academics/our-schools",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/our-schools",
+              "anchor_text": "Our Schools"
+             }
+            ]
+           },
+           {
+            "text": "Undergraduate Study",
+            "url": "https://www.stevens.edu/academics/undergraduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/undergraduate-study",
+              "anchor_text": "Undergraduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Graduate Study",
+            "url": "https://www.stevens.edu/academics/graduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/graduate-study",
+              "anchor_text": "Graduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Stevens Online",
+            "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+              "anchor_text": "Stevens Online"
+             }
+            ]
+           },
+           {
+            "text": "Corporate Education",
+            "url": "https://www.stevens.edu/graduate-corporate-education",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/graduate-corporate-education",
+              "anchor_text": "Corporate Education"
+             }
+            ]
+           },
+           {
+            "text": "Samuel C. Williams Library",
+            "url": "https://library.stevens.edu/home",
+            "urls": [
+             {
+              "url": "https://library.stevens.edu/home",
+              "anchor_text": "Samuel C. Williams Library"
+             }
+            ]
+           },
+           {
+            "text": "Academic Catalog",
+            "url": "https://www.stevens.edu/academics/academic-catalog",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academic-catalog",
+              "anchor_text": "Academic Catalog"
+             }
+            ]
+           },
+           {
+            "text": "Offices and Services",
+            "url": "https://www.stevens.edu/directory",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/directory",
+              "anchor_text": "Offices and Services"
+             }
+            ]
+           },
+           {
+            "text": "Policy Library",
+            "url": "https://www.stevens.edu/policies-library",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/policies-library",
+              "anchor_text": "Policy Library"
+             }
+            ]
+           },
+           {
+            "text": "Consumer Info",
+            "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+              "anchor_text": "Consumer Info"
+             }
+            ]
+           },
+           {
+            "text": "Campus Safety",
+            "url": "https://www.stevens.edu/campus-safety",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/campus-safety",
+              "anchor_text": "Campus Safety"
+             }
+            ]
+           },
+           {
+            "text": "Health Resources and Information",
+            "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+              "anchor_text": "Health Resources and Information"
+             }
+            ]
+           },
+           {
+            "text": "Work at Stevens",
+            "url": "https://www.stevens.edu/hr/careers-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/hr/careers-at-stevens",
+              "anchor_text": "Work at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Media Relations",
+            "url": "https://www.stevens.edu/media-relations",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/media-relations",
+              "anchor_text": "Media Relations"
+             }
+            ]
+           },
+           {
+            "text": "Privacy Notice",
+            "url": "https://www.stevens.edu/privacy-notice",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/privacy-notice",
+              "anchor_text": "Privacy Notice"
+             }
+            ]
+           },
+           {
+            "text": "Title IX Policy",
+            "url": "https://www.stevens.edu/student-life/title-ix",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-life/title-ix",
+              "anchor_text": "Title IX Policy"
+             }
+            ]
+           },
+           {
+            "text": "Emergency Info",
+            "url": "https://www.stevens.edu/emergency-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/emergency-information",
+              "anchor_text": "Emergency Info"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Yuping Huang",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Viola W. and Elbert C. Brinning Endowed Professor and Director of the Center for Quantum Science and Engineering (CQSE)",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Burchard 618 A",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-5638",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2009) Michigan State University (Physics)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "National Science Foundation Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Science Foundation Panel",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "SPIE Committee members",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editorial Board",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Reviewer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CLEO Conference Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE Organizing Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Conference Committee",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "SPIE – Society of Photo-Optical Instrumentation Engineers Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Yuping Huang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "PEP 511: Experimental Quantum Information",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "PEP 242: Modern Physics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PEP 201: Physics III",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PEP 579: Nonlinear Optics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PEP 680: Quantum Optics",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165709",
+          "+12012165709"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

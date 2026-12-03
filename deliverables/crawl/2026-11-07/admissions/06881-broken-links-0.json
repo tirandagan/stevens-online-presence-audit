@@ -1,0 +1,82 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0897 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071751-2176-0216-0000-fddeb64c64d2",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0864 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "links"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "links",
+    "limit": 1000,
+    "offset": 0,
+    "filters": [
+     [
+      "is_broken",
+      "=",
+      true
+     ]
+    ],
+    "target": "undergradadmissions.stevens.edu",
+    "start_url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+    "max_crawl_pages": 100,
+    "respect_sitemap": false,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 100,
+      "pages_in_queue": 0,
+      "pages_crawled": 2
+     },
+     "search_after_token": null,
+     "current_offset": 0,
+     "total_items_count": 1,
+     "items_count": 1,
+     "items": [
+      {
+       "type": "anchor",
+       "domain_from": "undergradadmissions.stevens.edu",
+       "domain_to": "undergradadmissions.stevens.edu",
+       "page_from": "/portal/campus-visit",
+       "page_to": "/portal/stevens.edu/undergrad",
+       "link_from": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+       "link_to": "https://undergradadmissions.stevens.edu/portal/stevens.edu/undergrad",
+       "link_attribute": null,
+       "dofollow": true,
+       "page_from_scheme": "https",
+       "page_to_scheme": "https",
+       "direction": "internal",
+       "is_broken": true,
+       "text": "stevens.edu/undergrad",
+       "is_link_relation_conflict": false,
+       "page_to_status_code": 404
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

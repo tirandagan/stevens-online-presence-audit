@@ -1,0 +1,110 @@
+{
+    "version": "0.1.20261103",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "0.0262 sec.",
+    "cost": 0,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+        {
+            "id": "11090128-2176-0626-0000-c518eef7868f",
+            "status_code": 20000,
+            "status_message": "Ok.",
+            "time": "0.0177 sec.",
+            "cost": 0,
+            "result_count": 1,
+            "path": [
+                "v3",
+                "ai_optimization",
+                "chat_gpt",
+                "llm_scraper",
+                "task_get",
+                "advanced",
+                "11090128-2176-0626-0000-c518eef7868f"
+            ],
+            "data": {
+                "api": "ai_optimization",
+                "function": "llm_scraper",
+                "se": "chat_gpt",
+                "keyword": "Stevens Institute of Technology faculty jobs",
+                "location_name": "United States",
+                "language_code": "en",
+                "priority": 1,
+                "tag": "e1-q18-r1",
+                "device": "desktop",
+                "os": "windows"
+            },
+            "result": [
+                {
+                    "keyword": "Stevens Institute of Technology faculty jobs",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "model": "gpt-6",
+                    "check_url": "https:\/\/chatgpt.com\/?prompt=Stevens%20Institute%20of%20Technology%20faculty%20jobs",
+                    "datetime": "2026-11-09 01:29:17 +00:00",
+                    "markdown": "I found several faculty and teaching opportunities at **Stevens Institute of Technology** in Hoboken, NJ.\n\nThe most relevant openings currently appearing in job listings include\\:\n\n## Faculty and adjunct positions\n\n(Spring 2027 opportunity)\n\n## Official application resource\n\nYou can also check the university's official careers website\\:\n\n[Stevens Institute of Technology official website](https:\/\/www.stevens.edu\/)\\.\n\n---\n\n## Let me narrow down the faculty search\n\nAre you looking for\\:\n\n1. **Tenure-track positions** – Assistant, Associate, or Full Professor.\n2. **Non-tenure-track positions** – Teaching Professor, Lecturer, or Professor of Practice.\n3. **Adjunct faculty positions** – Part-time teaching.\n4. **Research faculty positions** – Research Professor or Research Scientist.\n\nI can narrow the search to actual faculty openings at Stevens, including department, qualifications, salary where available, and application links.",
+                    "search_results": null,
+                    "sources": [
+                        {
+                            "type": "chat_gpt_source",
+                            "title": "Stevens Institute of Technology official website",
+                            "snippet": null,
+                            "domain": "www.stevens.edu",
+                            "url": "https:\/\/www.stevens.edu\/",
+                            "thumbnail": null,
+                            "source_name": null,
+                            "publication_date": null,
+                            "markdown": "[Stevens Institute of Technology official website](https:\/\/www.stevens.edu\/)"
+                        }
+                    ],
+                    "fan_out_queries": null,
+                    "brand_entities": [
+                        {
+                            "type": "chat_gpt_brand_entity",
+                            "title": "Private research university in Hoboken, New Jersey",
+                            "category": "organization",
+                            "markdown": "Stevens Institute of Technology",
+                            "urls": null
+                        }
+                    ],
+                    "se_results_count": 0,
+                    "item_types": [
+                        "chat_gpt_text"
+                    ],
+                    "items_count": 1,
+                    "items": [
+                        {
+                            "type": "chat_gpt_text",
+                            "rank_group": 1,
+                            "rank_absolute": 1,
+                            "markdown": "I found several faculty and teaching opportunities at **Stevens Institute of Technology** in Hoboken, NJ.\n\nThe most relevant openings currently appearing in job listings include\\:\n\n## Faculty and adjunct positions\n\n(Spring 2027 opportunity)\n\n## Official application resource\n\nYou can also check the university's official careers website\\:\n\n[Stevens Institute of Technology official website](https:\/\/www.stevens.edu\/)\\.\n\n---\n\n## Let me narrow down the faculty search\n\nAre you looking for\\:\n\n1. **Tenure-track positions** – Assistant, Associate, or Full Professor.\n2. **Non-tenure-track positions** – Teaching Professor, Lecturer, or Professor of Practice.\n3. **Adjunct faculty positions** – Part-time teaching.\n4. **Research faculty positions** – Research Professor or Research Scientist.\n\nI can narrow the search to actual faculty openings at Stevens, including department, qualifications, salary where available, and application links.",
+                            "sources": [
+                                {
+                                    "type": "chat_gpt_source",
+                                    "title": "Stevens Institute of Technology official website",
+                                    "snippet": null,
+                                    "domain": "www.stevens.edu",
+                                    "url": "https:\/\/www.stevens.edu\/",
+                                    "thumbnail": null,
+                                    "source_name": null,
+                                    "publication_date": null,
+                                    "markdown": "[Stevens Institute of Technology official website](https:\/\/www.stevens.edu\/)"
+                                }
+                            ],
+                            "brand_entities": [
+                                {
+                                    "type": "chat_gpt_brand_entity",
+                                    "title": "Private research university in Hoboken, New Jersey",
+                                    "category": "organization",
+                                    "markdown": "Stevens Institute of Technology",
+                                    "urls": null
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

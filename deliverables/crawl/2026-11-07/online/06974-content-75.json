@@ -1,0 +1,390 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0339 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0229 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/the-top-data-science-trends-today/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:45 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Other Programs",
+           "url": "https://online.stevens.edu/topics/uncategorized/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/uncategorized/",
+             "anchor_text": "Other Programs"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Top Data Science Trends in 2026",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The biggest data science trend of 2026 is not a single technology. It is that the job itself has changed. Three years ago, cloud storage, real-time analytics, and dashboards counted as trends; today they are infrastructure. Data scientists are no longer just building models and writing reports. They are putting AI systems into real business workflows and taking responsibility for how those systems perform, what they cost, and whether they comply.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Here are six trends reshaping the field, and what each one means for the skills you need.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "From models to agents: AI systems that plan and carry out tasks on their own",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Generative AI moving out of pilots and into production",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MLOps and LLMOps entering the responsibilities of data science roles",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI assistants reshaping an analyst's day-to-day work",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Real-time pipelines, lakehouses, and synthetic data becoming core parts of modern data platforms",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Governance and regulation shifting from after-the-fact compliance to a design constraint",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "1. From Models to Agents",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "A model used to do one thing: predict a number or classify an image. In 2026 the focus is shifting to agents, systems that plan multi-step tasks, call tools and data sources, and carry the work through with minimal human intervention. The McKinsey Technology Trends Outlook 2025 identifies agentic AI as one of the fastest-growing trends it tracks and notes rapidly rising demand for related talent. For data scientists, this stretches the job from training models to designing systems: defining what an agent may and may not do, and how to verify it did the right thing.",
+            "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech",
+            "urls": [
+             {
+              "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech",
+              "anchor_text": "McKinsey Technology Trends Outlook 2025"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "2. Generative AI Moves Out of the Pilot Phase",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Between 2023 and 2024, almost every company ran a generative AI demo. The dividing line in 2026 is whether you can run it reliably inside a production workflow. That brings a new set of core skills: retrieval-augmented generation (RAG), so a model answers from your organization's own data; systematic evaluation, so output quality is judged by repeatable tests rather than by \"it looks fine\"; and the trade-offs between cost and latency. Turning a prototype into a dependable, auditable, affordable service is exactly the capability employers pay a premium for.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "3. MLOps and LLMOps Enter the Job Description",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Launching a model is only the beginning. Data drifts, user behavior changes, upstream APIs get updated, and a model that was accurate on launch day can quietly fail six months later. MLOps brings software engineering discipline to data science: version control, automated pipelines, monitoring and alerts, rollback plans. LLMOps, its counterpart for large language models, adds prompt versioning, output quality tracking, and token cost control. These capabilities are increasingly part of data science and AI engineering roles rather than the sole province of a platform team.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "4. AI Assistants Reshape the Analyst's Day",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Writing SQL, cleaning data, generating charts: work that once consumed most of a data scientist's week can now be drafted by an AI coding assistant in seconds. This shift is arriving alongside strong demand signals. The U.S. Bureau of Labor Statistics projects that employment of data scientists will grow 35% from 2025 to 2035, among the fastest rates of any occupation, with a median annual wage of $120,230 as of May 2025. Demand is not shrinking, but the bar is moving up. As routine execution gets automated, value concentrates in what assistants cannot do: asking the right question, judging whether a result can be trusted, and explaining what it means to a decision maker.",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "will grow 35% from 2025 to 2035"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "5. Data Foundations: Real Time, Lakehouses, and Synthetic Data",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "A few years ago, \"batch versus stream processing\" deserved its own discussion. Today real-time pipelines and lakehouse architectures are increasingly important components of modern data platforms, letting the same data serve analytics and machine learning at once. The genuinely new development is synthetic data: generated data used to train and test models when real data is scarce, sensitive, or expensive, an approach drawing particular attention in fields like healthcare and finance where real data is restricted. Solid data engineering fundamentals, plus the judgment to know when synthetic data is appropriate, are what this trend asks of you.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "6. Governance and Regulation Become a Design Constraint",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data scientists can no longer leave compliance to the legal department. The EU Artificial Intelligence Act entered into force in August 2024; its prohibitions have applied since February 2, 2025, obligations for general-purpose AI models since August 2, 2025, and most of its provisions since August 2, 2026, with rules for high-risk uses following on December 2, 2027 and for high-risk systems embedded in regulated products on August 2, 2028. In the United States, the NIST AI Risk Management Framework, released in 2023 and extended in 2024 with a generative AI profile, has become an important reference for organizations managing AI risk. In practice, model cards, data lineage, bias testing, and explainability are moving from nice-to-have to part of the deliverable.",
+            "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+            "urls": [
+             {
+              "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+              "anchor_text": "EU Artificial Intelligence Act"
+             },
+             {
+              "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+              "anchor_text": "NIST AI Risk Management Framework"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What This Means for Your Career",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Put the six trends together and the 2026 skill stack is clear. Solid statistics and machine learning fundamentals remain the base. On top of them sit applied skills with large language models (RAG, evaluation, agent design), engineering discipline (MLOps), and the communication and governance literacy to explain results to non-technical decision makers. Broader labor market data also shows an association between graduate education and higher earnings: according to BLS data for 2025, workers whose highest credential is a master's degree had median usual weekly earnings of $1,876, about 19% more than the $1,578 median for workers with a bachelor's degree alone.",
+            "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+              "anchor_text": "median usual weekly earnings of $1,876"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Build the Stack With Stevens",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The Stevens Online M.Eng. in Applied Data Science is designed around this skill set: 30 credits, 10 courses, 100% online, built for working professionals. The curriculum starts with the mathematical and statistical foundations of data science, Python, and databases, moves through machine learning, deep learning, and big data technologies, then into managing AI technologies and augmented intelligence with generative AI, and closes with a capstone project on a real problem. It aligns closely with many of the trends above, with skills coverage that runs from model foundations and data engineering to deploying and governing AI systems.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "M.Eng. in Applied Data Science"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "curriculum"
+             }
+            ]
+           },
+           {
+            "text": "If you would rather start small, the Applied Data Science Professional Graduate Certificate covers Python, SQL, and machine learning foundations in 9 credits, 3 courses, and 16 to 24 weeks, and every credit stacks into the MEADS degree.",
+            "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+              "anchor_text": "Applied Data Science Professional Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Ready to take the next step in data science? Apply to the Stevens Online MEADS program today or schedule a call to learn more.",
+            "url": "https://online.stevens.edu/admissions/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/admissions/",
+              "anchor_text": "Apply"
+             },
+             {
+              "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+              "anchor_text": "schedule a call"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore Stevens programs?",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "The Top Data Science Trends in 2026",
+          "main_title": "The Top Data Science Trends in 2026",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

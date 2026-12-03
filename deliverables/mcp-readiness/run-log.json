@@ -1,0 +1,549 @@
+[
+  {
+    "call_id": "discover-www-1",
+    "kind": "discovery",
+    "utc": "2026-11-08T15:43:02Z",
+    "request": {
+      "url": "https://www.stevens.edu/.well-known/ai-catalog.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/www-1.body",
+    "sha256": "8d149dc1534546677f586e81d99d04eed3c954ab4572066ff97461757c64c350",
+    "bytes": 119897,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/www-1.headers.json",
+    "headers_sha256": "00ce6114917154f3100594c0c9216f330c904fb38f0a117206f9e8a318e5d515"
+  },
+  {
+    "call_id": "discover-www-2",
+    "kind": "discovery",
+    "utc": "2026-11-08T15:43:02Z",
+    "request": {
+      "url": "https://www.stevens.edu/.well-known/mcp/server-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/www-2.body",
+    "sha256": "8d149dc1534546677f586e81d99d04eed3c954ab4572066ff97461757c64c350",
+    "bytes": 119897,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/www-2.headers.json",
+    "headers_sha256": "073d1c91a74dd3545eb30a0fa4d45d857643459e8f1a59dcf92014ea41ab1fb9"
+  },
+  {
+    "call_id": "discover-www-3",
+    "kind": "discovery",
+    "utc": "2026-11-08T15:43:02Z",
+    "request": {
+      "url": "https://www.stevens.edu/.well-known/api-catalog",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/www-3.body",
+    "sha256": "8d149dc1534546677f586e81d99d04eed3c954ab4572066ff97461757c64c350",
+    "bytes": 119897,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/www-3.headers.json",
+    "headers_sha256": "96542fdaee9f07e2209753010fd4659bc5192fa42baa431b76e9118d58a13f4b"
+  },
+  {
+    "call_id": "discover-www-4",
+    "kind": "discovery",
+    "utc": "2026-11-08T15:43:03Z",
+    "request": {
+      "url": "https://www.stevens.edu/.well-known/agent-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/www-4.body",
+    "sha256": "8d149dc1534546677f586e81d99d04eed3c954ab4572066ff97461757c64c350",
+    "bytes": 119897,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/www-4.headers.json",
+    "headers_sha256": "193a6a590638a46629af431939c19078a6c7bf15a6764bb72d9e8dbecdecc1a7"
+  },
+  {
+    "call_id": "discover-www-5",
+    "kind": "discovery",
+    "utc": "2026-11-08T15:43:03Z",
+    "request": {
+      "url": "https://www.stevens.edu/.well-known/agent-skills/index.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/www-5.body",
+    "sha256": "8d149dc1534546677f586e81d99d04eed3c954ab4572066ff97461757c64c350",
+    "bytes": 119897,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/www-5.headers.json",
+    "headers_sha256": "1c097d4416fe8ffc6d45100df24df60a5296ddde16413f4f30a0764f31ad6c78"
+  },
+  {
+    "call_id": "discover-online-1",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:44Z",
+    "request": {
+      "url": "https://online.stevens.edu/.well-known/ai-catalog.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 200,
+    "file": "raw/discovery/online-1.body",
+    "sha256": "e8cb2fddc6145b51520e6431f832d9abfc1f02b871fdc4ce50366dfff5a39903",
+    "bytes": 120883,
+    "note": "ok",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/online-1.headers.json",
+    "headers_sha256": "90ff83e68d025f8288daadb1834bb878bff8e591dc90e555d107b339862c4425"
+  },
+  {
+    "call_id": "discover-online-2",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:44Z",
+    "request": {
+      "url": "https://online.stevens.edu/.well-known/mcp/server-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 200,
+    "file": "raw/discovery/online-2.body",
+    "sha256": "37abae2477c18725313ce55dad09cedc5db7791ae549146d12896ae4cc3a3049",
+    "bytes": 120883,
+    "note": "ok",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/online-2.headers.json",
+    "headers_sha256": "a790178c6eb0557b07100dee24f0ee7e080800bc85c8776c30d323dfdbb352f7"
+  },
+  {
+    "call_id": "discover-online-3",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://online.stevens.edu/.well-known/api-catalog",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 200,
+    "file": "raw/discovery/online-3.body",
+    "sha256": "e55519b5a8e2a20d3a58ba94f71c0200f9b6d61af6ba0a78e92f5699fda84662",
+    "bytes": 120883,
+    "note": "ok",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/online-3.headers.json",
+    "headers_sha256": "6d5adf7e6c028be341c517a52ebd790f066039d2fc446603739c79dd01942cac"
+  },
+  {
+    "call_id": "discover-online-4",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://online.stevens.edu/.well-known/agent-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 200,
+    "file": "raw/discovery/online-4.body",
+    "sha256": "1efffab4a0778a45c0badccca914596c1b68c51eb88131b7e36aff0936e7434d",
+    "bytes": 120883,
+    "note": "ok",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/online-4.headers.json",
+    "headers_sha256": "f5125730e7568b12750601c755ccd161903637d82e7691d680b2e4124570f6a4"
+  },
+  {
+    "call_id": "discover-online-5",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://online.stevens.edu/.well-known/agent-skills/index.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 200,
+    "file": "raw/discovery/online-5.body",
+    "sha256": "28794a8864bb54c4063753f814b52cc950d9cd4c42360c788f5fbe87a6d76d7b",
+    "bytes": 120883,
+    "note": "ok",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/online-5.headers.json",
+    "headers_sha256": "f956df1cda2a5d897af72795f3d0577d1837123fc7b24e28aab82b7edb5dcb56"
+  },
+  {
+    "call_id": "discover-admissions-1",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://undergradadmissions.stevens.edu/.well-known/ai-catalog.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/admissions-1.body",
+    "sha256": "0757cd152b7ad05eb01328560e7c52734642f9634a8ed1b4ede9f6d7e64706bb",
+    "bytes": 6849,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/admissions-1.headers.json",
+    "headers_sha256": "4c396e2acda53f7d80a92b81ec725fb873a0985ad4cc32b5a4a97dabc2b35dfa"
+  },
+  {
+    "call_id": "discover-admissions-2",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://undergradadmissions.stevens.edu/.well-known/mcp/server-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/admissions-2.body",
+    "sha256": "0757cd152b7ad05eb01328560e7c52734642f9634a8ed1b4ede9f6d7e64706bb",
+    "bytes": 6849,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/admissions-2.headers.json",
+    "headers_sha256": "c5d4d3da62dd7c93ecc79bb058b48fdb69c1282763ada511dbe32196dde38cca"
+  },
+  {
+    "call_id": "discover-admissions-3",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:45Z",
+    "request": {
+      "url": "https://undergradadmissions.stevens.edu/.well-known/api-catalog",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/admissions-3.body",
+    "sha256": "0757cd152b7ad05eb01328560e7c52734642f9634a8ed1b4ede9f6d7e64706bb",
+    "bytes": 6849,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/admissions-3.headers.json",
+    "headers_sha256": "cc159b4a9a4f76578caaf5c221d19842112aa2ba6c76d6a2aa9fae39c1efd148"
+  },
+  {
+    "call_id": "discover-admissions-4",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:46Z",
+    "request": {
+      "url": "https://undergradadmissions.stevens.edu/.well-known/agent-card.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/admissions-4.body",
+    "sha256": "dccd60ecb41237247ccee22ab3c7f9dd23b07bde96d882cb610e71d5c27b4d80",
+    "bytes": 6849,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/admissions-4.headers.json",
+    "headers_sha256": "0a34de54cb458957fd4376fe618c87c80618489a15c04c8eda715f8c002c26b8"
+  },
+  {
+    "call_id": "discover-admissions-5",
+    "kind": "discovery",
+    "utc": "2026-11-08T18:54:46Z",
+    "request": {
+      "url": "https://undergradadmissions.stevens.edu/.well-known/agent-skills/index.json",
+      "method": "GET",
+      "redirects": "not followed"
+    },
+    "http_status": 404,
+    "file": "raw/discovery/admissions-5.body",
+    "sha256": "dccd60ecb41237247ccee22ab3c7f9dd23b07bde96d882cb610e71d5c27b4d80",
+    "bytes": 6849,
+    "note": "HTTP 404",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "headers_file": "raw/discovery/admissions-5.headers.json",
+    "headers_sha256": "c5d4d3da62dd7c93ecc79bb058b48fdb69c1282763ada511dbe32196dde38cca"
+  },
+  {
+    "call_id": "switch-probe",
+    "kind": "local-switch-probe",
+    "utc": "2026-11-08T18:54:58Z",
+    "request": {
+      "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+      "switch": "--enable-features=WebMCPTesting",
+      "page": "raw/switch/webmcp-probe.html",
+      "network": "none"
+    },
+    "http_status": null,
+    "file": "raw/switch/webmcp-probe.html",
+    "sha256": "19c21d12a61a1552951db1914333ade4461974e2eff5a1f9b896a6854589c0f1",
+    "bytes": 207,
+    "note": "switch confirmed",
+    "chrome_version": "Google Chrome 156.0.8078.80",
+    "results": {
+      "without": {
+        "exit_code": 0,
+        "file": "raw/switch/probe-without-switch.html",
+        "sha256": "1eee08121b3718bad8dd31c60f82084ed4e14630f9db789aa6792741d2aa0a25",
+        "document_modelContext": false,
+        "secure_context": true
+      },
+      "with": {
+        "exit_code": 0,
+        "file": "raw/switch/probe-with-switch.html",
+        "sha256": "13d3bde0567dbf39f7b3af6511a06ab5f5b25b96482c14af2fed49b4adcc38f5",
+        "document_modelContext": true,
+        "secure_context": true
+      }
+    },
+    "confirmed": true
+  },
+  {
+    "call_id": "lighthouse-04-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:55:17Z",
+    "request": {
+      "url": "https://www.stevens.edu/academics/program-finder",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://www.stevens.edu/academics/program-finder --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/04-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/04-mobile-webmcp.json",
+    "sha256": "d9f6ad24bdef8eeee76e790cbe746adbcf068921a0b9b8a7c235b0cabdc6b09e",
+    "bytes": 183245,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://www.stevens.edu/academics/program-finder",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "notApplicable",
+        "score": null
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  },
+  {
+    "call_id": "lighthouse-06-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:55:30Z",
+    "request": {
+      "url": "https://online.stevens.edu/explore-programs/",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://online.stevens.edu/explore-programs/ --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/06-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/06-mobile-webmcp.json",
+    "sha256": "32d1b50c7cf0c026ae886381b41dcaf21f74d38d4cdd2291c00eb8cceb630284",
+    "bytes": 311067,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://online.stevens.edu/explore-programs/",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "notApplicable",
+        "score": null
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  },
+  {
+    "call_id": "lighthouse-08-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:55:42Z",
+    "request": {
+      "url": "https://www.stevens.edu/admission-aid/request-information",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://www.stevens.edu/admission-aid/request-information --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/08-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/08-mobile-webmcp.json",
+    "sha256": "7d75b50ebd5ea1be8ff6bfb988996438fc8d977900bf1f96fe8a97c5e53397c5",
+    "bytes": 85131,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://www.stevens.edu/admission-aid/request-information",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "notApplicable",
+        "score": null
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  },
+  {
+    "call_id": "lighthouse-09-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:55:54Z",
+    "request": {
+      "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/09-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/09-mobile-webmcp.json",
+    "sha256": "333908768b71ce91457b0b0add292a266e8d3bcdfb533ccb5f66ee4a269bcc7b",
+    "bytes": 95733,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  },
+  {
+    "call_id": "lighthouse-10-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:56:06Z",
+    "request": {
+      "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/10-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/10-mobile-webmcp.json",
+    "sha256": "729898060fb93fa62a0e9d8c6674012b805d7f387765d134005044a99949d9e5",
+    "bytes": 99257,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  },
+  {
+    "call_id": "lighthouse-11-mobile-webmcp",
+    "kind": "lighthouse-webmcp",
+    "utc": "2026-11-08T18:56:19Z",
+    "request": {
+      "url": "https://online.stevens.edu/request-information/",
+      "preset": "mobile",
+      "categories": [
+        "agentic-browsing"
+      ],
+      "cmd": "lighthouse https://online.stevens.edu/request-information/ --output-path=/Users/tirandagan/dev/stevens/Stevens: AIMH/Projects/Active/Stevens online presence audit/deliverables/mcp-readiness/raw/lighthouse/11-mobile-webmcp.json --quiet --only-categories=agentic-browsing --chrome-flags=--headless=new --enable-features=WebMCPTesting"
+    },
+    "http_status": null,
+    "file": "raw/lighthouse/11-mobile-webmcp.json",
+    "sha256": "18865404de66e0a5282c961179f0a035ebee23f53020eca6542bce804d612f7f",
+    "bytes": 104190,
+    "note": "ok",
+    "lighthouse_cli_version": "13.4.1",
+    "exit_code": 0,
+    "chrome_flags": "--headless=new --enable-features=WebMCPTesting",
+    "lighthouse_version": "13.4.1",
+    "host_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "final_url": "https://online.stevens.edu/request-information/",
+    "webmcp_audits": {
+      "webmcp-registered-tools": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-form-coverage": {
+        "mode": "informative",
+        "score": 1
+      },
+      "webmcp-schema-validity": {
+        "mode": "notApplicable",
+        "score": null
+      }
+    }
+  }
+]

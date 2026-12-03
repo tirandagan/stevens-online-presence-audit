@@ -1,0 +1,2308 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0222 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0183 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/ddentche",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:31:19 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Professor",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Mathematical Sciences",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "North Building 302",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8321",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2006) Humboldt Universitate (Habilitation in Mathematics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. (1989) Humboldt Universitaet zu Berlin (Mathematics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1981) Humboldt Universitaet zu Berlin (Mathematics and Computer Science)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "optimization and optimal control of stochastic systems, mathematical models of risk and risk-averse optimization, statistics, numerical techniques",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Optimization and Optimal control of Stochastic Systems Theoretical analysis, numerical methods, stability and sensitivity when the distributions are subjected to perturbation, numerical methods for solving these type of problems, statistical inference, and applications of these problems to machine learning, medicine, finance, robotics, energy production and distribution, and other areas of business and technology. I am particularly, interested in the Theory and Methods of Risk-averse Optimization and Control.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Statistical Analysis: generalized delta theorems of first and higher order for random sets and their measurable selections in infinite dimensional spaces, new statistical tests for first and higher- order stochastic dominance, novel framework for sample-based optimization, estimation of measures of risk and Lorenz functions. statistical inference for risk measures and general composite risk functionals, bias reduction in sample-based optimization.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nonlinear Optimization: optimality conditions for composite infinite optimization problems. Multi-objective Optimization: new concepts of \" - efficiency and level sets in abstract optimization; new variational principles and well-posedness analysis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Singularity theory point of view in parametric optimization when the objective and the constraint functions are differentiable functions of a parameter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Convex Analysis: generalized Steiner centers for convex sets, differentiability of the metric projection onto moving convex sets.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Set-Valued Analysis: relations between properties of multivalued mappings and families of their selections; applications to statistics and stochastic optimization.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Simulation and Petri Nets: a group-theoretical approach to Petri nets, new approach to network performance evaluation in stochastic Petri nets using stochastic optimization.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Modeling and numerical methods for large-scale big-data applied problems efficient approach to evaluating network performance under uncertain load, problems in ferrous metallurgy; optimal power generation under uncertainty, problems in robotics, medical applications.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "CRAFT Center co-director Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Handbook committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review Committee on Promotion and Tenure Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Budget advisor committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Handbook committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hiring committee for the Dean of the College of Online Education Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PhD Data Science Program coordination committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Doctoral Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Mathematical sciences Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Research Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reappointment committee for associate dean of graduate education Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Faculty Senate Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Senate Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Computational Management Science Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SIAM Review Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advances in Continuous and Discrete Models: Theory and Applications Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Society of Industrial and Applied Mathematics Member of the SIAM Journals committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Organized a session at the SIAM Conference on Optimization Organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AFOSR and ONR Reviewer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mathematical Optimization Society Program Committee member for the International Symposium of the Mathematical Optimization Society",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Society of Industrial and Applied Mathematics Chair of the SIAM review committee for SIOPT",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology Organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ESAIM: Control, Optimisation and Calculus of Variations since 2013. Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Nonsmooth Analysis and Optimization Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SIAM Review Section Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Qatar External Evaluator",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Auburn University’s Research Support Program (RSP). external proposal reviewer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Jordan External Evaluator",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bilkend University External Evaluator",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Annals of Operational Research Guest-Editor of Special Issue",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Frontiers of Applied Mathematics and Statistics: Section Optimization Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Energy Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Workshop on Recent Advances in Stochastic Optimization Member of the Program Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8th Rutgers-Stevens Workshop on Optimiation of stochastic systems Organizer",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Departmental seminar Organizer",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Frequent reviewer and panelist for NSF, Department of Energy, ONR, AFOSR.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2024--2026 Vice-Chair of the Faculty Senate,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology, Hoboken, New Jersey",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023--2024 Chair of the Faculty Senate,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018--2021 Chair of the Department of Mathematical Sciences,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2007 - present Professor, Department Mathematical Sciences, Stevens Institute of Technology, Hoboken, New Jersey",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000 -2006 Associate Professor, Department Mathematical Sciences, Stevens Institute of Technology, Hoboken, New Jersey",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1999 - 2000 Visiting Assistant Professor, Department of Industrial and Manufacturing Systems Engineering, Lehigh University, Pennsylvania",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1997 - 1999 Visiting Scholar, RUTCOR, Rutgers Center for Operations Research, Rutgers University, New Brunswick, New Jersey",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1994 - 1997 Research Scholar, Institute of Mathematics, Humboldt University, Berlin, Germany",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1982 - 1994 Research Scholar, Department of Operations Research, Institute of Mathematics, Bulgarian Academy of Sciences, Sofia, Bulgaria (On leave)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Honorary Master of Engineering degree conferred by the Board of Trustees of Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Davis Memorial Research Award 2007 for excellence in research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Award of the Board of Trustees of Stevens Institute of Technology for excellence in research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DAAD (Deutsche Akademische Austausch Dienst) visitor support.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bulgarian Ministry of Education: outstanding student gold medal in 1981 and outstanding high school student gold medal in 1976.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Member of the Bulgarian Olympic team for the International Mathematical Olympiad 1976.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "First prize in the national competition in problem solving in mathematics “Atanas Radev” for high-school students in 1976.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "SPS – Stochastic Programming Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SIAM – Society of Industrial and Applied Mathematics Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MOS – Mathematical Optimization Society Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AFOSR grant Optimization and Learning with Contextual Risk Models, September 15, 2024 - September 14, 2027 (co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ONR grant Risk-Averse Learning and Control for Distributed Dynamical Systems with Partial Information, $900,055, February 16, 2021 -February 15, 2024 (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Award IUCRC Phase I Stevens: Center for Research toward Advancing Financial Tech- nologies (CRAFT) $862,500, July 1, 2021 - June 30, 2026, (co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Planning grant Industry-University Collaborative Research Centers for Stevens: Center for Cyber-SMART for the period of April 1, 2020 – March 30, 2021 (co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Research award (DMS) for the period of September 2013–2016 on Time-Consistent Risk – Averse Control of Markov Systems (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF CMMI award Successive Risk-Neutral Approximations of Dynamic Risk-Averse Optimization Problems July 2010–2013 (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF DMS award Dynamic Stochastic Optimization with Stochastic Dominance Constraints and Risk Functionals, July 2006–2008 (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF DMS award Semi-Infinite Probabilistic Optimization July 2003–2006 (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF DMI award the period of August 2004–2007 on Risk-Averse Stochastic Optimization (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DARPA Research award Error- Resilient Collective Decisions and Sensor Allocation, 2004 (Co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Humboldt University Berlin, Germany, award Stability and Asymptotic Behavior of Solutions to Stochastic Optimization Problems (1997–2000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Deutsche Forschungsgemeinschaft multiple travel awards during 1995–1997.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Dentcheva, D.; Ruszczynski, A. (2024). Risk-Averse Optimization and Control: Theory and Methods (pp. 1-451). Springer Nature.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shapiro, A.; Dentcheva, D.; Ruszczynski, A. (2021). Lectures on Stochastic Programming: Modeling and Theory, Third Edition. Society for Industrial and Applied Mathematics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shapiro, A.; Dentcheva, D.; Ruszczynski, A. (2021). Lectures on stochastic programming: modeling and theory (Third Edition ed.). Pennsylvania: Society for Industrial and Applied Mathematic.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shapiro, A.; Dentcheva, D.; Ruszczyński, A. (2014). Lectures on Stochastic Programming: Modeling and Theory, Second Edition. Society for Industrial and Applied Mathematics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shapiro, A.; Dentcheva, D.; Ruszczyński, A. (2009). Lectures on Stochastic Programming. Society for Industrial and Applied Mathematics.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://link.springer.com/book/10.1007/978-3-031-57988-2.",
+            "url": "https://link.springer.com/book/10.1007/978-3-031-57988-2",
+            "urls": [
+             {
+              "url": "https://link.springer.com/book/10.1007/978-3-031-57988-2",
+              "anchor_text": "https://link.springer.com/book/10.1007/978-3-031-57988-2"
+             }
+            ]
+           },
+           {
+            "text": "https://my.siam.org/Store/Product/viewproduct/?ProductId=38258337.",
+            "url": "https://my.siam.org/Store/Product/viewproduct/?ProductId=38258337",
+            "urls": [
+             {
+              "url": "https://my.siam.org/Store/Product/viewproduct/?ProductId=38258337",
+              "anchor_text": "https://my.siam.org/Store/Product/viewproduct/?ProductId=38258337"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Dynamic Risk Optimization. Springer Series in Operations Research and Financial Engineering (pp. 175-229). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Elements of the Utility Theory. Springer Series in Operations Research and Financial Engineering (pp. 1-34). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Measures of Risk. Springer Series in Operations Research and Financial Engineering (pp. 35-111). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Multivariate and Sequential Stochastic Orders. Springer Series in Operations Research and Financial Engineering (pp. 293-325). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Numerical Methods for Problems with Stochastic Dominance Constraints. Springer Series in Operations Research and Financial Engineering (pp. 327-368). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Optimization of Measures of Risk. Springer Series in Operations Research and Financial Engineering (pp. 113-174). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Optimization with Stochastic Dominance Constraints. Springer Series in Operations Research and Financial Engineering (pp. 231-292). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2024). Risk-Averse Control of Markov Systems. Springer Series in Operations Research and Financial Engineering (pp. 369-423). Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2021). Chapter 4: Optimization Models with Probabilistic Constraints. Lectures on Stochastic Programming: Modeling and Theory, Third Edition (pp. 81-149). Society for Industrial and Applied Mathematics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczynski, A. (2015). Risk-Averse Portfolio Optimization via Stochastic Dominance Constraints. Handbook of Financial Econometrics and Statistics (pp. 2281-2302). Springer New York.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Wolfhagen, E. (2014). Optimization with multivariate stochastic dominance constraints. Safety, Reliability, Risk and Life-Cycle Performance of Structures and Infrastructures (pp. 2603-2610). CRC Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2014). Two-stage optimization problems with stochastic-order constraints. Safety, Reliability, Risk and Life-Cycle Performance of Structures and Infrastructures (pp. 2573-2578). CRC Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2010). Portfolio Optimization with Risk Control by Stochastic Dominance Constraints. International Series in Operations Research & Management Science (pp. 189-211). Springer New York.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2010). Risk-Averse Portfolio Optimization via Stochastic Dominance Constraints. Handbook of Quantitative Finance and Risk Management (pp. 247-258). Springer US.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2006). Optimization Models with Probabilistic Constraints. Probabilistic and Randomized Methods for Design under Uncertainty (pp. 49-97). Springer-Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Römisch, W. (1998). Optimal Power Generation under Uncertainty via Stochastic Programming. Lecture Notes in Economics and Mathematical Systems (pp. 22-56). Springer Berlin Heidelberg.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Römisch, W.; Schultz, R. (1995). Strong Convexity and Directional Derivatives of Marginal Values in Two-Stage Stochastic Programming. Lecture Notes in Economics and Mathematical Systems (pp. 8-21). Springer Berlin Heidelberg.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Dentcheva, D.; Ye, M.; Yi, Y. (2022). Risk-averse sequential decision problems with time-consistent stochastic dominance constraints. no. 61st Conference on Decision and Control (CDC) (pp. 3605-3610). IEEE .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, W.; Dentcheva, D.; Zavlanos, M. M. (2017). Risk-averse sensor planning using distributed policy gradient. 2017 American Control Conference (ACC) (pp. 4839-4844). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chatzipanagiotis, N.; Dentcheva, D.; Zavlanos, M. M. (2012). Approximate augmented Lagrangians for distributed network optimizationL. 2012 IEEE 51st IEEE Conference on Decision and Control (CDC) (pp. 5840-5845). IEEE.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Journal",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Dentcheva, D. (2021). Introduction to Rotations in Three Dimensions and to the article Vandermonde with Arnoldi. yes. SIAM Review (2 ed., vol. 63, pp. 393-393). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2021). Introduction to DeepXDE: A Deep Learning Library for Solving Differential Equations, to Fluid-Structure Interaction for the Classroom: Interpolation, Hearts, and Swimming, and to Improving the Accuracy of the Trapezoidal Rule. . yes. SIAM Review (1 ed., vol. 63, pp. 165-166). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2020). Introduction to Time Correlation Functions of Equilibrium and Nonequilibrium Langevin Dynamics: Derivations and Numerics Using Random Numbers. and to the article An Introduction to Quantum Computing, without the Physics. yes. SIAM Review (4 ed., vol. 62, pp. 899-900). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2020). Introduction to Hodge Laplacians on Graphs and to An Elementary Proof of a Matrix Tree Theorem for Directed Graphs. yes. SIAM Review (3 ed., vol. 62, pp. 683-683). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2020). Introduction to Eight Perspectives on the Exponentially Ill-Conditioned Equation $\\varepsilon y'' - x y' + y = 0$. yes. SIAM Review (2 ed., vol. 62, pp. 437–438). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2020). Introduction to the Runge Example for Interpolation and Wilkinson's Examples for Rootfinding. yes. SIAM Review (1 ed., vol. 62, pp. 229-230). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2019). Introduction to Characterizing Bad Semidefinite Programs: Normal Forms and Short Proofs. yes. SIAM Review (4 ed., vol. 61, pp. 837-838). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2019). Introduction to Coin-Flipping, Ball-Dropping, and Grass-Hopping for Generating Random Graphs from Matrices of Edge Probabilities . SIAM Review (3 ed., vol. 61, pp. 547-548). Philadelphia : SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2019). Case for First Courses on Finite Markov Chain Modeling to Include Sojourn Time Cycle Chart. SIAM Review (2 ed., vol. 61, pp. 345–346.). SIAM PUBLICATIONS 3600 UNIV CITY SCIENCE CENTER, PHILADELPHIA, PA 19104-2688 USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2019). Introduction to Dimensional and Scaling Analysis. SIAM Review (1 ed., vol. 60, pp. 157-158). PHILADELPHIA, PA 19104-2688 USA: SIAM PUBLICATIONS 3600 UNIV CITY SCIENCE CENTER, PHILADELPHIA, PA 19104-2688 USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2018). A Primer on Noise-Induced Transitions in Applied Dynamical Systems,. SIAM Review (4 ed., vol. 60, pp. 967-967).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2018). Research and Education in Computational Science and Engineering. SIAM Review (3 ed., vol. 60, pp. 705-706). SIAM PUBLICATIONS 3600 UNIV CITY SCIENCE CENTER, PHILADELPHIA, PA 19104-2688 USA.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Torri, G.; Giacometti, R.; Dentcheva, D. D.; Rachev, S.; Lindquist, W. (2026). An axiomatic risk-reward framework for sustainable investing. no. Decisions in Economics and Finance. Springer Nature.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consigli, G.; Dentcheva, D. D.; Maggioni, F.; Micheli, . (2026). Asset liability management under sequential stochastic dominance constraints. Annals of OR.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Almen, A. (2025). Fair risk optimization of distributed systems. no. Annals of Operations Research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Yi, Y. (2025). Relaxation of stochastic dominance constraints via optimal mass transport. no. SIAM Journal on Optimization. SIAM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, H.; Dentcheva, D.; Lin, Y.; Stock, G. J. (2025). Central limit theorems for vector-valued composite functionals with smoothing and applications. Annals of the Institute of Statistical Mathematics (5 ed., vol. 77, pp. 821-852). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Almen, A. (2024). On Risk Evaluation and Control of Distributed Multi-agent Systems. Journal of Optimization Theory and Applications. Springer Nature.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2023). Relations between risk-averse models in extended two-stage stochastic optimization. Serdica Mathematical Journal (1--3 ed., vol. 49, pp. 49-76). Sofia: Bulgarian Academy of Schiences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Vitt, C. A.; Sandberg, N.; Ruszczynski, A. (2023). The deepest event cuts in risk-averse optimization with application to radiation therapy design. Computational Optimization and Applications (3 ed., vol. 86, pp. 1347-1372). Springer Nature.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczynski, A. (2023). Mini-Batch Risk Forms. no. SIAM Journal on Optimization (2 ed., vol. 33, pp. 615-637). Philadelphia, PA: SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Lin, Y.; Penev, S. (2022). Stability and Sample-Based Approximations of Composite Stochastic Optimization Problems. Operations Research (5 ed., vol. 71, pp. 1871-1888). Catonsville, MD: INFORMS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Lin, Y. (2022). Bias reduction in sample-based optimization. SIAM Journal on Optimization (1 ed., vol. 32, pp. 130-151). Philadelphia, PA: SIAM .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2021). Subregular recourse in nonlinear multistage stochastic optimization. Mathematical Programming (1-2 ed., vol. 189, pp. 249-270). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consigli, G.; Dentcheva, D.; Maggioni, F. (2020). Correction to: Preface: Stochastic optimization: theory and applications. Annals of Operations Research (2 ed., vol. 292, pp. 1001-1001). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consigli, G.; Dentcheva, D.; Maggioni, F. (2020). Stochastic optimization: theory and applications. Annals of Operations Research (2 ed., vol. 292, pp. 575-580). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "De Loera, J.; Dentcheva, D.; Pflug, G.; Schultz, R. (2019). New Directions in Stochastic Optimisation. Oberwolfach Reports (3 ed., vol. 15, pp. 2303-2384). European Mathematical Society - EMS - Publishing House GmbH.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vitt, C. A.; Dentcheva, D.; Xiong, H. (2019). Risk-averse classification. Annals of Operations Research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ma, W.; Oh, C.; Liu, Y.; Dentcheva, D.; Zavlanos, M. M. (2019). Risk-Averse Access Point Selection in Wireless Communication Networks. IEEE Transactions on Control of Network Systems (1 ed., vol. 6, pp. 24-36). Institute of Electrical and Electronics Engineers (IEEE).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2019). Risk forms: representation, disintegration, and application to partially observable two-stage systems. Mathematical Programming (2 ed., vol. 181, pp. 297-317). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Stock, G. J. (2018). On the price of risk in a mean-risk optimization model. Quantitative Finance (10 ed., vol. 18, pp. 1699-1713). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2018). Time-Coherent Risk Measures for Continuous-Time Markov Chains. SIAM Journal on Financial Mathematics (2 ed., vol. 9, pp. 690-715). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Penev, S.; Ruszczyński, A. (2017). Statistical estimation of composite risk functionals and risk optimization problems. Annals of the Institute of Statistical Mathematics (4 ed., vol. 69, pp. 737-760). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Martinez, G.; Wolfhagen, E. (2016). Augmented Lagrangian Methods for Solving Optimization Problems with Stochastic-Order Constraints. Operations Research (6 ed., vol. 64, pp. 1451-1465). Institute for Operations Research and the Management Sciences (INFORMS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Wolfhagen, E. (2016). Two-Stage Optimization Problems with Multivariate Stochastic Order Constraints. Mathematics of Operations Research (1 ed., vol. 41, pp. 1-22). Institute for Operations Research and the Management Sciences (INFORMS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chatzipanagiotis, N.; Dentcheva, D.; Zavlanos, M. M. (2015). An augmented Lagrangian method for distributed optimization. Mathematical Programming (1-2 ed., vol. 152, pp. 405-434). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Wolfhagen, E. (2015). Optimization with Multivariate Stochastic Dominance Constraints. SIAM Journal on Optimization (1 ed., vol. 25, pp. 564-588). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Martinez, G. (2013). Regularization methods for optimization problems with probabilistic constraints. Mathematical Programming (1-2 ed., vol. 138, pp. 223-251). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Römisch, W. (2013). Stability and Sensitivity of Stochastic Dominance Constrained Optimization Models. SIAM Journal on Optimization (3 ed., vol. 23, pp. 1672-1688). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Martinez, G. (2012). Two-stage stochastic optimization problems with stochastic ordering constraints on the recourse. European Journal of Operational Research (1 ed., vol. 219, pp. 1-8). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Penev, S.; Ruszczyński, A. (2010). Kusuoka representation of higher order dual risk measures. Annals of Operations Research (1 ed., vol. 181, pp. 325-335). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2010). Robust stochastic dominance and its application to risk-averse optimization. Mathematical Programming (1 ed., vol. 123, pp. 85-100). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2010). Inverse cutting plane methods for optimization problems with second-order stochastic dominance constraints. Optimization (3 ed., vol. 59, pp. 323-338). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2009). Optimization with multivariate stochastic dominance constraints. Mathematical Programming (1-2 ed., vol. 117, pp. 111-127). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2008). Stochastic Dynamic Optimization with Discounted Stochastic Dominance Constraints. SIAM Journal on Control and Optimization (5 ed., vol. 47, pp. 2540-2556). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Henrion, R.; Ruszczyński, A. (2007). Stability and Sensitivity of Optimization Problems with First Order Stochastic Dominance Constraints. SIAM Journal on Optimization (1 ed., vol. 18, pp. 322-337). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2006). Inverse stochastic dominance constraints and rank dependent expected utility theory. Mathematical Programming (2-3 ed., vol. 108, pp. 297-311). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczyński, A. (2006). Portfolio optimization with stochastic dominance constraints. Journal of Banking & Finance (2 ed., vol. 30, pp. 433-451). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Lai, B.; Ruszczyński, A. (2004). Dual methods for probabilistic optimization problems*. Mathematical Methods of Operational Research (2 ed., vol. 60, pp. 331-346). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczynski, A. (2004). Optimality and duality theory for stochastic optimization problems with nonlinear dominance constraints. Mathematical Programming (2 ed., vol. 99, pp. 329-350). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Ruszczynski, A. (2003). Optimization with Stochastic Dominance Constraints. SIAM Journal on Optimization (2 ed., vol. 14, pp. 548-566). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (2001). On Differentiability of Metric Projections onto Moving Convex Sets. Annals of Operations Research (1-4 ed., vol. 101, pp. 283-298). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Prékopa, A.; Ruszczynski, A. (2000). Concavity and efficient points of discrete distributions in probabilistic programming. Mathematical Programming (1 ed., vol. 89, pp. 55-77). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D.; Römisch, W. (2000). Differential Stability of Two-Stage Stochastic Programs. SIAM Journal on Optimization (1 ed., vol. 11, pp. 87-112). Society for Industrial & Applied Mathematics (SIAM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dentcheva, D. (1998). Differentiable Selections and Castaing Representations of Multifunctions. Journal of Mathematical Analysis and Applications (2 ed., vol. 223, pp. 371-396). Elsevier BV.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://serdica.math.bas.bg/index.php/serdica/article/view/35.",
+            "url": "https://serdica.math.bas.bg/index.php/serdica/article/view/35",
+            "urls": [
+             {
+              "url": "https://serdica.math.bas.bg/index.php/serdica/article/view/35",
+              "anchor_text": "https://serdica.math.bas.bg/index.php/serdica/article/view/35"
+             }
+            ]
+           },
+           {
+            "text": "https://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-x.",
+            "url": "https://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-x",
+            "urls": [
+             {
+              "url": "https://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-x",
+              "anchor_text": "https://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-xhttps://link.springer.com/article/10.1007/s10589-023-00531-x"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Advanced Methods of Optimization;",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dynamic programming and stochastic optimal control;",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dynamic programming and reinforcement learning;",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stochastic Optimization; Stochastic programming",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Optimization models and methods in finance;",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Optimization models for data science;",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Nonlinear Optimization;",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Intermediate Statistics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Real Analysis",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Darinka Dentcheva",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Darinka Dentcheva",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168640",
+          "+12012168640"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

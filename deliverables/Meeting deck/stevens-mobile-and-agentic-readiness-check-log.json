@@ -1,0 +1,144 @@
+{
+  "deck": "stevens-mobile-and-agentic-readiness.pptx",
+  "checked_at_utc": "2026-12-03T17:54:36Z",
+  "slide_count": 16,
+  "rules": {
+    "label_patterns": [
+      "\\[(RAW|FETCH|SEARCH|INFER)\\]",
+      "\\b[FBC]\\d{1,2}\\b",
+      "\\bAI-\\d{2}\\b",
+      "\\b(GL|SOP|WF|TM)-\\d{3}\\b",
+      "needs_reverification",
+      "needs_input",
+      "\\brung\\b",
+      "\\bURL \\d+\\b",
+      "\\[\\[",
+      "deliverables/",
+      "\\.(json|py)\\b",
+      "\\d{4}-\\d{2}-\\d{2}t\\d{6}z"
+    ],
+    "slide_sentence_max_words": 20,
+    "notes_sentence_max_words": 25,
+    "notes_max_total_words": 120,
+    "slide_count_range": [
+      12,
+      16
+    ]
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "text_items": 5,
+      "longest_slide_sentence_words": 16,
+      "longest_notes_sentence_words": 22,
+      "notes_words": 79
+    },
+    {
+      "slide": 2,
+      "text_items": 17,
+      "longest_slide_sentence_words": 14,
+      "longest_notes_sentence_words": 24,
+      "notes_words": 112
+    },
+    {
+      "slide": 3,
+      "text_items": 6,
+      "longest_slide_sentence_words": 12,
+      "longest_notes_sentence_words": 13,
+      "notes_words": 61
+    },
+    {
+      "slide": 4,
+      "text_items": 14,
+      "longest_slide_sentence_words": 15,
+      "longest_notes_sentence_words": 18,
+      "notes_words": 73
+    },
+    {
+      "slide": 5,
+      "text_items": 14,
+      "longest_slide_sentence_words": 17,
+      "longest_notes_sentence_words": 21,
+      "notes_words": 65
+    },
+    {
+      "slide": 6,
+      "text_items": 20,
+      "longest_slide_sentence_words": 18,
+      "longest_notes_sentence_words": 17,
+      "notes_words": 60
+    },
+    {
+      "slide": 7,
+      "text_items": 26,
+      "longest_slide_sentence_words": 13,
+      "longest_notes_sentence_words": 17,
+      "notes_words": 76
+    },
+    {
+      "slide": 8,
+      "text_items": 11,
+      "longest_slide_sentence_words": 20,
+      "longest_notes_sentence_words": 20,
+      "notes_words": 70
+    },
+    {
+      "slide": 9,
+      "text_items": 14,
+      "longest_slide_sentence_words": 13,
+      "longest_notes_sentence_words": 25,
+      "notes_words": 70
+    },
+    {
+      "slide": 10,
+      "text_items": 14,
+      "longest_slide_sentence_words": 17,
+      "longest_notes_sentence_words": 16,
+      "notes_words": 66
+    },
+    {
+      "slide": 11,
+      "text_items": 14,
+      "longest_slide_sentence_words": 11,
+      "longest_notes_sentence_words": 15,
+      "notes_words": 70
+    },
+    {
+      "slide": 12,
+      "text_items": 11,
+      "longest_slide_sentence_words": 18,
+      "longest_notes_sentence_words": 16,
+      "notes_words": 75
+    },
+    {
+      "slide": 13,
+      "text_items": 44,
+      "longest_slide_sentence_words": 14,
+      "longest_notes_sentence_words": 17,
+      "notes_words": 71
+    },
+    {
+      "slide": 14,
+      "text_items": 19,
+      "longest_slide_sentence_words": 18,
+      "longest_notes_sentence_words": 19,
+      "notes_words": 98
+    },
+    {
+      "slide": 15,
+      "text_items": 26,
+      "longest_slide_sentence_words": 19,
+      "longest_notes_sentence_words": 18,
+      "notes_words": 96
+    },
+    {
+      "slide": 16,
+      "text_items": 10,
+      "longest_slide_sentence_words": 19,
+      "longest_notes_sentence_words": 17,
+      "notes_words": 61
+    }
+  ],
+  "findings": [],
+  "passed": true
+}

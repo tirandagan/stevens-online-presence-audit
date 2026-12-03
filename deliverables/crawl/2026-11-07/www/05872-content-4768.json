@@ -1,0 +1,2331 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0328 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0145 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/yzhang37",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:30:36 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Professor",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Chemistry and Chemical Biology",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "McLean Hall 312",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8196",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (1997) Nanjing University (Chemistry)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.S. (1993) Nanjing University (Chemistry)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "High Accuracy Computational Chemistry to Help Solve Experimental Problems",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Our research focuses on developing and utilizing computational methods to provide accurate information for molecular and biomolecular systems, particularly those of broad impact on biomedicine and sustainable chemistry. Our high accuracy computational results with errors typically within 1-3% experimental ranges build a strong basis to provide critical missing information to help understand important experimental data, correct experimental errors, and guide future experiments with better desired properties/functions, which have been supported by many new experiments.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Our prior research has enabled 1) unprecedented mechanistic details for >100 reactions of important therapeutic agents, proteins of clinical interest, and green catalysts/biocatalysts. 2) accurate predictions of ~20 widely used spectroscopic properties with theory-versus-experiment correlation coefficient R 2 around 0.99; 3) structure refinement and determination for active sites of ~20 metalloproteins with accuracy like small molecules.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Among a total of 147 published/accepted papers, 56 are in high-profile Q1 multidisciplinary chemistry journals. The average journal impact factor of all his papers published at US tenured/tenure-track positions is 8.9. The complete list of the publications is here: https://scholar.google.com/citations?user=hDumUHUAAAAJ&hl=en",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "After receiving the training in this lab at Stevens, all PhD students won some awards such as Outstanding Achievement Award in the Doctoral Program in Chemistry and many undergraduate students won up to 7 awards and scholarships, including national level honors such as ACS Division of Physical Chemistry Undergraduate Award and ACS Division of Inorganic Chemistry Undergraduate Award. Many students have publications in prestigious or even top journals, including undergraduate students.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Many students become scientists and professors in academia, industry (such as Estee Lauder, ExxonMobil, SandboxAQ from Google, TikTok, Enzo Life Sciences, ProBio, InVitro Cell Research), or federal government agency, after graduation from this lab. For those who went to graduate and medical schools, each receives up to 7 offers from prominent universities such as Yale, John Hopkins, Cornell/Rochefeller/MSK, UCLA, University of Michigan, New York University, Rutgers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Our current research interests are mainly in the following areas:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1) Computational mechanistic studies of bioengineered catalysts for sustainable chemistry and drug synthesis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "One important topic to help make our earth sustainable is to develop inexpensive non-toxic catalysts to perform highly reactive and selective atom-economic chemical transformations for materials, drugs, and other useful substances, at room temperature and ambient pressure, in aqueous solution. Novel heme protein-based biocatalysts exhibit excellent catalytic performance for a wide range of non-native chemical reactions. A recent Nobel Prize was awarded to a few experimental pioneers in this field. Our group has provided some first and significant mechanistic insights into the electronic structures of heme carbenes and the origins of their reactivity, stereoselectivity, and chemoselectivity results in cyclopropanation, C-H insertion, N-H insertion, and Si-H insertion to help develop new chemistry for experimental synthesis work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Another area is to design bio-inspired catalysts and enzymes for transforming greenhouse gases such as CO 2 and N 2 O into useful feedstock chemicals for sustainable chemical synthesis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2) AI predictions of molecular/biomolecular properties and chemical/biochemical reactions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI has been transforming the research field with two Nobel Prizes being recently awarded. However, AI tools in chemistry areas are mostly known for fast predictions but with significantly less accuracy than quantum chemistry predictions, especially for systems beyond normal organic molecules. Building on our previous strength in high accuracy predictions of experimental properties, we are developing new AI methods particularly deep learning approaches to improve the accuracy toward the quantum chemistry level while keeping its speedy feature.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3) Computational investigations of metalloprotein/metal mediated binding, formation, conversion, and detection of biological HNO and NO.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "These small molecules play vital roles in the cellular survival and signaling/regulation activities. Studies of NO’s effects in biomedicine have been awarded Nobel Prize. Our group has been providing some previously unknown critical structural and mechanistic information in this area, such as the first atomic level HNO bound protein active site structure, first heme and non-heme protein mediated HNO to NO conversion mechanistic pathway details, and first metal-based selective HNO sensor's reactivity mechanism, and first non-native one-electron reduction reactivity mechanism for NO in models of nitric oxide reductases. We are investigating new designs of bio-inspired NO reduction agents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4) Quantum chemical studies of accurate drug binding structures and pro-drug and covalent drug activation mechanisms.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In the traditional structure-based drug discovery area of non-covalent binding drugs, there are difficulties in obtaining x-ray structures of many drug-biomolecule complexes and accuracy problems of conventional x-ray crystallography. Our group provided accurate structures of important bisphosphonate-protein complexes and their associate interaction modes to help find new drug leads and understand their drug activity and selectivity. Such drugs have a billion-dollar global pharmaceutical market and exhibit excellent activities in treating bone-resorption diseases, Paget’s disease, and cancer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In the non-traditional drug development areas, our group revealed the activation mechanism of the bestseller anticancer prodrug cisplatin and studied prodrugs such as hydroxyurea for HNO. We are exploring covalent drugs with new mechanisms.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A total of 24 graduate and 44 undergraduate students have been trained for research in this group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The following is a list of selected students featured on Stevens news:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate and graduate students with strong motivations are welcome to contact Professor Yong Zhang regarding the potential opportunity of joining his group's interesting and rewarding scientific endeavors.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "This lab has a computational cluster in the university's Data Center with 436 cores, 1014 GB RAM, and 7.2 TB hard drive, with additional access to a school computational cluster of 880 cores, 4160 GB RAM, and 240 TB hard drive. Each student has a high-performance PC.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Current Group Members",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate students:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Somayeh Tavasolikejani",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pramisha Subedi",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate students:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lina Temimi",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Olivia Jachura",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jia-Min Chu",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "https://www.stevens.edu/news/chemical-biology-phd-alumni-biopharma",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dariya Baizhigitova",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "https://www.stevens.edu/news/global-citizen-dariya-baizhigitova-24",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Erika McCarthy",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "https://www.stevens.edu/news/when-diligence-meets-passion-decorated-class-2021-ccb-student-accepted-prestigious-phd-program",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Dr. Yong Zhang is a tenured full Professor in the Department of Chemistry and Chemical Biology at Stevens. He has more than 30 years experience in academia, where he has published >140 journal papers including > 1/3 in top journals and delivered ~150 seminars and conference presentations. He has been awarded ~50 research grants, primarily as Principal Investigator. Dr. Zhang has also supervised >20 graduate and >40 undergraduate students.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2010-2019 Associate Professor (tenured in 2015)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Southern Mississippi",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Illinois Urbana-Champaign",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "2019-present Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2007-2010 Assistant Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2005-2007 Research Scientist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000-2005 Postdoctoral Research Associate",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nanjing University",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1999-2000 Associate Professor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Research Computing Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Nominating Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Engineering and Science Research Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Graduate Admission Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Strategic Plan 2027-2032 Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seminar speaker invitation, coordination, event arrangement Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Engineering and Science Dean’s Faculty Advisory Council Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Internal Review Committee for the Chair of the Department of Chemistry and Chemical Biology Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University Committee on Promotions and Tenure Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate Chemistry Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MS in Chemistry Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tenure Stream Faculty Search Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Undergraduate Education Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Engineering and Science Advanced Computing Advisory Group Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Engineering and Science Honors and Awards Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Research and Infrastructure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Computational Biology Search Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teaching Assistant Professor Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Biology Lecturer Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academic Planning and Resources Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2024 Recognition of Outstanding Teaching Evaluation, Office of the Senior Vice Provost for Academic Innovation and Faculty Affairs, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024 Doctoral Incentive Award, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022 Recognition of Outstanding Teaching Evaluation, Office of the Vice Provost for Academic Innovation and Faculty Affairs, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022 Doctoral Incentive Award, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021 Pandemic Employee Appreciation Award, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020 Recognition of Outstanding Teaching Evaluation, Office of the Vice Provost for Academic Innovation and Faculty Affairs, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018 Recognition of Outstanding Teaching Evaluation, Office of the Vice Provost for Academics, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017 Recognition of Outstanding Teaching Evaluation, Office of the Vice Provost for Academics, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016 Certificate of Recognition, American Chemical Society Publications",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 Certificate of Recognition, American Chemical Society Publications",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 Certificate of Recognition as an ACS Chemistry Ambassador, American Chemical Society Committee on Public Relations and Communications",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2013 Certificate of Recognition as an ACS Chemistry Ambassador, American Chemical Society Committee on Public Relations and Communications",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2011 Certificate of Appreciation, American Chemical Society Publications",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2009 Aubrey Keith Lucas and Ella Ginn Lucas Endowment for Faculty Excellence Awards, University of Southern Mississippi",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2007 Award from the Academic Professional Development Fund, University of Illinois at Urbana-Champaign",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2007 Travel Award from the Chair’s Fund of Gordon Research Conferences",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2004 National Second-class Award of Natural Sciences, China ( the most prestigious national award for scientific achievement; there were no first-class award recipients in 2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2002 National First-class Award for the Advancement of Science and Technology, Ministry of Education, China",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000 National Award for University Key Teachers, Ministry of Education, China",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1999 Star-of-Hope Research and Teaching Award for the Young Faculty, Nanjing University, China",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1997 Chinese Post-doctoral Science Foundation Fellow, China",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1994 Austrian-Thai Center for Computer-Assisted Chemical Education and Research Fellow, Austria",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "American Chemical Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Society of Biological Inorganic Chemistry Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Association for the Advancement of Science Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "International Carbene and Nitrene Consortium Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Society of Porphyrins and Phthalocyanines Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "47) 9/2025-5/2026, role: PI, open grant from Provost's Office Undergraduate Research Fund at Stevens Institute of Technology to support one undergraduate student’s research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "46) 6/2025-8/2025, role: PI, AI Research in Summer (AIRS) Fellowship Program from Stevens Institute for Artificial Intelligence, “AI predictions of molecular/biomolecular properties as structural fingerprints”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "45) 7/2024-6/2025, role: PI, open grant from Stevens Institute of Technology to support two undergraduate students’ research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "44) 7/2024-6/2025, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "43) 7/2024-6/2025, role: PI, Doctoral Incentive Award, Office of the Vice Provost for Graduate Education, Stevens Institute of Technology, open grant to support the research group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "42) 1/2024-6/2024, role: PI, open grant from Stevens Institute of Technology to support five undergraduate students’ research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "41) 7/2023-6/2024, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "40) 7/2022-6/2023, role: PI, subaward from New Jersey Opportunity Meets Innovation Challenge Grant to Stevens Institute of Technology, open grant to support three undergraduate students’ research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "39) 7/2022-6/2023, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "38) 7/2022-6/2023, role: PI, Doctoral Incentive Award, Office of the Vice Provost for Graduate Education, Stevens Institute of Technology, open grant to support the research group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "37) 7/2021-6/2022, role: PI, subaward from New Jersey Opportunity Meets Innovation Challenge Grant to Stevens Institute of Technology, open grant to support four undergraduate students’ research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "36) 8/2021-7/2024, role: PI, NIH 2R15GM085774-05, “Molecular mechanisms of metal-mediated biological functions for NO, O2, and HNO”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "35) 7/2021-6/2022, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "34) 6/2021-5/2024, role: PI, NSF CHE-2054897, “ CAS: Mechanistic Investigation of Heme-based Catalysts for Sustainable Carbene Transfer Reactions ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "33) 4/2021-3/2025, role: PI, sub-award from NIH R01GM098628A2-10, “ Metalloprotein Catalysts for Asymmetric Synthesis ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "32) 7/2020-6/2021, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "31) 7/2019-6/2020, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “ Mechanistic Investigation of the Formation of a Signaling Molecule from Drug ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30) 7/2019-6/2020, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "29) 7/2018-6/2019, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “ Mechanistic Investigation of Sustainable Biocatalytic Synthesis of Cyclopropanes ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "28) 7/2018-6/2019, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27) 2/2018-5/2018, role: PI, Dean’s Laboratory Improvement Fund, School of Science and Engineering, Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "26) 8/2017-3/2021, role: PI, sub-award from NIH 2R01GM098628-06, “ Metalloprotein Catalysts for Asymmetric Synthesis ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25) 9/2017-6/2018, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "24) 7/2017-6/2021, role: PI, NIH 2R15GM085774-04, “ Metal-mediated Biological HNO Formation, Conversion, and Detection ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "23) 9/2016-6/2017, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "22) 7/2016-6/2017, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “Computational Study of Highly Efficient and Selective Catalysts for Green Chemistry ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "21) 7/2016-6/2017, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “Mechanistic Study of Catalyst Metal Center Effect for New C-N Bond Formation ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "20) 8/2015-6/2016, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "19) 6/2013-5/2018, role: PI, NSF CHE-1300912, “ SusChEM: Selective C-H Functionalization by Highly Tunable Metalloporphyrin Carbenoid: A Mechanistic Investigation ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18) 1/2013-12/2016, role: PI, NIH 2R15GM085774-03, “ HNO Interactions with Metalloproteins: Structures and Mechanisms ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17) 8/2014-6/2015, role: PI, Research Incentive Award, Office of the Vice Provost for Research, Stevens Institute of Technology, open grant to stimulate research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16) 7/2014-6/2015, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “Transforming Greenhouse Gas N 2 O into Useful Green Chemical Synthesis Material ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15) 6/2014-2/2015, role: co-PI, Ignition Grant Initiative, Office of the Vice Provost for Research, Stevens Institute of Technology, “ Dynamically Responsive Infection-Resisting Biomaterial ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14) 7/2013-6/2014, role: PI, Center for Healthcare Innovation, Stevens Institute of Technology, “Reaction Mechanisms of Copper-based Fluorescent Probes for Nitric Oxide ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13) 8/2010-6/2012, role: PI, NIH 7R15GM085774-02, “ Structure, Spectra, and Roles of Metal and Active Site in HNO Heme Protein Complex ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12) 7/2008-7/2010, role: PI, NIH 1R15GM085774-01, “ Structure, Spectra, and Roles of Metal and Active Site in HNO Heme Protein Complex ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11) 5/2009-4/2010, role: PI, Aubrey Keith Lucas and Ella Ginn Lucas Endowment for Faculty Excellence Awards, University of Southern Mississippi, “ Modeling the Detoxifying Enzyme Intermediates ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10) 7/2008-8/2008, role: PI, Summer Faculty Research Grant, University of Southern Mississippi, “ Exploring the Structure of the Common Octa-Repeat Copper-Binding Site in Mammalian Prion Proteins Involved in Neurodegenerative Diseases ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9) 8/2007-10/2009, role: PI, subaward from NSF EPSCoR award OIA-0556308, “ Innovations through computational chemistry ”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8) 9/2006-9/2007, role: PI, National Computational Science Alliance (USA), Grant No. TG-MCB060084N, “Quantum Chemical Studies on NMR Hyperfine Shifts and Structures of Blue Copper Proteins”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7) 6/2004-9/2005, role: PI, National Computational Science Alliance (USA), Grant No. MCB040045N, “Ab initio Studies on 31 P NMR Chemical Shifts of Biomimetic Pentacoordinate Oxyphosphoranes”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6) 11/2002-10/2003, role: PI, National Computational Science Alliance (USA), Grant No. MCB030001N, “Density Functional Studies on Paramagnetic Metalloproteins and Model Compounds”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5) 05/2001-05/2002, role: PI, National Computational Science Alliance (USA), Grant No. MCB010016N, “Density Functional Studies on Paramagnetic Heme Proteins and Models”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4) 01/2000-12/2001, role: PI, a national award from the Foundation for University Key Teachers, Ministry of Education (China). “Design and Properties of Novel Alternated Molecular Functional Films”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3) 01/1998-12/2002, role: co-PI, subaward from State Key Project of the Fundamental Research, Ministry of Science and Technology (China), Grant No. G1998061321. “Studies on the Optoelectric Functional Materials of Rare-earth Organic-Inorganic Hybrid Polymers”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2) 01/1999-12/2001, role: PI, Nanjing University Talent Development Foundation (China), “Preparation, Electron and Energy Transfer Studies on Novel Functional Films of Coordination Compounds”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1) 06/1997-01/1999, role: PI, National Post-doctoral Science Foundation (China), Grant No. 1997[11], “Theoretical Studies on Supramolecular Systems with Special Physical, Chemical and Biological Properties”.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Liu, Q.; Fu, X.; Zhang, Z.; Forbes, A.; Mahler, S.; Friesem, A.; Davidson, N.; Sheng, Q.; Shi, W.; Yao, J.; Pal, V.; Qiao, Z.; Xie, G.; Fu, S.; Zhang, Z.; Gao, C. Q.; Liu, C.; Liao, J.; He, Z.; Xiao, Q.; Xudong, Z.; Yang, Y.; Xiao, S.; Kivshar, Y. S.; Song, Q.; Han, S.; Wang, Q. J.; Kim, H.; Park, H.; Ma, R.; Gao, C.; Gao, B.; Zhang, Z.; Yang, C.; Bao, C.; Zhang, Y.; Chen, P.; Zhang, Y.; Lu, P.; Yang, Y.; Omatsu, T.; Ren, Y.; Liu, T.; Zhao, C.; Lu, X.; Wang, Z.; Hu, Y.; Shen, Y. (2026). Roadmap on structured light lasers. Journal of Optics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Londoño-Salazar, J.; Ye, G.; Lander, C. W.; Kapfunde, T. A.; Yamamoto, N.; Akhmedov, N. G.; Zhang, Y.; Shao, Y.; Richter-Addo, G. B. (2026). Nitric Oxide Insertion into a Metalloporphyrin–Carbon Bond. JACS Au (3 ed., vol. 6, pp. 1488-1494).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HassanMazandarani, A.; Masterson, J. M.; Querido, W.; Steplewski, A.; Zhang, Y.; Huynh, C.; Garcia, M. M.; Fertala, A.; Pleshko, N. (2026). Optical photothermal infrared spectroscopic assessment of microplastics in tissue models and non-digested human tissue sections.. The Analyst (6 ed., vol. 151, pp. 1774-1785).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McCarthy, E.; Baizhigitova, D.; Chu, J. M.; Zhang, Y. (2025). Oxidative and Hydrolytic HNO Formation from a Clinical Drug Hydroxyurea Catalyzed by Horseradish Peroxidase: Basic Mechanism, Active Site Effect, and Implications for Drug Design. Jacs Au (6 ed., vol. 5, pp. 2849-2860).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Couture, B. M.; Cui, R.; Chu, J. M.; Shen, Z.; Khare, S. D.; Zhang, Y.; Fasan, R. (2024). Radical-mediated regiodivergent C(sp 3 )–H functionalization of N-substituted indolines via enzymatic carbene transfer. Chem Catalysis (11 ed., vol. 4).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Roy, S.; Wang, Y.; Zhao, X.; Dayananda, T.; Chu, J. M.; Zhang, Y.; Fasan, R. (2024). Stereodivergent Synthesis of Pyridyl Cyclopropanes via Enzymatic Activation of Pyridotriazoles. Journal of the American Chemical Society (29 ed., vol. 146, pp. 19673-19679).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nam, D.; Bacik, J. P.; Khade, R.; Aguilera, M. C.; Wei, Y.; Villada, J. D.; Neidig, M. L.; Zhang, Y.; Ando, N.; Fasan, R. (2023). Mechanistic manifold in a hemoprotein-catalyzed cyclopropanation reaction with diazoketone. Nature Communications (1 ed., vol. 14).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, J.; Sun, J.; Khade, R.; Chou, T.; An, H.; Zhang, Y.; Wang, H. (2023). Liposome-Templated Green Synthesis of Mesoporous Metal Nanostructures with Universal Composition for Biomedical Application. Small (46 ed., vol. 19).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shi, Y.; Stella, G.; Chu, J. M.; Zhang, Y. (2022). Mechanistic Origin of Favorable Substituent Effects in Excellent Cu Cyclam Based HNO Sensors. Angewandte Chemie - International Edition (45 ed., vol. 61).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tian, S.; Fan, R.; Albert, T.; Khade, R. L.; Dai, H.; Harnden, K. A.; Hosseinzadeh, P.; Liu, J.; Nilges, M. J.; Zhang, Y.; Moënne-Loccoz, P.; Guo, Y.; Lu, Y. (2021). Stepwise nitrosylation of the nonheme iron site in an engineered azurin and a molecular basis for nitric oxide signaling mediated by nonheme iron proteins. Chemical Science (19 ed., vol. 12, pp. 6569-6579).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Abucayon, E. G.; Khade, R. L.; Powell, D. R.; Zhang, Y.; Richter-Addo, G. B. (2019). Not Limited to Iron: A Cobalt Heme--NO Model Facilitates N--N Coupling with External NO in the Presence of a Lewis Acid to Generate N2O. Angewandte Chemie International Edition (51 ed., vol. 58, pp. 18598--18603). German Chemical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vargas, D. A.; Khade, R. L.; Zhang, Y.; Fasan, R. (2019). Biocatalytic Strategy for Highly Diastereo- and Enantioselective Synthesis of 2,3-Dihydrobenzofuran-Based Tricyclic Scaffolds. Angewandte Chemie - International Edition (30 ed., vol. 58, pp. 10148-10152).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tinoco, A.; Wei, Y.; Bacik, J. P.; Carminati, D. M.; Moore, E. J.; Ando, N.; Zhang, Y.; Fasan, R. (2019). Origin of High Stereocontrol in Olefin Cyclopropanation Catalyzed by an Engineered Carbene Transferase. ACS Catalysis (2 ed., vol. 9, pp. 1514-1524).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selvan, D.; Prasad, P.; Farquhar, E. R.; Shi, Y.; Crane, S.; Zhang, Y.; Chakraborty, S. (2019). Redesign of a Copper Storage Protein into an Artificial Hydrogenase. ACS Catalysis (pp. 5847-5859).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shi, Y.; Zhang, Y. (2018). Mechanisms of HNO Reactions with Ferric Heme Proteins. Angewandte Chemie - International Edition (51 ed., vol. 57, pp. 16654-16658).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malwal, S. R.; O'Dowd, B.; Feng, X.; Turhanen, P.; Shin, C.; Yao, J.; Kim, B. K.; Baig, N.; Zhou, T.; Bansal, S.; Khade, R. L.; Zhang, Y.; Oldfield, E. (2018). Bisphosphonate-Generated ATP-Analogs Inhibit Cell Signaling Pathways. Journal of the American Chemical Society (24 ed., vol. 140, pp. 7568-7578).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bhagi-Damodaran, A.; Reed, J. H.; Zhu, Q.; Shi, Y.; Hosseinzadeh, P.; Sandoval, B. A.; Harnden, K. A.; Wang, S.; Sponholtz, M. R.; Mirts, E. N.; Dwaraknath, S.; Zhang, Y.; Moënne-Loccoz, P.; Lu, Y. (2018). Heme redox potentials hold the key to reactivity differences between nitric oxide reductase and heme-copper oxidase. Proceedings of the National Academy of Sciences of the United States of America (24 ed., vol. 115, pp. 6195-6200).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malwal, S. R.; Gao, J.; Hu, X.; Yang, Y.; Liu, W.; Huang, J. W.; Ko, T. P.; Li, L.; Chen, C. C.; O'Dowd, B.; Khade, R. L.; Zhang, Y.; Zhang, Y.; Oldfield, E.; Guo, R. T. (2018). Catalytic Role of Conserved Asparagine, Glutamine, Serine, and Tyrosine Residues in Isoprenoid Biosynthesis Enzymes. ACS Catalysis (5 ed., vol. 8, pp. 4299-4312).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Abucayon, E. G.; Khade, R. L.; Powell, D. R.; Zhang, Y.; Richter-Addo, G. B. (2018). Lewis Acid Activation of the Ferrous Heme-NO Fragment toward the N-N Coupling Reaction with NO to Generate N 2 O. Journal of the American Chemical Society (12 ed., vol. 140, pp. 4204-4207).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wei, Y.; Tinoco, A.; Steck, V.; Fasan, R.; Zhang, Y. (2018). Cyclopropanations via Heme Carbenes: Basic Mechanism and Effects of Carbene Substituent, Protein Axial Ligand, and Porphyrin Substitution. Journal of the American Chemical Society (5 ed., vol. 140, pp. 1649-1662).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reed, J. H.; Shi, Y.; Zhu, Q.; Chakraborty, S.; Mirts, E. N.; Petrik, I. D.; Bhagi-Damodaran, A.; Ross, M.; Moënne-Loccoz, P.; Zhang, Y.; Lu, Y. (2017). Manganese and Cobalt in the Nonheme-Metal-Binding Site of a Biosynthetic Model of Heme-Copper Oxidase Superfamily Confer Oxidase Activity through Redox-Inactive Mechanism. Journal of the American Chemical Society (35 ed., vol. 139, pp. 12209-12218).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bhagi-Damodaran, A.; Kahle, M.; Shi, Y.; Zhang, Y.; Ädelroth, P.; Lu, Y. (2017). Insights Into How Heme Reduction Potentials Modulate Enzymatic Activities of a Myoglobin-based Functional Oxidase. Angewandte Chemie - International Edition (23 ed., vol. 56, pp. 6622-6626).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bhagi-Damodaran, A.; Michael, M. A.; Zhu, Q.; Reed, J.; Sandoval, B. A.; Mirts, E. N.; Chakraborty, S.; Moënne-Loccoz, P.; Zhang, Y.; Lu, Y. (2017). Why copper is preferred over iron for oxygen activation and reduction in haem-copper oxidases. Nature Chemistry (3 ed., vol. 9, pp. 257-263).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f.",
+            "url": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f",
+            "urls": [
+             {
+              "url": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f",
+              "anchor_text": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.acs.org/doi/full/10.1021/jacsau.5c00438.",
+            "url": "https://pubs.acs.org/doi/full/10.1021/jacsau.5c00438",
+            "urls": [
+             {
+              "url": "https://pubs.acs.org/doi/full/10.1021/jacsau.5c00438",
+              "anchor_text": "https://pubs.acs.org/doi/full/10.1021/jacsau.5c00438"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.acs.org/doi/abs/10.1021/jacs.4c06103.",
+            "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.4c06103",
+            "urls": [
+             {
+              "url": "https://pubs.acs.org/doi/abs/10.1021/jacs.4c06103",
+              "anchor_text": "https://pubs.acs.org/doi/abs/10.1021/jacs.4c06103"
+             }
+            ]
+           },
+           {
+            "text": "https://www.nature.com/articles/s41467-023-43559-7.",
+            "url": "https://www.nature.com/articles/s41467-023-43559-7",
+            "urls": [
+             {
+              "url": "https://www.nature.com/articles/s41467-023-43559-7",
+              "anchor_text": "https://www.nature.com/articles/s41467-023-43559-7"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.202304880.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.202304880",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.202304880",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/smll.202304880"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202211450.",
+            "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202211450",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202211450",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202211450"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.rsc.org/en/content/articlelanding/2021/sc/d1sc00364j.",
+            "url": "https://pubs.rsc.org/en/content/articlelanding/2021/sc/d1sc00364j",
+            "urls": [
+             {
+              "url": "https://pubs.rsc.org/en/content/articlelanding/2021/sc/d1sc00364j",
+              "anchor_text": "https://pubs.rsc.org/en/content/articlelanding/2021/sc/d1sc00364j"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201909137.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201909137",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201909137",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201909137"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201903455.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201903455",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201903455",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201903455"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.acs.org/doi/10.1021/acscatal.8b04073.",
+            "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b04073",
+            "urls": [
+             {
+              "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b04073",
+              "anchor_text": "https://pubs.acs.org/doi/10.1021/acscatal.8b04073"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.acs.org/doi/abs/10.1021/acscatal.9b00360.",
+            "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.9b00360",
+            "urls": [
+             {
+              "url": "https://pubs.acs.org/doi/abs/10.1021/acscatal.9b00360",
+              "anchor_text": "https://pubs.acs.org/doi/abs/10.1021/acscatal.9b00360"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201807699.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201807699",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201807699",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201807699"
+             }
+            ]
+           },
+           {
+            "text": "https://pubs.acs.org/doi/10.1021/acscatal.8b00543.",
+            "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b00543",
+            "urls": [
+             {
+              "url": "https://pubs.acs.org/doi/10.1021/acscatal.8b00543",
+              "anchor_text": "https://pubs.acs.org/doi/10.1021/acscatal.8b00543"
+             }
+            ]
+           },
+           {
+            "text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201701916.",
+            "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201701916",
+            "urls": [
+             {
+              "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201701916",
+              "anchor_text": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201701916"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "CH 520 Advanced Physical Chemistry/ Quantum Chemistry for Molecules",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CH 669 Applied Quantum Chemistry",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "CH 322 Theoretical Chemistry",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CH 421 Chemical Dynamics",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Yong Zhang",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Yong Zhang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165513",
+          "+12012165513"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

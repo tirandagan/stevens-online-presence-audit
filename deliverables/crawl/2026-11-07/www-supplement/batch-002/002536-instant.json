@@ -1,0 +1,83 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "3.2857 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11080020-2176-0275-0000-764c43bfbc03",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "3.2721 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/strategicplan"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.141.170",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "broken",
+       "status_code": 200,
+       "location": null,
+       "url": "https://assets.stevens.edu/mviowpldu823/5M4QSmLG3bVRahehlAJf53/0774bb4da443410a9b973efc09d7e410/Stevens-2032-Inspired-by-Humanity-Powered-by-Technology-06-2025.pdf",
+       "size": 4288812,
+       "encoded_size": 4288812,
+       "total_transfer_size": 4288812,
+       "fetch_time": "2026-11-08 00:20:56 +00:00",
+       "fetch_timing": {
+        "duration_time": 883,
+        "fetch_start": 0,
+        "fetch_end": 0
+       },
+       "cache_control": {
+        "cachable": true,
+        "ttl": 86400
+       },
+       "checks": {
+        "no_content_encoding": true,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false
+       },
+       "resource_errors": {
+        "errors": null,
+        "warnings": null
+       },
+       "content_encoding": null,
+       "media_type": "application/pdf",
+       "server": "cloudflare",
+       "is_resource": false,
+       "last_modified": {
+        "header": "2025-06-06 18:56:02 +00:00",
+        "sitemap": null,
+        "meta_tag": null
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

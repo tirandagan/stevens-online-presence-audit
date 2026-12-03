@@ -1,0 +1,715 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0562 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0531 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/corporate-partners/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:33 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Partner with Stevens to transform your workforce",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Build the capabilities your organization needs through flexible Stevens programs, or through custom workforce development designed with your leaders and subject matter experts.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dedicated corporate support",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "01 Discover Map the roles, the skills gap, and the business goal.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "02 Co-design Faculty and your experts shape tracks, cases, and projects.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "03 Pilot Run a first cohort on your real problems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "04 Measure Track progress against the skills that matter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "05 Scale Grow to more roles, more teams, more credit.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "20+ corporate partners",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% online and flexible",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Custom programs, built with your experts",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens faculty work with your leaders to design a program for your roles and run it on your real problems. Start with a pilot cohort, see what changes, and scale what works.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Every format is curated to your requirements, from focused intensives to graduate-credit certificates.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What it feels like",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Built for people with full-time jobs: expert-led lessons, hands-on workshops, and projects on your own work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Week 3: Turning a workflow into an AI agent",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A good agent starts with the decision it supports, not the model.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What every partnership includes",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Co-designed with your leaders Stevens faculty and your subject matter experts build it together.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Real experts, real projects Learners work on your problems, with your tools and data.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Built for working professionals On-demand lessons and live workshops, every session recorded.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stackable graduate credit Optional credit that counts toward a Stevens master's degree.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fast to launch We move in weeks, not months.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dedicated corporate care team One advisor for onboarding, enrollment, and learner success.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Accelerated admissions No essays or recommendation letters for your employees.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Aligned with HR and L&D Fits your talent plans, with flexible corporate billing.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Overall from 58 at week 0",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Data Analyst",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cohort 1",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "A scorecard for progress",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "We can also assess learners at the start and again at the end, on the skills your program targets, and share the results as a scorecard for each person and for the cohort.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Projected Employment Growth in Related Occupations (2024–2034)",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "[2] Data Scientists - U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "Data Scientists"
+             }
+            ]
+           },
+           {
+            "text": "[3] Mathematicians & Statisticians - U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+            "url": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+              "anchor_text": "Mathematicians & Statisticians"
+             }
+            ]
+           },
+           {
+            "text": "[5] Operations Research Analysts - U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+            "url": "https://www.bls.gov/ooh/math/operations-research-analysts.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/operations-research-analysts.htm",
+              "anchor_text": "Operations Research Analysts"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "[1] Computer & Information Research Scientists - U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+              "anchor_text": "Computer & Information Research Scientists"
+             }
+            ]
+           },
+           {
+            "text": "[4] Software Developers, QA Analysts & Testers - U.S. Bureau of Labor Statistics, Occupational Outlook Handbook",
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+              "anchor_text": "Software Developers, QA Analysts & Testers"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Prepare for Careers Growing Faster Than Average",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "The fields shown are projected to grow significantly faster than the average occupation through 2034, according to the U.S. Bureau of Labor Statistics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens programs, delivered through our College of Professional Education, are designed to align with this industry demand, equipping your workforce with the technical depth and practical skills employers need to stay competitive in a rapidly evolving landscape.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "By investing in these high-growth disciplines, you're positioning your organization to lead in AI, data, and emerging technologies.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Browse masters degrees and certificates available for your workforce",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "CPE: Designed to Listen to What Employers Need",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Greg Townsend, Assistant Vice President for Alumni and External Relations, explains how Stevens' College of Professional Education delivers customized learning solutions that close the gap between today's workforce and tomorrow's demands.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Our Current Partners",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Each of these companies has a corporate education partnership with Stevens. If your company is not listed, or you are an employer or employee interested in launching a program at your organization, contact us to start the conversation.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Partner with Stevens to transform your workforce",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "PSEG’s partnership with Stevens Institute of Technology is unquestionably one of our company’s most prized relationships – and one that benefits both of our organizations tremendously.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "PSEG and Stevens : Partners in Progress",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Foundation support and joint research expand work in areas such as flexible photoelectronics, sustainable fuels, and energy conversion and storage. Internships, cooperative education, and recruiting connect that work to hires. PSEG gains innovation access and a technical talent pipeline; hundreds of Stevens alumni work across the company today.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to Build the Future of Work Together?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Partner with Stevens to upskill your workforce in data science, AI, and beyond.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Build Expertise in High-Demand Fields",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Develop your workforce's technical and leadership capabilities in disciplines shaping the future.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "BUILT FOR THE FUTURE OF WORK",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A-L",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "BAE Systems",
+            "url": "https://www.baesystems.com/",
+            "urls": [
+             {
+              "url": "https://www.baesystems.com/",
+              "anchor_text": "BAE Systems"
+             }
+            ]
+           },
+           {
+            "text": "Bank of America",
+            "url": "https://www.bankofamerica.com/",
+            "urls": [
+             {
+              "url": "https://www.bankofamerica.com/",
+              "anchor_text": "Bank of America"
+             }
+            ]
+           },
+           {
+            "text": "Bristol-Myers Squibb",
+            "url": "https://www.bms.com/",
+            "urls": [
+             {
+              "url": "https://www.bms.com/",
+              "anchor_text": "Bristol-Myers Squibb"
+             }
+            ]
+           },
+           {
+            "text": "General Dynamics Mission Systems",
+            "url": "https://gdmissionsystems.com/",
+            "urls": [
+             {
+              "url": "https://gdmissionsystems.com/",
+              "anchor_text": "General Dynamics Mission Systems"
+             }
+            ]
+           },
+           {
+            "text": "JP Morgan Chase",
+            "url": "https://www.jpmorganchase.com/",
+            "urls": [
+             {
+              "url": "https://www.jpmorganchase.com/",
+              "anchor_text": "JP Morgan Chase"
+             }
+            ]
+           },
+           {
+            "text": "L3Harris Technologies",
+            "url": "https://www.l3harris.com/",
+            "urls": [
+             {
+              "url": "https://www.l3harris.com/",
+              "anchor_text": "L3Harris Technologies"
+             }
+            ]
+           },
+           {
+            "text": "Langan Engineering",
+            "url": "https://www.langan.com/",
+            "urls": [
+             {
+              "url": "https://www.langan.com/",
+              "anchor_text": "Langan Engineering"
+             }
+            ]
+           },
+           {
+            "text": "Lockheed Martin",
+            "url": "https://www.lockheedmartin.com/",
+            "urls": [
+             {
+              "url": "https://www.lockheedmartin.com/",
+              "anchor_text": "Lockheed Martin"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "M-Z",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "NAWCAD Lakehurst (NAVAIR)",
+            "url": "https://www.navair.navy.mil/lakehurst/",
+            "urls": [
+             {
+              "url": "https://www.navair.navy.mil/lakehurst/",
+              "anchor_text": "NAWCAD Lakehurst (NAVAIR)"
+             }
+            ]
+           },
+           {
+            "text": "Northrop Grumman",
+            "url": "https://www.northropgrumman.com/",
+            "urls": [
+             {
+              "url": "https://www.northropgrumman.com/",
+              "anchor_text": "Northrop Grumman"
+             }
+            ]
+           },
+           {
+            "text": "Picatinny Arsenal",
+            "url": "https://www.army.mil/picatinny/",
+            "urls": [
+             {
+              "url": "https://www.army.mil/picatinny/",
+              "anchor_text": "Picatinny Arsenal"
+             }
+            ]
+           },
+           {
+            "text": "Sandia National Laboratories",
+            "url": "https://www.sandia.gov/",
+            "urls": [
+             {
+              "url": "https://www.sandia.gov/",
+              "anchor_text": "Sandia National Laboratories"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Frequently Asked Questions",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Can Stevens build a custom program for our company?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How quickly can a custom program start?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Do custom programs earn academic credit?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How is progress measured?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Are custom programs delivered online?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What are the IRS criteria for an education assistance program (EAP)?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What are some other benefits of offering tuition reimbursement programs to employees?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is an EAP a good fit for my business?",
+          "main_title": "Partner with Stevens to transform your workforce",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

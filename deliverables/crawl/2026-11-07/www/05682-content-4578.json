@@ -1,0 +1,1960 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1874 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0846 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/jnickers",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:31:33 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Vision for Computer Science Education Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. Program Committee for Data Science Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Research Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Tenure Committee for Full Professor Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Student Managed Investment Fund Advisory Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review Committee on Promotion and Tenure Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Dean Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University Promotion and Tenure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hanlon Advisory Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Nominations Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Nominations Committee for Full Professor Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for Tenure stream positions in Information Systems Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MSIS program committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University Strategic Planning Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for the Vice Provost of Research Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Board of Advisors Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Tenure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provost Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for the Vice President for Information Technology and Chief Information Officer Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dean's Committee of the School of Business Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Meeting of the deans/associate deans of research Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nominating Committee for promotion to Full Professor Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bi-weekly meeting of the deans/associate deans of research Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board of Trustees Investment Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. Program Committee for Business Administration Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schulman Chair Search Committee Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Society of Automotive Engineers Analyst",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM Collective Intelligence Conference Member of the Steering Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A Research Coordination Network to Converge Research on Work in the Age of Increased Automation co-PI",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HICSS Doctoral Consortium Mentor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Web Conference Senior Program Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AOM Doctoral Consortium Mentoring",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Collective Intelligence Conference Member of the Steering Committee",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Pica9 Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alphabet Consultant/Tester",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HICSS Minitrack Co-Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pica9 Board Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AIS – Association for Information Systems Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AOM – Academy of Management Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "ACM Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AAAI Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "NSF: Exploring Design and Evaluation Space through Crowds and Communities",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF: Collaborative Research: Understandingand Improving Implicit Coordination in",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peer Production Networks, with Deborah Gordon, Stanford.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF: Planning to study automation and the future of news production with Kevin Crowston(PI), Keren Henderson(co-PI, Syracuse), and Lydia B. Chilton (co-PI, Columbia)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF: A Research Coordination Network to Converge Research on the Socio-Technological Landscape of Work in the Age of Increased Automation. with Kevin Crowston (PI, Syracuse), and Ingrid M. Erickson (Co-PI, Syracuse)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Nickerson, J. (2020). Remixing Systems: Collective design through modification. Handbook of Digital Innovation. Edward Elgar Publishing.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Erickson, I.; Pine, K.; Elmholdt, K.; Nickerson, J.; Waardenburg, L.; Lebovitz, S. (2024). Data Work as an Organizational Subject: Crafting a Future Research Agenda. Academy of Management Proceedings (1 ed., vol. 2024). Academy of Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, S.; Menon, S.; Long, T.; Henderson, K.; Li, D.; Crowston, K.; Hansen, M.; Nickerson, J.; Chilton, L. B. (2024). ReelFramer: Human-AI Co-Creation for News-to-Video Translation. Proceedings of the CHI Conference on Human Factors in Computing Systems (vol. 16, pp. 1-20). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Nickerson, J.; Saltz, J.; Seidel, S. (2023). AI, Organizing, and Management in 2023. Proceedings of the Annual Hawaii International Conference on System Sciences (vol. 2023, pp. 5241).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Petridis, S.; Diakopoulos, N.; Crowston, K.; Hansen, M.; Henderson, K.; Jastrzebski, S.; Nickerson, J.; Chilton, L. B. (2023). Anglekindling: Supporting journalistic angle ideation with large language models. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1--16).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, S.; Yan, B.; Herve, J.; Nickerson, J. (2023). The Work Ecosystem: Software Technology Diversity and the Value of Occupations. Occupations as Systems of Technology Skills: The Role of Modularity and Connectedness. Academy of Management Meetings Proceedings. Academy of Management Meetings Proceedings.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Zhang, S. (2023). Generative AI in Knowledge Work. Leading and Managing in the Digital Era.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, S.; Nickerson, J. V. (2023). Understanding and Predicting Changes in the Occupation Ecosystem. Shiyan Zhang. Leading and Managing in the Digital Era.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Wang, S.; Chilton, L. B. (2023). Ideating with Text and Image Models by Treating Data as Material. Data as a Material for Design: Alternative Narratives, Divergent Pathways, and Future Directions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, S.; Chilton, L.; Nickerson, J. V. (2023). Writing with Generative AI: Multi-modal and multi-dimensional tools for journalists. The Second Workshop on Intelligent and Interactive Writing Assistants at ACM CHI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Nickerson, J.; Saltz, J.; Seidel, S. (2022). AI, Organizing, and Management. Proceedings of the Annual Hawaii International Conference on System Sciences (vol. 2022, pp. 5911--5912).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Seidel, S.; Yepes, G.; Berente, N. (2022). Design Principles for Coordination in the Metaverse (vol. 2022). Academy of Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, S.; Nickerson, J. (2022). The Coevolution of Tasks and Technologies. Academy of Management Proceedings (1 ed., vol. 2022). Academy of Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Nickerson, J.; Yepes, G. (2022). Designing the Metaverse. Proceedings of the Annual Hawaii International Conference on System Sciences. Hawaii International Conference on System Sciences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Nickerson, J.; Saltz, J.; Lindberg, A. (2022). Introduction to the Minitrack on AI, Organizing, and Management. Proceedings of the Annual Hawaii International Conference on System Sciences. Hawaii International Conference on System Sciences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, L. N.; Mai, F.; Yan, B.; Nickerson, J. (2021). The Effect of Learning Machines on Online Community Governance. Workshop on Information Technologies and Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, S.; Nickerson, J. (2021). Occupation Modularity and the Work Ecosystem. International Conference on Information Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Nickerson, J.; Saltz, J.; Seidel, S. (2021). AI, Organizing, and management. Proceedings of the 54th Hawaii International Conference on System Sciences (pp. 5493--5494).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, S.; Nickerson, J. (2021). The Coevolution of Tasks and Technologies. ACM Collective Intelligence.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Nickerson, J.; Saltz, J.; Seidel, S. (2021). AI, organizing, and management. Proceedings of the Annual Hawaii International Conference on System Sciences (vol. 2020-January, pp. 5493-5494).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, L.; Mai, F.; Gordon, D. M.; Nickerson, J. (2020). Bursty coordination in online communities. 40th International Conference on Information Systems, ICIS 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gerber, E. M.; Nickerson, J.; Dontcheva, M.; Dabbish, L.; Hill, C. (2019). Collective innovation. Proceedings of the ACM Conference on Computer Supported Cooperative Work, CSCW (pp. 106-110).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nagasamudram, R.; Nickerson, J. (2019). Experiments in Collective Design. DESRIST.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Lei (Nico) Zheng; Albano, C. M. (2019). Knowledge Production by Collectives Composed of Humans and Machines. Collective Intelligence.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Zheng, L. N.; Albano, C. M. (2019). Steps toward Understanding the Design and Evaluation Spaces of Bot and Human Knowledge Production Systems. Wiki Workshop.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Xiao, L.; Nickerson, J. (2019). Imperatives in Past Online Discussions: Another Helpful Source for Community Newcomers?. Proceedings of the 52nd Hawaii International Conference on System Sciences. scholarspace.manoa.hawaii.edu.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, L.; Mai, F.; Gordon, D.; Nickerson, J. (2018). Bursty Coordination in Online Communities. Workshop on Information Technology and Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lei (Nico) Zheng; Mai, F.; Gordon, D. M.; Nickerson, J. (2018). Bursty Coordination in Online Communities. Workshop on Information in Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Zhang, S.; zur Muehlen, M. (2018). Designing Work. Workshop on Power Struggles in the Digital Economy at CSCW.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Han, Y.; Nickerson, J. (2018). Novelty and Diversity: Remixing with Human-based Search Algorithms. International Conference on Information Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nagasamudram, R.; Mazumdar, A.; Nickerson, J. (2018). Towards a System for Experimenting with Remixing. The Industrial Internet of Things: New Perspectives on HCI and CSCW within Industry Settings, a workshop at CSC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Creamer, G.; Ren, Y.; Nickerson, J. (2013). Impact of dynamic corporate news networks on asset return and volatility. 2013 International conference on social computing (pp. 809--814).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Creamer, G.; Ren, Y.; Sakamoto, Y.; Nickerson, J. (2013). News and sentiment analysis of the european market with a hybrid expert weighting algorithm. 2013 International Conference on Social Computing (pp. 391--396).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Creamer, G.; Ren, Y.; Nickerson, J. (2011). News, Corporate Network and Price Discovery. Workshop on Information in Networks (WIN). NYU Stern.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Blake, M. B.; Sliva, A. L.; zur Muehlen, M.; Nickerson, J.; Sprague, R. (2007). Binding Now or Binding Later: The Performance of UDDI Registries. Proceedings of the 40th Hawaii International Conference on System Sciences (HICSS-40). Waikoloa, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corter, J. E.; Nickerson, J.; Esche, S.; Chassapis, C. (2004). Remote versus hands-on labs: A comparative study. Proceedings - Frontiers in Education Conference, FIE (vol. 2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; zur Muehlen, M.; King, J. L.; Lyytinen, K. (2003). Defending the Spirit of the Web: Conflicts in the Internet Standards Process. Workshop on Standard Making: A Critical Research Frontier for Information Systems (pp. 327-343). Seattle, WA.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://dx.doi.org/10.5465/amproc.2024.15887symposium.",
+            "url": "http://dx.doi.org/10.5465/amproc.2024.15887symposium",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.5465/amproc.2024.15887symposium",
+              "anchor_text": "http://dx.doi.org/10.5465/amproc.2024.15887symposium"
+             }
+            ]
+           },
+           {
+            "text": "https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.212bp.",
+            "url": "https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.212bp",
+            "urls": [
+             {
+              "url": "https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.212bp",
+              "anchor_text": "https://journals.aom.org/doi/abs/10.5465/AMPROC.2023.212bp"
+             }
+            ]
+           },
+           {
+            "text": "http://dx.doi.org/10.5465/ambpp.2022.15178abstract.",
+            "url": "http://dx.doi.org/10.5465/ambpp.2022.15178abstract",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.5465/ambpp.2022.15178abstract",
+              "anchor_text": "http://dx.doi.org/10.5465/ambpp.2022.15178abstract"
+             }
+            ]
+           },
+           {
+            "text": "http://dx.doi.org/10.5465/ambpp.2022.17122abstract.",
+            "url": "http://dx.doi.org/10.5465/ambpp.2022.17122abstract",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.5465/ambpp.2022.17122abstract",
+              "anchor_text": "http://dx.doi.org/10.5465/ambpp.2022.17122abstract"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Conference Proceeding",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Lindberg, A.; Nickerson, J.; Saltz, J.; Seidel, S. (2021). AI, organizing, and management. Proceedings of the Annual Hawaii International Conference on System Sciences (vol. 2020-January, pp. 5493-5494).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Seidel, S.; Nickerson, J. (2020). AI & Organizing. Proceedings of the Annual Hawaii International Conference on System Sciences (vol. 2020-January, pp. 5159).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Lazar, M.; Mateja, D.; Lifshitz-Assaf, H.; Yoo, Y.; Ding, M.; Nickerson, J.; Wolfson, B.; Cheng, Z.; Lee, D.; Tambe, P.; Cao, X. (2023). Innovation in the Digital Age: Expanding the Boundaries of the Creative Process with Generative AI. Academy of Management Proceedings (1 ed., vol. 2023). Academy of Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, L.; Mai, F.; Yan, B.; Nickerson, J. (2023). Stigmergy in Open Collaboration: An Empirical Investigation Based on Wikipedia. Journal of Management Information Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kyriakou, H.; Nickerson, J.; Majschrzak, A. (2022). Novelty and the Structure of Design Landscapes: A Relational View of Online Innovation Communities. MIS Quarterly (3 ed., vol. 46, pp. 1691-1720).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ren, J.; Dong, H.; Popovic, A.; Sabnis, G.; Nickerson, J. (2022). Digital platforms in the news industry: how social media platforms impact traditional media news viewership. European Journal of Information Systems (pp. 1-18). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dong, H.; Ren, J.; Padmanabhan, B.; Nickerson, J. (2022). How are social and mass media different in relation to the stock market? A study on topic coverage and predictive value. Information & Management (2 ed., vol. 59, pp. 103588). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ren, J.; Dong, H.; Padmanabhan, B.; Nickerson, J. (2021). How does social media sentiment impact mass media sentiment? A study of news in the financial markets. Journal of the Association for Information Science and Technology (9 ed., vol. 72, pp. 1183-1197).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Lindberg, A.; Lyytinen, K.; Martinez, B.; Nickerson, J. (2020). Artificial Intelligence and Video Game Creation: A Framework for the New Logic of Autonomous Design. Journal of Digital Social Research (3 ed., vol. 2, pp. 126--157).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lindberg, A.; Seidel, S.; Nickerson, J. (2020). Introduction to the Minitrack on AI and Organizing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, M.; Marsh, J. K.; Nickerson, J.; Kleinberg, S. (2020). How causal information affects decisions. Cognitive Research: Principles and Implications (1 ed., vol. 5).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Lindberg, A.; Lyytinen, K.; Nickerson, J. (2020). Artificial Intelligence and Video Game Creation: A framework for the new logic of autonomous design. Journal of Digital Social Research (3 ed., vol. 2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Han, Y.; Ozturk, P.; Nickerson, J. (2020). Leveraging the Wisdom of Crowd to Address Societal Challenges: Revisiting the Knowledge Reuse Process for Innovation through Analytics. Journal of the Association for Information Systems (5 ed., vol. 21).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lyytinen, K.; Nickerson, J.; King, J. L. (2020). Metahuman systems = humans + machines that learn. Journal of Information Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zheng, L.; Albano, C. M.; Vora, N. M.; Mai, F.; Nickerson, J. (2019). The roles bots play in Wikipedia. Proceedings of the ACM on Human-Computer Interaction (CSCW ed., vol. 3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, K.; Nickerson, J. (2019). A Wikipedia-based Method to Support Creative Idea Generation: The Role of Stimulus Relatedness. Journal of Management Information Systems (4 ed., vol. 36, pp. 1284-1312).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ren, J.; Nickerson, J. (2019). Arousal, valence, and volume: how the influence of online review characteristics differs with respect to utilitarian and hedonic products. European Journal of Information Systems (3 ed., vol. 28, pp. 272-290). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Lindberg, A.; Lyytinen, K.; Nickerson, J. (2019). Autonomous tools and design: A triple-loop approach to human-machine learning. Communications of the ACM (1 ed., vol. 62, pp. 50-57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Lindberg, A.; Lyytinen, K.; Nickerson, J. (2018). Autonomous tools and design: a triple-loop approach to human-machine learning. Communications of the ACM (1 ed., vol. 62, pp. 50--57). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Seidel, S.; Berente, N.; Martinez, B.; Lindberg, A.; Lyytinen, K.; Nickerson, J. (2018). Autonomous tools in system design: Reflective practice in ubisofts ghost recon wildlands project. Computer (10 ed., vol. 51, pp. 16-23).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Creamer, G.; Ren, Y.; Sakamoto, Y.; Nickerson, J. (2016). A textual analysis algorithm for the equity market: The European case. The Journal of Investing (3 ed., vol. 25, pp. 105--116). Institutional Investor Journals Umbrella.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Corter, J. E.; Esche, S.; Chassapis, C. (2007). A model for evaluating the effectiveness of remote engineering laboratories and simulations in education. Computers and Education (3 ed., vol. 49, pp. 708-725).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corter, J. E.; Nickerson, J.; Esche, S.; Chassapis, C.; Im, S.; Ma, J. (2007). Constructing reality: A study of remote, hands-on, and simulated laboratories. ACM Transactions on Computer-Human Interaction (2 ed., vol. 14).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; zur Muehlen, M. (2006). The Ecology of Standards Processes: Lessons from Internet Standardization. MIS Quarterly (Special Issue ed., vol. 30, pp. 467-488).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Nickerson, J.; Swenson, K. D. (2005). Developing Web Services Choreography Standards - The Case of REST vs. SOAP. Decision Support Systems (1 ed., vol. 40, pp. 9-29).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://dx.doi.org/10.5465/amproc.2023.18876symposium.",
+            "url": "http://dx.doi.org/10.5465/amproc.2023.18876symposium",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.5465/amproc.2023.18876symposium",
+              "anchor_text": "http://dx.doi.org/10.5465/amproc.2023.18876symposium"
+             }
+            ]
+           },
+           {
+            "text": "https://www.tandfonline.com/doi/full/10.1080/07421222.2023.2229119.",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/07421222.2023.2229119",
+            "urls": [
+             {
+              "url": "https://www.tandfonline.com/doi/full/10.1080/07421222.2023.2229119",
+              "anchor_text": "https://www.tandfonline.com/doi/full/10.1080/07421222.2023.2229119"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Magazine/Trade Publication",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Aroyo, L.; Dumitrache, A.; Simperl, E.; Lease, M.; Michelucci, P.; Nickerson, J. (2018). Reports of the workshops held at the sixth AAAI conference on human computation and crowdsourcing. AI Magazine (4 ed., vol. 39, pp. 57). Association for the Advancement of Artificial Intelligence.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Technical Report",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Eley, T.; King, J. L.; Lyytinen, K.; Nickerson, J.. Implications of Off-road Automation for On-road Automated Driving Systems. SAE International.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Lyytinen, K.; King, J. (2022). Automated Vehicles: A Human/Machine Co-learning Perspective. Society of Automotive Engineers.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Jeffrey Nickerson",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Emeritus - Faculty",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-5385",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Jeffrey Nickerson",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168124",
+          "+12012168124"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

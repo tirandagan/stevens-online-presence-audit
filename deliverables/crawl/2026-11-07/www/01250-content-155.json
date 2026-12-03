@@ -1,0 +1,1774 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0208 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0165 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 15:11:31 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          },
+          {
+           "text": "Application Requirements",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Recommended Coursework",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Average GPA and Test Scores",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "View the Admissions Timeline",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Viewing your Application via the Stevens Applicant Portal",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Homeschool Applicants",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "English Language Requirement for International Applicants",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Nondiscrimination Policy",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Contact Us",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Introduction",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "If you’re a high school senior, you’re in the midst of a very intense process — so we’ll try to make this as easy for you as possible. Find all you need to know about important dates, application requirements and plans, the coursework we look for on your transcript and other steps in applying to Stevens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A first-year application should be submitted if you are a current high school student, or a high school graduate that has not been enrolled in a college or university since graduation. This includes students that have earned college credits through a high school and/or dual-enrollment curriculum.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Learn more about Important Dates and application plans on the Admissions Timeline.",
+            "url": "https://www.stevens.edu/page-basic/first-year-application-plans",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/page-basic/first-year-application-plans",
+              "anchor_text": "application plans"
+             },
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+              "anchor_text": "Admissions Timeline"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Submit the following to apply for admission to Stevens:",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Official high school transcript*",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Test-optional through Fall 2029 first year student applicants. If you choose to submit test scores, you may self-report them on your application portal. Applicants to Music or Visual Arts & Technology, a portfolio is strongly encouraged.",
+            "url": "https://www.stevens.edu/page-basic/submit-your-test-scores",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/page-basic/submit-your-test-scores",
+              "anchor_text": "Test-optional"
+             },
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/portfolio-submission",
+              "anchor_text": "portfolio"
+             }
+            ]
+           },
+           {
+            "text": "Essay (included on your application)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Two letters of recommendation (teacher or school counselor recommendation preferred)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "*Official transcripts and recommendation letters must be submitted electronically from the institutions (via the Common App or Coalition app) or by email to [email protected]. Stevens cannot accept transcripts or recommendation letters submitted by students as official.",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           },
+           {
+            "text": "The Accelerated Pre-Medicine Program requires a Regular Decision application, but the deadline for submitting the application and all required materials is November 1.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "A completed application either via the Common Application or Coalition Application",
+            "url": "https://apply.commonapp.org/login?ma=258",
+            "urls": [
+             {
+              "url": "https://apply.commonapp.org/login?ma=258",
+              "anchor_text": "Common Application"
+             },
+             {
+              "url": "https://app.scoir.com/app/signup",
+              "anchor_text": "Coalition Application"
+             }
+            ]
+           },
+           {
+            "text": "$75 application fee",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Here are additional components of the application:",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Admissions Interview - Optional for all applicants. Please note Accelerated Pre-Medicine and Pre-Law program have separate interview requirements. For more information, check out Your Guide to Admissions Interviews.",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+              "anchor_text": "Admissions Interview"
+             },
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/5fdsbJeEbi1DNAnJynmdRr/f4e7383008ebe082f7ccb69298e47798/Admissions_Interviews_Guide__1_.pdf",
+              "anchor_text": "Your Guide to Admissions Interviews"
+             }
+            ]
+           },
+           {
+            "text": "Campus Visit - recommended for all applicants",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+              "anchor_text": "Campus Visit"
+             }
+            ]
+           },
+           {
+            "text": "Federal Application for Student Aid (FAFSA) * - required if you wish to be considered for need-based Stevens aid, federal aid or state aid",
+            "url": "https://www.stevens.edu/admissions/tuition-financial-aid/applying-aid",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admissions/tuition-financial-aid/applying-aid",
+              "anchor_text": "Federal Application for Student Aid (FAFSA)"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "College Scholarship Service Profile (CSS Profile) - required if you wish to be considered for Stevens financial aid",
+            "url": "https://www.stevens.edu/admissions/tuition-financial-aid/applying-aid",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admissions/tuition-financial-aid/applying-aid",
+              "anchor_text": "College Scholarship Service Profile (CSS Profile)"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Recommended Coursework",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Your academic record should show satisfactory performance in the following areas, depending upon your chosen major of study.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For Engineering, Computer Science and the Applied Sciences:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Four years of English.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Four years of mathematics (one year of algebra; one year of geometry; one year of pre-calculus; and one year of calculus).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Three years of lab science (biology, chemistry and physics).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Four years of mathematics (two years of algebra; one year of geometry; and one year of pre-calculus). Applicants to the Quantitative Finance program should have more extensive preparation in high school math with one year of calculus.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Three years of lab science (two of which must include biology, chemistry or physics).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For the Humanities, Arts and Social Sciences:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Three years of mathematics (two years of algebra and one year of geometry). Applicants to the Quantitative Social Science and Science, Technology & Society program should have more extensive preparation in high school math with one year of pre-calculus.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "One year of lab science (either physics, chemistry or biology). Applicants to the Quantitative Social Science program should have two years of lab science (biology, chemistry and/or physics). Applicants to the Science, Technology & Society program should have more extensive preparation in high school science with three years of lab science (biology, chemistry and physics).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you’re planning to pursue a secondary concentration in math or science, you should have more extensive preparation in high school math and lab science coursework.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For the Accelerated Pre-Medicine Program:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Four years of college prep mathematics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "We encourage you to pursue AP Biology and AP Chemistry, if possible.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you are applying to our Accelerated Pre-Medicine or Pre-Law programs, test scores must still be submitted. For Accelerated Pre-Medicine, applicants must achieve a combined SAT score of 1400 (critical reading and math) or ACT composite (with science section) of 32 in one sitting. Standardized tests must be completed prior to the November 1 application deadline and results must be submitted to Stevens via the testing agency to be considered in our review.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "For Business:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Average GPA and Test Scores",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens has no minimum GPA or test score requirement. Successful applicants in recent incoming classes had an average GPA of 3.8 (out of 4.0) and SAT scores in the range of 1380 to 1505. GPAs and test scores are only two indicators of your potential success at Stevens. We consider all of your application materials in making our admissions decisions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology will be extending its SAT/ACT test optional policy, with some exceptions, for first-year and transfer applicants for entry terms through Fall 2029. The test optional policy will be re-evaluated after this period.",
+            "url": "https://www.stevens.edu/page-basic/submit-your-test-scores",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/page-basic/submit-your-test-scores",
+              "anchor_text": "test optional policy"
+             }
+            ]
+           },
+           {
+            "text": "If you are applying to our Accelerated Pre-Medicine or Pre-Law programs, test scores must still be submitted.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Viewing your Application via the Stevens Applicant Portal",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "After submitting your application, you will have access to your Stevens Applicant porta l. On your portal, you can view your application checklist, admission decision and all information relevant to your Stevens application. You will receive an email whenever an update is available on your portal.",
+            "url": "https://undergradadmissions.stevens.edu/account/login?r=https%3a%2f%2fundergradadmissions.stevens.edu%2fapply%2fstatus",
+            "urls": [
+             {
+              "url": "https://undergradadmissions.stevens.edu/account/login?r=https%3a%2f%2fundergradadmissions.stevens.edu%2fapply%2fstatus",
+              "anchor_text": "Stevens Applicant porta"
+             }
+            ]
+           },
+           {
+            "text": "Once your application has been submitted, you will receive an acknowledgement from our office indicating that we received your application. Stevens will communicate with you via email to follow up on required supporting documents and other requests relevant to your application. When you submit an application for admission, you will be opted in to receive email communications from the Office of Undergraduate Admissions to ensure that we can communicate effectively with you about the application process.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Office of Undergraduate Admissions will notify you of our admission decision by the date listed on the admissions timeline. If you’re admitted, you can then use your student portal to view financial aid information, reply to your offer of admission, and access enrollment documents.",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+              "anchor_text": "admissions timeline"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "GO TO THE STEVENS APPLICANT PORTAL",
+            "url": "https://undergradadmissions.stevens.edu/account/login?r=https%3a%2f%2fundergradadmissions.stevens.edu%2fapply%2fstatus",
+            "urls": [
+             {
+              "url": "https://undergradadmissions.stevens.edu/account/login?r=https%3a%2f%2fundergradadmissions.stevens.edu%2fapply%2fstatus",
+              "anchor_text": "GO TO THE STEVENS APPLICANT PORTAL"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Homeschool Applicants",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "To apply as a homeschool applicant, follow the same steps to apply as all Stevens first-year applicants. You do not have to present an equivalency diploma when you apply but if you are admitted, you will need to present proof of graduation before you enroll. Proof can be:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A certificate of completion considered the equivalent of a high school diploma in your home state",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Results from a GED or high school diploma equivalency test",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "A homeschool diploma",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "English Language Requirement for International Applicants",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "All applicants must be capable of successfully completing a Stevens humanities course, which is required each semester. For that purpose, English language competence is generally indicated by one of the following:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Test of English as a Foreign Language (TOEFL) new minimum score of 4 iBT (old minimum score of 80)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IELTS minimum overall score of 6.0",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Duolingo English Test minimum score of 105",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pearson PTE Academic Test minimum score of 53",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SAT 1 Evidence-Based Reading & Writing minimum score of 550",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "English proficiency waivers may be granted on a case by case basis for international students who have studied in the US for at least 3 years from the time of your application. Please contact the admissions office after submitting your application to request a waiver.",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "contact the admissions"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Native English speaker.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Nondiscrimination Policy",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens provides equal employment and makes the benefits and services of its educational and research programs available to employees and students without discrimination on the basis of any individual's race, color, sex, pregnancy or pregnancy-related condition, religion, creed, national origin (including ancestry), citizenship status, physical or mental disability, age, marital status, sexual orientation, gender identity or expression, veteran or military status (including special disabled veteran, Vietnam-era veteran or recently separated veteran), predisposing genetic characteristics, domestic violence victim status, or any other characteristic protected by an applicable law (each, a \"Protected Characteristic\").",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Office of Undergraduate Admissions",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "For questions about the application process, please feel free to contact us. Our admissions counselors and staff are here to assist you.",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+              "anchor_text": "Our admissions counselors and staff"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Ruesterholz Admissions Center",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1 Castle Point Terrace",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hoboken, NJ 07030",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "p. 201.216.5194",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "e. [email protected]",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           },
+           {
+            "text": "f. 201.216.8348",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "First-Year Applicants",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Explore Our Application Paths",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "First Year Application Plans",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-application-plans",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-application-plans",
+              "anchor_text": "First Year Application Plans"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Application Requirements",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "View the Admissions Timeline",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "View the Admissions Timeline",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "View the Admissions Timeline",
+            "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+              "anchor_text": "View the Admissions Timeline"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Contact Us",
+          "main_title": "First-Year Applicants",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

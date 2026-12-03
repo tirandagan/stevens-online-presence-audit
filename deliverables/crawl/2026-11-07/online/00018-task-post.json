@@ -1,0 +1,40 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0695 sec.",
+ "cost": 0.18,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20100,
+   "status_message": "Task Created.",
+   "time": "0.0049 sec.",
+   "cost": 0.18,
+   "result_count": 0,
+   "path": [
+    "v3",
+    "on_page",
+    "task_post"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "task_post",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": null
+  }
+ ]
+}

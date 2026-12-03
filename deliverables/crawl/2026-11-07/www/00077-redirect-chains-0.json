@@ -1,0 +1,404 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "1.0759 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "1.0726 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "redirect_chains"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "redirect_chains",
+    "limit": 1000,
+    "offset": 0,
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "total_items_count": 9,
+     "items_count": 9,
+     "items": [
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "page_to": "/office-president/the-presidents-distinguished-lecture-series",
+         "link_from": "https://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "link_to": "https://www.stevens.edu/office-president/the-presidents-distinguished-lecture-series",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "page_to": "/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "link_from": "http://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "link_to": "https://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+         "dofollow": true,
+         "page_from_scheme": "http",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/about-stevens/rankings-and-recognition",
+         "page_to": "/page-branding-landing/rankings-recognition",
+         "link_from": "https://www.stevens.edu/about-stevens/rankings-and-recognition",
+         "link_to": "https://www.stevens.edu/page-branding-landing/rankings-recognition",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": null
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/about-stevens/rankings-and-recognition",
+         "page_to": "/about-stevens/rankings-and-recognition",
+         "link_from": "http://www.stevens.edu/about-stevens/rankings-and-recognition",
+         "link_to": "https://www.stevens.edu/about-stevens/rankings-and-recognition",
+         "dofollow": true,
+         "page_from_scheme": "http",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 307
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "page_to": "/page-basic/english-language-proficiency-policy",
+         "link_from": "https://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "link_to": "https://www.stevens.edu/page-basic/english-language-proficiency-policy",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": null
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "page_to": "/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "link_from": "http://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "link_to": "https://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+         "dofollow": true,
+         "page_from_scheme": "http",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 307
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/cloudstorage",
+         "page_to": "/initiatives/cloud-storage-service-consolidation-initiative",
+         "link_from": "https://www.stevens.edu/cloudstorage",
+         "link_to": "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/cloudstorage",
+         "page_to": "/cloudstorage",
+         "link_from": "http://www.stevens.edu/cloudstorage",
+         "link_to": "https://www.stevens.edu/cloudstorage",
+         "dofollow": true,
+         "page_from_scheme": "http",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/commencement",
+         "page_to": "/student-life/commencement",
+         "link_from": "https://www.stevens.edu/commencement",
+         "link_to": "https://www.stevens.edu/student-life/commencement",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/campus-life/commencement",
+         "page_to": "/commencement",
+         "link_from": "https://www.stevens.edu/campus-life/commencement",
+         "link_to": "https://www.stevens.edu/commencement",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/governance-and-policy/digital-copyright-and-dmca",
+         "page_to": "/it/governance-policy-standards/digital-copyright-and-dmca",
+         "link_from": "https://www.stevens.edu/governance-and-policy/digital-copyright-and-dmca",
+         "link_to": "https://www.stevens.edu/it/governance-policy-standards/digital-copyright-and-dmca",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/directory/information-technology/cyber-security-and-information-security/digital-copyright-and-dmca",
+         "page_to": "/governance-and-policy/digital-copyright-and-dmca",
+         "link_from": "https://www.stevens.edu/directory/information-technology/cyber-security-and-information-security/digital-copyright-and-dmca",
+         "link_to": "https://www.stevens.edu/governance-and-policy/digital-copyright-and-dmca",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/initiatives/cloud-storage-service-consolidation-initiative",
+         "page_to": "/it/programs-projects/cloud-storage-service-consolidation-initiative",
+         "link_from": "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative",
+         "link_to": "https://www.stevens.edu/it/programs-projects/cloud-storage-service-consolidation-initiative",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/cloudstorage",
+         "page_to": "/initiatives/cloud-storage-service-consolidation-initiative",
+         "link_from": "https://www.stevens.edu/cloudstorage",
+         "link_to": "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/cloudstorage",
+         "page_to": "/cloudstorage",
+         "link_from": "http://www.stevens.edu/cloudstorage",
+         "link_to": "https://www.stevens.edu/cloudstorage",
+         "dofollow": true,
+         "page_from_scheme": "http",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/school-engineering-science/departments/systems-enterprises",
+         "page_to": "/school-engineering-science/departments/systems-engineering",
+         "link_from": "https://www.stevens.edu/school-engineering-science/departments/systems-enterprises",
+         "link_to": "https://www.stevens.edu/school-engineering-science/departments/systems-engineering",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/school-systems-enterprises",
+         "page_to": "/school-engineering-science/departments/systems-enterprises",
+         "link_from": "https://www.stevens.edu/school-systems-enterprises",
+         "link_to": "https://www.stevens.edu/school-engineering-science/departments/systems-enterprises",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      },
+      {
+       "is_redirect_loop": false,
+       "chain": [
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/tuition-fees-and-costs",
+         "page_to": "/admission-aid/tuition-financial-aid",
+         "link_from": "https://www.stevens.edu/tuition-fees-and-costs",
+         "link_to": "https://www.stevens.edu/admission-aid/tuition-financial-aid",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 200
+        },
+        {
+         "type": "redirect",
+         "domain_from": "www.stevens.edu",
+         "domain_to": "www.stevens.edu",
+         "page_from": "/admissions/tuition-financial-aid/tuition-fees-costs",
+         "page_to": "/tuition-fees-and-costs",
+         "link_from": "https://www.stevens.edu/admissions/tuition-financial-aid/tuition-fees-costs",
+         "link_to": "https://www.stevens.edu/tuition-fees-and-costs",
+         "dofollow": true,
+         "page_from_scheme": "https",
+         "page_to_scheme": "https",
+         "direction": "internal",
+         "is_broken": false,
+         "is_link_relation_conflict": false,
+         "page_to_status_code": 308
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

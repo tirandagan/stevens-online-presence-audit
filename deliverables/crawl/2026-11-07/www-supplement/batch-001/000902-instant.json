@@ -1,0 +1,237 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "1.3923 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072108-2176-0275-0000-b912991ad47b",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "1.3622 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/contact-us-library/visiting-the-library"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.141.170",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "html",
+       "status_code": 200,
+       "location": null,
+       "url": "https://library.stevens.edu/home",
+       "meta": {
+        "title": "Samuel C. Williams Library - Home - Stevens Library at Stevens Institute of Technology",
+        "charset": 65001,
+        "follow": true,
+        "generator": null,
+        "htags": {
+         "h1": [
+          "Home: Samuel C. Williams Library"
+         ],
+         "h3": [
+          "VISITING THE LIBRARY",
+          "Library Renovations 2026-2027",
+          "Our Instagram handle has changed to @stevens.library! Follow us!",
+          "Library Workshop Recordings",
+          "Colonel John Stevens & Early America and Hoboken Lecture 1776-1825",
+          "Saving the Last Scraps: Preserving the History of the Embroidery & Lace Industry in New Jersey",
+          "Recently Digitized Historical Collections",
+          "Find",
+          "Research Help",
+          "Services",
+          "Contact Us"
+         ],
+         "h4": [
+          "Research Help",
+          "Reserve a Study Space",
+          "Tech at the Library",
+          "Borrow, Renew, and Return Library Materials"
+         ]
+        },
+        "description": null,
+        "favicon": "https://web.stevens.edu/cobranding/v3/assets/favicon/favicon-32x32.png",
+        "meta_keywords": null,
+        "canonical": null,
+        "internal_links_count": 36,
+        "external_links_count": 16,
+        "inbound_links_count": 0,
+        "images_count": 8,
+        "images_size": 0,
+        "scripts_count": 11,
+        "scripts_size": 0,
+        "stylesheets_count": 0,
+        "stylesheets_size": 0,
+        "title_length": 86,
+        "description_length": 0,
+        "render_blocking_scripts_count": 5,
+        "render_blocking_stylesheets_count": 7,
+        "cumulative_layout_shift": 0,
+        "meta_title": null,
+        "content": {
+         "plain_text_size": 956,
+         "plain_text_rate": 0.009106930221481305,
+         "plain_text_word_count": 153,
+         "automated_readability_index": 7.522717086834735,
+         "coleman_liau_readability_index": 10.814640522875813,
+         "dale_chall_readability_index": 8.179050606909431,
+         "flesch_kincaid_readability_index": 56.18275210084036,
+         "smog_readability_index": 11.062562989136584,
+         "description_to_content_consistency": null,
+         "title_to_content_consistency": 0.699999988079071,
+         "meta_keywords_to_content_consistency": null
+        },
+        "deprecated_tags": null,
+        "duplicate_meta_tags": [
+         "viewport"
+        ],
+        "spell": null,
+        "social_media_tags": {
+         "og:title": "Stevens Library: Home: Samuel C. Williams Library",
+         "og:description": "Stevens Library: Home: Samuel C. Williams Library",
+         "og:type": "website",
+         "og:url": "https://library.stevens.edu/c.php?g=1316694&p=9681698",
+         "twitter:card": "summary_large_image",
+         "twitter:site": "@springshare"
+        }
+       },
+       "page_timing": {
+        "time_to_interactive": 226,
+        "dom_complete": 226,
+        "largest_contentful_paint": 0,
+        "first_input_delay": 0,
+        "connection_time": 100,
+        "time_to_secure_connection": 126,
+        "request_sent_time": 0,
+        "waiting_time": 0,
+        "download_time": 0,
+        "duration_time": 226,
+        "fetch_start": 0,
+        "fetch_end": 226
+       },
+       "onpage_score": 93.41,
+       "total_dom_size": 104999,
+       "custom_js_response": null,
+       "custom_js_client_exception": null,
+       "resource_errors": {
+        "errors": [
+         {
+          "line": 1783,
+          "column": 4,
+          "message": "Comment ended with an unexpected character.",
+          "status_code": 501
+         },
+         {
+          "line": 1786,
+          "column": 5,
+          "message": "Comment ended with an unexpected character.",
+          "status_code": 501
+         }
+        ],
+        "warnings": [
+         {
+          "line": 1,
+          "column": 32,
+          "message": "Has node with more than 60 childs.",
+          "status_code": 1
+         }
+        ]
+       },
+       "broken_resources": false,
+       "broken_links": false,
+       "duplicate_title": false,
+       "duplicate_description": false,
+       "duplicate_content": false,
+       "click_depth": 0,
+       "size": 104999,
+       "encoded_size": 0,
+       "total_transfer_size": 0,
+       "fetch_time": "2026-11-07 21:08:19 +00:00",
+       "cache_control": {
+        "cachable": false,
+        "ttl": 0
+       },
+       "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false,
+        "high_waiting_time": false,
+        "has_micromarkup": false,
+        "has_micromarkup_errors": false,
+        "no_doctype": false,
+        "has_html_doctype": true,
+        "canonical": true,
+        "no_encoding_meta_tag": true,
+        "no_h1_tag": false,
+        "https_to_http_links": true,
+        "size_greater_than_3mb": false,
+        "meta_charset_consistency": false,
+        "has_meta_refresh_redirect": false,
+        "has_render_blocking_resources": true,
+        "low_content_rate": true,
+        "high_content_rate": false,
+        "low_character_count": true,
+        "high_character_count": false,
+        "small_page_size": false,
+        "large_page_size": false,
+        "low_readability_rate": false,
+        "irrelevant_description": false,
+        "irrelevant_title": false,
+        "irrelevant_meta_keywords": false,
+        "title_too_long": true,
+        "has_meta_title": false,
+        "title_too_short": false,
+        "deprecated_html_tags": false,
+        "duplicate_meta_tags": true,
+        "duplicate_title_tag": false,
+        "no_image_alt": false,
+        "no_image_title": true,
+        "no_description": true,
+        "no_title": false,
+        "no_favicon": false,
+        "seo_friendly_url": true,
+        "flash": false,
+        "frame": false,
+        "lorem_ipsum": false,
+        "seo_friendly_url_characters_check": true,
+        "seo_friendly_url_dynamic_check": true,
+        "seo_friendly_url_keywords_check": true,
+        "seo_friendly_url_relative_length_check": true
+       },
+       "content_encoding": "gzip",
+       "media_type": "text/html",
+       "server": "nginx",
+       "is_resource": false,
+       "url_length": 32,
+       "relative_url_length": 5,
+       "last_modified": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

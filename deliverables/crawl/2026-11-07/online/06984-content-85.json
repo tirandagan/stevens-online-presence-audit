@@ -1,0 +1,564 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0161 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0129 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/will-ai-replace-software-engineers/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:47 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ AI & Emerging Technology",
+           "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+             "anchor_text": "AI & Emerging Technology"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "No, AI is not replacing software engineers as a profession. But it is replacing a meaningful share of the tasks that used to fill a developer's week, and the tasks it is absorbing are concentrated at the entry level. AI-assisted tools like GitHub Copilot, Cursor, and Claude are now competent at boilerplate, CRUD scaffolding, basic UI components, and routine unit tests. They are not competent at system design, debugging distributed failures, security architecture, or the cross-team judgment that actually ships production software. If you are a practicing engineer asking whether the career still makes sense, the honest answer is: yes - provided you adapt.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "This is the direct answer. The rest of this article is the evidence.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Is AI Actually Doing to Developer Work Right Now?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The adoption data is not subtle. Stack Overflow's 2025 Developer Survey found that 84% of all respondents are using or planning to use AI tools in their development workflow - up from 76% in 2024. AI-assisted coding has quickly moved from curiosity to default.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Important Context",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Developer sentiment toward AI tools is more nuanced than adoption numbers suggest. Positive favorability dropped to 60% in 2025, down from 70%+ in both 2023 and 2024 - reflecting growing real-world experience with AI limitations, not just hype.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Among developers who have adopted AI agents specifically - currently 31% of the developer population - approximately 70% agree that agents have reduced time spent on specific development tasks, and 69% agree they have increased personal productivity (Stack Overflow, 2025 Developer Survey). Put those together and the picture is clear: a significant share of developers using agentic AI tools are seeing real efficiency gains on routine tasks.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Which Software Engineering Tasks Is AI Actually Replacing?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AI is absorbing tasks, not roles. The replaced tasks cluster in four areas:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Boilerplate and scaffolding. Creating a new service, wiring up a basic CRUD API, generating a form component, writing a standard Dockerfile - the class of work where the answer is well-known and the variations are small. AI drafts these correctly on the first try more often than not.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Simple unit tests and test data. Generating unit tests for functions with clear inputs and outputs is an almost-solved problem for current AI tools. So is generating seed data, fixtures, and test stubs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Documentation and comments. Summarizing what a function does, writing a README, drafting API docs - tedious, necessary, and delegatable.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Translation and refactoring. Converting code between languages, renaming variables consistently across a codebase, extracting methods, reformatting - all lower-risk and highly automatable.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Multi-file feature implementation. Tools like Cursor Composer, Claude Code, and Copilot Workspace can now take a scoped task, traverse a codebase, and implement changes across multiple files with reasonable coherence. The work still requires a senior engineer to specify the task clearly and review the output, but the implementation itself is increasingly automatable.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "These are not make-believe engineering tasks. They are real work that used to fill hours. The difference now is that they fill minutes.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Parts of Software Engineering Is AI Not Replacing?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The work that survives - and grows more valuable - is the work that requires judgment, context, and accountability.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "System design and architecture. Deciding how services should be decomposed, where state lives, which trade-offs to accept, and how the system evolves over years. AI can discuss patterns. It cannot own the decision.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Debugging complex distributed systems. When a bug lives across three services, a message queue, and an external API with intermittent behavior, the work is hypothesis-driven investigation, not code generation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Security engineering. AI-generated code frequently ships with weak defaults, missing input validation, and insecure dependency choices. Threat modeling, code review for security, and defending against new categories like prompt injection require engineers who think adversarially.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cross-team, cross-discipline work. Turning a vague product requirement into a spec, negotiating interface contracts between teams, running an incident response, owning a technical outcome with a business implication. None of this is a prompt.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Code review at the architecture layer. Reading AI-generated code critically and catching subtle logic errors, missed edge cases, or design misfits is itself a high-leverage skill - and one AI cannot fully self-police.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is Software Engineering a Dying Field?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "No. Software engineering as a career is not dying; it is restructuring. The role is moving up the stack. The engineer of the next decade produces fewer raw lines of code and owns more of the architectural and integration layer above them.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI is compressing the time spent on routine code, which raises the value of system design, debugging complex systems, security, and agentic application architecture. Engineers who build those skills - and who use AI tools fluently - will see their leverage grow, not shrink.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Who Is Most at Risk?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The risk is not evenly distributed across the profession.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Most at risk: developers whose daily work is dominated by tasks AI now does well - junior engineers owning CRUD endpoints, basic UI components, or repetitive data-processing scripts - and who are not building skills at the design, integration, or AI-engineering layer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Least at risk: mid-level and senior engineers who adopt AI tools aggressively and who already spend a meaningful share of their time on design, debugging, review, and cross-team work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefiting the most: engineers who move into AI engineering itself - building applications on top of LLMs, designing agentic systems, integrating AI into production - and architects whose judgment is now applied to more complex systems than before.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Should Software Engineers Do Right Now?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Three moves matter more than the rest.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Work with agents, not just assistants. The engineers pulling ahead in 2026 are not the ones who learned to autocomplete faster. They are the ones who know how to scope tasks for agentic tools, manage context across a session, and review AI-generated diffs critically.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Invest in the judgment layer. System design, security, debugging, code review, and architectural thinking are the compounding skills. The value of these has risen, not fallen, as AI handles more implementation work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Learn to build with AI, not just alongside it. The most durable upskilling path for a software engineer today is to learn to design and ship AI-powered applications: LLM APIs, retrieval, evaluation, guardrails, and agentic patterns. Stevens' Professional Graduate Certificate in Enterprise AI is built to teach applied AI workflow, governance, and deployment skills relevant to this transition.",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Is the AI-Era Skill Set for Developers?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Skill investments that compound:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI-assisted development fluency - prompting, review discipline, failure-mode awareness",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "LLM API integration patterns - streaming, tool/function calling, structured outputs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vector databases, embeddings, and retrieval-augmented generation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Evaluation and observability for AI systems",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Agentic application design - planning, memory, tool use, multi-step reasoning",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "System design and distributed systems fundamentals",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Security engineering, including prompt injection and data leakage surface areas",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Stevens' Professional Graduate Certificate in Enterprise AI covers these applied AI concepts through project-based learning, and is fully stackable toward the Master of Science in Computer Science (MSCS).",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "Master of Science in Computer Science (MSCS)"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Is it still worth learning to code in 2026?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes. The shift worth understanding is that reading and reasoning about code now matters more than writing it from scratch. A developer's primary interaction with a significant share of their codebase is review, not authorship. That makes code literacy more consequential, not less - you cannot catch a subtle logic error or a missed edge case in AI-generated output without the ability to read and reason about code critically.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Will AI replace senior software engineers?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "No. Senior engineers are the least-replaceable part of the profession. Their work is concentrated in system design, architecture, debugging, and cross-team judgment - exactly the areas where AI tools are weakest. If anything, senior engineers gain leverage as AI accelerates the teams under them.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How soon will AI take over software engineering jobs?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "It is not going to. AI is changing the task mix and compressing the entry-level pipeline, and that has been measurable for two to three years already. But the role of the software engineer is not on a timeline to disappear.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What is the best way to stay relevant as a developer?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Use AI tools daily, invest in system design and debugging skills, and learn to build with AI, not just alongside it. Stevens' Professional Graduate Certificate in Enterprise AI is designed around applied AI workflow, governance, and deployment skills.",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is becoming an AI engineer better than staying a software engineer?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Not inherently. AI engineering is one of several strong paths for experienced developers, alongside leveling up leverage in your current role or moving into architecture and technical leadership.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Business Analytics & AI?",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Frequently Asked Questions",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Explore the Professional Graduate Certificate in Enterprise AI",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Explore the program and see how Stevens Online can help you build AI-ready skills.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "main_title": "Will AI Replace Software Engineers? An Honest Assessment",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

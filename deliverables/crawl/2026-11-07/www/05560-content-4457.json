@@ -1,0 +1,1848 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0232 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0134 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/azaferio",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:32:54 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Associate Professor",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Biomedical Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "McLean Hall 418",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2015) University of Southern California (Biomedical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (2011) University of Southern California (Biomedical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.E. (2010) The Cooper Union (Mechanical Engineering )",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Antonia Zaferiou’s research focuses on understanding and improving human mobility and agility. Specifically, Dr. Zaferiou is interested in (1) identifying strategies people use to achieve the mechanical objectives of agile body maneuvers required for daily living and (2) incorporating art, music, and dance into movement training approaches.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Zaferiou has studied a wide-spectrum of movements performed by individuals spanning across clinical populations (e.g., older adult fallers, pre-and-post-operative shoulder patients, etc.) to elite athletes (e.g., professional dancers, baseball pitchers, etc.).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology, Department of Biomedical Engineering 2026-Present: Associate Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rush University Medical Center, Department of Orthopedic Surgery 2016-2018: 2018-Present: Visiting Assistant Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016-2018: Director of Sports Medicine Motion Analysis",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Michigan, Department of Mechanical Engineering 2015-2016: Postdoctoral Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Other: 2020: Course Leader, \"Project Design: Biomechanics\", Art Harper Saturday Program, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016: Course Leader, \"Body Physics\" Cooper Union Summer STEM Program",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "2019-2025: Assistant Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017-2018: Assistant Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016-2017: Instructor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Junior Faculty Board of Representatives Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "President of Career Club (junior faculty mentoring) Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES Working Group on PhD Recruitment and Lab Culture Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Advisory Council Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Steering Committee of Strategic Plan Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "American Baseball Biomechanics Society Elected to Board of Directors",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME Bioengineering Division Co-Chair of Devices, Dynamics, and Rehabilitation Technical Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editorial Board Member, Medical Problems of Performing Artists Editorial Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "General Conference Chair, Seventh International Conference on Movement and Computing General Conference Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scientific Chair, Seventh International Conference on Movement and Computing Scientific Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Science Foundation NSF Review Panelist",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Schaefer School Education Innovation and Impact Award, 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Harvey N. Davis Distinguished Teaching Assistant Professor Award, 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME Rising Star in Mechanical Engineering Award, November 2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Presidential Fellow, Endowed Faculty Fellowship, Stevens, 2022-2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Early Career Research Excellence Award, Stevens, 2021",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "NJ's Innovate 100 Leaders, 2025",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "NIH Trailblazer R21 grant \"Development of an at-home weight-shifting balance game with musical biofeedback for older adults\" 6/26-5/29 (Role: PI) https://reporter.nih.gov/project-details/11373903",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NIH R34 grant \"Music-based biofeedback to improve balance control in adults with Parkinson's disease\" 4/26-3/29 (Role: PI) https://reporter.nih.gov/project-details/11290611",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF CAREER Award titled “Adaptive Biofeedback to Improve Balance during Everyday Mobility” 9/20-8/26 (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IRE-K12 \"Interdisciplinary Rehabilitation Engineering Research Career Development\" (scholar of NIH Award #K12HD073945) 1/21-8/23 (Role: site PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Major League Baseball Research Grants",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Title: Developing wearable technology to warn pitchers of change in mechanics due to fatigue (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Title: Lower and Upper Extremity Control Used During Batting at Different Pitch Speeds (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Academy of Medicine - Healthy Longevity Catalyst Award 2021 (Role: co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Title: A multi-sensor wearable system with a personalized AI and multimodal biofeedback to improve balance of older adults at home",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Zaferiou, A.; Gustafson, J. A.; Pourzal, R. (2020). Chapter 8: Musculoskeletal Biomechanics. Orthopaedic Knowledge Update 13. American Academy of Orthopaedic Surgeons.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A. (2020). Subject-Specific Muscle Activation Patterns in Athletic and Orthopedic Populations: Considerations for using Surface Electromyography in Assistive and Biofeedback Device Applications. Advances in Motor Neuroprosthesis. Springer.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://shop.lww.com/Orthopaedic-Knowledge-Update--13--Print---Ebook-with-Multimedia/p/9781975129521.",
+            "url": "https://shop.lww.com/Orthopaedic-Knowledge-Update--13--Print---Ebook-with-Multimedia/p/9781975129521",
+            "urls": [
+             {
+              "url": "https://shop.lww.com/Orthopaedic-Knowledge-Update--13--Print---Ebook-with-Multimedia/p/9781975129521",
+              "anchor_text": "https://shop.lww.com/Orthopaedic-Knowledge-Update--13--Print---Ebook-with-Multimedia/p/9781975129521"
+             }
+            ]
+           },
+           {
+            "text": "https://link.springer.com/chapter/10.1007%2F978-3-030-38740-2_2.",
+            "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-38740-2_2",
+            "urls": [
+             {
+              "url": "https://link.springer.com/chapter/10.1007%2F978-3-030-38740-2_2",
+              "anchor_text": "https://link.springer.com/chapter/10.1007%2F978-3-030-38740-2_2"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Liu, J. M.; Zaferiou, A. (2023). Impulse generation and Initial Velocity Differences in Two-Foot Running Jumps With and Without a Basketball (1 ed., vol. 41, pp. 76). In Proceedings of the International Society of Biomechanics in Sport.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Knowlton, C.; Guathier, M.; Tropp, Z.; Verma, N.; Nicholson, G.; Romeo, A.; Zaferiou, A.. A 3D Approach to Baseball Pitching Kinematic Sequence (1 ed., vol. 40, pp. 92). Proceedings of the International Society of Biomechanics of Sport.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J.; Knowlton, C.; Gauthier, M.; Tropp, Z.; Verma, N.; Nicholson, G.; Romeo, A.; Zaferiou, A.. The roles and mechanisms of linear and angular impulse generation for both legs in baseball pitching: a whole-body perspective. In Proceedings of the International Society of Biomechanics of Sport. Virtual. *Finalist for New Investigator Award competition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A. (2020). Seventh International Conference on Movement and Computing .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ribeiro, L. B.; Zaferiou, A.; da Silva Filho, M. (2020). Evaluation of Movement and Motor Skills for Early Diagnosis and Treatment of Autism Spectrum Disorder. Proceedings of the 7th International Conference on Movement and Computing (pp. 1-4). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tillman, M.; Dahl, L.; Knowlton, C. B.; Zaferiou, A. (2020). Real-Time Optical Motion Capture Balance Sonification System. Proceedings of the 7th International Conference on Movement and Computing (pp. 1-4). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dahl, L.; Knowlton, C.; Zaferiou, A. (2019). Developing real-time sonification with optical motion capture to convey balance-related metrics to dancers. Proceedings of the 6th International Conference on Movement and Computing (pp. 1-6). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Joseph, C.; Zaferiou, A.; Ojeda, L.; Perkins, N.; Stirling, L. (2018). An optimal control model for assessing human agility trajectories. 2018 IEEE Aerospace Conference (pp. 1-10). IEEE.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Lytle, A.; Kreis, E.; Hirsch, Z.; Nowacek, N.; Zaferiou, A. (2026). Art and movement: An intergenerational contact program . Educational Gerontology. Taylor and Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hirsch, Z. M.; Tillman, M.; Liu, J. M.; Molino, J.; Zaferiou, A. (2025). Older adult frontal plane balance during 90 degree turns while walking. Scientific Reports (1 ed., vol. 15).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Knowlton, C.; Gauthier, M.; Tropp, Z.; Verma, N.; Nicholson, G.; Romeo, A.; Zaferiou, A. (2025). How maximal whole-body and segmental angular momenta relate to fastball speeds in high school baseball pitchers. Journal of Biomechanics (vol. 191, pp. 112919). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Zaferiou, A. (2025). Factors contributing to jump heights in two-foot running jumps with and without a basketball. Frontiers in Sports and Active Living (vol. 7). Frontiers Media SA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Zaferiou, A. (2025). Contribution of whole-body momentum regulation towards jump height differences in two-foot running jumps with and without a basketball. Journal of Biomechanics (vol. 188, pp. 112781). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gajda, S.; Liu, J. M.; Molino, J.; Knowlton, C.; Gauthier, M.; Tropp, Z.; Verma, N.; Nicholson, G.; Romeo, A.; Zaferiou, A. (2025). Linear and angular impulse generated by high school pitchers during fastballs and changeups. Journal of Biomechanics (vol. 181, pp. 112550). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Hirsch, Z.; Bacani, T.; Dahl, L. (2025). A review of concurrent sonified biofeedback in balance and gait training. Journal of NeuroEngineering and Rehabilitation (1 ed., vol. 22). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Zaferiou, A. (2024). Whole-body linear momentum control in two-foot running jumps in male basketball players. Journal of Biomechanics (vol. 175, pp. 112300). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tillman, M.; Liu, J. M.; Hirsch, Z. M.; Molino, J.; Zaferiou, A. (2024). Healthy older adults generate transverse-plane momenta required for 90° turns while walking during the same phases of gait as used in straight-line gait.. Journal of neuroengineering and rehabilitation (1 ed., vol. 21, pp. 145).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tillman, M.; Molino, J.; Zaferiou, A. (2023). Gait-phase specific transverse-plane momenta generation during pre-planned and late-cued 90 degree turns while walking. Scientific Reports (1 ed., vol. 13).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A. (2023). Dance-Themed National Biomechanics Day Community Engagement to Inspire our Future STEAM Leaders. Journal of Biomechanics (vol. 150).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, J. M.; Knowlton, C.; Gauthier, M.; Tropp, Z.; Verma, N.; Nicholson, G.; Romeo, A.; Zaferiou, A. (2022). Roles of each leg in impulse generation in professional baseball pitchers: preliminary findings uncover the contribution of the back leg towards whole-body rotation. Sports Biomechanics (pp. 1-16). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tillman, M.; Molino, J.; Zaferiou, A. (2022). Frontal plane balance during pre-planned and late-cued 90 degree turns while walking. Journal of Biomechanics (vol. 141).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, Z.; Zhang, H.; Zaferiou, A.; Zanotto, D.; Guo, Y. (2022). Mobile Robot Assisted Gait Monitoring and Dynamic Margin of Stability Estimation. IEEE Transactions on Medical Robotics and Bionics (2 ed., vol. 4, pp. 460-471). Institute of Electrical and Electronics Engineers (IEEE).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, Z.; Zhang, H.; Zaferiou, A.; Zanotto, D.; Guo, Y. (2022). Mobile Robot Assisted Gait Monitoring and Dynamic Margin of Stability Estimation. IEEE Transactions on Medical Robotics and Bionics (2 ed., vol. 4, pp. 460-471).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Knowlton, C. B.; Jang, S. H.; Saltzman, B. M.; Verma, N. N.; Forsythe, B.; Nicholson, G. P.; Romeo, A. A. (2021). Scapular and humeral elevation coordination patterns used before vs. after Reverse Total Shoulder Arthroplasty. Journal of Biomechanics (vol. 125).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Davidson, S. P.; Cain, S. M.; Ojeda, L.; Zaferiou, A.; Vitali, R. V.; Stirling, L. A.; Perkins, N. C. (2021). Quantifying warfighter performance during a bounding rush (prone-sprinting-prone) maneuver. Applied Ergonomics (vol. 94).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Engen, P. A.; Zaferiou, A.; Rasmussen, H.; Naqib, A.; Green, S. J.; Fogg, L. F.; Forsyth, C. B.; Raeisi, S.; Hamaker, B.; Keshavarzian, A. (2020). Single-Arm, Non-randomized, Time Series, Single-Subject Study of Fecal Microbiota Transplantation in Multiple Sclerosis. Frontiers in Neurology (vol. 11). Frontiers Media SA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gowd, A. K.; Luchetti, T.; Birlingmair, J.; Verma, N. N.; Romeo, A. A.; Zaferiou, A. (2019). Role of the Long Head of the Biceps During Active Pitching in Healthy Collegiate Athletes: An Electromyographic Evaluation. Orthopaedic Journal of Sports Medicine (7_suppl5 ed., vol. 7). SAGE Publications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vitali, R. V.; Cain, S. M.; Ojeda, L. V.; Potter, M. V.; Zaferiou, A.; Davidson, S. P.; Coyne, M. E.; Hancock, C. L.; Mendoza, A.; Stirling, L. A.; Perkins, N. C. (2019). Body-worn IMU array reveals effects of load on performance in an outdoor obstacle course. PLoS ONE (3 ed., vol. 14).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Erickson, B. J.; Zaferiou, A.; Chalmers, P. N.; Ruby, D.; Malloy, P.; Luchetti, T. J.; Verma, N. N.; Romeo, A. A. (2017). Are the hamstrings from the drive leg or landing leg more active in baseball pitchers? An electromyographic study. Journal of Shoulder and Elbow Surgery (11 ed., vol. 26, pp. 2010-2016). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ojeda, L.; Zaferiou, A.; Cain, S.; Vitali, R.; Davidson, S.; Stirling, L.; Perkins, N. (2017). Estimating Stair Running Performance Using Inertial Sensors. Sensors (11 ed., vol. 17, pp. 2647). MDPI AG.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Ojeda, L.; Cain, S. M.; Vitali, R. V.; Davidson, S. P.; Stirling, L.; Perkins, N. C. (2017). Quantifying performance on an outdoor agility drill using foot-mounted inertial measurement units. PLoS ONE (11 ed., vol. 12).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vitali, R.; Cain, S.; McGinnis, R.; Zaferiou, A.; Ojeda, L.; Davidson, S.; Perkins, N. (2017). Method for Estimating Three-Dimensional Knee Rotations Using Two Inertial Measurement Units: Validation with a Coordinate Measurement Machine. Sensors (9 ed., vol. 17, pp. 1970). MDPI AG.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Flashner, H.; Wilcox, R. R.; McNitt-Gray, J. L. (2017). Lower extremity control during turns initiated with and without hip external rotation. Journal of Biomechanics (vol. 52, pp. 130-139).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Wilcox, R. R.; McNitt-Gray, J. L. (2016). Modification of impulse generation during pirouette turns with increased rotational demands. Journal of Applied Biomechanics (5 ed., vol. 32, pp. 425-432).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Wilcox, R. R.; McNitt-Gray, J. L. (2016). Modification of impulse generation during piqué turns with increased rotational demands. Human Movement Science (vol. 47, pp. 220-230).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zaferiou, A.; Wilcox, R.; McNitt-Gray, J. L. (2016). Whole-body balance regulation during the turn phase of piqué and pirouette turns with varied rotational demands. Medical Problems of Performing Artists (2 ed., vol. 31, pp. 110-116).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McNitt-Gray, J. L.; Munaretto, J.; Zaferiou, A.; Requejo, P. S.; Flashner, H. (2013). Regulation of reaction forces during the golf swing. Sports Biomechanics (2 ed., vol. 12, pp. 121-131).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Short Survey, Journal",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Zaferiou, A. (2023). Dance-Themed National Biomechanics Day Community Engagement to Inspire our Future STEAM Leaders. Journal of Biomechanics (vol. 150).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "BME/ME 561 Biofeedback Innovations for Musculoskeletal Rehabilitation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 445/503 Biosystems Simulation& Control (now Engineering Physiology II)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 482L/502L Engineering Physiology Lab",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 701 Selected Topics in Biomedical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 498 Research in Biomedical Engineering I (Undergraduate Research)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 800 Special Problems in Biomedical Engineering (MS/ME)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 960 Research in Biomedical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 801 Special Problems in Biomedical Engineering (PhD)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 901 Biomedical Engineering Project (ME)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "BME 506 Biomechanics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BME 482/502 Engineering Physiology I",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prior Teaching Assignments :",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Credit Courses:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Antonia Zaferiou",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Antonia Zaferiou",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012163662",
+          "+12012163662"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1991 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0259 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0222 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/miwanick",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:35:45 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Teaching Associate Professor",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Chemistry and Chemical Biology",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "McLean Hall 316",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8315",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2008) University of Virginia (Microbiology/Cancer Biology and Immunology )",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Our education and research program provides rigorous chemical and biological research training to high-school, undergraduate, and graduate students. Using large language models, sequencing data, and in vitro culture, we characterize the functional consequences of cell interactions with the extracellular matrix (ECM), amino acid osmolytes, and perfluorinated alkylated substances (PFAS), and—most recently—human hepatocyte responses to melphalan.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "II am a Teaching Associate Professor in the Department of Chemistry and Chemical Biology (CCB) at the Stevens Institute of Technology, where I teach multiple undergraduate and graduate courses and serve both the Department and the School of Engineering and Science (SES). I direct the AiBC (Artificial Intelligence in Biology and Chemistry) Studio and lead an externally funded research group of high-school, undergraduate, and graduate students (iwanickilab.org).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Beyond Stevens, I serve the community through regular participation in study sections for the National Cancer Institute, Department of Defense, and National Science Foundation; manuscript peer review; and guest-editing thematic issues for scientific journals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Teaching Associate Professor. September 2025 - present",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology, Department of Chemistry and Chemical Biology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Use of large language models, sequencing data and in vitro culture to characterize the functional consequences of cell interaction with extracellular matrix (ECM), amino acid osmolytes, and perfluorinated alkylated substances (PFAS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AAAS-STP Smart Health Fellow at the National Science Foundation. September 2024 - September 2025.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The United States National Science Foundation, Received AAAS STP fellowship to train for Program Director role at NSF.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Co-leading management of scientific programs in the Division of Information and Intelligent Systems (IIS) Computer & Information Science & Engineering (CISE) Directorate.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Assistant Professor. January 2018 - September 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology, Department of Chemistry and Chemical Biology. Integration of tissue engineering with cancer biology using basement membranes, amino acids, live-cell microscopy, and mouse models.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Visiting Assistant Professor. May 2021 -May 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jersey City Medical Center, Department of Obstetrics and Gynecology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tumor board member contributing to developing a joint program between Stevens and Jersey City Medical Center to allow our pre-med undergrads to conduct summer internships in the clinical department.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Postdoctoral Fellow. August 2008 - December 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Harvard Medical School, Boston, MA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Developed tissue models of ovarian cancer metastasis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Student August 2001 - July 2008",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Virginia, Charlottesville, VA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Developed microscopy approaches to study the dynamics of matrix adhesions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Associate I and II May 1999 - July 2001",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Henry M. Jackson Foundation, US Army HIV Research Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Technical support to Dr. Thomas Vancott, Dr. Deborah Birx, and Anthony Fauci's laboratory.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AiBC Ad-hoc committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Advisory Committee Member with The Teaching and Learning Center Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The SES Dean’s Faculty Advisory Council Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Non-Tenure Track Faculty Search Committee. Bi-weekly and later weekly meetings and interviews. Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tenure Track Faculty Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Expansion and Operation of The Stevens Facility for Animal Research Committee. Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Department/Health Profession Subcommittee for Strategic Planning Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CCB Graduate education committee member Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SES/Stevens Appointed by the Dean as a member of Department Chair search committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Student Recruitment Chemistry Chemical Biology Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate Student Recruitment Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "National Cancer Institute Panel review member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Techniology Moderator and Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Review panel member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Natinal Cancer Institute Panel review member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Natinal Cancer Institute Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Cancer Institute Panelist",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NCI Panel Proposal Reviewer National Cancer Institute",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Frontiers in Cell and Developmental Biology Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Study Section NCI Predoc to Postdoc Fellow Transition Award (F99/K00) Scientific Reviewer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DOD-CDMRP Member of the study section CDMRP DOD FY22 OCRP Study section",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NIH/NCI Member of the study section NIH/NCI Special Emphasis Panel 10 ZCA1 TCRB-J Study section",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cancers ( journal) Special Issue Lead Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NIH/NCI Study section NIH/NCI ZCA1 TCRB5, Clinical and Translational Exploratory R21 panel. Ovarian and Prostate Cancer panel.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DOD/CDMRP Study section CDMRP Department of Defense, Ovarian Cancer Research Program.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cancer Research, Cancer Letters, Cancers, Review Editor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "MDPI/Cancers Contributing Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Oncotarget Review Editor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2001-2006 Pre-doctoral, Ruth Kirschstein Award, NCI",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2006-2009 Post-doctoral, Cell Migration Consortium, NIH",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2009 -2012 Post-doctoral, Ruth Kirschstein Award, NCI",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2012-2017 Post-doctoral, Adelson Research Foundation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 Post-doctoral, Ovarian Cancer Action HHMT fellowship, United Kingdom",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 Post-doctoral, The Marsha Rivkin Center for Ovarian Cancer Research Scholar-in-Training Award",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AAAS – American Association for Advancement of Science Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASMB – American Society for Matrix Biology Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Biomedical Engineering Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AACR – American Society for Cancer Research Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2025-2027 Delcath Award ; AI-Driven Identification of Melphalan Resistance in Normal Human Hepatocytes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2025-2026 PIER award \" Preparing for NSF ExLENT",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024-2025 American Association for Advancement of Science, Science and Technology Policy Fellowship, Washington DC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023-2024 Kaleidoscope of Hope Ovarian Cancer Research Foundation: Nutritional Supplement Taurine Suppresses Ovarian Cancer Growth.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020 -2023 NCI/NIH: High-Resolution Dynamic Imaging of Ovarian Cancer Metastasis Post Chemotherapy.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019-2021 Kaleidoscope of Hope Ovarian Cancer Research Foundation: Application of Photoreactive Probes and Fiberoptic Devices for Detection of Fallopian Tube Cell Transformation in Organoid-On-Chip Models of Ovarian Cancer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019 -2024 OLIPASS.INC: Targeting SLC6A6 in Therapy Resistant Ovarian Cancer",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "1. Marcin Iwanicki, Patricia Muisener, Burl Yerwood2 Weidong Zhu , and Woo Lee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Preparing Chemistry and Biology Education for the Age of AI: Report of the Inaugural AiBC Community Workshop",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology · Hudson County Community College · Saint Peter’s University https://zenodo.org/records/21938747 August 2026.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. Mikołaj Piotr Zaborowski , Charles Pin-Kuang Lai , Alessandro Sammarco, Bence György, Xuan Zhang , Kyungheon Lee, Young Jeong Na, Lorenzo Ceppi, Koen Breyne, Elizabeth Marie Champagne, Jack Cardini, Robert Alexander Wesselhoeft , Marcin Iwanicki, Ralph Weissleder, Michael J Birrer, Hakho Lee, Bakhos A Tannous, Xandra O Breakefield",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Detection of mutant cancer-derived circRNAs in extracellular vesicles by rolling circle amplification. Mol Ther Nucleic Acids. 2026 Jun 1;37(3):102970. doi: 10.1016/j.omtn.2026.102970. eCollection 2026 Sep 8.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Tonja Pavlovič, Sadaf Farsinejad, Dibyendu Sarkar, Benjamin Tycko.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PFOS Disrupts Membrane Signaling and Epithelial Integrity in Fallopian Tube Cells https://doi.org/10.64898/2026.03.24.713959. BioRxiv 2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. Sadaf Farsinejad, Daniel Centeno, Jan Savas-Carstens, Teagan Polotaye, Tonja Pavlovič, Pouria Babvey, Taru Muranen, Cezary Miedziarek, Piotr Jasiński, Elżbieta Dziabaszewska, Mikołaj Piotr Zaborowski, Pek Yee Lum, Laura A Martin, Marcin P Iwanicki",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suppression of Ovarian Cancer Cell Proliferation Is Associated with Upregulation of Cell-Matrix Adhesion Programs and Integrin-β4-Induced Cell Protection from Cisplatin. 2025PMID: 40361400 PMCID: PMC12070841 DOI: 10.3390/cancers17091472",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Zhou X, Berenger E, Shi Y, Shirokova V, Kochetkova E, Becirovic T, Zhang B, Kaminskyy VO, Esmaeilian Y, Hosaka K, Lindskog C, Hydbring P, Ekman S, Cao Y, Genander M, Iwanicki M, Norberg E, Vakifahmetoglu-Norberg H.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chaperone-mediated autophagy regulates the metastatic state of mesenchymal tumors.2025EMBO Mol Med. 2025 Mar 7. doi: 10.1038/s44321-025-00210-w. PMID: 40055574",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. Puleo N, Ram H, Dziubinski ML, Carvette D, Teitel J, Sekhar SC, Bedi K, Robida A, Nakashima MM, Farsinejad S, Iwanicki M, Senkowski W, Ray A, Bollerman TJ, Dunbar J, Richardson P, Taddei A, Hudson C, DiFeo A.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identification of a TNIK-CDK9 axis as a targetable strategy for platinum-resistant ovarian cancer.2025 Mol Cancer Ther. 2025 Jan 28. doi: 10.1158/1535-7163.MCT-24-0785. PMID: 39873147",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. Teagan Polotaye, Daniel Centeno and Marcin Iwanicki. Mutant p53R175H-Associated Protection of Ovarian Cancer Precursor Cells from Cisplatin Requires Expression of SLC6A6 Taurine Transporter. Journal of Student Research, volume 13 issue 3 (2024); ISSN: 2167-1907.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. Michael Greenberg, Aleksandra Gladych-Macioszek, Agnieszka Klupczynska-Gabryszak, Szymon Plewa, Jan Matysiak, Mikolaj Zaborowski, Marcin Iwanicki and Daniel Centeno. Taurine But Not Proline Protects Cells from Cisplatin, Activates p21, and Fibronectin Expression. Journal of Student Research, volume 13 issue 3 (2024); ISSN: 2167-1907.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. Daniel Centeno*, Sadaf Farsinejad*, Elena Kochetkova, Tatiana Volpari, Agnieszka Klupczynska-Gabryszak, Douglas Kung, Teagan Polotaye**, Emily Hyde**, Michael Greenberg**, Tonja Pavlovic*, Sarah Alshehri, William Sullivan, Szymon Plewa, Helin Vakifahmetoglu-Norberg, Frederick J. Monsma Jr., Patricia A. J. Muller, JanMatysiak, Mikolaj Zaborowski, Analisa DiFeo, Laura A. Martin, Erik Norberg, Marcin Iwanick i The nutritional supplement taurine activates p53-dependent and independent tumor suppressor mechanisms in various cellular models of ovarian cancer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. Marcin Iwanicki, Tonja Pavlovic*, Panteha Behboodi**",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peer-Reviewed Book Chapter Title : Engineering Approaches in Ovarian Cancer Cell Culture. Current Cancer Research",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "* Graduate student in my laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "** Graduate student in Woo Lee’s laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Publisher: Springer Nature Switzerland AG Electronic ISSN:2199-2592. April 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11. Sarah Alshehri*, Tonja Pavlovič*, Sadaf Farsinejad*, Panteha Behboodi*^, Li Quan*^, Daniel Centeno*, Douglas Kung**, Marta Rezler, Woo Lee, Piotr Jasiński, Elżbieta Dziabaszewska, Ewa Nowak-Markwitz, Dilhan Kalyon, Mikołaj P. Zaborowski, Marcin Iwanicki Extracellular Matrix Modulates Outgrowth Dynamics in Ovarian Cancer. Advanced Biology ; DOI: 10.1002/adbi.202200197 – Citations - not reported",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12. Tangri A, Lighty K, Loganathan J, Mesmar F, Podicheti R, Zhang C, Iwanicki M, Drapkin R, Nakshatri H, Mitra S. Deubiquitinase UCHL1 Maintains Protein Homeostasis through the PSMA7-APEH-Proteasome Axis in High-grade Serous Ovarian Carcinoma. 2021 July; 19(7):1168-1181. doi: 10.1158/1541-7786. Molecular Cancer Research -20-0883. PMID: 33753553 Citations - not reported",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13 Izar B, Tirosh I, Stover EH, Wakiro I, Cuoco MS, Alter I, Rodman C, Leeson R, Su MJ, Shah P, Iwanicki M, Walker SR, Kanodia A, Melms JC, Mei S, Lin JR, Porter CBM, Slyper M, Waldman J, JerIzar B, Tirosh I, Stover EH, Wakiro I, Cuoco MS, Alter I, Rodman C, Leeson R, Su MJ, Shah P, Iwanicki M, Walker SR, Kanodia A, Melms JC, Mei S, Lin JR, Porter CBM, Slyper M, Waldman J, Jerby-Arnon L, Ashenberg O, Brinker TJ, Mills C, Rogava M, Vigneau S, Sorger PK, Garraway LA, Konstantinopoulos PA, Liu JF, Matulonis U, Johnson BE, Rozenblatt-Rosen O, Rotem A, Regev A. A Single-Cell Landscape of High-Grade Serous Ovarian Cancer. Nature Medicine. 2020 Aug 26(8):1271-1279. doi: 10.1038/s41591-020-0926-0. Online ahead of print. PMID: 32572264 Citations 647",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14. Kozlova N, Grossman JE, Iwanicki MP, Muranen T. The Interplay of the Extracellular Matrix and Stromal Cells as a Drug Target in Stroma-Rich Cancers. Trends Pharmacol Sci. 2020 Jan 31. pii: S0165-6147(20)30001-8. doi: 10.1016/j.tips.2020.01.001. Citations 258",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15. Farsinejad S*, Cattabiani T, Muranen T, Iwanicki M. Ovarian Cancer Dissemination-A Cell Biologist’s Perspective. Cancers. 2019 Dec 6;11(12):1957. doi: 10.3390/cancers11121957. Review. PubMed PMID: 31817625. Citations 126",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16. Zaborowski MP, Lee K, Na YJ, Sammarco A, Zhang X, Iwanicki M, Cheah PS, Lin HY, Zinter M, Chou CY, Fulci G, Tannous BA, Lai CP, Birrer MJ, Weissleder R, Lee H, Breakefield XO. Methods for Systematic Identification of Membrane Proteins for Specific Capture of Cancer-Derived Extracellular Vesicles. Cell Rep. 2019 Apr 2;27(1):255-268.e6. doi: 10.1016/j.celrep.2019.03.003. PMID: 30943406 Citations 213",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prior to Joining Stevens",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17. Eriksson M, Ambroise G, Ouchida AT, Lima Queiroz A, Smith D, Gimenez-Cassina A, Iwanicki MP, Muller PA, Norberg E, Vakifahmetoglu-Norberg H. Effect of Mutant p53 Proteins on Glycolysis and Mitochondrial Metabolism. Mol Cell Biol. 2017 Nov 28;37(24). Citations 787. Mauricio Medrano, Laudine Communal, Kevin Brown,, Josee Normand, Joshua Paterson, Fabrice Sircoulomb, Paul Krzyzanowski, Marian Novak, Sasha A. Doodnauth, Fernando Suarez Saiz, Jane Cullis, Rima Al-awar, Benjamin G. Neel, John McPherson, Ronny Drapkin, Laurie Ailles, Anne-Marie Mes-Massons, and Robert Rottapel. 2017 March 7, 18(10) :2343-2358. doi: 10.1016/j.celrep.2017.02.028.., Marcin P. Iwanicki, Natasha L.Curry, Julie Hwang, Cory D. Dubois, Jonathan L.Coloff, Daniel S.Hitchcock, Clary B. Clish, Joan S. Brugge and Nada Y. Kalaany. 2017, January 10 2017; 8:13989. doi: 10.1038/ncomms13989., Hsing-Yu Chen, Claudia Iavarone, Ioannis K. Zervantonakis,, Taru Muranen, Marián Novak, Tan A. Ince, Ronny Drapkin and Joan S. Brugge. t 2016 July 7th doi:10.1172/jci.insight.86829. Sheets JN,, Liu JF, Howitt BE, Hirsch MS, Gubbels JA, Drapkin R, Egland KA. 2016 Oct 24;5(10):e264. doi: 10.1038/oncsis.2016.64. PMID: 2777569.. Bowtell DD, Böhm S, Ahmed AA, Aspuria PJ, Bast RC Jr, Beral V, Berek JS, Birrer MJ, Blagden S, Bookman MA, Brenton JD, Chiappinelli KB, Martins FC, Coukos G, Drapkin R, Edmondson R, Fotopoulou C, Gabra H, Galon J, Gourley C, Heong V, Huntsman DG,, Karlan BY, Kaye A, Lengyel E, Levine DA, Lu KH, McNeish IA, Menon U, Narod SA, Nelson BH, Nephew KP, Pharoah P, Powell DJ Jr, Ramos P, Romero IL, Scott CL, Sood AK, Stronach EA, Balkwill FR. 2015 Nov;15(11):668-79. doi: 10.1038/nrc4019. PMID: 26493647 Davidowitz RA, Selfors LM,, Elias KM, Karst A, Piao H, Ince TA, Drage MG, Dering J, Konecny GE, Matulonis U, Mills GB, Slamon DJ, Drapkin R, Brugge JS. 2014 Jun;124(6):2611-25. doi: 10.1172/JCI69815. Epub 2014 Apr 24. PMID: 24762435. Maninová M,, Vomastek T.. 2014;8(1):42-8. doi: 10.4161/cam.27761. Epub 2013 Jan 1.PMID: 24589621. Merritt MA, Bentink S, Schwede M,, Quackenbush J, Woo T, Agoston ES, Reinhardt F, Crum CP, Berkowitz RS, Mok SC, Witt AE, Jones MA, Wang B, Ince TA 2013 Nov 26;8(11):e80314. doi:10.1371/journal.pone.0080314. eCollection 2013. PMID: 24303006. Vakifahmetoglu-Norberg H, Kim M, Xia HG,, Ofengeim D, Coloff JL, Pan L, Ince TA, Kroemer G, Brugge JS, Yuan J. 2013 Aug 1;27(15):1718-30. doi: 10.1101/gad.220897.113. PMID: 23913924. Maninová M, Klímová Z, Parsons JT, Weber MJ,, Vomastek T.. 2013 Jun 12;425(11):2039-2055. doi: 10.1016/j.jmb.2013.02.034. Epub 2013 Mar 21. PMID: 23524135. Rachel A. Davidowitz, and Joan S. Brugge. 2012 Feb 17;(60). pii: 3888. doi:10.3791/3888. Muranen T, Selfors LM, Worster DT, Song L, Morales FC, Gao S, Mills GB, Brugge JS. 2012 Feb 14;21(2):227-39. doi: 10.1016/j.ccr.2011.12.024. PMID: 22340595.., Davidowitz RA, Ng MR, Besser A, Muranen T, Merritt M, Danuser G, Ince TA, Brugge JS. 2011 Jul;1(2):144-57. doi: 10.1158/2159-8274.CD-11-0010. PMID: 22303516., Brugge JS. Transcriptional regulation of metastatic [Id]entity by KLF17.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18 Marcin Iwanicki Interrogation of functional cell surface markers identifies CD151 dependency in high-grade serous ovarian cancer. Cell Reports Citations 361",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "19 Taru Muranen Starved epithelial cells uptake extracellular matrix for survival. Nature Communications th Citations 1609",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "﻿20 Marcin P. Iwanicki Mutant p53 regulates ovarian cancer transformed phenotypes through autocrine matrix deposition. J Clin Invest. Insigh Citations 1098",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "21 Iwanicki M SUSD2 expression in high-grade serous ovarian cancer correlates with increased patient survival and defective mesothelial clearance Oncogenesis. Citations 150",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "22 Iwanicki M Rethinking ovarian cancer II: reducing mortality from high-grade serous ovarian cancer. Nat Rev Cancer. Citations 11460",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "23. Iwanicki MP Mesenchymal gene program-expressing ovarian cancer spheroids exhibit enhanced mesothelial clearance. J Clin Invest. Citations 3100",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "24 Iwanicki MP Emerging role for nuclear rotation and orientation in cell migration. Cell Adh Migr Citations 382",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25 Iwanicki MP Gene Expression Signature of Normal Cell-of-Origin Predicts Ovarian Tumor Outcomes. PLoS One. Citations 1088",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "26 Iwanicki MP Chaperone-mediated autophagy degrades mutant p53. Genes Dev. Citations 4327",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27 Iwanicki MP The reorientation of cell nucleus promotes the establishment of front-rear polarity in migrating fibroblasts. J Mol Biol Citations 450",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "28 Marcin P. Iwanicki In vitro Mesothelial Clearance Assay that Models the Early Steps of Ovarian Cancer Metastasis. J Vis Exp. Citations 490",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "29 Iwanicki MP, Inhibition of PI3K/mTOR leads to adaptive resistance in matrix-attached cancer cells. Cancer Cell. Citations 21061",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30 Iwanicki MP Ovarian cancer spheroids use myosin-generated force to clear the mesothelium. Cancer Discov. Citations 8593",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Genome Biol. 2009;10(11):244. doi: 10.1186/gb-2009-10-11-244. Epub 2009 Nov 30. PMID: 19951400 Citations 245. Muller PA, Caswell PT, Doyle B,, Tan EH, Karim S, Lukashchuk N, Gillespie DA, Ludwig RL, Gosselin P, Cromer A, Brugge JS, Sansom OJ, Norman JC, Vousden KH. 2009 Dec 24;139(7):1327-41. doi: 10.1016/j.cell.2009.11.026. PMID: 20064378. Vomastek T,, Burack WR, Tiwari D, Kumar D, Parsons JT, Weber MJ, Nandicoori VK... 2008 Nov;28(22):6954-66. doi: 10.1128/MCB.00925-08. Epub 2008 Sep 15. PMID: 18794356, )",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "32 Iwanicki MP Mutant p53 drives invasion by promoting integrin recycling. Cell. Citations 28510",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "33 Iwanicki MP Extracellular signal-regulated kinase 2 (ERK2) phosphorylation sites and docking domain on the nuclear pore complex protein Tpr cooperatively regulate ERK2-Tpr interaction Mol Cell Biol (co-first author Citations 2058",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "., Vomastek T, Tilghman RW, Martin KH, Banerjee J, Wedegaertner PB, Parsons JT. 2008 Mar 15;121(Pt 6):895-905. doi: 10.1242/jcs.020941. Epub 2008 Feb 26. PMID: 18303050. Vomastek T,, Schaeffer HJ, Tarcsafalvi A, Parsons JT, Weber MJ. 2007 Dec;27(23):8296-305. doi: 10.1128/MCB.00598-07. Epub 2007 Oct 1. PMID: 17908799. Slack-Davis JK, Martin KH, Tilghman RW,, Ung EJ, Autry C, Luzzio MJ, Cooper B, Kath JC, Roberts WG, Parsons JT. 2007 May 18;282(20):14845-52. doi: 10.1074/jbc.M606695200. Epub 2007 Mar 28. PMID: 17395594. Tilghman RW, Slack-Davis JK, Sergina N, Martin KH,, Hershey ED, Beggs HE, Reichardt LF, Parsons JT. 2005 Jun 15;118(Pt 12):2613-23. doi: 10.1242/jcs.02380. Epub 2005 May 24. PMID: 15914540. Chen X, Scala G, Quinto I, Liu W, Chun TW, Justement JS, Cohen OJ, van Cott TC,, Lewis MG, Greenhouse J, Barry T, Venzon D, Fauci AS. 2001 Nov;7(11):1225-31. doi: 10.1038/nm1101-1225.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "34 Iwanicki MP FAK, PDZ-RhoGEF and ROCKII cooperate to regulate adhesion movement and trailing-edge retraction in fibroblasts. J Cell Sci Citations 4433",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "35 Iwanicki MP RACK1 targets the extracellular signal-regulated kinase/mitogen-activated protein kinase pathway to link integrin engagement with focal adhesion disassembly and cell motility. Mol Cell Biol. Citations 1977",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "36 Iwanicki M Cellular characterization of a novel focal adhesion kinase inhibitor. J Biol Chem. Citations 15588",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "37 Iwanicki M Focal adhesion kinase is required for the spatial organization of the leading edge in migrating cells. J Cell Sci. Citations 8580",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "38 Iwanicki M Protection of Rhesus Macaques against Disease Progression from Pathogenic SHIV-89.6PD by Vaccination with Phage-Displayed HIV-1 Epitopes. Nature Medicine. Citations 2364",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Since Joining Stevens",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "bioRxiv 2023.02.24.529893; doi: https://doi.org/10.1101/2023.02.24.529893",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "* Graduate student",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "31 Iwanicki MP",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "BIO683, BIO290 (Fall 2022-present)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AiBC Studio (Fall 2025- present)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "BIO526 (Spring 2020 -present)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Marcin Iwanicki",
+          "main_title": "Marcin Iwanicki",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168193",
+          "+12012168193"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

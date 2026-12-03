@@ -1,0 +1,1775 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0221 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0123 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/sthangam",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:29:56 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Dean of Academic Administration",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wesley J. Howe Center 1202",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "(201) 216-8315",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (1980) Rutgers University (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Master of Technology (1973) Indian Institute of Technology (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.E. (1971) University of Madras (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Computational modeling and simulation of high speed flows, turbulence modeling for heat and mass transfer applications, LES and DNS of complex flows, experimental investigation of bluff body flows, modeling and analysis of flows in turbomachinery, biomedical devices, thermal analysis for manufacturing and materials processing systems.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Dean of Academic Administration : March 2007 - present",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Dean of Engineering: July 1996 - October 2001",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Director (Mechanical Engineering Department) : July 1996 - October 2001",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Date of original appointment:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Dates of advancement:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professor, September 1990",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Professor, September 1984",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Assistant Professor, September 1980",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Years on faculty - 46",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ABET PEV, Mechanical Engineering Programs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME J. of Applied Mechanics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Organization of Symposium and Display Booths to promote Aerospace Engineering education programs under NASA grant",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Director, New Jersey Space Grant Consortium & Program Council Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA-NJSGC Annual Summer Fellowship Conference Organizer and Coordinator",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Coordinator: MSCHE Periodic-Review",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Consultant, ICASE, NASA Langley Research Center, August 1991  August 1998; active participant in the Fluid Mechanics Group (ICASE) research and development activities in turbulence modeling and simulation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Recent consulting activities (3 months or longer in duration) include: Foster-Wheeler Corporation, NJ (super-crtical water oxidation system design); IBM Research corporation, NY (thermal conductivity measurement systems); TACOM-ARDEC and local entrepreneurs (development of a novel rotary engine); and Hamilton Sundstrand Space Systems, CT (micro-gravity liquid level sensor development).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Master of Engineering ( Honoris Causa ), Stevens Institute of Technology, 1994",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The NASA Group Achievement Award for Research in Fluid Mechanics (ICASE Fluid Mechanics Group), 1994",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The 17th Annual Stevens Alumni Association Outstanding Teacher Award, 1994",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Alexander-Crombie Humphreys Distinguished Teaching Award, 1987",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Ninth Annual Stevens Alumni Association Outstanding Teacher Award, 1986",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASHRAE Citation for contributions to educational excellence 1985-86, 1988-89",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME Scholastic Award, Doctoral Program, Rutgers University,1980",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "American Institute of Aeronautics and Astronautics Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Physical Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Society of Engineering Education Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Society of Heating, Refrigerating & Air-conditioning Engineers Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Society of Mechanical Engineers Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pi Tau Sigma Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Sigma-Xi Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "L. Buckley, I. Mehmedagic, S. Thangam, and D. Carlucci. (Nov 2026). \"Leading Edge Separation on Axially Aligned Rotating Cylinders\", The 79th APS Fluid Dynamics Meeting, Orlando, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Thangam, L. Buckley, I. Mehmedagic, P. Carlucci, and D. Carlucci. (Nov 2025). \"Investigations of Flow Past Axially Aligned Spinning Cylinders\", The 78th APS Fluid Dynamics Meeting, Houston, TX.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic and S. Thangam (July 2024) \"Modeling and Simulation of Aerodynamic Nosecone Ablation\", Proceedings of the ASME Heat Transfer Summer Conference, HT2024-122193, Anaheim, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Thangam, I. Mehmedagic, P. Carlucci, L. Buckley, and D. Carlucci. (Nov 2023). \"Computational and Experimental study of Flow Past Axially Aligned Spinning Cylinders\", The 76th APS Fluid Dynamics Meeting, Washington, DC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, P. Carlucci, L. Buckley, D. Carlucci and S. Thangam (Nove 2020) \"Investigations of Near Wake in Flow past Rotating Cylinders,\" 73rd APS Fluid Dynamics Meeting, Chicago, IL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic and S. Thangam (Nov 2018) \"Modeling of Ablation on an Irradiated Target,\" The 71st APS Fluid Dynamics Meeting, Atlanta, GA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic and S. Thangam (Nov 2015) \"Thermal Convection on an Ablating Target,\" The 68th APS Fluid Dynamics Meeting, Boston, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, P. Carlucci, L. Buckley, D. Carlucci, E. Aljallis, and S. Thangam (Nov 2013) \"Investigations of Flow past Spinning Cylinders,\" The 66th APS Fluid Dynamics Meeting, Pittsburg, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M. Kvitnitsky and S. Thangam (Nov 2011) \"Development of a Physiological Model for the Human Spine,\" The 64th APS Fluid Dynamics Meeting, Baltimore, MD.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Thangam and X. Wang (Jun 2011) \"Development and Application of an Anisotropic Turbulence Model for Compressible Flows, 41st AIAA Fluid Dynamics Conference and Exhibit, Honolulu, HI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M. Kvitnitsky, A. Valdevit, S. Thangam. (Jun 2009). \"Comparison of a Fixed Height and Self Adjusting Height Intervertebral Spacer\", Proceedings of ASME Frontiers in BioMedical Devices Conference, Irvine, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, P. Carlucci, D. Carlucci, and S. Thangam. (Nov 2008). \"Computational and Experimental Investigations of Turbulent Flow Past Projectiles\", The 61st APS Fluid Dynamics Meeting, San Antonio, TX.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, D. Carlucci, and S. Thangam. (Nov 2007). \"Modeling Compressible Turbulent Flow Past a Blunt Nosed Body with Spinning Base\", The 60th APS Fluid Dynamics meeting, Utah.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, S. Thangam, D. Carlucci, and X. Wang. (Nov 2005). \"Experimental and Computational Studies of Wake Flows\", The 58th APS Fluid Dynamics Meeting, Chicago, IL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I. Mehmedagic, S. Thangam, D. Carlucci, and X. Wang. (Nov 2004). \"Computational and Experimental Investigations of Flow Past a Spinning Body\", The 57th APS/Fluid Dynamics meeting, Seattle, WA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "X. Wang and S. Thangam. (2006). \"Development and Application of an Anisotropic Two-Equation Model for Flows with Swirl and Curvature\", J. of Applied Mechanics, 73, 397-404.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M. Y. Hussaini, S. Thangam, S. Woodruff, and Y. Zhou. (2006). \"Development of a Continuous Model for Simulation of Turbulent Flows\", J. of Applied Mechanics, 73, 441-448.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "D. Siginer and S. Thangam. (2006). \"Modeling and Simulation of Turbulent Flows: A Summary on Contributions by Charles Speziale\", J. of Applied Mechanics, 73, 353-359.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M. Y. Hussaini, S. Thangam, and S. Woodruff. (2006). \"Continuous Model for Simulation of Turbulent Flows: An Overview\", Mathematical and Physical Theory of Turbulence, Lecture Notes in Pure and Applied Mathematics, Chapman & Hall. 131-143.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "D. M. Bushnell and S. Thangam. (2004). \"Current status and future needs in turbulence modeling: an aeronautical perspective & Turbulence modeling: contributions of Charles G. Speziale\", J. of Theoretical and Computational Fluid Dynamics, 17, 297-298.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Berger, Y. Nagano, S. Thangam, and Y. Zhou. (Sep 2004). \"Modeling and Simulation of Turbulent Flows\", J. of Theoretical and Computational Fluid Dynamics, Springer-Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Z. Zhu, X. Wang, and S. Thangam. (2004). \"Simulation and Analysis of Rigid/Foil Electrolytic In-Process Dressing (ELID) Systems for Grinding\", of Manufacturing Science and Technology (ASME), 126, 565-570.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Thangam and K. R. Rajagopal. (Jun 2002). \"A generalized nonlinear two-equation turbulence model: development and applications\", 14th U. S. Nat Congress Theo and Applied Mech, v. XIV, 104.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "X. Liu, Z. Zhu, S. Thangam, J. Kozak, (May 2001). \"Modeling and experimental investigations of high-speed electrolytic in-process dressing of grinding wheel\", Sci-Tech (2002). This was presented (along with K. Rajurkar) at the Int Symp for Electromachining XIII, Spain.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S. Thangam, X. Wang and Y. Zhou (1999). \"Development of a turbulence model based on the energy spectrum for flows involving rotation\", Physics of Fluids, 11, 2225-34.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhou, Y., G. Vahala and S. Thangam (1994). “Development of a turbulence model based on recursion renormalization group theory,” Physical Review E, 49, 5195-5206.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sisto, F., S. Thangam and T. Chen (1993). “Computational analysis of nonlinear aeroelastic phenomena during stall flutter of cascaded airfoils,” AIAA Paper 93-2082, 29th Joint Propulsion Conference, Monterey, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, T., S. Thangam, F. Sisto (1992). “Analysis and prediction of stall flutter in spanwise finite airfoil cascades,” Symposium on Flow Induced Vibrations, ASME Winter Annual Meeting, Anaheim, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Abdel-Rahim, A., F. Sisto, and S. Thangam (1993). “Computational study of stall flutter in linear cascades,” Journal of Turbomachinery, 115, 157-166.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jonnavithula, S., F. Sisto, and S. Thangam (1992). “Experimental investigation of rotating stall in a single-stage axial compressor,” International Journal of Turbo and Jet Engines, 9, 49-65.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yakhot, Y., S.A. Orszag, S. Thangam, T.B. Gatski, and C.G. Speziale (1992). “Development of turbulence models for shear flows by a double-expansion technique,” Physics of Fluids A, 4,1510-1520.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bernard, P., S. Thangam, and C.G. Speziale (1992). “The role of vortex-stretching in turbulence modeling,” Transition and Turbulence, pp.563-574 (eds.; Hussaini, M.Y. et al.) Springer-Verlag, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sisto, F., S. Thangam, A. Abdel-Rahim (1991) “Computational prediction of stall flutter in cascaded airfoils,” AIAA Journal, 29, 1161-1167.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jonnavithula, S., S. Thangam, and F. Sisto (1990). “Computational and experimental investigations of rotating stall in axial flow compressors,” AIAA Journal, 28, 1945-1952.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and D.D. Knight (1990). “A computational scheme in generalized coordinates for viscous incompressible flows,” Computers & Fluids, 18, 317-327.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and N. Hur, 1990, “Laminar secondary flows in curved ducts,” Journal of Fluid Mechanics, 217, 421-440.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hur, N., S. Thangam, C.G. Speziale, 1990, “Numerical study of turbulent secondary flows in curved ducts,” Journal of Fluids Engineering, 112, 205-211.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and D.D. Knight (1989). “The Effect of Stepheight on the Separated Flow Past a Backward Facing Step,” Physics of Fluids A, 1, pp. 604-607.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sisto, F., W. Wu, S. Thangam, and S. Jonnavithula (1989). “Computational aerodynamics of oscillating cascades with the evolution of stall,” AIAA Journal, 27, 462-471.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and C.G. Speziale (1987). “Non-Newtonian secondary flows in ducts of rectangular cross-section,” Acta Mechanica, 68, 121-138.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and C.F. Chen (1986). “Stability analysis on the convection of a variable viscosity fluid in an infinite vertical slot”, Physics of Fluids, 29, 1367-1372.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Speziale, C.G. and S. Thangam (1986). “Instabilities with reduced frictional drag in the rotating channel flow of dilute polymer solutions”, Acta Mechanica, 60, 17-40.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, C.F. and S. Thangam (1985). “Convective stability of a variable viscosity fluid in a vertical slot”, Journal of Fluid Mechanics, 161, 161-73.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and C.G. Speziale (1984). “Numerical study of thermal convection in rotating channel flow”, International Journal of Numerical Methods in Fluids, 5, 133-154.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S., A. Zebib and C.F. Chen (1984). “Salt-finger convection in shear flow”, Physics of Fluids, 27, 804-811.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Speziale, C.G. and S. Thangam (1983). “Numerical study of secondary flows and roll-cell instabilities in rotating channel flow”, Journal of Fluid Mechanics, 130, 377-95.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S., A. Zebib, and C.F. Chen (1982). “Double diffusive convection in an inclined fluid layer”, Journal of Fluid Mechanics, 116, 363-78.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S. and C.F. Chen (1981) “Salt-finger convection in the surface discharge of heated saline jets”, Geophysical and Astrophysical Fluid Dynamics, 18, 111-146.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Thangam, S., A. Zebib, and C.F. Chen (1981) “Transition from shear to sideways diffusive instability in a vertical slot”, Journal of Fluid Mechanics, 112, 151-160.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, C.F. and S. Thangam (1978). “Laboratory solar pond”, Solar Cooling and Heating, 1, pp. 159-175.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• ME 615 Thermal Systems Design (2007 to 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME 546 Introduction to Turbomachinery (2014 to present)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME 545 Introduction to Aerospace Engineering (2007 to 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME 423-424 Mechanical Engineering Design I-II (2007 to 2017)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Courses Taught (2007 - Present)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Siva Thangam",
+          "main_title": "Siva Thangam",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165558",
+          "+12012165558"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

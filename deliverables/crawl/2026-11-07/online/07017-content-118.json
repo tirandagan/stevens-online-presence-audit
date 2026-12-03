@@ -1,0 +1,784 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0179 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0136 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/tuition-and-financial-aid/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:52:39 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Tuition & Financial Aid Overview",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Financial Options for Our Online Programs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tuition and Financial Aid",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Financing Your Degree",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Students have various options to fund their tuition. We have included some of the most frequently used funding options below, but encourage you to consult with the Office of Financial Aid or a financial advisor when determining the best way to fund your tuition.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Tuition & Financial Aid Overview",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "*Tuition estimates are based on current per-credit rates for incoming students. Tuition and fees are subject to change. Additional program fees may apply.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Average Cost of Stevens Online Programs",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Graduate costs are subject to change annually.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "*Student Activity Fee is charged for students enrolled full-time (9 credits or more) on campus, online, or in Co-op.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "**General Service Fee is charged for courses on campus, online, Maintenance of Full-Time Status (DEAN 999), CPT, and Co-op.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For official descriptions of the Student Activity Fee (*), General Service Fee (**), and Miscellaneous fee, see the Stevens fee descriptions page.",
+            "url": "https://www.stevens.edu/office-of-student-accounts/tuition-and-fees/fee-descriptions",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/office-of-student-accounts/tuition-and-fees/fee-descriptions",
+              "anchor_text": "fee descriptions"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": [
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "Item",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Amount",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Tuition (Online MBA)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1,000 per credit hour",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Tuition (All other online programs)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$800 per credit hour",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Tuition (Graduate certificates)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "About $583 per credit hour",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Student Activity Fee*",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$203 per semester",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "General Services Fee – Part Time, degree programs**",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$470 per semester",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "General Services Fee – Part Time, graduate certificates**",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$99 per term",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "General Services Fee – Full Time**",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$715 per semester",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Books",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Miscellaneous",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           }
+          ]
+         },
+         {
+          "h_title": "Financial Aid",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "As a degree-seeking graduate student enrolled at least half-time, you may qualify for federal support in the form of loans. Federal student aid is available only to degree-seeking students enrolled at least half-time in their program of study; certificate programs are not eligible for federal student aid. We encourage eligible degree-seeking students to apply, as it is one of the most common ways to finance advanced study. For the latest details, visit the Stevens Office of Financial Aid.",
+            "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid",
+              "anchor_text": "Stevens Office of Financial Aid"
+             }
+            ]
+           },
+           {
+            "text": "Complete the FAFSA to apply for federal aid.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology College Code:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Tuition Discounts",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Beyond financial aid, Stevens offers tuition discounts that can significantly reduce your total cost. Eligible discounts can be combined.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees of Stevens workforce development partners receive a tuition discount on degree programs (average savings of ~20%). Ask corporate student benefits.",
+            "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+            "urls": [
+             {
+              "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+              "anchor_text": "Ask corporate student benefits"
+             }
+            ]
+           },
+           {
+            "text": "Stevens alumni receive a 15% discount when they enroll in a Stevens graduate program. Explore alumni opportunities.",
+            "url": "https://online.stevens.edu/alumni-pgc/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/alumni-pgc/",
+              "anchor_text": "Explore alumni opportunities"
+             }
+            ]
+           },
+           {
+            "text": "Hoboken residents receive a 15% discount on eligible programs. Ask your enrollment advisor to confirm eligibility when you apply.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "With a strong commitment to our nation's veterans, Stevens Institute of Technology is proud to participate in the Yellow Ribbon program and offer a suite of resources and support to active duty, veteran and dependent military communities.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Yellow Ribbon Program Details",
+            "url": "https://www.stevens.edu/admission-aid/veterans-and-military/yellow-ribbon-program?pg=2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/veterans-and-military/yellow-ribbon-program?pg=2",
+              "anchor_text": "Yellow Ribbon Program Details"
+             }
+            ]
+           },
+           {
+            "text": "Student Veterans Office",
+            "url": "https://www.stevens.edu/admission-aid/veterans-and-military?pg=2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/veterans-and-military?pg=2",
+              "anchor_text": "Student Veterans Office"
+             }
+            ]
+           },
+           {
+            "text": "Using Your GI Bill® at Stevens",
+            "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill?pg=2",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill?pg=2",
+              "anchor_text": "Using Your GI Bill® at Stevens"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Tuition Reimbursement",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Many employers offer tuition reimbursement or benefits that can offset the cost of your education. The IRS allows up to $5,250 per year in tax-free employer tuition assistance - check whether your employer offers an education benefit.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Can my employer's tuition assistance pay for a program?",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Complete the FAFSA to apply for federal aid.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology College Code:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mon, Wed-Fri: 9 a.m.-5 p.m. ET",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tuesday: 10 a.m.-5 p.m. ET",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wesley J. Howe Center, First Floor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "1 Castle Point Terrace",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hoboken, NJ 07030",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Tuition and Fees",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Tuition and fees shown below are for incoming students. Rates are subject to change.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Online Master's Programs",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": [
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "Program",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Credits",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Cost Per Credit",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Est. Tuition*",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Online MSCS",
+                "urls": [
+                 {
+                  "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+                  "anchor_text": "Online MSCS"
+                 }
+                ],
+                "is_header": false
+               },
+               {
+                "text": "30",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$800",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$24,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           }
+          ]
+         },
+         {
+          "h_title": "Professional Graduate Certificates",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Online Graduate Certificates",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Computer Science Graduate Certificate",
+            "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+              "anchor_text": "Computer Science Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Business Administration Graduate Certificate",
+            "url": "https://online.stevens.edu/certificates/mba-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/mba-pathway/",
+              "anchor_text": "Business Administration Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Engineering Management Graduate Certificate",
+            "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+              "anchor_text": "Engineering Management Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Applied Data Science Graduate Certificate",
+            "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+              "anchor_text": "Applied Data Science Graduate Certificate"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "AI Upskilling Certificates",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 4,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Professional Graduate Certificate in Enterprise AI",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             }
+            ]
+           },
+           {
+            "text": "Professional Graduate Certificate in Enterprise AI for Software Engineers",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai-software-engineering/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai-software-engineering/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI for Software Engineers"
+             }
+            ]
+           },
+           {
+            "text": "Professional Graduate Certificate in Enterprise AI for Data Scientists",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai-data-scientists/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai-data-scientists/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI for Data Scientists"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Financial Assistance Options for Graduate Students",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Direct Unsubsidized Loans",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Private Loans",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "International Student Loan Resources",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Tuition & Financial Aid FAQ",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How much does an online master's degree at Stevens cost?",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How much does a professional graduate certificate cost?",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Can I use federal financial aid?",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What tuition discounts are available, and can they be combined?",
+          "main_title": "Tuition & Financial Aid Overview",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

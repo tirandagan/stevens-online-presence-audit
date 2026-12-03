@@ -1,0 +1,451 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0179 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0140 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/stevens-master-of-science-in-data-science-hands-on-skills/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:55:29 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Other Programs",
+           "url": "https://online.stevens.edu/topics/uncategorized/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/uncategorized/",
+             "anchor_text": "Other Programs"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Big data and artificial intelligence loom large in business planning; 97% of businesses are actively investing in big data and artificial intelligence (AI), and 98% of executives believe it’s essential to increase their organization’s data analysis capabilities in the next three years.",
+            "url": "https://www.g2.com/articles/big-data-statistics",
+            "urls": [
+             {
+              "url": "https://www.g2.com/articles/big-data-statistics",
+              "anchor_text": "97% of businesses"
+             }
+            ]
+           },
+           {
+            "text": "As a result, the demand for data scientists is soaring. According to LinkedIn, the number of data science-related job postings has increased by 256% since 2013, with further growth expected. The U.S. Bureau of Labor Statistics predicts that the employment of data scientists will grow 35% by 2032.",
+            "url": "https://scoop.market.us/data-science-statistics/",
+            "urls": [
+             {
+              "url": "https://scoop.market.us/data-science-statistics/",
+              "anchor_text": "increased by 256% since 2013,"
+             },
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "will grow 35%"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "This article outlines the hands-on technical expertise you can gain through the Stevens M.Eng. in Applied Data Science program and explains how these in-demand skills can help you advance your career.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens M.Eng. in Applied Data Science program"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Machine Learning Skills",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Machine learning - a subset of AI - allows systems to learn and improve autonomously. This technology is used across industries to process and analyze large amounts of data faster and to automate repetitive tasks.",
+            "url": "https://cloud.google.com/learn/what-is-machine-learning",
+            "urls": [
+             {
+              "url": "https://cloud.google.com/learn/what-is-machine-learning",
+              "anchor_text": "Machine learning"
+             }
+            ]
+           },
+           {
+            "text": "Machine learning skills are increasingly in demand. AI and machine learning specialists top the World Economic Forum’s (WEF’s) list of fastest-growing jobs over the next five years. According to the WEF, by 2027, the demand for AI and machine learning specialists is expected to grow by 40%, creating 1 million new jobs.",
+            "url": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_2023.pdf",
+            "urls": [
+             {
+              "url": "https://www3.weforum.org/docs/WEF_Future_of_Jobs_2023.pdf",
+              "anchor_text": "top the World Economic Forum’s (WEF’s) list of fastest-growing jobs"
+             }
+            ]
+           },
+           {
+            "text": "The Stevens online M.Eng. in Applied Data Science curriculum covers various aspects of AI and machine learning. Stevens M.Eng. in Applied Data Science students take courses in applied machine learning, cognitive computing and other specialized areas (discussed below) to help them develop sought-after skills.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens online M.Eng. in Applied Data Science curriculum"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Deep Learning and AI",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Deep learning is a subset of machine learning that uses neural networks to simulate the decision-making power of the human brain. Deep learning algorithms ingest and process unstructured data to improve automation, performing analytical and physical tasks without human intervention. Deep neural networks are trained on large amounts of data to recognize patterns and relationships, evaluate possibilities, and make predictions and decisions.",
+            "url": "https://www.ibm.com/topics/deep-learning",
+            "urls": [
+             {
+              "url": "https://www.ibm.com/topics/deep-learning",
+              "anchor_text": "Deep learning"
+             }
+            ]
+           },
+           {
+            "text": "Deep learning is used in various industries, including financial services (to power predictive analytics) and healthcare (to analyze health data faster), making it an invaluable data science skill. Stevens' online M.Eng. in Applied Data Science includes a course in deep learning designed to teach students deep learning methods to solve real-world machine-learning problems.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens' online M.Eng. in Applied Data Science includes a course in deep learning"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Natural Language Processing",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Natural language processing (NLP) refers to the ability of computers to understand and interpret human language. NLP is widely used to help businesses analyze text and speech data. It allows companies to communicate more effectively with customers, respond to queries faster and gain insights into customer satisfaction. Companies increasingly use NLP to analyze data, creating demand for data scientists skilled in this technology",
+            "url": "https://aws.amazon.com/what-is/nlp/",
+            "urls": [
+             {
+              "url": "https://aws.amazon.com/what-is/nlp/",
+              "anchor_text": "Natural language processing"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "As a Stevens M.Eng. in Applied Data Science student, you will take an NLP course focused on applying dynamic programming to statistical learning in various industries, including engineering, business and finance.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens M.Eng. in Applied Data Science student"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "an NLP course"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Predictive Modeling and Statistical Methods",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Predictive modeling is a statistical technique that uses past data to predict and forecast likely future outcomes. Predictive models underpinned by AI and machine learning can complete real-time calculations, creating substantial business value. For example, financial institutions use predictive modeling to calculate the risk of a new credit card application and accept or decline requests almost instantly. This improves their customer experience without putting the company at risk.",
+            "url": "https://www.netsuite.com/portal/resource/articles/financial-management/predictive-modeling.shtml",
+            "urls": [
+             {
+              "url": "https://www.netsuite.com/portal/resource/articles/financial-management/predictive-modeling.shtml",
+              "anchor_text": "Predictive modeling"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "At Stevens, online M.Eng. in Applied Data Science students develop their predictive modeling and statistical skills through courses focusing on probability, time series analysis and statistical methods. The program also includes foundational mathematics courses to foster the skills needed to succeed in the more advanced statistical coursework.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "online M.Eng. in Applied Data Science students"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "courses focusing on probability, time series analysis and statistical methods"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Data Visualization Skills",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data scientists need data visualization skills to communicate data-driven insights to business stakeholders clearly and effectively. Without adequate data visualization, insights and potential competitive advantages can go unnoticed, and companies won’t get true value from their data.",
+            "url": "https://www.ibm.com/topics/data-visualization",
+            "urls": [
+             {
+              "url": "https://www.ibm.com/topics/data-visualization",
+              "anchor_text": "data visualization"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "The Stevens online M.Eng. in Applied Data Science covers data visualization skills in several courses, preparing students to communicate data-driven insights; \"Statistical Methods\" includes a focus on presenting one's conclusions from statistical analysis.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens online M.Eng. in Applied Data Science"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry-Standard Software, Tools and Technologies",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Some software vendors, like Google and Amazon, offer certifications, many of which are highly regarded by employers. Stevens M.Eng. in Applied Data Science graduates develop the necessary skills to pursue these certifications after graduation, which can further boost earning potential and employment opportunities.",
+            "url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+            "urls": [
+             {
+              "url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+              "anchor_text": "Google"
+             },
+             {
+              "url": "https://aws.amazon.com/certification/certified-machine-learning-specialty/",
+              "anchor_text": "Amazon"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "The Stevens M.Eng. in Applied Data Science program teaches in-demand skills using industry-standard software and tools. Students should graduate with a deep understanding of data science as well as technical proficiency in key tools like:",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens M.Eng. in Applied Data Science program"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "How to Develop In-Demand Data Science Skills",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data scientists are in demand across industries, and not just in the tech sector. Retail, finance and government organizations (to name a few) also seek skilled workers in the field. Irrespective of the industry, employers seek professionals with specialized skills.",
+            "url": "https://fortune.com/education/articles/what-is-a-data-scientist/",
+            "urls": [
+             {
+              "url": "https://fortune.com/education/articles/what-is-a-data-scientist/",
+              "anchor_text": "across industries"
+             },
+             {
+              "url": "https://fortune.com/education/articles/data-science-predictions-for-2023-according-to-the-ceo-of-simon-data/",
+              "anchor_text": "professionals with specialized skills"
+             }
+            ]
+           },
+           {
+            "text": "Enrolling in a master's program, like the Stevens online M.Eng. in Applied Data Science, provides direct access to expert faculty members who bring their professional experience of ever-changing industry trends and technologies to the classroom. At Stevens, you can begin to build a network of industry connections as you develop in-demand skills that include machine learning, predictive modeling and data visualization.",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens online M.Eng. in Applied Data Science"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "faculty members"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore Stevens programs?",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "main_title": "What Hands-On Skills Will You Gain in the Stevens M.Eng. in Applied Data Science Program?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

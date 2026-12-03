@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Origin Trials</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Chrome origin trials allow developers to safely experiment with web platform features">
+  <meta http-equiv="Content-Security-Policy"
+        content="object-src 'none'; script-src 'sha256-nMG/FkuiNF0yV+pDzqR9N3SdUcP6qwPwBtgE2rATreQ=' 'unsafe-inline' 'unsafe-eval' 'strict-dynamic' https: http:; base-uri 'none';">
+  <!-- Google Tag Manager -->
+  <script nonce="Ly5g9z9MVqEEyYx6mDOLLw">
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-5QF3RT2');
+    const prefix = "static/69540bee9427ac116d6a0c57268e1f0c04ab521f";
+    [
+      "webcomponents-loader.js",
+      "web-animations-next-lite.min.js",
+    ].forEach((val) => {
+      const scriptElement = document.createElement('script');
+      scriptElement.async = false;
+      scriptElement.src = `${prefix}/${val}`;
+      document.head.appendChild(scriptElement);
+    });
+    window.addEventListener(
+      'WebComponentsReady',
+      function() {
+        const scriptElement = document.createElement('script');
+        scriptElement.async = false;
+        scriptElement.src = `${prefix}/app_main.js`;
+        document.head.appendChild(scriptElement);
+      },
+      {once: true}
+    );
+  </script>
+  <style>
+    body {
+      background-color: #fff;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5QF3RT2" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <noscript>
+    This page requires Javascript.
+  </noscript>
+  <ot-app api-host="https://chromeorigintrials-pa.googleapis.com"
+          api-key="AIza-REDACTED"
+          oauth-client-id="394077348382-gr626d689vsssha5h5ek9rthcfl3c4i8.apps.googleusercontent.com"
+          auth-url=""
+          cookie-path="/origintrials"
+          gaia-instance="prod">
+  </ot-app>
+</body>
+</html>

@@ -1,0 +1,349 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0194 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0106 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/safer-and-more-secure-software-design/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:55:23 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Mastering Computer Science",
+           "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+             "anchor_text": "Mastering Computer Science"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The rapidly evolving digital landscape promises increased productivity and unprecedented advances, but it also creates alarming opportunities for bad actors. The surge in cyber threats has led to substantial losses for businesses and institutions, fueling demand for secure software design and professionals well-versed in cybersecurity.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As investments in digital transformation technologies and services are projected to increase, cybersecurity needs are anticipated to expand. Recent appeals from the FBI and CISA for enhanced security features in products, coupled with the release of the Product Security Bad Practices catalog, highlight the significance of this issue.",
+            "url": "https://www.statista.com/statistics/870924/worldwide-digital-transformation-market-size/",
+            "urls": [
+             {
+              "url": "https://www.statista.com/statistics/870924/worldwide-digital-transformation-market-size/",
+              "anchor_text": "digital transformation technologies and services are projected to increase"
+             },
+             {
+              "url": "https://www.cisa.gov/securebydesign",
+              "anchor_text": "CISA"
+             },
+             {
+              "url": "https://thecyberexpress.com/cisa-fbi-release-product-security-practices/",
+              "anchor_text": "Product Security Bad Practices catalog"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Breaking Down the Key Principles of Secure Software Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The fundamentals of secure software design encompass three key principles that emphasize security throughout the product design and development processes, aiming to minimize security vulnerabilities before the product’s release.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Take ownership of customer security outcomes: Software manufacturers should prioritize customer security by developing safe products and enhancing security features. Software should automatically incorporate security features, such as requiring strong passwords and multi-factor authentication (MFA), to protect users from potential threats.",
+            "url": "https://www.cisa.gov/secure-our-world/require-strong-passwords",
+            "urls": [
+             {
+              "url": "https://www.cisa.gov/secure-our-world/require-strong-passwords",
+              "anchor_text": "strong passwords"
+             }
+            ]
+           },
+           {
+            "text": "Embrace radical transparency and accountability: Software manufacturers should be transparent about their security practices to benefit customers, suppliers, and the software industry. By doing so, they can contribute to establishing industry standards, adapting to emerging security threats, and assisting other organizations in developing their own standards, ultimately strengthening the overall security landscape.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Build organizational structure and leadership to achieve these goals: To implement secure software design requires professionals who demonstrate subject matter expertise, as well as leaders who prioritize security during design, implementation, and maintenance stages. This approach may include promoting proactive strategies, such as threat modeling to anticipate potential risks early in the design process, and adherence to industry security standards and best practices, such as OWASP Top 10.",
+            "url": "https://owasp.org/www-project-top-ten/",
+            "urls": [
+             {
+              "url": "https://owasp.org/www-project-top-ten/",
+              "anchor_text": "OWASP Top 10"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Common Vulnerabilities in Software Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Common Vulnerabilities and Exposures (CVEs) are documented vulnerabilities that compromise software and hardware security. Developers must identify and address these issues during the design and development stages to prevent security issues. Some of the CVEs most frequently exploited by malicious cyber actors include unauthenticated remote code execution, ransomware launches, exploitation of vendor systems, and information theft. Major security breaches, like those experienced by the companies listed below, underscore the severe impact of inadequate software design on organizations and their customers",
+            "url": "https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/common-vulnerabilities-and-exposures-cve/",
+            "urls": [
+             {
+              "url": "https://www.crowdstrike.com/en-us/cybersecurity-101/exposure-management/common-vulnerabilities-and-exposures-cve/",
+              "anchor_text": "Common Vulnerabilities and Exposures"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How Stevens Prepares Learners for the Future of Software Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Researchers at CASSIA develop innovative solutions to some of the world’s most pressing challenges. They use artificial intelligence (AI) tools to test security system vulnerabilities, examine how machine learning can enhance equitable privacy outcomes, create AI systems that detect fake news and deception online, among other initiatives. CASSIA-affiliated faculty, who include DARPA-funded researchers, lead innovative projects shaping the future of software design.",
+            "url": "https://www.stevens.edu/news/computer-science-professor-georgios-portokalidis-receives-darpa-young-faculty-award-482419",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/news/computer-science-professor-georgios-portokalidis-receives-darpa-young-faculty-award-482419",
+              "anchor_text": "DARPA-funded researchers"
+             }
+            ]
+           },
+           {
+            "text": "Master’s degree students in computer science at Stevens may have the opportunity to participate in the center’s initiatives, gaining experience at the forefront of secure software design. They will also benefit from a state-of-the-art curriculum featuring courses such as Algorithms, Applied Machine Learning, and Agile Methods for Software Development. Students who choose the software development focus area take classes that include Object-Oriented Analysis and Design, Enterprise Software Architecture and Design, and Agile Methods for Software Development.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Importance of Ongoing Learning in Software and Systems Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Threats to cybersecurity are constantly evolving due to technological advances and the growing sophistication of cyber threats. Consequently, computer scientists - particularly software developers and designers - require ongoing education, certification, and community engagement to remain current with the latest principles.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens prepares students to excel in this dynamic field by offering a progressive curriculum aligned to the latest industry innovations. Students gain access to groundbreaking research and learn from distinguished faculty, enabling them to hone in-demand skills. Flexible program options allow students to continue working (and apply their learning in real time) while earning their MSCS through the part-time, online degree modality. The Stevens Online MSCS program provides a path for students of all backgrounds to gain the skills needed to achieve their goals.",
+            "url": "https://online.stevens.edu/blog/how-to-balance-a-full-time-job-and-an-online-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/how-to-balance-a-full-time-job-and-an-online-mscs/",
+              "anchor_text": "Flexible program options allow students to continue working"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "Stevens Online MSCS program"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Design Your Software Career Path: Consider How a Computer Science Master’s Degree Can Help",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Specializing in secure software design can pave the way to a successful career in today’s increasingly digitized professional landscape. As cyber threats grow more sophisticated, the demand for secure systems and professionals skilled in this area continues to rise. Many hiring managers view application security expertise as essential for their teams in the years ahead.",
+            "url": "https://www.dice.com/career-advice/secure-by-design-career-opportunities-for-tech-security-pros",
+            "urls": [
+             {
+              "url": "https://www.dice.com/career-advice/secure-by-design-career-opportunities-for-tech-security-pros",
+              "anchor_text": "Many hiring managers view application security expertise as essential"
+             }
+            ]
+           },
+           {
+            "text": "Stevens offers a unique learning environment for online students, with an institutional emphasis on security in software design and the opportunity to focus on software development within the MSCS curriculum. Connect with an enrollment advisor to learn more about admissions and the Stevens Online MSCS degree program. If you’re ready to begin, start your application.",
+            "url": "https://online.stevens.edu/request-information/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/request-information/",
+              "anchor_text": "Connect with an enrollment advisor"
+             },
+             {
+              "url": "https://online.stevens.edu/admissions/",
+              "anchor_text": "admissions"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "Stevens Online MSCS degree program"
+             },
+             {
+              "url": "https://gradadmissions.stevens.edu/apply/?pk=GRNP",
+              "anchor_text": "start your application"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Computer Science?",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "main_title": "Computer Science Deep Dive: The Art of Safer (and More Secure) Software Design",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

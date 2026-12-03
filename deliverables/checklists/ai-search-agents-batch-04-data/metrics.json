@@ -1,0 +1,2722 @@
+{
+ "note": "Every figure is read from saved files; nothing was fetched. Locators are the keys below.",
+ "robots": {
+  "www": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/www-robots.txt",
+   "captures_identical": true,
+   "capture_sha256": {
+    "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/www-robots.txt": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-01/002-robots.txt": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/002-robots.txt": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81"
+   },
+   "groups": [
+    {
+     "agents": [
+      "*"
+     ],
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   ],
+   "search_bots": {
+    "Googlebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Bingbot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "OAI-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Claude-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "PerplexityBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Applebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   },
+   "training_bots": {
+    "GPTBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "ClaudeBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Google-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Applebot-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   }
+  },
+  "online": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/online-robots.txt",
+   "captures_identical": true,
+   "capture_sha256": {
+    "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/online-robots.txt": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-03/002-robots.txt": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/002-robots.txt": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf"
+   },
+   "groups": [
+    {
+     "agents": [
+      "*"
+     ],
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   ],
+   "search_bots": {
+    "Googlebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Bingbot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "OAI-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Claude-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "PerplexityBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Applebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   },
+   "training_bots": {
+    "GPTBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "ClaudeBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Google-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    },
+    "Applebot-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "allow",
+       "/"
+      ]
+     ]
+    }
+   }
+  },
+  "admissions": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/admissions-robots.txt",
+   "captures_identical": true,
+   "capture_sha256": {
+    "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/admissions-robots.txt": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-02/002-robots.txt": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c",
+    "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-01/002-robots.txt": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c"
+   },
+   "groups": [
+    {
+     "agents": [
+      "gsa-crawler"
+     ],
+     "rules": [
+      [
+       "disallow",
+       "/"
+      ]
+     ]
+    },
+    {
+     "agents": [
+      "gptbot"
+     ],
+     "rules": [
+      [
+       "disallow",
+       "/"
+      ]
+     ]
+    },
+    {
+     "agents": [
+      "*"
+     ],
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    }
+   ],
+   "search_bots": {
+    "Googlebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "Bingbot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "OAI-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "Claude-SearchBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "PerplexityBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "Applebot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    }
+   },
+   "training_bots": {
+    "GPTBot": {
+     "group": "named",
+     "root_allowed": false,
+     "rules": [
+      [
+       "disallow",
+       "/"
+      ]
+     ]
+    },
+    "ClaudeBot": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "Google-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    },
+    "Applebot-Extended": {
+     "group": "*",
+     "root_allowed": true,
+     "rules": [
+      [
+       "disallow",
+       ""
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "robots_training_blocked": {
+  "www": [],
+  "online": [],
+  "admissions": [
+   "GPTBot"
+  ]
+ },
+ "robots_search_blocked": {
+  "www": [],
+  "online": [],
+  "admissions": []
+ },
+ "served_html_snippet_directives": {
+  "www home (2026-11-07)": {
+   "robots_meta_tags": [
+    "<meta name=\"robots\" content=\"index,follow\" data-next-head=\"\"/>"
+   ],
+   "nosnippet": 0,
+   "max_snippet": 0,
+   "data_nosnippet": 0,
+   "noindex_in_robots_meta": 0,
+   "nosnippet_or_max_snippet_in_robots_meta": 0,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/001-index.html"
+  },
+  "online home (2026-11-07)": {
+   "robots_meta_tags": [],
+   "nosnippet": 0,
+   "max_snippet": 0,
+   "data_nosnippet": 0,
+   "noindex_in_robots_meta": 0,
+   "nosnippet_or_max_snippet_in_robots_meta": 0,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/001-index.html"
+  },
+  "URL 3 campus visit (2026-11-08)": {
+   "robots_meta_tags": [],
+   "nosnippet": 0,
+   "max_snippet": 0,
+   "data_nosnippet": 0,
+   "noindex_in_robots_meta": 0,
+   "nosnippet_or_max_snippet_in_robots_meta": 0,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/03-accept-markdown.body"
+  },
+  "URL 5 www CS master's offer (2026-11-08)": {
+   "robots_meta_tags": [
+    "<meta name=\"robots\" content=\"index,follow\" data-next-head=\"\"/>"
+   ],
+   "nosnippet": 0,
+   "max_snippet": 0,
+   "data_nosnippet": 0,
+   "noindex_in_robots_meta": 0,
+   "nosnippet_or_max_snippet_in_robots_meta": 0,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.body"
+  },
+  "URL 7 online MSCS offer (2026-11-08)": {
+   "robots_meta_tags": [],
+   "nosnippet": 0,
+   "max_snippet": 0,
+   "data_nosnippet": 0,
+   "noindex_in_robots_meta": 0,
+   "nosnippet_or_max_snippet_in_robots_meta": 0,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.body"
+  }
+ },
+ "headers": {
+  "URL 3": {
+   "x_robots_tag": null,
+   "server": null,
+   "cf_ray": false,
+   "x_vercel_cache": null,
+   "x_powered_by": null,
+   "content_type": "text/html; charset=utf-8",
+   "vary": null,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/03-accept-markdown.headers.json"
+  },
+  "URL 5": {
+   "x_robots_tag": null,
+   "server": "cloudflare",
+   "cf_ray": true,
+   "x_vercel_cache": "HIT",
+   "x_powered_by": "Next.js",
+   "content_type": "text/html; charset=utf-8",
+   "vary": "accept-encoding",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.headers.json"
+  },
+  "URL 7": {
+   "x_robots_tag": null,
+   "server": "cloudflare",
+   "cf_ray": true,
+   "x_vercel_cache": "HIT",
+   "x_powered_by": null,
+   "content_type": "text/html; charset=utf-8",
+   "vary": "accept-encoding",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.headers.json"
+  },
+  "www home HEAD": {
+   "x_robots_tag": null,
+   "server": "cloudflare",
+   "cf_ray": true,
+   "x_vercel_cache": "HIT",
+   "x_powered_by": "Next.js",
+   "content_type": "text/html; charset=utf-8",
+   "vary": null,
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t023105z-stevens-checklist-lookups-website-01/001-www-headers.txt"
+  },
+  "news article HEAD": {
+   "x_robots_tag": null,
+   "server": "cloudflare",
+   "cf_ray": true,
+   "x_vercel_cache": "HIT",
+   "x_powered_by": "Next.js",
+   "content_type": "text/html; charset=utf-8",
+   "vary": "accept-encoding",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t023105z-stevens-checklist-lookups-website-01/009-article-headers.txt"
+  }
+ },
+ "psi": {
+  "01-mobile": {
+   "url": "https://www.stevens.edu/",
+   "page_type": "home",
+   "is_crawlable": 1,
+   "accessibility_score": 0.91,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "01-desktop": {
+   "url": "https://www.stevens.edu/",
+   "page_type": "home",
+   "is_crawlable": 1,
+   "accessibility_score": 0.88,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "02-mobile": {
+   "url": "https://online.stevens.edu/",
+   "page_type": "home",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "02-desktop": {
+   "url": "https://online.stevens.edu/",
+   "page_type": "home",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "03-mobile": {
+   "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 0.77,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 0,
+     "mode": "binary",
+     "failing": [
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">",
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">",
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">"
+     ]
+    },
+    "link-name": {
+     "score": 0,
+     "mode": "binary",
+     "failing": [
+      "<a href=\"https://www.stevens.edu/\">",
+      "<a href=\"https://www.linkedin.com/school/stevens-institute-of-technology/\" target=\"_blank\">",
+      "<a href=\"https://www.youtube.com/c/stevensinstituteoftechnology\" target=\"_blank\">",
+      "<a href=\"https://www.instagram.com/followstevens/\" target=\"_blank\">",
+      "<a href=\"https://twitter.com/followstevens\" target=\"_blank\">",
+      "<a href=\"https://www.facebook.com/Stevens1870\" target=\"_blank\">"
+     ]
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "03-desktop": {
+   "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 0.77,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 0,
+     "mode": "binary",
+     "failing": [
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">",
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">",
+      "<button class=\"favorite\" data-bs-target=\"#getaccessBottom\" data-bs-toggle=\"offcanvas\" href=\"#getaccessBottom\">"
+     ]
+    },
+    "link-name": {
+     "score": 0,
+     "mode": "binary",
+     "failing": [
+      "<a href=\"https://www.stevens.edu/\">",
+      "<a href=\"https://www.linkedin.com/school/stevens-institute-of-technology/\" target=\"_blank\">",
+      "<a href=\"https://www.youtube.com/c/stevensinstituteoftechnology\" target=\"_blank\">",
+      "<a href=\"https://www.instagram.com/followstevens/\" target=\"_blank\">",
+      "<a href=\"https://twitter.com/followstevens\" target=\"_blank\">",
+      "<a href=\"https://www.facebook.com/Stevens1870\" target=\"_blank\">"
+     ]
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "04-mobile": {
+   "url": "https://www.stevens.edu/academics/program-finder",
+   "page_type": "listing",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "04-desktop": {
+   "url": "https://www.stevens.edu/academics/program-finder",
+   "page_type": "listing",
+   "is_crawlable": 1,
+   "accessibility_score": 0.98,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "05-mobile": {
+   "url": "https://www.stevens.edu/program/computer-science-masters",
+   "page_type": "offer",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "05-desktop": {
+   "url": "https://www.stevens.edu/program/computer-science-masters",
+   "page_type": "offer",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "06-mobile": {
+   "url": "https://online.stevens.edu/explore-programs/",
+   "page_type": "listing",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "06-desktop": {
+   "url": "https://online.stevens.edu/explore-programs/",
+   "page_type": "listing",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "07-mobile": {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "page_type": "offer",
+   "is_crawlable": 1,
+   "accessibility_score": 0.97,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "07-desktop": {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "page_type": "offer",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "08-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/request-information",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "08-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/request-information",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    }
+   }
+  },
+  "09-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "09-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "10-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "10-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "11-mobile": {
+   "url": "https://online.stevens.edu/request-information/",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  },
+  "11-desktop": {
+   "url": "https://online.stevens.edu/request-information/",
+   "page_type": "inquiry",
+   "is_crawlable": 1,
+   "accessibility_score": 1,
+   "audits": {
+    "label": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "button-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "link-name": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    },
+    "select-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "aria-input-field-name": {
+     "score": null,
+     "mode": "notApplicable",
+     "failing": []
+    },
+    "autocomplete-valid": {
+     "score": 1,
+     "mode": "binary",
+     "failing": []
+    }
+   }
+  }
+ },
+ "psi_rollup": {
+  "is_crawlable_all_pass": true,
+  "form_pages": [
+   "03",
+   "04",
+   "06",
+   "07",
+   "09",
+   "10",
+   "11"
+  ],
+  "name_or_label_failures": {
+   "03-mobile": [
+    "button-name",
+    "link-name"
+   ],
+   "03-desktop": [
+    "button-name",
+    "link-name"
+   ]
+  }
+ },
+ "agentic": {
+  "01-mobile": {
+   "url": "https://www.stevens.edu/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:04:02.892Z",
+   "fraction": "1/2",
+   "failed": [
+    "agent-accessibility-tree"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "01-desktop": {
+   "url": "https://www.stevens.edu/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:04:16.727Z",
+   "fraction": "1/2",
+   "failed": [
+    "agent-accessibility-tree"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "02-mobile": {
+   "url": "https://online.stevens.edu/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:04:29.698Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "02-desktop": {
+   "url": "https://online.stevens.edu/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:04:42.244Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "03-mobile": {
+   "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:04:54.615Z",
+   "fraction": "0/2",
+   "failed": [
+    "agent-accessibility-tree",
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.54,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "03-desktop": {
+   "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:05:07.731Z",
+   "fraction": "0/2",
+   "failed": [
+    "agent-accessibility-tree",
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.74,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "04-mobile": {
+   "url": "https://www.stevens.edu/academics/program-finder",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:05:20.870Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "04-desktop": {
+   "url": "https://www.stevens.edu/academics/program-finder",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:05:33.882Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "05-mobile": {
+   "url": "https://www.stevens.edu/program/computer-science-masters",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:05:47.408Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "05-desktop": {
+   "url": "https://www.stevens.edu/program/computer-science-masters",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:05:59.597Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "06-mobile": {
+   "url": "https://online.stevens.edu/explore-programs/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:06:11.956Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "06-desktop": {
+   "url": "https://online.stevens.edu/explore-programs/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:06:24.261Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "07-mobile": {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:06:36.701Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "07-desktop": {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:06:49.573Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "08-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/request-information",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:07:02.148Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "08-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/request-information",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:07:14.300Z",
+   "fraction": "2/2",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "09-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:07:26.718Z",
+   "fraction": "0/2",
+   "failed": [
+    "agent-accessibility-tree",
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.44,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "09-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:07:39.069Z",
+   "fraction": "0/2",
+   "failed": [
+    "agent-accessibility-tree",
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 0,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.83,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "10-mobile": {
+   "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:07:51.819Z",
+   "fraction": "1/2",
+   "failed": [
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.32,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "10-desktop": {
+   "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:08:04.320Z",
+   "fraction": "1/2",
+   "failed": [
+    "cumulative-layout-shift"
+   ],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 0.86,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": null,
+     "mode": "notApplicable"
+    }
+   }
+  },
+  "11-mobile": {
+   "url": "https://online.stevens.edu/request-information/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:08:17.762Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  },
+  "11-desktop": {
+   "url": "https://online.stevens.edu/request-information/",
+   "lighthouse": "13.4.1",
+   "fetch_time": "2026-11-08T15:08:30.167Z",
+   "fraction": "3/3",
+   "failed": [],
+   "audits": {
+    "agent-accessibility-tree": {
+     "score": 1,
+     "mode": "binary"
+    },
+    "webmcp-form-coverage": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-registered-tools": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "webmcp-schema-validity": {
+     "score": null,
+     "mode": "notApplicable"
+    },
+    "cumulative-layout-shift": {
+     "score": 1,
+     "mode": "numeric"
+    },
+    "llms-txt": {
+     "score": 1,
+     "mode": "binary"
+    }
+   }
+  }
+ },
+ "agentic_rollup": {
+  "runs": 22,
+  "urls_with_a_failed_audit": [
+   "01",
+   "03",
+   "09",
+   "10"
+  ],
+  "failed_by_audit": {
+   "agent-accessibility-tree": [
+    "01",
+    "03",
+    "09"
+   ],
+   "cumulative-layout-shift": [
+    "03",
+    "09",
+    "10"
+   ],
+   "llms-txt": []
+  },
+  "llms_txt_pass_urls": [
+   "02",
+   "06",
+   "07",
+   "11"
+  ]
+ },
+ "llms_fetch_status": {
+  "www": {
+   "status": "404",
+   "log": "Projects/Active/Stevens online presence audit/deliverables/llms-www-fetch-log.md"
+  },
+  "admissions": {
+   "status": "404",
+   "log": "Projects/Active/Stevens online presence audit/deliverables/llms-admissions-fetch-log.md"
+  },
+  "online": {
+   "status": "200",
+   "log": "Projects/Active/Stevens online presence audit/deliverables/llms-online-fetch-log.md"
+  }
+ },
+ "llms_links": [
+  {
+   "url": "https://online.stevens.edu/online-mba/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-engineering-management/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-business-analytics-ai/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/blog/graduate-certificate-vs-masters-degree/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/mba-pathway/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai-software-engineering/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai-data-scientists/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/corporate-partners/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/corporate-students/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/employer-sponsorship/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/explore-programs/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/program-recommender/",
+   "crawl_status": null,
+   "crawl_resource_type": null
+  },
+  {
+   "url": "https://online.stevens.edu/admissions/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/tuition-and-financial-aid/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/student-outcomes/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/topics/online-mba-success/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  },
+  {
+   "url": "https://online.stevens.edu/topics/engineering-essentials/",
+   "crawl_status": 200,
+   "crawl_resource_type": "html"
+  }
+ ],
+ "llms_links_summary": {
+  "links": 26,
+  "unique": 26,
+  "status_200": 25,
+  "other_status": [],
+  "no_saved_record": [
+   "https://online.stevens.edu/program-recommender/"
+  ],
+  "crawl_files": [
+   "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06886-pages-0.json"
+  ]
+ },
+ "llms_mscs_facts_on_url7": {
+  "$800 per credit": true,
+  "30 credits (MSCS)": true,
+  "$5,250 certificate": true,
+  "9 credits certificate": true,
+  "no GMAT/GRE": true,
+  "no letters of recommendation": true,
+  "MSCS ranked No. 1 in New Jersey (U.S. News)": false
+ },
+ "url7_ranking_claims": [
+  "Ranked No. 2 of \"Best New Jersey Schools\" by Best Value Schools",
+  "Ranked No. 3 of \"Top 25 Computer Science Programs with the Best ROI\" by Best Value Schools",
+  "ranked No. 12 on The Princeton Review's 'Top 20 Best Career Placement' list (2026)",
+  "#22 in Best Online Master's in Information Technology Programs (tie) — U.S. News & World Report"
+ ],
+ "offer_pages": {
+  "05": {
+   "visible_chars": 18806,
+   "faculty_section_names": [],
+   "student_or_alumni_quotes": 6,
+   "method_terms": [],
+   "limitation_phrases": [
+    "Limited in number"
+   ],
+   "mentions_bachelor_cybersecurity": true,
+   "mentions_cybersecurity_student_outcomes": true,
+   "mentions_institution_cae_cd": true
+  },
+  "07": {
+   "visible_chars": 17927,
+   "faculty_section_names": [
+    "Dominic Duggan",
+    "Samuel Kim",
+    "Shudong Hao",
+    "Reza Peyrovian",
+    "Patrick Hill",
+    "Dominic Duggan",
+    "Samuel Kim",
+    "Shudong Hao",
+    "Reza Peyrovian"
+   ],
+   "student_or_alumni_quotes": 4,
+   "method_terms": [
+    "Android",
+    "Cassandra",
+    "Lean",
+    "REST",
+    "Scrum",
+    "WebSockets",
+    "XP",
+    "iOS"
+   ],
+   "limitation_phrases": [
+    "A bachelor's degree is required",
+    "when you earn the required grades",
+    "Official transcripts are due within 2 months"
+   ],
+   "mentions_bachelor_cybersecurity": false
+  }
+ },
+ "url7_form": {
+  "labels": [
+   "First Name",
+   "Last Name",
+   "Phone Number",
+   "Email",
+   "Zip Code",
+   "Program of Interest",
+   "Course Location: Online (Hidden)",
+   "Term:",
+   "display_mode (Hidden)"
+  ],
+  "how_did_you_hear": false
+ },
+ "booking_links": {
+  "url7_schedule_a_call": 5,
+  "url11_screenshot": "the saved screenshot screens/11-desktop.webp shows 'SCHEDULE A CALL' in the header and a 'Schedule a Consultation' button (read visually)"
+ },
+ "form_screens": {
+  "09": {
+   "from": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/09-desktop.json lighthouseResult.fullPageScreenshot.screenshot",
+   "saved_as": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/09-desktop.webp",
+   "sha256": "a10631b1ff57d8f8a81a84312405d08018876765899a01fbeef47f7784b7749b",
+   "width": 1350,
+   "height": 2570
+  },
+  "10": {
+   "from": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/10-desktop.json lighthouseResult.fullPageScreenshot.screenshot",
+   "saved_as": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/10-desktop.webp",
+   "sha256": "0ad22c9b7e878131d2390ef4a3b38a299c647386920696586dc9e5860ac0cb0e",
+   "width": 1350,
+   "height": 2058
+  },
+  "11": {
+   "from": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/11-desktop.json lighthouseResult.fullPageScreenshot.screenshot",
+   "saved_as": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/11-desktop.webp",
+   "sha256": "7baa34380947ece94fb46ebf2af9bd444f6ed9d1b96d9b6daa239d51534a3c39",
+   "width": 1350,
+   "height": 1748
+  }
+ },
+ "run_log_rows": {
+  "lighthouse-local": 22,
+  "markdown": 3,
+  "pagespeed-insights": 23,
+  "robots": 3,
+  "webmcp-status": 1
+ },
+ "sources": [
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/01-desktop.json",
+   "sha256": "4e3953099019b6b239a976859c1e7323c534dc1a24439b692b0cbb31cfc663c5"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/01-mobile.json",
+   "sha256": "dc60aa12bf11eed05521043521e54c5968b360933bb7c7158825179bbce7f293"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/02-desktop.json",
+   "sha256": "5b94f66d93018763c10aff413f56a7d17ab2bf2ebda90defb1f64ec834f5b1f3"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/02-mobile.json",
+   "sha256": "2ccb893f4caab3ec8fb05731d05d155c17223de5a170a4795c7dd94db6e1ae72"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/03-desktop.json",
+   "sha256": "35cb28337abe466549bbe3627722d438f2ead1b9cc34d293cfd47a183d130e97"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/03-mobile.json",
+   "sha256": "c488d125f520c5d496adfd69c837d52e1e2f0fd55e4c9eed8c3c61c63387372c"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/04-desktop.json",
+   "sha256": "08e6900db04224fdb3007803a85bcf620316e042ffb93c76e22f73a887048031"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/04-mobile.json",
+   "sha256": "1cfe0f50bdfbb2994b682ac513b4117eb0f443ecc1081770052d701d0a386d10"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/05-desktop.json",
+   "sha256": "5238491d6fe02b28fced463f08a86efc8cd96542ed19565692cea9f26f1bbeee"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/05-mobile.json",
+   "sha256": "383226e54d71d194f43dc21f43a3dde87f281e2a3eae64d81426f886648edb46"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/06-desktop.json",
+   "sha256": "29ab9a058cb41591bb11fe9a38f2f6e94605f1347b69067729fa1a10fe8c099b"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/06-mobile.json",
+   "sha256": "74b2681383b9e4d8735ddcfbd22c448a98101c5860ae71a5c3d1c2db778b23b5"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/07-desktop.json",
+   "sha256": "14a13d93535abe5797b475ed6ce3c793b6a34b6dd8ecf18024c16cb89caad2c5"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/07-mobile.json",
+   "sha256": "aa77c3b3ecc5adf9db785729606d2650e84a3f6cd473ee2975868b35e174efc7"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/08-desktop.json",
+   "sha256": "b226ce7878cca51a3668b3ed7431e1db80290a67b2f14d339cf77307ddb08ae3"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/08-mobile.json",
+   "sha256": "da34f4d035bd1157a1a13759856c786e0ce4bd295261559fbade57cf90797772"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/09-desktop.json",
+   "sha256": "4cb8183b8ff4324d243699f693f4d1d7e1fba955e9eb3e4c1deb5f76137ab7f3"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/09-mobile.json",
+   "sha256": "476d1a91d310a5090070b9504bc87f14b13a7bbf9446c2e7a2f6976d37e16fc4"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/10-desktop.json",
+   "sha256": "3d5c53e96ef426ecd1959d8cf41dfecde78daa430e8b358d4e7b7eb323b8e436"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/10-mobile.json",
+   "sha256": "4be5f247793d3ae92ff1c0c20e9e27270f69bc5fb9f9cfbfc643dd0a6115e02d"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/11-desktop.json",
+   "sha256": "6cc17c0d8ce28e4c8ee8a0b2116d77c487d943cdd823d28dc89ceebfed7532c0"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/lighthouse/11-mobile.json",
+   "sha256": "4542336faa71845f4ad38904c43bf71af73b7ba40330f541ab2c61d1cc1a9693"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/03-accept-markdown.body",
+   "sha256": "4040a3613137b52d14766df124e6b34e1ed79a35447f9d82e8e9922ac54b926d"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/03-accept-markdown.headers.json",
+   "sha256": "dbd938ac321c5e47fee3e4580737fbf659d535f863fde70ff69eb32ac33d42a9"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.body",
+   "sha256": "5487b23d6e6724d2c378927d1e90f5dd0a02cfcbbfc9ca725dae891534a045c8"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.headers.json",
+   "sha256": "21ea38c3b1897b17af58c1fc9ba345808f72379a204bf106000ea0b81d4d9335"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.body",
+   "sha256": "c99eb165953285be769640867f3745a80f9afe24a1088627ee497c628484ae38"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.headers.json",
+   "sha256": "e846a556d2346bbc86ecbe8f82b25b0cbae4298d03039c301314deb6012bde81"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/01-desktop.json",
+   "sha256": "b01a54e020203d0c1201712f79161c3e31deaf43f013d5f46e2994fd36f1d3db"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/01-mobile.json",
+   "sha256": "a060e6f7437310f24ea241b82853e9b6654075fb42b82930ebfd31717c0a5af6"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/02-desktop.json",
+   "sha256": "979e9abb0015362fc7b8fa83604fa3abf843664fee7d38365bf47eaf27c29147"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/02-mobile.json",
+   "sha256": "664be08614aee02cda11af3b1e751a3f38e7201f9662a8fdb59f7067b07321e6"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/03-desktop.json",
+   "sha256": "223406e8b83af6807409ca7fc7b7a743a565b6b5f6cf5b9f930645507003be50"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/03-mobile.json",
+   "sha256": "a4a4b265c8b2be71bb1b3546533b0747f49c3168ccd26fd3387e82b8ae6a3c42"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/04-desktop.json",
+   "sha256": "c5360cae5ee70805fb4ba145f5e5f21291b045f89dd12f82b17db9518b7b0978"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/04-mobile.json",
+   "sha256": "0763a1d6952243df01a457d29b539a23c9a28f6d2ad3c383d4af10631331e883"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/05-desktop.json",
+   "sha256": "288b09c6b515a5e077b6e6e451ffbb5302fe92e1ae50bc3c06098ffd4085f3a0"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/05-mobile.json",
+   "sha256": "7bdec4d7a27a4f8329d3d55e9482c66bcedfb7750f61f4fba11db834b1259928"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/06-desktop.json",
+   "sha256": "ae6a657e3ff0fd43d9b04287e135ec0b13d040033bc7763bd648d471bc408875"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/06-mobile.json",
+   "sha256": "d18549809b94a132fc60a141e54abebf46b5ea7467fd76d40da30f7068425b50"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/07-desktop.json",
+   "sha256": "21e3fe902dd56c87ef7e5a73b749a767073c1e1ee87d4decf375f0ff8a0a41ce"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/07-mobile.json",
+   "sha256": "b72f498487ce2c8f9f04b8fbed20fa69dfd2c7c2e117aeb3cc0842da66c0eadb"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/08-desktop.json",
+   "sha256": "0df7269d41587dbaf80b2a5db98ee38d8a3786c231cb38209dd8d017de9f2f0c"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/08-mobile.json",
+   "sha256": "ea832ca6586b2dae03b83a96a4e7ecc163eac1de78bd5f71d26f5b11544a882d"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/09-desktop.json",
+   "sha256": "c83f943f184eeab0da87578ca5d8719b9c187aaffdcf5c51771027c55568fe03"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/09-mobile.json",
+   "sha256": "04b9bbd770247379c9a998a334d1625bd223013224ed9069a61d8d7975b38260"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/10-desktop.json",
+   "sha256": "3850cc5d728013a9ad27c98c62d4a2b6932551515be1d13da041a217a09c00e8"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/10-mobile.json",
+   "sha256": "cb6f4c5367ed0611f18f9050b20f1b1998ddd129d0cc13f80ee0e8d2eceb7d06"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/11-desktop.json",
+   "sha256": "351d51f8ab64587b056aee0a55dc5b47ee48e94532f50bbf38cc0655fe82c41a"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/11-mobile.json",
+   "sha256": "8fdf39ec0797c366223fed6ca8c9fe7467da95de0be21cac433936fc13489a35"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/admissions-robots.txt",
+   "sha256": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/online-robots.txt",
+   "sha256": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/robots/www-robots.txt",
+   "sha256": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/run-log.json",
+   "sha256": "583d3fc5f2259eb8bc6d1528564576f104eefc3e7740eefa49f528c06302b5f7"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06886-pages-0.json",
+   "sha256": "8c7df71e4c9b15a53384568d37a3168914f0ebfee8b35e4bbe830e14cdc32015"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/001-index.html",
+   "sha256": "ba2e6886386dce5f9fc68e42ae27094c9e41e5c5df974016afd8408c9be68c0b"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/002-robots.txt",
+   "sha256": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-01/002-robots.txt",
+   "sha256": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/001-index.html",
+   "sha256": "c5407878519654cfb1ad9ac996da7884d185ae2351f65debae637b89e8970017"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/002-robots.txt",
+   "sha256": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-01/002-robots.txt",
+   "sha256": "a46b1cbe54b611bfff92a7b04cb56acc5006ab97a7dc009f36683c195353dd81"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-02/002-robots.txt",
+   "sha256": "1d609720c091f83824bfdac3416b8265fa2bf0e06d2d3baed86b3184e2eec85c"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-03/001-llms.txt",
+   "sha256": "aa43de77e9be5bed30ac88c8f924b8a1b74971b18cd41f8e630bffe79e0f9df1"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t020000z-stevens-ai-search-website-03/002-robots.txt",
+   "sha256": "cb660cd0b10b1ed4411f2c325fbb849da4169410ce5cd6ed12e7d4acb5b38baf"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t023105z-stevens-checklist-lookups-website-01/001-www-headers.txt",
+   "sha256": "956709739234116bf4c6cc2210b0b0afbeefad032f2a8bb4f14d7b3e292ad545"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t023105z-stevens-checklist-lookups-website-01/009-article-headers.txt",
+   "sha256": "19d51c8fa8d8cf222d538f71e4511509c718145575a2fa74f68fa8159dffffdb"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/llms-admissions-fetch-log.md",
+   "sha256": "dae9cb55a64720f62a178adf5c25bf83f9f5145a48ee43ddb366c2edc3131d4d"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/llms-online-fetch-log.md",
+   "sha256": "d0b01d988badb2f7823c33a8fa774a5c2548c589878a562be7df3df3a2652edb"
+  },
+  {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/llms-www-fetch-log.md",
+   "sha256": "a138571b4daea185253c1391ffa54f3b29a96597ac940e8b7d07d04b3c83ac7e"
+  }
+ ]
+}

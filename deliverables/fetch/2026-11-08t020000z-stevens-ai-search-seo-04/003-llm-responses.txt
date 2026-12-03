@@ -1,0 +1,306 @@
+Your API for data-powered LLM Brand Monitoring >>
+API Docs
+Free Tools
+Top 1000 Websites By Ranking KeywordsTop 1000 KeywordsTop 1000 Websites By Domain RankTop 1000 Websites By Traffic TrendsSERP Volatility IndexDataForSEO TrendsAI Visibility Tracker
+About us
+Mission and visionOur dataUkrainian BraveryStatus Page
+AI Assistant
+Contact us
+Login
+Products
+APIs
+SERP API
+Keywords Data APIs
+Google Ads API
+Google Trends API
+Bing Ads API
+Clickstream Data API
+DataForSEO Trends API
+Backlinks API
+On-Page API
+DataForSEO Labs API
+Keyword Research API
+Market Analysis API
+Competitor Research API
+AI Optimization Data API
+LLM Mentions API
+Reviews API
+Google Reviews API
+Google Shopping Reviews API
+Trustpilot Reviews API
+Tripadvisor Reviews API
+Google Play Reviews API
+App Store Reviews API
+App Data API
+Google Play Store API
+App Store API
+Business Data API
+Google My Business API
+Google Hotels API
+Trustpilot API
+Tripadvisor API
+Business Listings API
+Merchant API
+Amazon
+Google Shopping
+Domain Analytics API
+Content Analysis API
+Databases
+Google Databases
+Historical Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Business Listings Database
+Domains’ Whois & HTML Databases
+Domains’ Backlink Stats Database
+Integrations
+Automation Platforms
+Google Sheets Connector
+n8n Integration
+Make Integration
+Airtable Integration
+Postman Integration
+Zapier integration
+Pabbly integration
+Lindy.ai integration
+AI / LLM Agents
+DataForSEO MCP
+Custom GPT
+Codex Plugin
+Solutions
+By industry
+Media
+Ecommerce
+Digital Marketing
+Marketing Tech
+AI Development
+By company type
+SEO Agency
+SEO Software
+Enterprise
+By application
+Backlink App
+Reputation Management
+Rank Tracking App
+Keyword Research App
+Keyword Trends Tool
+By use cases
+GEO
+SEO
+Lead Enrichment
+Lead Generation
+Local SEO
+Pricing
+Knowledge base
+Knowledge base
+Blog
+API Documentation
+DataForSEO Academy
+No-code Templates
+Help Center
+Product Updates
+FAQ
+SERP Features Guide
+White Papers
+Success Stories
+Developer Starter Kit
+Try for free
+API Docs
+Free Tools
+Top 1000 Websites By Ranking Keywords
+Top 1000 Keywords
+Top 1000 Websites By Domain Rank
+Top 1000 Websites By Traffic Trends
+SERP Volatility Index
+DataForSEO Trends
+AI Visibility Tracker
+About us
+Mission and vision
+Our data
+Ukrainian Bravery
+Status Page
+AI Assistant
+Contact us
+Login
+Try for free
+API Pricing
+Search API pricing
+APIs
+SERP API
+Google SERP API
+Google Organic SERP API
+Google AI Mode SERP API
+Google Maps SERP API
+Google Local Finder SERP API
+Google News SERP API
+Google Images SERP API
+Google Search by Image SERP API
+Google Jobs SERP API
+Google Autocomplete SERP API
+Google Ads Search SERP API
+Google Ads Advertisers SERP API
+Google Finance SERP API
+Google Dataset Search SERP API
+Google Dataset Info SERP API
+YouTube SERP API
+Bing Organic SERP API
+Yahoo Organic SERP API
+Baidu Organic SERP API
+Naver Organic SERP API
+Seznam Organic SERP API
+AI Optimization API
+LLM Mentions
+AI Keyword Search Volume
+LLM Responses
+LLM Scraper
+Backlinks API
+Content Analysis API
+DataForSEO Labs API
+DataForSEO Labs Google API
+DataForSEO Labs Amazon API
+DataForSEO Labs App Store API
+DataForSEO Labs Google Play API
+Keywords Data API
+Google Ads
+Google Trends
+Bing Ads
+DataForSEO Trends
+Clickstream Data
+OnPage API
+OnPage
+Lighthouse
+Merchant API
+Amazon
+Google Shopping
+App Data API
+Google Play API
+App Store API
+Business Data API
+Business Listings
+Google My Business
+Google Reviews
+Google Q&A
+Google Hotels
+Trustpilot Search
+Trustpilot Reviews
+Tripadvisor Reviews
+Tripadvisor Search
+Domain Analytics API
+Domain Analytics Whois API
+Domain Technologies API
+Reviews API
+Google Reviews
+Trustpilot Reviews
+Tripadvisor Reviews
+Google Play Reviews
+App Store Reviews
+Can’t find an answer?
+Ask support about your account, billing, or implementation.
+AI Chat
+Pricing
+AI Optimization API
+LLM Responses API
+LLM Responses API
+The LLM Responses API allows you to generate structured responses from the popular LLM platforms. It features advanced parameters you can use to customize requests and emulate specific LLM behavior. To date, ChatGPT, Claude, Gemini, and Perplexity are supported. The API’s endpoints support Standard and Live data retrieval methods, depending on the selected AI platform. Your account is billed for setting a task, and the final price also includes the amount charged by the corresponding LLM.
+Try for free
+View docs
+Pricing by mode
+Endpoint
+Mode
+Turnaround time
+Billing unit
+Price
+LLM Responses
+/ai_optimization/*/llm_responses/*
+Standard queuePOST + GET
+Up to 72 hours
+Per task
+$0.0002 + $0.01 advance payment
+Live modeSingle POST request
+Up to 120 seconds on average
+Per task
+$0.0006 + price charged by LLM
+Turnaround times are averages and can vary slightly with load and task complexity
+FAQ
+Questions about LLM Responses API
+Why can Standard queue processing take up to 72 hours?
+Standard queue processing uses separate task-setting and result-retrieval requests and supports batch submission. The published processing window is up to 72 hours; the queue-based request workflow itself does not explain the length of that window.
+What is the difference between the LLM Responses API and the LLM Scraper API?
+The LLM Scraper API allows you to scrape the responses from LLM as they are displayed to a user. It is a better fit for monitoring and analyzing what users see in AI search results, while the LLM Responses API is more useful for studying how models generate answers under different conditions.
+Why is $0.01 charged when I set a task in the Standard mode?
+$0.01 is an automatic prepayment required to execute the task, since the amount charged by the LLM is not known in advance. The final price depends on the price charged by the corresponding LLM’s API, and if it is less than $0.01, the difference is refunded to your account balance. Additionally, if the task is not completed within 72 hours, it is marked as failed, and the $0.01 advance is refunded.
+How is the price for LLM Responses API endpoints calculated?
+The price of each task consists of two parts: the cost for setting the task and the price charged by the LLM API. The latter depends on multiple parameters, which you can review on the pricing page of the corresponding LLM’s API.
+The price for setting a task is $0.0006 in the Live mode and $0.0002 in the Standard mode. So, if you set 1,000 Live tasks and the selected model charges $0.002 per response, the price is calculated as follows:
+1,000 × 0.0006 + 1,000 × 0.002 = $2.60
+You can learn more about the price calculation in this Help Center article.
+Built with love in Ukraine
+Vesivärava tn 50-201, Kesklinna linnaosa, Tallinn, Harju maakond, Republic of Estonia, 10152
+63 Profesora Otamanovskoho St , Kharkiv, Ukraine, 61166
+Email: [email protected]
+LinkedIn
+Facebook
+X
+YouTube
+APIs
+SERP API
+Google Ads API
+Backlinks API
+OnPage API
+DataForSEO Labs API
+Reviews API
+App Data API
+Business Data API
+Amazon API
+Google Shopping API
+Domain Analytics API
+Content Analysis API
+AI Optimization API
+Databases
+Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Domains Database
+Backlink Database
+Business Listings Database
+Solutions
+Backlink App
+SEO Agency
+SEO Software
+Media
+Ecommerce
+Market Research
+Digital Marketing
+Marketing Tech
+Scraping Services
+AI Development
+Knowledge Base
+Blog
+No-code Templates
+White Papers
+Help Center
+Updates
+Success Stories
+DataForSEO Academy
+Resources
+About us
+FAQ
+Ukrainian Bravery
+SERP Features
+Top 1000 Sites
+Google Sheets Connector
+Make Integration
+DataForSEO Trends Tool
+Our data
+Status Page
+DataForSEO AI Assistant
+Alternatives
+Affiliate program
+Legal information
+Privacy Policy
+Terms of Services
+Payment Methods:

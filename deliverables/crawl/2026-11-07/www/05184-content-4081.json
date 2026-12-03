@@ -1,0 +1,1797 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0154 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0119 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/page-basic/one-big-beautiful-bill-act",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 14:00:33 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "One Big Beautiful Bill Act",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Stevens is committed to helping you understand this new legislation. The information on this page will outline what is changing, when the changes are occurring, and how it impacts federal aid. Please note that this information may continue to evolve. We will continue to monitor developments as they become available. All information on this page is current as of July 17, 2026.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "The One Big Beautiful Bill Act (OBBBA) was signed into law in July 2025, introducing several changes to federal student aid beginning July 1, 2026.",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/1/text",
+            "urls": [
+             {
+              "url": "https://www.congress.gov/bill/119th-congress/house-bill/1/text",
+              "anchor_text": "One Big Beautiful Bill Act (OBBBA)"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "All Students and Parents",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "No, the new policies will not affect any of your federal aid paid before July 1, 2026. Aid disbursed prior to this date will not be impacted by the new laws. Future eligibility is dependent upon certain criteria, though. Please continue reading to ensure you understand how the changes may impact you.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "To be considered a Legacy student, otherwise known as “grandfathering”, for pre-OBBBA loan exceptions you must meet the following criteria:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Be enrolled at Stevens in a program of study as of June 30, 2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Remain enrolled in that program of study after June 30, 2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Have a Federal Direct Loan paid to your account for your current program of study before July 1, 2026 and within the 2025-2026 award year",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Be within your “expected time to credential”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Expected time to credential” (ETTC) is the number of semesters/years remaining in your program minus the semesters/years you’ve already completed. Legacy students will preserve their pre-OBBBA federal loan eligibility for three years, or their published program length minus their time enrolled, whichever is less.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "FAFSA AND Pell Grant Changes",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Beginning with the 2026–27 FAFSA, certain assets no longer need to be reported.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Net worth of a family-owned business with fewer than 100 full-time employees",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Net worth of family-owned and controlled commercial fishing business assets and related expenses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Net worth of farms where the family resides",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Students with a Student Aid Index (SAI) that exceeds twice the maximum Pell Grant award ($7,395) are no longer eligible for the Federal Pell Grant. An SAI of 14,790 is twice the maximum of the Pell Grant for the 2026-27 award year.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Students who receive grants or scholarships from non-federal sources covering their entire cost of attendance (COA) are not eligible to receive a Pell Grant.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The foreign earned income exclusion will be added to the adjusted gross income (AGI) when calculating Pell eligibility.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Excluded Items Include:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Federal Direct Plus Loan Program Changes",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Beginning July 1, 2026, new Parent PLUS loan borrowers may borrow up to:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$20,000 per year per dependent student",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$65,000 lifetime limit per dependent student",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Legacy Borrowing Provision (continuing students): If you received a Federal Direct Loan payment i n the 2025-26 award year, and were enrolled at Stevens in a matriculated program of study before July 1, 2026, you meet the legacy borrowing criteria. Your parent may be eligible to borrow a Parent Plus Loan under the prior Parent PLUS loan rules for up to three academic years or through the remainder of the student’s expected time to completion, whichever is shorter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "*See the Expected Time To Completion section for details on this.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Graduate PLUS program will be discontinued as of July 1, 2026. Students starting their program in the 2026-27 award year will be ineligible for this loan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Legacy borrowing provision (continuing students): If you received a Federal Direct Loan payment i n the 2025-26 award year, and were enrolled at Stevens in a matriculated program of study before July 1, 2026, you meet the legacy borrowing criteria. You can continue to borrow under the previous loan limits for one academic year or the remainder of their expected time to degree completion, whichever is less.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "*Please see the Expected Time to Completion section to understand why we are publishing legacy eligibility for one academic year, instead of the federally published three academic years.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Federal Direct Loan Changes Undergrads & Grads",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Enrollment-based loan reductions. Direct Subsidized and Direct Unsubsidized Loan limits will be reduced when an undergraduate student enrolls less than full time. At Stevens, undergraduate full-time enrollment is 12 credits per semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lifetime federal student loan limit. Student borrowers are subject to a $257,500 lifetime maximum across eligible federal student loans borrowed for undergraduate, graduate, and professional study. Parent PLUS Loans are not included in the student's lifetime limit.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Parent PLUS Loan limits. For periods of enrollment beginning on or after July 1, 2026, the total Parent PLUS amount that all parents may borrow for one dependent student is limited to $20,000 per academic year and $65,000 in total for that student.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Important exception: Certain students and parents may remain eligible for the prior loan-limit rules during the student's expected time to complete the same program. Generally, students will be subject to the new federal borrowing limits and loan provisions beginning July 1, 2026. Please refer to the \"W hat Is a Legacy Student ?\" section for information about exceptions to these rules.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Enrollment-based loan reductions. Direct Unsubsidized Loan limits will be reduced when a graduate or professional student enrolls less than full time. At Stevens, graduate full-time enrollment is 9 credits per semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate student limits. New graduate student borrowers may borrow up to $20,500 per year in Direct Unsubsidized Loans, with a $100,000 graduate aggregate limit.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grad PLUS Loans. The Grad PLUS Program is phased out for new borrowers. Students who qualify for the federal transition exception may remain eligible under the prior rules.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lifetime federal student loan limit. Total eligible federal student loan borrowing across undergraduate, graduate, and professional study cannot exceed $257,500.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Schedule of Reductions, or SOR, ties a student's maximum annual Direct Loan eligibility to the number of credits the student takes during the academic year. Previously, a student enrolled at least half time could generally receive the full annual loan limit, as long as the loan did not exceed the student's remaining financial need or cost of attendance.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Under the new rule, students who enroll less than full time may receive a lower annual Direct Loan amount. The reduction is based on the student's enrollment intensity, similar to how some other types of federal aid are adjusted for enrollment.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Who is affected? Undergraduate, graduate, and professional students receiving Direct Subsidized or Direct Unsubsidized Loans who enroll less than full time.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "What is not reduced under SOR? Parent PLUS Loans are not subject to this specific SOR calculation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Students must still meet all other federal loan eligibility requirements, including any applicable minimum enrollment requirement. Students enrolled less than half-time status during a semester will not be eligible to borrow a federal direct loan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The financial aid office compares the student's enrolled credits with the credits required for full-time enrollment:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SOR Percentage = Enrolled Credit Hours ÷ Full-Time Credit Hours",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The result is converted to a percentage and rounded to the nearest whole percentage point before it is applied to the annual loan limit. For example, 66.67% is rounded to 67%, and 87.5% is rounded to 88%.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Student Loan Repayment Changes",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Current borrowers with no new loans made on or after July 1, 2026, may enroll in these plans:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Income Based Repayment (IBR)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New: Repayment Assistance Plan (RAP)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Current borrowers may also utilize the following income contingent repayment plans but must move to a new repayment plan by July 1, 2028. If a new repayment plan is not selected, borrowers will automatically be placed into the Repayment Assistance Plan (RAP).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The following income contingent repayment plans will be eliminated after July 1, 2028.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pay As You Earn (PAYE)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Saving on a Valuable Education (SAVE)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The repayment plan options after July 1, 2028 are Standard Repayment, Repayment Assistance Plan (RAP), or Income Based Repayment (IBR) Plan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Repayment Assistance Plan (RAP):",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "This is an income-driven repayment plan, and the monthly payment is determined by the borrower’s income and number of dependents. Changes in income or dependents can change your monthly repayment amount.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Authorization for the Department of Ed to obtain tax information from the IRS or submission of other documentation of income for borrowers and their spouses and the number of dependents will be used to calculate the monthly payment.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tiered Standard Repayment Plan: This repayment plan has fixed monthly payments broken down into four tiers based on the loan amount owed.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Equal to or greater than $25,000 but less than $50,000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Equal to or greater than $50,000 but less than $100,000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Equal to or greater than $100,000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Plus loan borrowers who had a PLUS loan disbursed before July 1, 2026 and will not borrow anymore may use the following repayment plans until their loans are fully paid:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10-Year Standard Repayment Plan",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "All Parent PLUS loans must be repaid under the same repayment plan. Parent PLUS borrowers with loans had a PLUS loan disbursed before July 1, 2026, who borrow additional PLUS loans on or after July 1, 2026, will only be able to choose the new standard plan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New Plus Loan Borrowers, who have loans disbursed on or after July 1, 2026, will only be able to select the new Standard Repayment Plan.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Standard Repayment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Extended Repayment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduated Repayment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Income-Contingent Repayment (ICR)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Maximum Repayment Period",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10 Years",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Less than $25,000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15 Years",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "20 Years",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25 Years",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Extended Repayment Plan",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduated Repayment Plan",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": [
+           {
+            "header": null,
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "10 Years",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Less than $25,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "15 Years",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Equal to or greater than $25,000 but less than $50,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "20 Years",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Equal to or greater than $50,000 but less than $100,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "25 Years",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Equal to or greater than $100,000",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           }
+          ]
+         },
+         {
+          "h_title": "FAQs",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "If you are currently enrolled at Stevens, there will be no changes to the aid you have already received.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you borrowed a federal student loan within the 2025-26 award year and before July 1, 2026, you likely meet the criteria for the “legacy” exception. As an undergraduate second year student, your parent will not be subject to the new OBBBA Parent Plus Loan limits. They may borrow under the previous loan limits for three academic years or the remainder of their expected time to degree completion, whichever is less.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "No, you will be considered a new borrower if you switch your current program of study to enroll in and/or complete another program.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Students may not receive any more than 50% of their annual loan limit each semester. This means that if you did not borrow your loans in the Fall semester, you cannot then request the full amount of those loans for the Spring semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yes. If you are otherwise eligible for a Direct Loan and your enrollment for the academic year is less than full time, your maximum annual Direct Loan amount must be adjusted using the federal SOR rules.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Your financial aid may need to be reviewed and adjusted. Adding or dropping credits can change your SOR Percentage and the amount you are eligible to borrow.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yes. Direct Loan borrowers must meet federal enrollment requirements. Contact the Office of Financial Aid before changing your enrollment so you understand how the change may affect your aid.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Parent PLUS Loans are not subject to the SOR calculation. However, annual and aggregate Parent PLUS limits and the student's cost of attendance still apply.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Additional Resources",
+          "main_title": "One Big Beautiful Bill Act",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Federal Parent Plus Loan Changes:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Federal Graduate Plus Loan Changes:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Click here for resources.",
+            "url": "https://www.elmselect.com/v4/school/21/program-select",
+            "urls": [
+             {
+              "url": "https://www.elmselect.com/v4/school/21/program-select",
+              "anchor_text": "here"
+             }
+            ]
+           },
+           {
+            "text": "FSA: One Big Beautiful Bill Act Updates",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Check here for updates.",
+            "url": "https://studentaid.gov/announcements-events/big-updates",
+            "urls": [
+             {
+              "url": "https://studentaid.gov/announcements-events/big-updates",
+              "anchor_text": "here"
+             }
+            ]
+           },
+           {
+            "text": "Who should I contact with questions?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Office of Financial Aid",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "What New Parent Plus Borrowers need to know :",
+            "url": "https://www.nasfaa.org/uploads/documents/OB3_PPLUS_Changes_New_Parent_Borrowers.pdf",
+            "urls": [
+             {
+              "url": "https://www.nasfaa.org/uploads/documents/OB3_PPLUS_Changes_New_Parent_Borrowers.pdf",
+              "anchor_text": "What New Parent Plus Borrowers need to know"
+             }
+            ]
+           },
+           {
+            "text": "What Current Parent Plus Borrowers need to know :",
+            "url": "https://www.nasfaa.org/uploads/documents/OB3_PPLUS_Changes_Current_Parent_Borrowers.pdf",
+            "urls": [
+             {
+              "url": "https://www.nasfaa.org/uploads/documents/OB3_PPLUS_Changes_Current_Parent_Borrowers.pdf",
+              "anchor_text": "What Current Parent Plus Borrowers need to know"
+             }
+            ]
+           },
+           {
+            "text": "What Graduate Plus Loan Borrowers need to know :",
+            "url": "https://www.nasfaa.org/uploads/documents/OB3_What_Graduate_Students_Need_to_Know.pdf",
+            "urls": [
+             {
+              "url": "https://www.nasfaa.org/uploads/documents/OB3_What_Graduate_Students_Need_to_Know.pdf",
+              "anchor_text": "What Graduate Plus Loan Borrowers need to know"
+             }
+            ]
+           },
+           {
+            "text": "Private Loan Resources",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "201.216.3400 | [email protected]",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": null,
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

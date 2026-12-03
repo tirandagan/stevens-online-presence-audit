@@ -1,0 +1,2839 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0225 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0129 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/mmuehlen",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:36:46 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2002) University of Münster, Germany (WWU Münster) (Information Systems (Dr. rer. pol.))",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1997) University of Münster, Germany (WWU Münster) (Information Systems)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "- Digital Transformation of Organizations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Process Analytics, Monitoring and Controlling",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Enterprise Architecture Modeling, esp. Integration of Rules and Processes",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "- Business Process Innovation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Information Technology Standardization",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Michael zur Muehlen is Associate Professor of Information Systems. His work focuses on operational excellence, digital transformation, and the future of work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Michael joined Stevens as Assistant Professor in August, 2002, became Associate Professor in September 2009. He led the Information Systems program from 2012 to 2018 and serves as Associate Dean of the Graduate Enterprise since 2024, a role that he also held from 2013 to 2020. As Associate Dean Michael is responsible for academic oversight, development and growth of the graduate business programs (PhD, MBA, MS, and Graduate Certificates) at Stevens, growing them from 862 to over 1500 students. Under his tenure the School of Business integrated the Financial Engineering and Financial Analytics programs, and launched the MS in Finance and the Analytics MBA. In addition, Michael founded the award-winning graduate program in Business Process Management & Service Innovation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prior to his appointment at Stevens, Michael was a senior lecturer at the Department of Information Systems, University of Muenster, Germany, and a visiting lecturer at the University of Tartu, Estonia. Michael is an accomplished expert in Business Process Innovation and has led numerous reengineering projects in the financial services, manufacturing, and public sector both nationally and internationally. From 2008 to 2012 he served as an advisor to the Chief Architect and Chief Technology Officer of the U.S. Department of Defense's Business Mission Area in the office of the Deputy Chief Management Officer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "An active contributor to standards in the BPM area, Michael is a fellow of the Workflow Management Coalition and responsible for the WfMC Business Process Analytics Format specification. His research has been funded by the Department of Defense, SAP Research, the Australian Research Council, and private sponsors. Michael has presented his research in more than 20 countries. He is the author/editor of two books on workflow-based process controlling, numerous journal articles, book chapters, conference and working papers on workflow and process management.He serves on the Steering Committees of the International Workshop on Business Process Intelligence, and the International Workshop on Business Process Design. Michael was co-founder of the AIS special interest group on process automation and management (SIGPAM) and served on the Steering Committee of the International Conference on Business Process Management from 2010 to 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Michael holds a PhD (Dr. rer. pol.) and an MS in Information Systems from the University of Muenster, Germany.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Since 2009 Associate Professor, School of Business, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Since 2024, and 2013-2020 Associate Dean of Graduate Academics, School of Business, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018-2020 Faculty Trustee, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2002-2009 Assistant Professor, School of Business, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Since 1996 Independent Process & Transformation Consultant, clients include Goldman Sachs, Department of Defense, JP Morgan Chase, Federal Reserve Bank of New York, U.S. Veterans Administration.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1997-2002 Research Assistant, Department of Information Systems, Westfälische Wilhelms-Universität, Münster, Germany",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1997-1999 Managing Partner, M2­Webdesign, Münster, Germany",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1996-1997 Teaching Assistant, Department of Information Systems, Westfälische Wilhelms-Universität, Münster, Germany",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1994-1996 Teaching Assistant, Department of Marketing, Westfälische Wilhelms-Universität, Münster, Germany",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Middle States Reaccreditation Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Curriculum Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Curriculum Committee (SSB) Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corporate Relations Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Student Success Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI Governance Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Artificial Intelligence Major Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee on Committees Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee, Open Rank Faculty in Information Systems/Analytics Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Promotion & Tenure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee, Assistant Professor of Marketing Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee, Associate Professor of Information Systems Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Student Academic Integrity Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Dean, Graduate Studies Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board of Trustees Academic Affairs Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board of Trustees Finance Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Trustee - Board of Trustees Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Program Director: Master of Science in Financial Engineering Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Program Director: Master of Science in Finance Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Program Director: Master of Science in Information Systems Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "JonesDay (via RubinAnders) Expert Witness",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Barclays Advisor to the COO",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AACSB Digital Transformation Affinity Group Co-Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BNY Mellon Advisor to the CIO",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "International Conference on Business Process Management Reviewer, Doctoral Consortium",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "International Conference on Business Process Management Reviewer, Management Track",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Business Information Systems Engineering (BISE) Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Business Process Integration and Management Editorial Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Database Management Editorial Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Task Force on Process Mining Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "International Conference on Business Process Management Steering Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Federal Reserve Bank of New York Executive Advisor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "WilmerHale Expert Witness",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "LMDE Conference Reviewer",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Barclays Large-Scale Organizational and Process Transformation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BNY Mellon, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Integration of Workflow & Artificial Intelligence, Process Modeling",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Citibank, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Process Taxonomy and Reporting Structure",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Credit Suisse, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Process Risk Management Architecture & Reporting",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JP Morgan Chase, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Asset & Wealth Management Division",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Digital Transformation, Standing up of Process Modeling Capability, Decision Modeling, Process Architecture",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Federal Reserve Bank of New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Digital Transformation of the Data and Statistics Function",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development of Process Management Strategy",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Design of Shared Services Operations Center",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Goldman Sachs & Co, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Strategic guidance for the development and deployment of Business Process Management capabilities",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development of a BPM Center of Excellence",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Process and Decision Modeling Training",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "U.S. Veterans Administration, Washington DC",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development of a Business Process Modeling & Design Service Center",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "U.S. Software Vendor, San Francisco, CA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Expert Witness, patent litigation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "U.S. Department of Defense, Washington, DC",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Office of the Deputy Chief Management Officer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advisor to CTO and Chief Architect",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development of BPMN 2.0 Primitives for the DoD",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Enterprise Chief Process Architect (BTA)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Creation of a core ontology for process models",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development of Process Patterns Library",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "City of Anaheim, CA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Documentation and Analysis of Asset Management Processes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Documentation of Citywide Process Maps for municipality with 350,000 residents",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sungard Global Services, Birmingham, AL",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Development and Delivery of Training for BPM Business Analysts",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Specification of Roles, Requirements and Methods for a BPM Center of Excellence",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sungard, New York, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Assessment of product capabilities, competitive analysis, and recommendations on strategic development directions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Training seminars on Business Process Management and performed capability assessment for process improvement initiatives.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Canon, Lake Success, NY",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provided input to strategic planning team on future directions of work and work distribution",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Developed marketing and product development strategy for J2EE workflow product.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Westfälische Provinzial AG, Muenster",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Designed Business Activity Monitoring system for core insurance processes. Led requirements engineering and product selection phase of document management project.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Morgan Stanley Dean Witter Online, San Francisco",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reviewed J2EE workflow project for real-time financial application.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Documented invoice verification process and performed requirements engineering for the introduction of SAP Business Workflow.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Performed process analysis and selection for workflow automation project.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Deutsche Telekom Immobilien GmbH",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Modeled and analyzed 600+ corporate processes in enterprise reengineering project for 12,000 employee organization. Responsible for Service Delivery process area.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Corporate & Investment Bank",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JMMB, Kingston, Jamaica",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Process Architecture",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Specification of DoDAF 2.0",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Anaheim Public Utility",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pegasystems, Cambridge, MA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Security Agency",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carnot AG, Frankfurt",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Anneliese Zementwerke, Ennigerloh",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stadtwerke Düsseldorf",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Niels Bodendorfer, University of Saarland, Acceptance of AI Generated Decisions (M. Sc., 2025, ​Co-Advisor)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shahrzad Roohy Gohar, University of Queensland, Visualization of Environmental Performance Indicators (EPIs) in Business Process Models (Ph.D., 2025, External Examiner)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Azumah Mamudu, Queensland University of Technology (QUT), A Conceptualisation of Process Mining Impacts (Ph.D., 2024, External Examiner)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shiyan Zhang, Stevens Institute of Technology, Three Essays on Digital Skills and their Role in Occupations (Ph.D., 2024, Co-Advisor)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patrick Lohmann, Stevens Institute of Technology, Building the Digital Enterprise: Essays on the Organizing Logics of Managers, Business Technology Architects, and Processes (Ph.D., 2018, Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Elham Ramezani Tagliabadi, Eindhoven University of Technology (tu/E), Understanding Non-Compliance (Ph.D., 2017)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ting-Yi (Danny) Ho, Stevens Institute of Technology, A Data-centric Approach to Designing Control-Enabled Business Processes (Ph.D., 2015, Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benny de Waal, Utrecht University, The Netherlands, User Participation in BPM Implementation (Ph.D., 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "James Cowling, Stevens Institute of Technology (Ph.D., defense pending)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Robert Pitsko, Stevens Institute of Technology (Ph.D, 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Filip Caron, KU Leuven, Belgium, Business Process Analytics for Risk Management and Auditing (Ph.D., 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alizea Shamsaei, University of Ottawa, Canada, Indicator-based Policy Compliance of Business Processes (Ph.D., 2012)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Artur Henryk Siurdyban, Aalborg University, Denmark: Conjoint Management of Business Processes and Information Technologies – An empirical investigation. (Ph.D., 2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Larry Earnest, Stevens Institute of Technology: Systems Engineering Process Tailoring Patterns (Ph.D., 2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Max Budde, University of Muenster, Germany: Goal Conflicts in Business Process Design: Identification and Mitigation. (M.Sc, 2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nils Labusch, University of Muenster, Germany: Guidelines for the Development of Process Architectures using BPMN. (M.Sc. 2010)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Christian Bernardt, Technical University of Dresden, Germany: Design of a Knowledge Sharing and Collaboration Platform for Researchers (M.Sc. 2010).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Soheil Amjadi, University of Saarbruecken, Germany: A Recommender System for Business Process Monitoring (M.Sc., 2009).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sergio Lopez, Stevens Institute of Technology International, Santo Domingo, Dominican Republic: Software as a Service as an alternative to Outsourcing for Small and Midsize Companies in the Dominican Republic (M.Sc., 2009).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Federico Alcantara, Stevens Institute of Technology International, Santo Domingo, Dominican Republic: Capabilities Analysis of a Small Software Development Company (M.Sc., 2009)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bonnie Netschert, Stevens Institute of Technology: Information Security Readiness and Compliance in the Healthcare Industry (Ph.D., 2008)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Herman Dolezal, Stevens Institute of Technology: Managerial Decision-making about IT Investments (Ph.D., 2008)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dina Neiger, Monash University: Value-focused Process Engineering with Event-driven Process Chains (Ph.D.)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wayne Huang, Stevens Institute of Technology: Business Process Rules Management: Challenges and Solutions (Ph.D.)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Winfried Appl: Task Allocation in Distributed Networks",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sebastian Beneloucif: Enterprise Reporting & Corporate Dashboards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Christian Drees: Evolution of the Web Services Standards Ecosystem",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Charlotte Junkers: Conceptual Modeling of Operational Risk in Business Processes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kai Kittel: Integrating Business Rules and Business Processes - A Procedure Model",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Todd Maloney: Process Reengineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mala Mathur: Case Study: ERP Implementation at UNDP - A focus on Procurement",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Manuel Mayer: Distributed Task Allocation with Peer-to-Peer Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Achim Plueckebaum: Process and Structure of Post-Merger IT Integration Projects - A Case Study of a Merger in the Pharmaceutical Industry",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Anthony Santora: Critical Success Factors for the Design of E-Business Processes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daniel Wiewel: Management of Process Improvement Projects",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Björn Blum – Implementation of a workflow-based Activity-based Costing system",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tobias Rieke –Workflow Management and the Balanced Scorecard",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Henning Plöger – Process-oriented Data Warehouse Structures",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sven Grosse-Kreul – Reference-model based Process Integration for Joint Ventures – A Case Study from an Industrial Venture",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tobias Rieke – Change Management for Workflow Applications (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Niklas Essing – Workflow Management for Financial Institutions – An Empirical Study (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Frank Schmeing – Evaluation of Workflow Systems for Back-End Integration",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Axel Winkelmann – Development of Office Portals for Virtual Companies – Requirements and Business Models",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alexander Dreiling – Workflow-based Process Controlling – Integration of Workflow Audit Trail Data into Executive Information Systems",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "André Vedder – Multi-Channel-Management: Design of Modern Distribution Facilities for Financial Service Providers. A Study based on the On-Line Lenders Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Christian Reinermann – Development of a Conformance Testing Facility for Workflow Interoperability: Design of an Interoperability Testing Framework (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Leif Jakob – Development of a Conformance Testing Facility for Workflow Interoperability: Design and Implementation of the Transport Layer (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Florian Klein – Development of a Conformance Testing Facility for Workflow Interoperability: Design and Implementation of a Process Logic Layer (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Simon Schwingel – Development of a Conformance Testing Facility for Workflow Interoperability: Design and Implementation of an Web-based Conformance Portal (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Felix Wortmann – Development of an Interoperability Adapter for Wf-XML: Design and Implementation of an Abstraction Layer for SAP R/3 (BSc)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Khaled Sawalha: Evaluation of German and American Approaches to Organizational Modeling – From Taylorism to Process Organizations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Heiko Weidenmüller – Integration of Workflow Management and PPC Systems using SAP R/3 as an example",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Toomas Lukk – Using XML for the Exchange of Multi-Perspective Business Data (English, Bachelor’s Degree, University of Tartu, Estonia)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ute Vorderwülbecke: Design and Implementation of a Groupware-based Knowledge-Management-System for an Insurance Company using Lotus Domino R5",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alexandru Tarano: Design and Implementation of a User-Independent Access Control Mechanism for an ERP-based Production Process Software",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dominik Heuler: Integration of Workflow Management and Groupware Systems – A Study based on Microsoft Exchange",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Holger Schmeken: The Development of an Architecture for Object-oriented Workflow Management Systems using the IBM San Francisco Framework",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Michael Timmermann: Integration of Workflow Management and Groupware Systems – A Study based on Lotus Notes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alex Markowski: Design of a Data Warehouse for the Strategic Enterprise Management – From Information-Demand Analysis towards a Requirements Specification",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Volker Auhagen: Architecture of Distributed Workflow Management Systems – State-of-the-Art and Future Perspectives",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Christina Reichel: State-of-the-Art and Classification of Data Mining and Knowledge Discovery Systems",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2022 Stevens Institute of Technology, President's Award for \"Excellence in All We Do\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018 Stevens Institute of Technology, President's Award for \"Through Collaboration, Impact\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2010 Stevens Institute of Technology, Provost's Award for Excellence in Online Teaching",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2008 Stevens Institute of Technology, Harvey N. Davis Distinguished Teaching Assistant Professor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2008 Stevens Institute of Technology, Howe School of Technology Management, Outstanding Teaching Award (Graduate School).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2006 Stevens Institute of Technology Publication Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2005 Best Paper Award at the 16th Australasian Conference on Information Systems (ACIS 2005) (witch Michael Rosemann, QUT Brisbane) for the paper \"Integrating Risks in Business Process Models\".",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2004 Stevens Institute of Technology Faculty Research Award.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2003 Best Paper Award at the Information System Education Conference (with Yvonne L. Antonucci) for paper \"Creating a Collaborative B2B Environment in the Classroom: Evaluation of Methods Utilized in an International Simulation over a 4-Year Period\".",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2002 Dissertation Award of the University of Muenster for PhD Thesis: \"Workflow-based Process Controlling - Foundation, Design and Application of workflow-driven Process Information Systems\" (Best dissertation in Economics, Business Administration and Information Systems) (€ 10,000, shared with Dr. Jan vom Brocke)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1996 SAVE Awards (Siemens-Nixdorf): 3rd Prize for Master’s Thesis “The Evaluation of Workflow Management Systems using Meta-Models and Control-Flow Elements”",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AIS – Association of Information Systems Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AOM – Academy of Management Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "WfMC – Workflow Management Coalition Fellow",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2020 AACSB & PwC Grant ($500,000) for work on \"Management Curriculum for the Digital Era\" (Co-PI with G. Prastacos)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2012 Accenture LLP contract ($15,000) for work on \"Value-driven BPM Governance\" (joint project with Queensland University of Technology, Australia)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2011 NYC Metropolitan Transportation Authority (MTA) contract ($20,000) for work on \"Improving the Maturity of Asset Management Processes\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2010 U.S. Department of Defense (Principal Investigator) SERC RT 24 grant ($723,000) for work on \"Integrating Architecture, Modeling & Simulation, and Design for Software-intensive Systems\" with Drew Hamilton (Auburn University) and Russell Peak (Georgia Tech) (funded through the Systems Engineering Research Center).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2005 Australian Research Council Discovery Grant (as Partner Investigator) (AUD 282,000) for work on \"Next Generation Reference Process Models\" with Michael Rosemann, Arthur ter Hofstede, Marlon Dumas (QUT Brisbane) and Wil M. P. van der Aalst (TU Eindhoven).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2005 Australian Research Council Linkage Grant (AUD 280,303 incl. industry contribution) for work on \"Modeling in the Large\" with Prof. Michael Rosemann , Wasana Sedera (Queensland University of Technology), Prof. Peter Green (University of Queensland), Prof. Graeme Shanks (Monash University), and Dr. Wasim Sadiq (SAP Australia Pty Ltd.)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2004 US Army TACOM/ARDEC ($90,000) for work on \"Dynamic Task Allocation Strategies for Mobile Performers\" (funded through the Center for Wireless Network Security).2004 Stevens Institute of Technology Seed Grant ($12,247) for work on \"Organizational Impact of BPMS\" and \"Modeling in the Large\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2004 US Army TACOM-ARDEC ($156,716) for work on \"Location-based work allocation in emergency situations\" (funded through the Center for Wireless Network Security).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2003 SAP Corporate Research Grant ($159,736) for work on \"Advanced Monitoring and Controlling Services for Workflow Environments (AMoCoS)\" with Prof. Jeffrey V. Nickerson.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2003 Center for Technology Management Research Seed Grant ($10,000) for preliminary work and proposal preparation on \"Mobile Resource Allocation in Workflow Applications\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2001 SAP University Alliance Curriculum Development Grant: 2nd Prize ($50,000) with Prof. Yvonne L. Antonucci and Prof. Mary E. Shoemaker, Widener University, Chester (PA), for the development of an international curriculum on “SAP-Based E-Business Curriculum (SAP-eBC), Connecting the Student to the World by Bridging Departments, Universities, and Industry: Development of a Generic Business-to-Business Curriculum with ERP Software”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000 SAP University Alliance Curriculum Development Grant: 1st Prize($100,000) with Prof. Yvonne L. Antonucci, Widener University, Chester (PA), for the development of an international curriculum with the title “Teaching cross-organizational business processes using SAP R/3 in an international collaboration”",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "zur Muehlen, M.; Su, J. (2011). Business Process Management Workshops: BPM 2010 International Workshops and Education Track, Hoboken, NJ, USA, September 13-15, 2010, Revised Selected Papers. Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; J\\\"org Becker; Grob, H. L.; Klein, S.; Kuchen, H.; Ulrich M\\\"uller-Funk; Vossen, G. (2004). Workflow-Based Process Controlling. Foundation, Design, and Implementation of Workflow-Driven Process Information Systems. (vol. 6). Berlin: Logos.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Becker, J\\\"org; zur Muehlen, M.; Rosemann, M. (1999). Proceedings of the 1999 Workflow Management Conference. M\\\"unster: University of Muenster.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "zur Muehlen, M.; Recker, J. (2013). How Much Language Is Enough? Theoretical and Practical Use of the Business Process Modeling Notation. Seminal Contributions to Information Systems Engineering (pp. 429--443). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Recker, J. (2013). We Still Don't Know How Much BPMN Is Enough, But We Are Getting Closer. Seminal Contributions to Information Systems Engineering (pp. 445--451). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mendling, J.; zur Muehlen, M.; Pierce, A.; Dumas, M.; van der Aalst, Wil M. P.; ter Hofstede, Arthur H. M. (2005). Standards for Workflow Definition and Execution. Process-Aware Information Systems. Bridging People and Software Through Process Technology (pp. 281-316). Hoboken, NJ: John Wiley \\& Sons, Inc..",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Becker, J\\\"org; zur Muehlen, M.; Gille, M.; Fischer, L. (2002). Workflow Application Architectures: Classification and Characteristics of Workflow-Based Information Systems. Workflow Handbook 2002 (pp. 39-50). Lighthouse Point (FL): Future Strategies.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Hansmann, H.; Becker, J\\\"org; Kugeler, M.; Rosemann, M. (2002). Workflowmanagement. Prozessmanagement (3rd completely revised edition ed., pp. 373-409). Berlin et al.: Springer Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, J\\\"org; Kugeler, M.; Rosemann, M. (2001). Workflow Und Prozessmodellierung Bei Einem Energieversorgungsunternehmen. Prozessmanagement (3. completely revised edition ed., pp. 517-538). Berlin et al.: Springer Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Allen, R.; Fischer, L. (2000). Stand-Alone vs. Embedded Workflow - Putting Paradigms in Perspective. Excellence in Practice Volume IV: Innovation \\& Excellence in Workflow and Knowledge Management (pp. 49-58). Lighthouse Point (FL): Future Strategies.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Fischer, L. (2000). Workflow-Based Process Controlling - Or: What You Can Measure You Can Control. Workflow Handbook 2001 (pp. 61-77). Lighthouse Point (Fl): Future Strategies.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, J\\\"org; Kugeler, M.; Rosemann, M. (1999). Beyond Reengineering. Prozessmanagement (2nd edition ed., pp. 285-327). Berlin et al.: Springer Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Rosemann, M.; Jablonski, S.; Boehm, M.; Schulze, W. (1997). Diagrammsprachliche Methoden. Workflow-Management: Entwicklung von Anwendungen Und Systemen - Facetten Einer Neuen Technologie (pp. 162-170). Heidelberg: d.punkt Verlag.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Behnam, M.; zur Muehlen, M. (2025). When Technology Assets become Liabilities: Evolution of the Business Process Management Systems Market (58th Hawaii International Conference on System Sciences ed.). Waikoloa, HI: Proceedings of the 58th Annual Hawaii International Conference on System Sciences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lohmann, P.; zur Muehlen, M. (2019). Regulatory Instability, Business Process Management Technology, and BPM Skill Configurations. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) (vol. 11675 LNCS, pp. 419-435). Berlin: Springer International Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Roeglinger, M.; Seyfried, J.; Stelzl, S.; zur Muehlen, M.; Teniente, E.; Weidlich, M. (2018). Cognitive Computing: What's in for Business Process Management? An Exploration of Use Case Ideas. Business Process Management Workshops (pp. 419-428). Springer International Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; Zhang, S.; zur Muehlen, M. (2018). Designing Work. Workshop on Power Struggles in the Digital Economy at CSCW.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Roeglinger, M.; Seyfried, J.; Stelzl, S.; zur Muehlen, M. (2018). Cognitive computing: What’s in for business process management? An exploration of use case ideas. Lecture Notes in Business Information Processing (vol. 308, pp. 419-428).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lohmann, P.; zur Muehlen, M. (2016). Business Process Management Skills and Roles: An Investigation of the Demand and Supply Side of BPM Professionals. International Conference on Business Process Management (pp. 317--332). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Lohmann, P. (2015). Business Process Management Skills and Roles: An Investigation of the Demand and Supply Side of BPM Professionals. Lecture Notes in Computer Science (pp. 317-332). Springer International Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Van Der Aalst, W.; Adriansyah, A.; De Medeiros, Ana Karla Alves; Arcieri, F.; Baier, T.; Blickle, T.; Bose, J. C.; Van Den Brand, P.; Brandtjen, R.; Buijs, J.; zur Muehlen, M. (2011). Process Mining Manifesto. International Conference on Business Process Management (pp. 169--194). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Ho, D. T.; Sprague, R. (2008). Service Process Innovation: A Case Study of BPMN in Practice.. Proceedings of the 41st Hawai'i International Conference on System Sciences. Waikoloa, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Blake, M. B.; Sliva, A. L.; zur Muehlen, M.; Nickerson, J.; Sprague, R. (2007). Binding Now or Binding Later: The Performance of UDDI Registries. Proceedings of the 40th Hawaii International Conference on System Sciences (HICSS-40). Waikoloa, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Indulska, M.; Kamp, G.; Taveter, K.; Gasevic, D. (2007). Business Process and Business Rule Modeling: A Representational Analysis. 3rd International Workshop on Vocabularies, Ontologies, and Rules for the Enterprise (VORTE 2007). Annapolis, MD.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reijers, H. A.; Jansen-Vullers, M. H.; zur Muehlen, M.; Appl, W. (2007). Workflow Management Systems + Swarm Intelligence = Dynamic Task Assignment for Emergency Management Applications. Proceedings of the 5th International Conference on Business Process Management (BPM 2007) (pp. 125-140). Brisbane, Australia: Springer Berlin Heidelberg.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Indulska, M.; Kamp, G. (2007). Business Process and Business Rule Modeling Languages for Compliance Management: A Representational Analysis. 26th International Conference on Conceptual Modeling (ER 2007) - Poster Session. Auckland, New Zealand.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Recker, J.; Indulska, M.; Taveter, K.; Gasevic, D. (2007). Sometimes Less Is More: Are Process Modeling Languages Overly Complex?. 3rd International Workshop on Vocabularies, Ontologies, and Rules for the Enterprise (VORTE 2007). Annapolis, MD.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Raduescu, C.; Tan, H.; Jayaganesh, M.; Bandara, W.; zur Muehlen, M.; Lippe, S. (2006). A Framework of Issues in Large Process Modeling Projects. Proceedings of the 14th European Conference on Information Systems (ECIS 2006). Gothenburg, Sweden.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Neiger, D.; Churilov, L.; zur Muehlen, M.; Rosemann, M. (2006). Integrating Risks in Business Process Models with Value Focused Process Engineering. Proceedings of the 14th European Conference on Information Systems (ECIS 2006). Gothenburg, Sweden: AIS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Rosemann, M. (2005). Integrating Risks in Business Process Models. 2005 Australasian Conference on Information Systems (ACIS 2005). Sydney, Australia.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Ho, D. T.; Bussler, C.; Haller, A. (2005). Risk Management in the BPM Lifecycle. Business Process Management Workshops: BPM 2005 International Workshops, BPI, BPD, ENEI, BPRM, WSCOBPM, BPS, Revised Selected Papers (vol. 3812, pp. 454-466). Berlin: Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bin Lai, M.; zur Muehlen, M.; Akoka, J.; Comyn-Wattiau, I.; Favier, M. (2004). Information Requirements of Process Stakeholders: A Framework to Evaluate Process Monitoring and Controlling Applications. ICIS Workshop on Process Management. Washington, DC: AIS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Rosemann, M.; Grundspenkis, J.; Kirikova, M. (2004). Multi-Paradigm Process Management. Proceedings of CAiSE'04 Workshops - 5th Workshop on Business Process Modeling, Development and Support (BPMDS 2004) (vol. 2, pp. 169-175). Riga, Latvia: Riga Technical University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; zur Muehlen, M.; King, J. L.; Lyytinen, K. (2003). Defending the Spirit of the Web: Conflicts in the Internet Standards Process. Workshop on Standard Making: A Critical Research Frontier for Information Systems (pp. 327-343). Seattle, WA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Antonucci, Y. L.; Greenberg, P. S.; zur Muehlen, M.; Greenberg, R. (2003). Establishing Trust in a Business-to-Business Collaboration: Results from an International Simulation. Proceedings of the IRMA 2003 Conference (pp. 922-924). Philadelphia, PA: Information Resources Management Association.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Gavish, B. (2001). Process-Driven Management Information Systems - Combining Data Warehouses and Workflow Technology. Proceedings of the 4th International Conference on Electronic Commerce Research (ICECR-4) (pp. 550-566). Dallas, TX: Southern Methodist University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Antonucci, Y. L.; zur Muehlen, M.; Strong, D.; Straub, D.; DeGross, J. I. (2001). Deployment of Business to Business Scenarios in ERP Education: Evaluation and Experiences from an International Collaboration.. Seventh Americas Conference on Information Systems (pp. 998-1004). Boston, MA: AIS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Antonucci, Y. L.; zur Muehlen, M.; Varden, S. (2000). Distance Learning - Extending the Classroom Walls with ERP Software. Information System Education Conference (ISECON 2000). Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Goul, M.; Gray, P.; Chung, H. M. (2000). A Framework for XML-Based Workflow Interoperability - The AFRICA Project. Sixth Americas Conference on Information Systems (AMCIS 2000). Long Beach, CA: AIS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Klein, F.; Bichler, M.; Bussler, C.; Hoffner, Y.; Ludwig, H. (2000). AFRICA: Workflow Interoperability Based on XML-Messages. CAiSE 2000 International Workshop on Infrastructures for Dynamic Business-to-Business Service Outsourcing. Stockholm, Sweden.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Rosemann, M.; Sprague, R. (2000). Workflow-Based Process Monitoring and Controlling - Technical and Organizational Issues. Proceedings of the 33rd Hawaii International Conference on System Sciences (HICSS 2000). Wailea, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Becker, J\\\"org; zur Muehlen, M.; Jarke, M.; Oberweis, A. (1999). Application Granularity within Workflow Management Systems. 11th Conference on Advanced Information Systems Engineering (CAiSE 99) (pp. 411-416). Heidelberg: Springer Verlag.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Sprague, R. (1999). Evaluation of Workflow Management Systems Using Meta Models. 32nd Hawaii International Conference on Systems Sciences (HICSS 1999). Wailea, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Becker, J\\\"org; v. Uthmann, C.; zur Muehlen, M.; Rosemann, M.; Sprague, R. (1999). Identifying the Workflow Potential of Business Processes. 32nd Hawaii International Conference on System Sciences (HICSS 1999). Wailea, HI: IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, J\\\"org; zur Muehlen, M.; Rosemann, M. (1999). Resource Modeling in Workflow Applications. 1999 Workflow Management Conference (pp. 137-153). Muenster, Germany: Westfälische Wilhelms-Universität Münster.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, J\\\"org; Cummins, F. (1999). Workflow Management and Object-Orientation - A Matter of Perspectives or Why Perspectives Matter. 2nd OOPSLA Workshop on the Design and Application of Object-Oriented Workflow Management Systems. Denver, CO.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M. (1999). Stand-Alone vs. ERP-Based Workflow Management - Lessons from the Field. Giga Business Process and Workflow Management Conference. Brussels, Belgium: Giga Information Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, J\\\"org; Bading, L.; Pettkoff, B.; Scheer, A.; Wendt, S. (1999). WPDL - State-of-the-Art and Development Perspectives of a Meta-Language. KnowTech Forum '99. Potsdam, Germany.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Kratzer, S.; Lohmann, P.; Roeglinger, M.; Rupprecht, L.; zur Muehlen, M. (2019). The role of the chief process officer in organizations. Business Process Management Journal (4 ed., vol. 25, pp. 688-706). Emerald.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eymann, T.; Kundisch, D.; Recker, J.; Bernstein, A.; Gebauer, J.; G\\\"unther, Oliver; Ketter, W.; Zur M\\\"uhlen, Michael; Riemer, K. (2014). Should I Stay or Should I Go. Wirtschaftsinformatik (2 ed., vol. 56, pp. 131--144).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sadiq, S.; zur Muehlen, M.; Indulska, M. (2012). Governance, Risk and Compliance: Applications in Information Systems. Information Systems Frontiers (2 ed., vol. 14, pp. 123--124).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M. (2012). Interview with Phil Gilbert on ``Business Process Management and Data Integration''. Business \\& Information Systems Engineering (5 ed., vol. 4, pp. 293--295).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Indulska, M. (2010). Modeling Languages for Business Processes and Business Rules: A Representational Analysis. Information systems (4 ed., vol. 35, pp. 379--390).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McGregor, C.; Schiefer, J.; zur Muehlen, M. (2006). A Shareable Web Service Based Intelligent Decision Support System for On-Demand Business Process Management. International Journal of Business Process Integration and Management (3 ed., vol. 1, pp. 156 - 174).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nickerson, J.; zur Muehlen, M. (2006). The Ecology of Standards Processes: Lessons from Internet Standardization. MIS Quarterly (Special Issue ed., vol. 30, pp. 467-488).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Nickerson, J.; Swenson, K. D. (2005). Developing Web Services Choreography Standards - The Case of REST vs. SOAP. Decision Support Systems (1 ed., vol. 40, pp. 9-29).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M. (2004). Organizational Management in Workflow Applications - Issues and Perspectives. Information Technology and Management (3 ed., vol. 5, pp. 271-291).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Antonucci, Y. L.; zur Muehlen, M. (2003). Creating a Collaborative B2B Environment in the Classroom: Evaluation of Methods Utilized in an International Simulation over a 4-Year Period. Information Systems Education Journal (20 ed., vol. 1).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; v. Uthmann, C. (2000). Ein Framework Zur Ermittlung Des Workflow-Potenzials von Prozessen. Handbuch der Modernen Datenverarbeitung (2 (Heft 213) ed., vol. 37, pp. 67-79).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M. (1999). Monitoring Und Controlling von Verteilten Geschäftsprozessen. Forschungsjournal der Westfälischen Wilhelms-Universitaet Münster (2 ed., vol. 6, pp. 50-54).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Becker, J\\\"org; zur Muehlen, M. (1999). Rocks, Stones and Sand - Zur Granularität von Komponenten in Workflowmanagementsystemen. Information Management \\& Consulting (2 ed., vol. 17, pp. 57-67).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rosemann, M.; zur Muehlen, M. (1998). Modellierung Der Aufbauorganisation in Workflow-Management-Systemen: Kritische Bestandsaufnahme Und Gestaltungsvorschlaege. EMISA Forum. Mitteilungen der GI Fachgruppe \"Entwicklungsmethoden f\\\"ur Informationssysteme und deren Anwendungen\" (1 ed., vol. 4, pp. 78-84).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Technical Report",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Lohmann, P.; zur Muehlen, M. (2015). Exploring the Implications of Top Management Team Characteristics on Business Process Innovativeness. SSRN.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M. (2012). Integration of M\\&S (Modeling and Simulation), Software Design and DoDAF (Department of Defense Architecture Framework (RT 24) (RT24 ed.). Hoboken, NJ: Systems Engineering Research Center.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "zur Muehlen, M.; Becker, Jörg; Grob, H. L.; Klein, S.; Kuchen, H.; Müller-Funk, Ulrich; Vossen, G. (1999). Integrationsperspektiven Des Workflowmanagements (AB65 ed., pp. 94-106). Münster, Germany: Westfälische Wilhelms-Universität Münster.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Thesis",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "zur Muehlen, M. (1996). Der Lösungsbeitrag von Metamodellen Und Kontrollflussprimitiven Beim Vergleich von Workflowmanagementsystemen. Münster: Universität Münster, Institut für Wirtschaftsinformatik.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "BIA 568 - Management of Artificial Intelligence Technologies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MGT 808 - Fundamentals of Consulting",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MIS 712 - Advanced Business Process Management",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MIS 201 - Fundamentals of Information Systems",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BT 416 - Business Process Management",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PRV 101 - First Year Experience",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "MIS 714 - Service Innovation",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Michael zur Muehlen",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Dean of Graduate Studies and Associate Professor",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Babbio Center 406",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-5385",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Advisor, Technogenesis Summer Scholar program",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Michael zur Muehlen",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168293",
+          "+12012168293"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

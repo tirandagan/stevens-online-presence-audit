@@ -1,0 +1,430 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0135 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0098 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/origins-of-engineering-management-mem-degree/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:55:13 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Engineering Management",
+           "url": "https://online.stevens.edu/topics/engineering-essentials/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/engineering-essentials/",
+             "anchor_text": "Engineering Management"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Origins of Engineering Management and the MEEM Degree",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "According to the American Society of Engineering Management (ASEM), engineering management is the “art and science of planning, organizing, allocating resources, and directing and controlling activities that have a technological or systems component.” As engineering projects grow more complex and challenging - as they have continually over years, decades and centuries - the need for technical leaders with business and project management expertise increases.",
+            "url": "https://www.asem.org/About",
+            "urls": [
+             {
+              "url": "https://www.asem.org/About",
+              "anchor_text": "American Society of Engineering Management (ASEM)"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Why Do Projects Need Engineering Managers?",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Engineering managers play an important role to ensure projects are delivered on time and within budget and adhere to the required quality standards. Poor engineering management can result in project failure, cost overruns and, occasionally, tragic outcomes.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A lack of effective engineering management led to massive project delays and unexpected costs in the development of the Boeing 787 Dreamliner. Program development, cost overruns and customer compensation costs for this project totaled an estimated $50 billion. Additionally, delays in the project impacted product development throughout the company. According to Leeham Company analyst Scott Hamilton, “Had the 787 been delivered on time, Boeing would have easily been five to eight years ahead of Airbus. Boeing’s distraction by crisis after crisis has given Airbus a commanding lead in the heart of the narrow-body market.”",
+            "url": "https://edition.cnn.com/travel/article/boeing-787-dreamliner-10th-anniversary/index.html",
+            "urls": [
+             {
+              "url": "https://edition.cnn.com/travel/article/boeing-787-dreamliner-10th-anniversary/index.html",
+              "anchor_text": "development of the Boeing 787 Dreamliner"
+             }
+            ]
+           },
+           {
+            "text": "The failure of the NASA Challenger Space Shuttle in 1986 constitutes one of history’s most notorious engineering management failures. The shuttle exploded 73 seconds after launch due to a leak in one of the two solid rocket boosters caused by a faulty O-ring. An investigation into the accident found that the crisis was ultimately due to “a serious flaw in the decision-making process leading up to the launch.”",
+            "url": "https://www.history.com/news/how-the-challenger-disaster-changed-nasa",
+            "urls": [
+             {
+              "url": "https://www.history.com/news/how-the-challenger-disaster-changed-nasa",
+              "anchor_text": "NASA Challenger Space Shuttle"
+             }
+            ]
+           },
+           {
+            "text": "Engineers were aware that the O-ring was sensitive to cold and only effective above 53 degrees Fahrenheit. The temperature on the launch pad the morning of the event was 36 degrees, which should have raised a red flag. However, this issue was absent from all flight-readiness documentation. Thus, the NASA decision-makers lacked the critical information needed to reach an informed judgment, resulting in a disastrous outcome.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Such mishaps are hardly a recent development. The sinking of the Swedish warship Vasa in 1628 provides another powerful case study for the value of engineering management. Archeologists who studied the remains of the ship concluded that an excessively heavy gun deck caused the ship to sink within 20 minutes of setting sail. An effective engineering manager would have spotted the design flaws and prevented this catastrophe.",
+            "url": "https://www.smithsonianmag.com/smart-news/bizarre-story-vasa-ship-keeps-giving-180964328/",
+            "urls": [
+             {
+              "url": "https://www.smithsonianmag.com/smart-news/bizarre-story-vasa-ship-keeps-giving-180964328/",
+              "anchor_text": "sinking of the Swedish warship Vasa in 1628"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Historical Origins of Engineering Management",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "While engineering management has only been a recognized academic discipline for the last 60 years, it is not a new concept. Evidence suggests engineering management principles have guided construction projects since antiquity.",
+            "url": "https://www.asem.org/About",
+            "urls": [
+             {
+              "url": "https://www.asem.org/About",
+              "anchor_text": "recognized academic discipline"
+             }
+            ]
+           },
+           {
+            "text": "Archeological digs around the Great Pyramids at Giza reveal evidence of a strong central authority behind its construction and the purposeful organization of workers and resources. There is also proof of program management, detailed planning and quality control in the assembly of the Great Pyramid, built as a tomb for the Egyptian pharaoh Khufu. To accomplish such a gigantic project at a remote site in the desert within the lifespan of the pharaoh would have required organized manpower, resources and tools.",
+            "url": "https://www.nationalgeographic.com/history/article/giza-pyramids",
+            "urls": [
+             {
+              "url": "https://www.nationalgeographic.com/history/article/giza-pyramids",
+              "anchor_text": "reveal evidence of a strong central authority"
+             },
+             {
+              "url": "https://info.aia.org/aiarchitect/thisweek05/tw0429/0429pyramid.htm",
+              "anchor_text": "proof of program management"
+             }
+            ]
+           },
+           {
+            "text": "Surveying, planning and designing are also evident in ancient Chinese construction projects, including the Great Wall and Grand Canal.",
+            "url": "https://www.fig.net/resources/monthly_articles/2014/june_2014/monthly_article_june_2014.pdf",
+            "urls": [
+             {
+              "url": "https://www.fig.net/resources/monthly_articles/2014/june_2014/monthly_article_june_2014.pdf",
+              "anchor_text": "the Great Wall"
+             },
+             {
+              "url": "https://www.researchgate.net/publication/237530454_THE_RESEARCH_AND_APPLICATION_OF_SPATIAL_INFORMATION_TECHNOLOGY_IN_CULTURAL_HERITAGE_CONSERVATION_-_CASE_STUDY_ON_GRAND_CANAL_OF_CHINA",
+              "anchor_text": "Grand Canal"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Evolution of Engineering Management",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Engineering began to take its modern form in the 18th century. The construction of the Eddystone Lighthouse in 1759 by John Smeaton, who is often considered the father of civil engineering, is a notable milestone. Using an oak tree as his model of strength and stability, Smeaton experimented with many engineering concepts to build the lighthouse, laying the foundation for the field’s professionalization.",
+            "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eddystone-lighthouse",
+            "urls": [
+             {
+              "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eddystone-lighthouse",
+              "anchor_text": "construction of the Eddystone Lighthouse"
+             }
+            ]
+           },
+           {
+            "text": "As the 19th and 20th century unfolded, the engineering landscape continued evolving. Civil engineering gained prominence with the construction of iconic structures such as the Brooklyn Bridge, completed in 1883. Meanwhile, mechanical engineering found its stride with the advent of the Industrial Revolution, leading to innovations like the steam engine. Electrical engineering emerged as a distinct discipline in 1883-84, when Thomas Edison introduced the world’s first economically viable system of centrally generating and distributing electric light, heat and power.",
+            "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2022/07/new-yorks-brooklyn-bridge-is-an-engineering-marvel",
+            "urls": [
+             {
+              "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2022/07/new-yorks-brooklyn-bridge-is-an-engineering-marvel",
+              "anchor_text": "the Brooklyn Bridge"
+             },
+             {
+              "url": "https://www.imeche.org/about-us/imeche-engineering-history/mechanical-engineering-history-timeline/1800-1849",
+              "anchor_text": "the steam engine"
+             },
+             {
+              "url": "https://www.electricityforum.com/thomas-edison-electricity",
+              "anchor_text": "Electrical engineering emerged"
+             }
+            ]
+           },
+           {
+            "text": "During World War I (1914-1918) and World War II (1939-1945), engineering played a pivotal role in the development of military technology, including aircraft, tanks and communication systems.",
+            "url": "https://www.britannica.com/technology/military-engineering",
+            "urls": [
+             {
+              "url": "https://www.britannica.com/technology/military-engineering",
+              "anchor_text": "development of military technology"
+             }
+            ]
+           },
+           {
+            "text": "Engineering management progressed considerably in the mid-1970s in response to the energy crisis, which forced leaders and researchers to develop solutions in policymaking, technology, and architecture, all of which required coordinated engineering planning. As the discipline grew, engineering management practices, such as economic theory, strategic planning and project management, became well-known and widely adopted.",
+            "url": "https://www.history.com/news/energy-crisis-1970s-innovation",
+            "urls": [
+             {
+              "url": "https://www.history.com/news/energy-crisis-1970s-innovation",
+              "anchor_text": "develop solutions"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Where Is Engineering Management Headed Next?",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The onset of the big data era has precipitated a major shift in engineering management. While they once focused primarily on project and personnel management, modern engineering managers now must possess data visualization, analysis and systems thinking expertise.",
+            "url": "https://tech.stevens.edu/sse-em-wp/",
+            "urls": [
+             {
+              "url": "https://tech.stevens.edu/sse-em-wp/",
+              "anchor_text": "onset of the big data era"
+             }
+            ]
+           },
+           {
+            "text": "Data analytics provides a powerful tool for engineering managers to identify inefficiencies and allocate resources toward improving ineffective systems. Systems thinking encompasses the full spectrum of decision strategies, technological tools, risks and opportunities in complex businesses, and technological and policy challenges. This approach not only aids in preventing unintended consequences but also in optimizing project outcomes to achieve desired results.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As cyber threats increase and natural disasters occur more frequently, engineering managers must maintain constant vigilance. They need to be well-prepared to cope with, prepare for, and defend against a broadening range of threats. Engineering managers need to acquire the knowledge, tools and training that not only help predict and prepare for breaches and disasters but coordinate appropriate responses if they occur.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Why Present and Future Engineering Managers Need MEEM Degrees",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "In the ever-evolving engineering management landscape, success demands specialized training that goes beyond the scope of a general business management education. Engineers looking to transition into leadership roles need to hone the business and data-driven decision-making skills required to use systems thinking. Managers lacking an engineering background need to understand the technical dimensions of engineering projects - or risk another Boeing 787 failure.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Unlike traditional Master’s in Business Administration (MBA) programs, engineering management master’s degree programs prepare students to lead in the business of engineering. Students who complete MEEM degrees, such as the one offered by Stevens, will be equipped with the tools to guide teams through the technical work that powers modern enterprises.",
+            "url": "https://online.stevens.edu/blog/engineering-management-vs-mba/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/engineering-management-vs-mba/",
+              "anchor_text": "lead in the business of engineering"
+             }
+            ]
+           },
+           {
+            "text": "The second target area is data. When you work in complex environments, you need to rely on data. Stevens teaches students how to house, organize, model and extract insights from data.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The third is complexity. Whether you’re building an engine, an aircraft or an information system, engineering managers need to build teams with complementary skills, employ the proper computational tools, oversee meticulous documentation, and develop effective iterative processes to align and adjust goals. Mastery of modeling and risk analysis are among the advanced skills required to coordinate the many moving pieces in any engineering project.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Stevens Online MEEM can help you acquire mastery in all of these skills. To find out more about the program or for assistance with your application, reach out to our enrollment team today.",
+            "url": "https://gradadmissions.stevens.edu/apply/?pk=GRNP",
+            "urls": [
+             {
+              "url": "https://gradadmissions.stevens.edu/apply/?pk=GRNP",
+              "anchor_text": "application"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-management/",
+              "anchor_text": "reach out to our enrollment team"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "The Stevens Online MEEM program offers coursework that targets three areas. First, it covers project management, financial management and other foundational skills required to manage any problem or project.",
+            "url": "https://online.stevens.edu/online-masters-engineering-management/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-management/",
+              "anchor_text": "Stevens Online MEEM program"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-management/",
+              "anchor_text": "coursework that targets three areas"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.Eng. Engineering Management?",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "The Origins of Engineering Management and the MEEM Degree",
+          "main_title": "The Origins of Engineering Management and the MEEM Degree",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

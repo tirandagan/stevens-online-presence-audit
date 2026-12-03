@@ -1,0 +1,2162 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0286 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0214 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/jhuhyoo",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:32:36 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": null,
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Other (2013) University of Washington (Postdoctoral Fellow in Health Informatics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. (2011) University of Michigan (Information, Specialization in Human-Computer Interaction)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (2004) Carnegie Mellon University (Human-Computer Interaction)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.A. (2003) Korea National University of Arts (Multimedia Design)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AI Major and Minor Task Force, The Charles V. Schaefer, Jr. School of Engineering and Science, Stevens Institute of Technology Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Communication and Marketing Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dean’s College Faculty Council Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tenure-Track Faculty Search Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ACM Computer-Supported Collaborative Work Senior Program Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM Computer-Supported Collaborative Work Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM Human Factors in Computing Special-Interest-Group (SIG) Co-Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Springer Journal of Computer-Supported Collaborative Work Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM Computer-Supported Collaborative Work Workshops Co-Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM Human Factors in Computing Systems Area Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Science Foundation Panelist",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "“A Synthetic Data Approach to Catalyzing Innovation in Dementia Caregiver Support” Principal Investigator: Karla Washington. National Institute of Aging Pilot Grant by Penn Artificial Intelligence and Technology (PennAITech) Collaboratory for Healthy Aging.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAREER: DURAIS : A Platform for Co-Designing and Understanding the Roles of Conversational Artificial Intelligence Systems on Caregiving2022-04-01 to 2027-03-31 | GrantDirectorate for Computer & Information Science & Engineering (Alexandria, US)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New Frameworks for Ethical Research Amidst Emerging Digital Technologies, Algorithms, and Privacy Norms2021-09-01 to 2023-08-31 | GrantDirectorate for Social, Behavioral & Economic Sciences (Alexandria, US)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SCH: INT: Collaborative Research: Unobtrusive Sensing and Motivational Feedback for Family Wellness2016-09-01 to 2018-09-30 | GrantDirectorate for Computer & Information Science & Engineering (Alexandria, US)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "InfoMediator: Weaving Clinical Expertise in Online Health Communities2014-09-28 to 2018-04-02 | GrantUnited States National Library of Medicine (Bethesda, US)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "GRANT_NUMBER: 2144880",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "GRANT_NUMBER: 2124894",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "GRANT_NUMBER: 1622626",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "GRANT_NUMBER: K01LM011980",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Ozkaynak, M.; Reeder, B.; Park, S. Y.; Huh-Yoo, J. (2020). Design for improved workflow. Design for Health (pp. 251--276). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Al-Thani, D.; Arnold, R.; Bazzano, A. N.; Benda, N. C.; Bitan, Y.; Branaghan, R. J.; Cafazzo, J. A.; Cavalcanti, L. H.; Chen, A. R.; Cornet, V. P.; Daley, C.; Foster, L. B.; Hamilton, D. K.; Harrington, C. N.; Hildebrand, E. A.; Holden, R. J.; Hughes, A. M.; Huh-Yoo, J.; Karavite, D.; Kazi, S.; Koon, L. M.; Krishnan, R.; Mason, R. E.; Mehta, R. K.; Miller, K.; Mollenkopf, N. L.; Montague, E.; Monteiro, S.; Morita, P. P.; Muthu, N.; Nuamah, J. K.; Ozkaynak, M.; Park, S. Y.; Parulekar, A.; Platt, L. S.; Reeder, B.; Regli, S. H.; Rogers, W. A.; Schubel, L.; Tamil, L. S.; Tremoulet, P. D.; Valdez, R. S.; Yan, S. D. (2020). List of contributors. Design for Health (pp. xiii-xv). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hartzler, A.; Huh, J. (2016). Level 3: patient power on the web: the multifaceted role of personal health wisdom. Consumer Health Informatics: New Services, Roles, and Responsibilities (pp. 135--146). Springer International Publishing Cham.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Nathan, L. P.; Silberman, S.; Blevis, E.; Tomlinson, B.; Sengers, P.; Busse, D. (2010). Examining appropriation, re-use, and maintenance for sustainability. CHI'10 Extended Abstracts on Human Factors in Computing Systems (pp. 4457--4460).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S. (2010). Exploring social dimensions of personal information management with adults with AD/HD. CHI'10 Extended Abstracts on Human Factors in Computing Systems (pp. 3715--3720).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S. (2009). Designing for all users: including the odd users. CHI'09 Extended Abstracts on Human Factors in Computing Systems (pp. 2449--2458).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J. (2009). Users' ongoing work on managing computational artifacts. CHI'09 Extended Abstracts on Human Factors in Computing Systems (pp. 3149--3152).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://doi.org/10.1016/b978-0-12-816427-3.00023-3.",
+            "url": "https://doi.org/10.1016/b978-0-12-816427-3.00023-3",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1016/b978-0-12-816427-3.00023-3",
+              "anchor_text": "https://doi.org/10.1016/b978-0-12-816427-3.00023-3"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Chang, T.; Huh-Yoo, J.; Razi, A. (2026). Technically Love: The Evolution of Human–AI Romance Discourse on Reddit. 8th ACM Conference on Conversational User Interfaces (pp. 1-21). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vasir, G.; Huh-Yoo, J. (2025). Characterizing the Flaws of Image-Based AI-Generated Content. Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1--7).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "de Carvalho, Aparecido Fabiano Pinatti; Vitak, J.; Ma, X.; Page, X.; Rossitto, C.; Su, N. M.; Barkhuus, L.; Divitini, M.; Hughes, A. L.; Huh-Yoo, J.; others (2025). CSCW Companion'25: Companion Publication of the 2025 Conference on Computer-Supported Cooperative Work and Social Computing. CSCW Companion'25: Companion of the Computer-Supported Cooperative Work and Social Computing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cho, J.; Song, I.; Agha, Z.; Cagiltay, B.; Calambur, V.; Rheu, M.; Huh-Yoo, J. (2025). Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape. Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1--7).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2025). Characterizing the Flaws of Image-Based AI-Generated Content. Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '25) (vol. Article 133, pp. 1–7). New York, NY: Association for Computing Machinery.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2025). Mobile Technology and Teens: Understanding the Changing Needs of Sociocultural and Technical Landscape. Proceedings of the 2025 CHI Conference Extended Abstracts on Human Factors in Computing Systems 2025 (pp. 1-7). Association of Computing Machinery.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Young, J.; Jawara, L. M.; Nguyen, D. N.; Daly, B.; Huh-Yoo, J.; Razi, A. (2024). The role of AI in peer support for young people: A study of preferences for human-and AI-generated responses. Proceedings of the 2024 CHI conference on human factors in computing systems (pp. 1--18).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2024). Social Connectedness as a Focus for Designing Technologies in Support of Mental Health. Proceedings of 22nd European Conference on Computer-Supported Cooperative Work. European Society for Socially Embedded Technologies (EISSN: 2510-2591 ed.). Rimini, Italy: EUSSET.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Calambur, V.; Jun, D.; Schiaffino, M. K.; Zhang, Z.; Huh-Yoo, J. (2024). A case for \"little English\" in Nurse Notes from the Telehealth Intervention Program for Seniors: Implications for Future Design and Research. Proceedings of the CHI Conference on Human Factors in Computing Systems (pp. 1-16). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, L.; Smriti, D.; Yuan, H.; Huh-Yoo, J. (2024). Artificial Intelligence Systems for Supporting Informal Caregivers of People Living with Alzheimer's Disease or Related Dementias: A Systematic Review. Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (pp. 1-11). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Young, J.; Jawara, L. M.; Nguyen, D. N.; Daly, B.; Huh-Yoo, J.; Razi, A. (2024). he Role of AI in Peer Support for Young People: A Study of Preferences for Human-and AI-Generated Responses. Proceedings of the CHI Conference on Human Factors in Computing Systems (pp. 1-18). Association of Computing Machinary.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2024). Emotion Work in Caregiving: The Role of Technology to Support Informal Caregivers of Persons Living With Dementia. Proceedings of the ACM on human-computer interaction (CSCW1 ed., vol. 8, pp. 1-34). Association of Computing Machinary.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2024). Experiences and Perceptions of Distinct Telehealth Delivery Models for Remote Patient Monitoring among Older Adults in the Community. AMIA Annu Symp Proc (vol. 2023, pp. 794-803). American Medical Informatics Association.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, L.; Chen, C.; Huh-Yoo, J. (2023). Investigating the synonyms of conversational agents to aid cross-disciplinary CA research. Extended abstracts of the 2023 CHI conference on human factors in computing systems (pp. 1--10).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Huh-Yoo, J. (2023). Bringing Emotions into Practice: A Framework for AI Design to Support Emotion Work. Computer Supported Cooperative Work and Social Computing (pp. 293-297). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marcu, G.; Huh-Yoo, J. (2023). Attachment-Informed Design: Digital Interventions That Build Self-Worth, Relationships, and Community in Support of Mental Health. Proceedings of the 2023 ACM Designing Interactive Systems Conference (pp. 2453-2468). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J.; Razi, A.; Nguyen, D. N.; Regmi, S.; Wisniewski, P. J. (2023). “Help Me:” Examining Youth’s Private Pleas for Support and the Responses Received from Peers via Instagram Direct Messages. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-14). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schiaffino, M. K.; Zhang, Z.; Sachs, D.; Migliaccio, J.; Huh-Yoo, J. (2022). Predictors of retention for community-based telehealth programs: a study of the Telehealth Intervention Program for Seniors (TIPS). AMIA Annual Symposium Proceedings (vol. 2021, pp. 1089).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J.; Montgomery, M.; Matta, R.; Kim, H.; Daly, B. (2022). Toward Supporting the Mental Health of Underprivileged Youth Through Village-Driven Sociotechnical Systems. Proceedings of 20th European Conference on Computer-Supported Cooperative Work.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kao, T. A.; Ling, J.; Smriti, D.; Shin, J. Y.; Peng, W.; Huh-Yoo, J. (2021). The Feasibility of Technology-Adapted Motivational Interviewing (TAMI). 2021 MNRS Virtual Annual Research Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Papoutsaki, A.; Huh-Yoo, J.; MacLeod, H.; Mamykina, L.; Miller, A. D.; Yarosh, S.; Epstein, D. A. (2021). The Future of research on online health communities: discussing membership, structure, and support. Companion Publication of the 2021 Conference on Computer Supported Cooperative Work and Social Computing (pp. 352--355).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Shin, J. Y.; Mujib, M.; Colosimo, M.; Kao, T.; Williams, JR; Huh-Yoo, J. (2020). AMICA: Tailorable Motivational Interviewing Conversational Agent. ACM CHI Workshop on Conversational AI in Healthcare.. ACM CHI Workshop on Conversational AI in Healthcare.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shin, J.; Huh-Yoo, J. (2020). Designing Everyday Conversational Agents for Managing Health and Wellness: A Study of Alexa Skills Review. EAI Pervasive Health 2020 (pp. In--Press).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Shin, J. Y.; Mujib, M.; Colosimo, M.; Kao, T.; Williams, J.; Huh-Yoo, J. (2020). Tamica: Tailorable autonomous motivational interviewing conversational agent. Proceedings of the 14th EAI International Conference on Pervasive Computing Technologies for Healthcare (pp. 411--414).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Shin, J. Y.; Mujib, M.; Colosimo, M.; Kao, T.; Williams, J.; Huh-Yoo, J. (2020). TAMICA. Proceedings of the 14th EAI International Conference on Pervasive Computing Technologies for Healthcare (pp. 411-414). ACM.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2019). Applying Contextual Integrity Framework for Community-Engaged Research Data Management. PRIVACI: Symposium on Applications of Contextual Integrity.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Marmor, R.; Huh, J. (2018). Towards supporting patient decision-making in online diabetes communities. AMIA Annual Symposium Proceedings (vol. 2017, pp. 1893).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, J.; Marcu, G.; Kientz, J. A.; Pina, L. R.; Ambulkar, S.; Mamykina, L.; Huh, J. (2017). Bridging Communities for Better HIT: Streaming Conversations from WISH on Challenges, Strategies, and Opportunities. Proceedings of the 2017 CHI Conference Extended Abstracts on human factors in computing systems (pp. 1346--1349).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marmor, R.; Jiang, X.; Dai, W.; Wang, S.; Blair, S.; Huh, J. (2017). Discussion about surgery on an online health community peaks in March and October. ANNALS OF SURGICAL ONCOLOGY (vol. 24, pp. 148--149).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bi, C.; Xing, G.; Hao, T.; Huh, J.; Peng, W.; Ma, M. (2017). Familylog: A mobile system for monitoring family mealtime activities. 2017 ieee international conference on pervasive computing and communications (percom) (pp. 21--30).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kientz, J. A.; Huh, J.; Marcu, G.; Pina, L. (2017). Workshop on Interactive Systems in Healthcare (WISH). Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems (pp. 3059--3064).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shin, J.; Kang, B.; Park, T.; Huh, J.; Kim, J.; Song, J. (2016). Beupright: Posture correction using relational norm intervention. Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems (pp. 6040--6052).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, T.; Hu, T.; Huh, J. (2016). Plant-based games for anxiety reduction. Proceedings of the 2016 Annual Symposium on Computer-Human Interaction in Play (pp. 199--204).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J. (2015). Clinical questions in online health communities: the case of\" See your doctor\" threads. Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work \\& Social Computing (pp. 1488--1499).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, A.; Hartzler, A. L.; Huh, J.; McDonald, D. W.; Pratt, W. (2015). Homophily of vocabulary usage: beneficial effects of vocabulary similarity on online health communities participation. AMIA Annual Symposium Proceedings (vol. 2015, pp. 1024).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shin, J.; Kang, B.; Kim, J.; Huh, J.; Song, J.; Park, T. (2015). Posture Correction Using Smartphone-Based Relational Intervention Model. Proceedings of the 13th ACM Conference on Embedded Networked Sensor Systems (pp. 495--496).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kanthawala, S.; VanDam, C.; Given, B.; Chai, J.; Vermeesch, A.; Huebner, M.; Crowley, J.; Huh, J. (2015). Question Types in Online Health Communities.. AMIA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kopf, L. M.; Graetzer, S.; Huh, J. (2015). Videos influence behavior change measures for voice and speech in individuals with Parkinson's disease. Proceedings of the conference on Wireless Health (pp. 1--7).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hartzler, A. L.; McDonald, D. W.; Park, A.; Huh, J.; Weaver, C.; Pratt, W. (2014). Evaluating health interest profiles extracted from patient-generated data. AMIA Annual Symposium Proceedings (vol. 2014, pp. 626).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Pratt, W. (2014). Weaving clinical expertise in online health communities. Proceedings of the SIGCHI conference on human factors in computing systems (pp. 1355--1364).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, L. S.; Huh, J.; Neogi, T.; Inkpen, K.; Pratt, W. (2013). Health vlogger-viewer interaction in chronic illness management. Proceedings of the SIGCHI conference on Human factors in computing systems (pp. 49--58).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; McDonald, D. W.; Hartzler, A.; Pratt, W. (2013). Patient moderator interaction in online health communities. AMIA Annual Symposium Proceedings (vol. 2013, pp. 627).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Hartzler, A.; Munson, S.; Anderson, N.; Edwards, K.; Gore, J. L.; McDonald, D.; O'Leary, J.; Parker, A.; Streat, D.; others (2012). Brainstorming design for health: helping patients utilize patient-generated information on the web. Proceedings of the ACM 2012 conference on Computer Supported Cooperative Work Companion (pp. 11--12).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S. (2012). Collaborative help in chronic disease management: supporting individualized problems. Proceedings of the ACM 2012 conference on Computer Supported Cooperative Work (pp. 853--862).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, A.; Hartzler, A. L.; Huh, J.; McDonald, D. W.; Pratt, W. (2012). Extracting Everyday Health Interests from Online Communities.. AMIA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Patel, R.; Pratt, W. (2012). Tackling dilemmas in supporting'the whole person'in online patient communities. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 923--926).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Yetisgen-Yildiz, M.; Hartzler, A. L.; McDonald, D. W.; Park, A.; Pratt, W. (2012). Text Classification to Weave Medical Advice with Patient Experiences.. AMIA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Newman, M. W.; Ackerman, M. S. (2011). Supporting collaborative help for individualized use. Proceedings of the SIGCHI conference on human factors in computing systems (pp. 3141--3150).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Nam, K.; Sharma, N. (2010). Finding the lost treasure: understanding reuse of used computing devices. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 1875--1878).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Pollack, M.; Katebi, H.; Sakallah, K.; Kirsch, N. (2010). Incorporating user control in automated interactive scheduling systems. Proceedings of the 8th ACM Conference on Designing Interactive Systems (pp. 306--309).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S.; Newman, M. W.; Buyuktur, A. G. (2010). Progressive scenarios: A rapid method for understanding user interpretations of technology. Proceedings of the 2010 ACM International Conference on Supporting Group Work (pp. 31--34).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. (2009). Challenges in sustainability: understanding users’ appropriation and maintenance work of computational artifacts. CHI'09: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S.; Erickson, T.; Harrison, S.; Sengers, P. (2007). Beyond usability: taking social, situational, cultural, and other contextual factors into account. CHI'07 Extended Abstracts on Human Factors in Computing Systems (pp. 2113--2116).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Jones, L.; Erickson, T.; Kellogg, W. A.; Bellamy, R. K.; Thomas, J. C. (2007). BlogCentral: the role of internal blogs at work. CHI'07 extended abstracts on Human factors in computing systems (pp. 2447--2452).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S.; Douglas, R. (2007). The use of aesthetics in HCI systems. CHI'07 extended abstracts on Human factors in computing systems (pp. 2441--2446).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mirel, B.; Maher, M.; Huh, J. (2005). User needs in e-government: Conducting policy analysis with models-on-the-Web. People and Computers XIX—The Bigger Picture: Proceedings of HCI 2005 (pp. 131--147).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://dl.acm.org/doi/full/10.1145/3816046.3816222.",
+            "url": "https://dl.acm.org/doi/full/10.1145/3816046.3816222",
+            "urls": [
+             {
+              "url": "https://dl.acm.org/doi/full/10.1145/3816046.3816222",
+              "anchor_text": "https://dl.acm.org/doi/full/10.1145/3816046.3816222"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Housten, A. J.; Yang, L.; Heckman, C. J.; Yeary, K.; Miller, C. A.; Huh-Yoo, J.; Mullin, S.; Ko, L. K. (2026). From Promise to Practice: Leveraging Artificial Intelligence to Accelerate Equitable Access to Cancer Screening. Public Health Reports\\textregistered (pp. 00333549251414401). SAGE Publications Sage CA: Los Angeles, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, L.; Lynch, D.; Aghakhani, E.; Demiris, G.; Washington, K.; Rezapour, R.; Huh-Yoo, J. (2025). AnnoLoom: Augmenting Codebook Generation and Annotation with Large Language Models. Proceedings of the Association for Information Science and Technology (1 ed., vol. 62, pp. 1711--1713). John Wiley \\& Sons, Inc. Hoboken, USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Aghakhani, E.; Wang, L.; Washington, K. T.; Demiris, G.; Huh-Yoo, J.; Rezapour, R. (2025). From Conversation to Automation: Leveraging Large Language Models to Analyze Strategies in Problem Solving Therapy.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kim, H.; Choi, B.; Daly, B.; Huh-Yoo, J. (2025). Understanding Community'Likes' and Clinical Perspective in Mental Health Discourse: Insights from YouTube Comments on College Students' Mental Health. Proceedings of the ACM on Human-Computer Interaction (7 ed., vol. 9, pp. 1--26). ACM New York, NY, USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kim, H.; Choi, B.; Huh-Yoo, J. (2025). Unpacking College Students' Mental Health Discourse through YouTube Comments: Insights from Topic Modeling and Sentiment Analysis. Proceedings of the Association for Information Science and Technology (1 ed., vol. 62, pp. 956--961). John Wiley \\& Sons, Inc. Hoboken, USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Washington, K.; Demiris, G.; Huh-Yoo, J.; Rezapour, R.; Wang, L.; Aghakhani, E.; Song, M. (2024). USING GENERATIVE AI TO ENHANCE BEHAVIORAL INTERVENTIONS FOR CARE PARTNERS OF OLDER ADULTS. Innovation in Aging (Supplement\\_1 ed., vol. 8, pp. 586--586). Oxford University Press US.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2024). Ethical Challenges in the Use of Digital Technologies in Psychological Science: Introduction to the Special Issue. American Psychologist (1 ed., vol. 79, pp. 1). American Psychological Association.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schramm, E.; Yang, C. C.; Chang, C.; Mulhorn, K.; Yoshinaga, S.; Huh-Yoo, J.; others (2023). Examining public awareness of ageist terms on Twitter: Content analysis. JMIR aging (1 ed., vol. 6, pp. e41448). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Litke, S. G.; Resnikoff, A.; Anil, A.; Montgomery, M.; Matta, R.; Huh-Yoo, J.; Daly, B. P. (2023). Mobile technologies for supporting mental health in youths: scoping review of effectiveness, limitations, and inclusivity. JMIR mental health (1 ed., vol. 10, pp. e46949). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, L.; Song, M.; Rezapour, R.; Kwon, B. C.; Huh-Yoo, J. (2023). People's perceptions toward bias and related concepts in large language models: a systematic review. arXiv preprint arXiv:2309.14504.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nguyen, P.; Schiaffino, M. K.; Zhang, Z.; Choi, H. W.; Huh-Yoo, J. (2023). Toward alert triage: scalable qualitative coding framework for analyzing alert notes from the Telehealth Intervention Program for Seniors (TIPS). JAMIA open (3 ed., vol. 6, pp. ooad061). Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kopf, L. M.; Huh-Yoo, J. (2023). A User-Centered Design Approach to Developing a Voice Monitoring System for Disorder Prevention. Journal of Voice (1 ed., vol. 37, pp. 48-59). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2022). CAREER: DURAIS: A Platform for Co-Designing and Understanding the Roles of Conversational Artificial Intelligence Systems on Caregiving. NSF Award Number 2144880. Directorate for Computer and Information Science and Engineering (2144880 ed., vol. 21, pp. 44880).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Ambulkar, S.; Meng, Q.; Kaimal, G.; Ramotar, K.; Park, S. Y.; Huh-Yoo, J. (2022). Creative arts therapies for the mental health of emerging adults: A systematic review. The Arts in Psychotherapy (vol. 77, pp. 101861). Pergamon.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kocaballi, A. B.; Sezgin, E.; Clark, L.; Carroll, J. M.; Huang, Y.; Huh-Yoo, J.; Kim, J.; Kocielnik, R.; Lee, Y.; Mamykina, L.; others (2022). Design and evaluation challenges of conversational agents in health care and well-being: selective review study. Journal of medical Internet research (11 ed., vol. 24, pp. e38525). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D.; Kao, T. A.; Rathod, R.; Shin, J. Y.; Peng, W.; Williams, J.; Mujib, M. I.; Colosimo, M.; Huh-Yoo, J. (2022). Motivational interviewing conversational agent for parents as proxies for their children in healthy eating: development and user testing. JMIR human factors (4 ed., vol. 9, pp. e38908). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, Z.; Henley, T.; Schiaffino, M.; Wiese, J.; Sachs, D.; Migliaccio, J.; Huh-Yoo, J. (2022). Older adults’ perceptions of community-based telehealth wellness programs: a qualitative study. Informatics for Health and Social Care (4 ed., vol. 47, pp. 361--372). Taylor \\& Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schiaffino, M.; Zhang, Z.; Chaudhari, P.; Huh-Yoo, J. (2022). UNDERSTANDING THE UNIQUE NEEDS OF VULNERABLE OLDER ADULTS IN A COMMUNITY-BASED TELEHEALTH PROGRAM. Innovation in Aging (vol. 6, pp. 253--253). Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, L.; Mujib, M. I.; Williams, J.; Demiris, G.; Huh-Yoo, J. (2021). An evaluation of generative pre-training model-based therapy chatbot for caregivers. arXiv preprint arXiv:2107.13115.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J.; LeVasseur, M.; Coates, M.; Sefcik, J.; DiMaria-Ghalili, R. A. (2021). Disparity on Online Patient-Provider Communication and Implications for a Post-COVID Era. Innovation in Aging (vol. 5, pp. 584--584). Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2021). New Frameworks for Ethical Research Amidst Emerging Digital Technologies, Algorithms, and Privacy Norms. NSF Award (2124894 ed., vol. 21, pp. 24894).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J.; Kadri, R.; Buis, L. R. (2021). Pervasive healthcare IRBs and ethics reviews in research: Going beyond the paperwork. IEEE Pervasive Computing (1 ed., vol. 20, pp. 40--44). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Choi, B.; Kim, H.; Huh-Yoo, J. (2021). Seeking mental health support among college students in video-based social media: content and statistical analysis of YouTube videos. JMIR Formative Research (11 ed., vol. 5, pp. e31944). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rheu, M.; Shin, J. Y.; Peng, W.; Huh-Yoo, J. (2021). Systematic review: Trust-building factors and implications for conversational agent design. International Journal of Human--Computer Interaction (1 ed., vol. 37, pp. 81--96). Taylor \\& Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shin, J. Y.; Rheu, M.; Huh-Yoo, J.; Peng, W. (2021). Designing Technologies to Support Parent-Child Relationships: A Review of Current Findings and Suggestions for Future Directions. Proceedings of the ACM on Human-Computer Interaction (CSCW2 ed., vol. 5, pp. 1-31). Association for Computing Machinery (ACM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DiMaria-Ghalili, R. A.; Sefcik, J.; Clark, K.; Fisher, K.; Huh-Yoo, J.; Hirsch, J.; Gitlin, L. (2020). Facilitators and barriers to engaging stakeholders in use-inspired aging research. Innovation in aging (Supplement\\_1 ed., vol. 4, pp. 226--226). Oxford University Press US.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kwon, B. C.; VanDam, C.; Chiuve, S. E.; Choi, H. W.; Entler, P.; Tan, P.; Huh-Yoo, J. (2020). Improving heart disease risk through quality-focused diet logging: pre-post study of a diet quality tracking app. JMIR mHealth and uHealth (12 ed., vol. 8, pp. e21733). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "VanDam, C.; Kwon, B. C.; Chiuve, S.; Choi, H.; Entler, P.; Tan, P.; Huh-Yoo, J. (2020). Improving heart disease risk through quality-focused diet logging: Pre-post study of a diet quality tracking app. bioRxiv (pp. 2020--01). Cold Spring Harbor Laboratory.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Smriti, D. (2020). Information Quality Assessment Framework for Online Dementia Care Resources. Innovation in Aging.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Choi, H. W.; DiMaria-Ghalili, R. A.; Kelly, M.; Poole, A.; Yan, E.; Huh-Yoo, J. (2020). Older adults and technology use: a systematic literature review. Innovation in Aging (Supplement\\_1 ed., vol. 4, pp. 823--823). Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sefcik, J.; Huh-Yoo, J. (2020). Technology Use of Older Adults and Caregivers: Discoveries and Opportunities for Improvement. Innovation in Aging (Supplement\\_1 ed., vol. 4, pp. 822--822). Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, S. Y.; Andalibi, N.; Zou, Y.; Ambulkar, S.; Huh-Yoo, J. (2020). Understanding students’ mental well-being challenges on a university campus: interview study. JMIR formative research (3 ed., vol. 4, pp. e15962). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chiauzzi, E.; Clayton, A.; Huh-Yoo, J. (2020). Videoconferencing-Based Telemental Health: Important Questions for the COVID-19 Era From Clinical and Patient-Centered Perspectives. JMIR Mental Health (12 ed., vol. 7, pp. e24021). JMIR Publications Inc..",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Buis, L. R.; Huh-Yoo, J. (2020). Common Shortcomings in Applying User-Centered Design for Digital Health. IEEE Pervasive Computing (3 ed., vol. 19, pp. 45-49). Institute of Electrical and Electronics Engineers (IEEE).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J.; Rader, E. (2020). It's the Wild, Wild West: Lessons Learned From IRB Members' Risk Perceptions Toward Digital Research Data. Proceedings of the ACM on Human-Computer Interaction (CSCW1 ed., vol. 4, pp. 1-22). Association for Computing Machinery (ACM).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2019). Diva Smriti Drexel University Philadelphia, PA ds3659@ drexel. edu.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bi, C.; Xing, G.; Hao, T.; Huh-Yoo, J.; Peng, W.; Ma, M.; Chang, X. (2019). FamilyLog: monitoring family mealtime activities by mobile devices. IEEE Transactions on Mobile Computing (8 ed., vol. 19, pp. 1818--1830). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhang, Z.; Lu, Y.; Kou, Y.; Wu, D. T.; Huh-Yoo, J.; He, Z. (2019). Understanding patient information needs about their clinical laboratory results: a study of social Q\\&A site. Studies in health technology and informatics (vol. 264, pp. 1403).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Koola, J.; Contreras, A.; Castillo, A. K.; Ruiz, M.; Tedone, K. G.; Yakuta, M.; Schiaffino, M. K. (2018). Consumer health informatics adoption among underserved populations: thinking beyond the digital divide. Yearbook of medical informatics (01 ed., vol. 27, pp. 146--155). Georg Thieme Verlag KG.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kuo, T.; Huh, J.; Kim, J.; El-Kareh, R.; Singh, S.; Feupe, S. F.; Kuri, V.; Lin, G.; Day, M. E.; Ohno-Machado, L.; others (2018). The impact of automatic pre-annotation in Clinical Note Data Element Extraction-the CLEAN Tool. arXiv preprint arXiv:1808.03806.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marmor, R.; Ward, E.; Epstein, E.; Reghunathan, M.; Schoenbrunner, A.; Unkart, J.; Blair, S.; Huh, J. (2017). Abstract P4-17-06: First posts: A content analysis of an online breast cancer community user's initial postings. Cancer Research (4\\_Supplement ed., vol. 77, pp. P4--17). The American Association for Cancer Research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "VanDam, C.; Kanthawala, S.; Pratt, W.; Chai, J.; Huh, J. (2017). Detecting clinically related content in online patient posts. Journal of biomedical informatics (vol. 75, pp. 96--106). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marmor, R. A.; Dai, W.; Jiang, X.; Wang, S.; Blair, S. L.; Huh, J. (2017). Increase in contralateral prophylactic mastectomy conversation online unrelated to decision-making. Journal of Surgical Research (vol. 218, pp. 253--260). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Choi, M.; Kim, S.; Lee, S.; Kwon, B. C.; Yi, J. S.; Choo, J.; Huh, J. (2017). Toward predicting social support needs in online health social networks. Journal of medical Internet research (8 ed., vol. 19, pp. e272). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kanthawala, S.; Vermeesch, A.; Given, B.; Huh, J. (2016). Answers to health questions: internet search results versus online health community responses. Journal of medical Internet research (4 ed., vol. 18, pp. e5369). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Marmor, R.; Jiang, X. (2016). Lessons learned for online health community moderator roles: a mixed-methods study of moderators resigning from WebMD communities. Journal of medical Internet research (9 ed., vol. 18, pp. e247). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marmor, R. A.; Schoenbrunner, A. R.; Blair, S. L.; Huh, J. (2016). Making Sure It Does Not Come Back: Reasons for Choosing Contralateral Prophylactic Mastectomy in an Online Health Community. Journal of the American College of Surgeons (4 ed., vol. 223, pp. S48). No longer published by Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Kwon, B. C.; Kim, S.; Lee, S.; Choo, J.; Kim, J.; Choi, M.; Yi, J. S. (2016). Personas in online health communities. Journal of biomedical informatics (vol. 63, pp. 212--225). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh-Yoo, J. (2016). SCH: INT: Collaborative Research: Unobtrusive Sensing and Motivational Feedback for Family Wellness. NSF Award Number 1622626. Directorate for Computer and Information Science and Engineering (1622626 ed., vol. 16, pp. 22626).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nath, C.; Huh, J.; Adupa, A. K.; Jonnalagadda, S. R. (2016). Website sharing in online health communities: a descriptive analysis. Journal of medical Internet research (1 ed., vol. 18, pp. e5237). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, A.; Hartzler, A. L.; Huh, J.; Hsieh, G.; McDonald, D. W.; Pratt, W. (2016). “How did we get here?”: topic drift in online health discussions. Journal of medical Internet research (11 ed., vol. 18, pp. e284). JMIR Publications Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Park, A.; Hartzler, A. L.; Huh, J.; McDonald, D. W.; Pratt, W. (2015). Automatically detecting failures in natural language processing tools for online community text. Journal of medical Internet research (8 ed., vol. 17, pp. e4612). JMIR Publications Inc., Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Kwon, B. C.; Choo, J.; Kim, S.; Yi, J. S. (2015). Coddlers, scientists, adventurers, and opportunists: Personas to inform online health community development. arXiv preprint arXiv:1506.09191.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kwon, B. C.; Kim, S.; Lee, S.; Choo, J.; Huh, J.; Yi, J. S. (2015). VisOHC: Designing visual analytics for online health communities. IEEE transactions on visualization and computer graphics (1 ed., vol. 22, pp. 71--80). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Liu, L. S.; Neogi, T.; Inkpen, K.; Pratt, W. (2014). Health vlogs as social support for chronic illness management. ACM Transactions on Computer-Human Interaction (TOCHI) (4 ed., vol. 21, pp. 1--31). ACM New York, NY, USA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Le, T.; Reeder, B.; Thompson, H. J.; Demiris, G. (2013). Perspectives on wellness self-monitoring tools for older adults. International journal of medical informatics (11 ed., vol. 82, pp. 1092--1103). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Yetisgen-Yildiz, M.; Pratt, W. (2013). Text classification for assisting moderators in online health communities. Journal of biomedical informatics (6 ed., vol. 46, pp. 998--1005). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J. (2013). Thai Le, Blaine Reeder, Hilaire J Thompson, and George Demiris. 2013. Perspectives on wellness self-monitoring tools for older adults. International Journal of Medical Informatics (11 ed., vol. 82, pp. 1092--1103).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S. (2010). Using collective intelligence for supporting diabetes patients. health (vol. 5, pp. 11).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J.; Ackerman, M. S. (2009). Obsolescence: Uncovering values in technology use. M/C Journal (3 ed., vol. 12).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Other",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Ohno-Machado, L. (2019). Medinfo 2019: Health and Wellbeing E-networks for All: Proceedings of the 17th World Congress on Medical and Health Informatics. SAGE Publications Limited.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakikj, D. (2019). Investigating and supporting sensemaking within online health communities. Columbia University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J. (2011). Collaborative Help for Individualized Problems: Learning from the MythTV User Community and Diabetes Patient Support Groups. University of Michigan.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ph.D. Thesis",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Nakikj, D. (2019). Investigating and supporting sensemaking within online health communities. Columbia University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huh, J. (2011). Collaborative Help for Individualized Problems: Learning from the MythTV User Community and Diabetes Patient Support Groups. University of Michigan.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jina Huh-Yoo",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "© 2026 Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Make a Gift",
+            "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+            "urls": [
+             {
+              "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+              "anchor_text": "Make a Gift"
+             }
+            ]
+           },
+           {
+            "text": "Log In",
+            "url": "https://login.stevens.edu/",
+            "urls": [
+             {
+              "url": "https://login.stevens.edu/",
+              "anchor_text": "Log In"
+             }
+            ]
+           },
+           {
+            "text": "Academics at Stevens",
+            "url": "https://www.stevens.edu/academics/academics-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academics-at-stevens",
+              "anchor_text": "Academics at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Find Your Program",
+            "url": "https://www.stevens.edu/academics/program-finder",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/program-finder",
+              "anchor_text": "Find Your Program"
+             }
+            ]
+           },
+           {
+            "text": "Our Schools",
+            "url": "https://www.stevens.edu/academics/our-schools",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/our-schools",
+              "anchor_text": "Our Schools"
+             }
+            ]
+           },
+           {
+            "text": "Undergraduate Study",
+            "url": "https://www.stevens.edu/academics/undergraduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/undergraduate-study",
+              "anchor_text": "Undergraduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Graduate Study",
+            "url": "https://www.stevens.edu/academics/graduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/graduate-study",
+              "anchor_text": "Graduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Stevens Online",
+            "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+              "anchor_text": "Stevens Online"
+             }
+            ]
+           },
+           {
+            "text": "Corporate Education",
+            "url": "https://www.stevens.edu/graduate-corporate-education",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/graduate-corporate-education",
+              "anchor_text": "Corporate Education"
+             }
+            ]
+           },
+           {
+            "text": "Samuel C. Williams Library",
+            "url": "https://library.stevens.edu/home",
+            "urls": [
+             {
+              "url": "https://library.stevens.edu/home",
+              "anchor_text": "Samuel C. Williams Library"
+             }
+            ]
+           },
+           {
+            "text": "Academic Catalog",
+            "url": "https://www.stevens.edu/academics/academic-catalog",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academic-catalog",
+              "anchor_text": "Academic Catalog"
+             }
+            ]
+           },
+           {
+            "text": "Offices and Services",
+            "url": "https://www.stevens.edu/directory",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/directory",
+              "anchor_text": "Offices and Services"
+             }
+            ]
+           },
+           {
+            "text": "Policy Library",
+            "url": "https://www.stevens.edu/policies-library",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/policies-library",
+              "anchor_text": "Policy Library"
+             }
+            ]
+           },
+           {
+            "text": "Consumer Info",
+            "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+              "anchor_text": "Consumer Info"
+             }
+            ]
+           },
+           {
+            "text": "Campus Safety",
+            "url": "https://www.stevens.edu/campus-safety",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/campus-safety",
+              "anchor_text": "Campus Safety"
+             }
+            ]
+           },
+           {
+            "text": "Health Resources and Information",
+            "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+              "anchor_text": "Health Resources and Information"
+             }
+            ]
+           },
+           {
+            "text": "Work at Stevens",
+            "url": "https://www.stevens.edu/hr/careers-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/hr/careers-at-stevens",
+              "anchor_text": "Work at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Media Relations",
+            "url": "https://www.stevens.edu/media-relations",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/media-relations",
+              "anchor_text": "Media Relations"
+             }
+            ]
+           },
+           {
+            "text": "Privacy Notice",
+            "url": "https://www.stevens.edu/privacy-notice",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/privacy-notice",
+              "anchor_text": "Privacy Notice"
+             }
+            ]
+           },
+           {
+            "text": "Title IX Policy",
+            "url": "https://www.stevens.edu/student-life/title-ix",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-life/title-ix",
+              "anchor_text": "Title IX Policy"
+             }
+            ]
+           },
+           {
+            "text": "Emergency Info",
+            "url": "https://www.stevens.edu/emergency-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/emergency-information",
+              "anchor_text": "Emergency Info"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Jina Huh-Yoo",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Associate Professor",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Computing",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gateway Center S330",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "human-computer interaction, health informatics, social computing, human-centered AI",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AMIA – American Medical Informatics Association Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACM – Association of Computing Machinary Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Jina Huh-Yoo",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "- Qualitative Research Methods for Understanding Users",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "- Designing with Data",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

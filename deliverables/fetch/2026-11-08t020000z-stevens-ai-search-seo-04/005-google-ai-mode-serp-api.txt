@@ -1,0 +1,314 @@
+Your API for data-powered LLM Brand Monitoring >>
+API Docs
+Free Tools
+Top 1000 Websites By Ranking KeywordsTop 1000 KeywordsTop 1000 Websites By Domain RankTop 1000 Websites By Traffic TrendsSERP Volatility IndexDataForSEO TrendsAI Visibility Tracker
+About us
+Mission and visionOur dataUkrainian BraveryStatus Page
+AI Assistant
+Contact us
+Login
+Products
+APIs
+SERP API
+Keywords Data APIs
+Google Ads API
+Google Trends API
+Bing Ads API
+Clickstream Data API
+DataForSEO Trends API
+Backlinks API
+On-Page API
+DataForSEO Labs API
+Keyword Research API
+Market Analysis API
+Competitor Research API
+AI Optimization Data API
+LLM Mentions API
+Reviews API
+Google Reviews API
+Google Shopping Reviews API
+Trustpilot Reviews API
+Tripadvisor Reviews API
+Google Play Reviews API
+App Store Reviews API
+App Data API
+Google Play Store API
+App Store API
+Business Data API
+Google My Business API
+Google Hotels API
+Trustpilot API
+Tripadvisor API
+Business Listings API
+Merchant API
+Amazon
+Google Shopping
+Domain Analytics API
+Content Analysis API
+Databases
+Google Databases
+Historical Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Business Listings Database
+Domains’ Whois & HTML Databases
+Domains’ Backlink Stats Database
+Integrations
+Automation Platforms
+Google Sheets Connector
+n8n Integration
+Make Integration
+Airtable Integration
+Postman Integration
+Zapier integration
+Pabbly integration
+Lindy.ai integration
+AI / LLM Agents
+DataForSEO MCP
+Custom GPT
+Codex Plugin
+Solutions
+By industry
+Media
+Ecommerce
+Digital Marketing
+Marketing Tech
+AI Development
+By company type
+SEO Agency
+SEO Software
+Enterprise
+By application
+Backlink App
+Reputation Management
+Rank Tracking App
+Keyword Research App
+Keyword Trends Tool
+By use cases
+GEO
+SEO
+Lead Enrichment
+Lead Generation
+Local SEO
+Pricing
+Knowledge base
+Knowledge base
+Blog
+API Documentation
+DataForSEO Academy
+No-code Templates
+Help Center
+Product Updates
+FAQ
+SERP Features Guide
+White Papers
+Success Stories
+Developer Starter Kit
+Try for free
+API Docs
+Free Tools
+Top 1000 Websites By Ranking Keywords
+Top 1000 Keywords
+Top 1000 Websites By Domain Rank
+Top 1000 Websites By Traffic Trends
+SERP Volatility Index
+DataForSEO Trends
+AI Visibility Tracker
+About us
+Mission and vision
+Our data
+Ukrainian Bravery
+Status Page
+AI Assistant
+Contact us
+Login
+Try for free
+API Pricing
+Search API pricing
+APIs
+SERP API
+Google SERP API
+Google Organic SERP API
+Google AI Mode SERP API
+Google Maps SERP API
+Google Local Finder SERP API
+Google News SERP API
+Google Images SERP API
+Google Search by Image SERP API
+Google Jobs SERP API
+Google Autocomplete SERP API
+Google Ads Search SERP API
+Google Ads Advertisers SERP API
+Google Finance SERP API
+Google Dataset Search SERP API
+Google Dataset Info SERP API
+YouTube SERP API
+Bing Organic SERP API
+Yahoo Organic SERP API
+Baidu Organic SERP API
+Naver Organic SERP API
+Seznam Organic SERP API
+AI Optimization API
+LLM Mentions
+AI Keyword Search Volume
+LLM Responses
+LLM Scraper
+Backlinks API
+Content Analysis API
+DataForSEO Labs API
+DataForSEO Labs Google API
+DataForSEO Labs Amazon API
+DataForSEO Labs App Store API
+DataForSEO Labs Google Play API
+Keywords Data API
+Google Ads
+Google Trends
+Bing Ads
+DataForSEO Trends
+Clickstream Data
+OnPage API
+OnPage
+Lighthouse
+Merchant API
+Amazon
+Google Shopping
+App Data API
+Google Play API
+App Store API
+Business Data API
+Business Listings
+Google My Business
+Google Reviews
+Google Q&A
+Google Hotels
+Trustpilot Search
+Trustpilot Reviews
+Tripadvisor Reviews
+Tripadvisor Search
+Domain Analytics API
+Domain Analytics Whois API
+Domain Technologies API
+Reviews API
+Google Reviews
+Trustpilot Reviews
+Tripadvisor Reviews
+Google Play Reviews
+App Store Reviews
+Can’t find an answer?
+Ask support about your account, billing, or implementation.
+AI Chat
+Pricing
+SERP API
+Google SERP API
+Google AI Mode SERP API
+Google AI Mode SERP API
+Google AI mode SERP API delivers results from Google’s AI mode – the generative search experience that responds to queries with AI-generated answers, follow-up questions, and linked sources. For any keyword, location, and language, you receive the full AI mode response parsed into structured data: the generated answer, citations, images, videos, and related items. Each request returns one SERP (search engine results page). Choose between three execution modes (Standard queue, Priority queue, and Live), depending on how quickly you need the data.
+Try for free
+View docs
+Pricing by mode
+Endpoint
+Mode
+Turnaround time
+Billing unit
+Price
+Google AI mode
+/serp/google/ai_mode/*
+Standard queuePOST + GET
+~5 minutes on averageTarget: 45 minutes
+Per task1 SERP
+$0.0012$1.20 per 1K, $1,200 per 1M
+Priority queuePOST + GET
+Up to 1 minute on average
+Per task1 SERP
+$0.0024$2.40 per 1K, $2,400 per 1M
+Live modeSingle POST request
+Up to 6 seconds on average
+Per task1 SERP
+$0.004$4.00 per 1K, $4,000 per 1M
+Turnaround times are averages and can vary slightly with load and task complexity. Standard queue tasks have a target turnaround time of 45 minutes; extended processing may occur.
+Advanced parameters & cost multipliers Optional parameters that affect the cost of the request
+Parameter
+Description
+Cost impact
+calculate_rectangles
+Returns pixel coordinates of every element on the SERP
++1 base price
+Total = 2x base price
+FAQ
+Questions about Google AI mode SERP API
+How much does Google AI mode SERP API cost?
+The price depends on the execution mode. One SERP costs $0.0012 in the Standard queue, $0.0024 in the Priority queue, and $0.004 in Live mode — $1.20, $2.40, and $4.00 per 1,000 SERPs respectively. AI mode tasks are priced higher than standard organic search tasks because generating an AI mode response takes considerably more processing than scraping a regular results page.
+What is the billing unit for Google AI mode SERP API?
+You are billed per request, where one request returns one AI mode results page.
+Which mode should I choose — Standard, Priority, or Live?
+It’s a trade-off between speed and price. Live mode returns real-time results within ~6 seconds on average and suits interactive applications. The Priority queue delivers results in about a minute at 60% of the Live price. The Standard queue is the most economical, averaging ~5 minutes with a target turnaround of 45 minutes — well suited to batch and scheduled jobs. The choice is made per task, and you can mix modes freely.
+Built with love in Ukraine
+Vesivärava tn 50-201, Kesklinna linnaosa, Tallinn, Harju maakond, Republic of Estonia, 10152
+63 Profesora Otamanovskoho St , Kharkiv, Ukraine, 61166
+Email: [email protected]
+LinkedIn
+Facebook
+X
+YouTube
+APIs
+SERP API
+Google Ads API
+Backlinks API
+OnPage API
+DataForSEO Labs API
+Reviews API
+App Data API
+Business Data API
+Amazon API
+Google Shopping API
+Domain Analytics API
+Content Analysis API
+AI Optimization API
+Databases
+Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Domains Database
+Backlink Database
+Business Listings Database
+Solutions
+Backlink App
+SEO Agency
+SEO Software
+Media
+Ecommerce
+Market Research
+Digital Marketing
+Marketing Tech
+Scraping Services
+AI Development
+Knowledge Base
+Blog
+No-code Templates
+White Papers
+Help Center
+Updates
+Success Stories
+DataForSEO Academy
+Resources
+About us
+FAQ
+Ukrainian Bravery
+SERP Features
+Top 1000 Sites
+Google Sheets Connector
+Make Integration
+DataForSEO Trends Tool
+Our data
+Status Page
+DataForSEO AI Assistant
+Alternatives
+Affiliate program
+Legal information
+Privacy Policy
+Terms of Services
+Payment Methods:

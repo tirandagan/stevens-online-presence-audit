@@ -1,0 +1,2729 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0331 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0277 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/jsuchow",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:33:38 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2014) Harvard University (Psychology)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.A. (2011) Harvard University (Psychology)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.S. (2009) Brandeis University (Computer Science)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Reprints are available at https://suchow.io.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. Suchow, J. W. & Alvarez, G. A. (2011). Motion silences awareness of visual change. Current Biology, 21, 140–143.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. Suchow, J. W. (2011). NPG’s policy on authorship. Nature, 477, 244. [N.B.: fiction, for now.]",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Suchow, J. W. & Pelli, D. G. (2012). Learning to detect and combine the features of an object. Proceedings of the National Academy of Sciences, 110(2), 785–790.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. Fougnie, D., Suchow, J. W., & Alvarez, G. A. (2012). Variability in the quality of visual working memory. Nature Communications, 3(1229), 1–8.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Suchow, J. W.*, Brady, T. F.*, Fougnie, D., & Alvarez, G. A. (2013). Modeling visual working memory with the MemToolbox. Journal of Vision, 13(10):9, 1–8.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. Suchow, J. W., Fougnie, D., Brady, T. F. & Alvarez, G. A. (2014). Terms of the debate on the format and structure of visual memory. Attention, Perception, & Psychophysics, 76(7), 2071–2079.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. Fan, J. E. & Suchow, J. W. (2014). The crowd is self-aware. Commentary on “Mapping collective behavior in the big-data era.” Behavioral and Brain Sciences, 37(01), 81–82.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. Suchow, J. W. (2014). Measuring, monitoring, and maintaining memories in a partially observable mind. PhD Thesis, Harvard University. Committee members: Daniel Schacter, Martin Nowak, Patrick Cavanagh, George Alvarez",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. Suchow, J. W. (2015). Building a social network one choice at a time. PLoS ONE, 10(7), e0133463.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. Suchow, J. W., Pacer, M. D., & Griffiths, T. L. (2016). Design from zeroth principles. Proceedings of the 38th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11. Suchow, J. W. & Griffiths, T. L. (2016). Deciding to remember: memory maintenance as a Markov Decision Process. Proceedings of the 38th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12. Suchow, J. W., Fougnie, D. & Alvarez, G. A. (2017). Looking inward and back: Real-time monitoring of visual working memories. Journal of Experimental Psychology: Learning, Memory, and Cognition, 43 (4), 660–668.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13. Pacer, M. D. & Suchow, J. W. (2016). Linting science prose and the science of prose linting. Proceedings of the 15th Python in Science Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14. Suchow, J. W. & Griffiths, T. L. (2016). Rethinking experiment design as algorithm design. CrowdML — NIPS 2016 Workshop on Crowdsourcing and Machine Learning.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15. Gates, M., Suchow, J. W., & Griffiths, T. L. (2017). Empirical tests of large-scale collaborative recall. Proceedings of the 39th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16. Langlois, T., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2017). Uncovering visual priors in spatial memory using serial reproduction. Proceedings of the 39th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17. Suchow, J. W. & Alvarez, G. A. (2017). Silencing the awareness of change. The Oxford Compendium of Visual Illusions. Oxford: Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18. Suchow, J. W., Bourgin, D. D., & Griffiths, T. L. (2017). Evolution in mind: evolutionary dynamics, cognitive processes, and Bayesian inference. Trends in Cognitive Sciences, 21(7), 522–530.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "19. Peterson, J., Aghi, K., Suchow, J. W., Ku, A., & Griffiths, T. L. (2018). Capturing human category representations by sampling in deep feature spaces. Proceedings of the 40th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "20. Paxton, A., Morgan, T. J. H., Suchow, J. W., Griffiths, T. L. (2018). Interpersonal coordination of perception and memory in real-time online social interaction. Proceedings of the 40th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "21. Suchow, J.W.*, Peterson, J.* & Griffiths, T.L. (2018). Learning a face space for experiments on human identity. Proceedings of the 40th Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "22. Suchow, J. W. (2018). Haven’t we met before? On doppelgängers and perception. Aeon. https://aeon.co/ideas/havent-we-met-before-on-doppelgangers-and-perception",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "23. Project Jupyter, et al. (Incl. Suchow, J. W.) (2019). nbgrader: A tool for creating and grading assignments in the Jupyter Notebook. Journal of Open Source Education, 2(11), 32.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "24. Langlois, T., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2019). Orthogonal multi-view three-dimensional object representations in memory revealed by serial reproduction. Proceedings of the 41st Annual Conference of the Cognitive Science Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25. Morgan, T. J. H., Suchow, J. W., & Griffiths, T. L. (2020). What the Baldwin Effect affects depends on the nature of plasticity. Cognition, 197, 1–10.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "26. Morgan, T. J. H.*, Suchow, J. W.*, & Griffiths, T. L. (2020). Experimental evolutionary simulations of learning, memory and life-history. Philosophical Transactions of the Royal Society B: Biological Sciences, 375(1803), 1–11.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27. Langlois, T., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2021). Serial reproduction reveals the geometry of visuospatial representations. Proceedings of the National Academy of Sciences, 118(13), e2012938118.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "28. Gates, V., Suchow, J. W. & Griffiths, T. L. (2022). Memory transmission in small groups and large networks: An empirical study. Psychonomic Bulletin & Review, 29 (2), 581–588.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "29. Todorov, A. T., Uddenberg, S. D., Peterson, J. C., Griffiths, T. L., & Suchow, J. W. (2022) Data-driven, photorealistic social face-trait encoding, prediction, and manipulation using deep neural networks (U.S. Patent No. 11,250,245). U.S. Patent and Trademark Office.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30. Suchow, J. W. & Nickerson, J. V. (2022). Pragmatic delegation of work by humans and machines. CHI 2022 Workshop on Trust and Reliance in AI-Human Teams ( TRAIT ).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "31. Peterson, J. C., Uddenberg, S. D., Griffiths, T. L., Todorov, A. T. & Suchow, J. W. (2022). Deep models of superficial face judgments. Proceedings of the National Academy of Sciences, 119(17), e2115228119. doi:10.1073/pnas.2115228119.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "32. Suchow, J. W. (2022). Shadow banning, astroturfing, catfishing, and other online conflicts where beliefs about group membership diverge. Commentary on Pietraszewski (2021). Behavioral and Brain Sciences. 45:e122. doi:10.1017/S0140525X21001448",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "33. Gürkan, N. & Suchow, J. W. (2022). Learning and enforcing a cultural consensus in online communities. CogSci 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "34. Suchow, J. W. & Ashrafimoghari, V. (2022). The paradox of learning categories in a market that values rarity: a case study of NFTs & The Bored Ape Yacht Club. CogSci 2022",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "35. Morgan, T. J. H.*, Suchow, J. W.*, & Griffiths, T.L. (2022). The experimental evolution of human culture: flexibility, fidelity and environmental instability. Proceedings B, 289, 20221614. https://doi.org/10.1098/rspb.2022.1614",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "36. Yu, Y. & Suchow, J. W. (2022). Deep tensor factorization models of first impressions. SVRHM 2022 workshop at NeurIPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "37. Gürkan, N. & Suchow, J. W. (2022). Cultural alignment of machine-vision representations. SVRHM 2022 workshop at NeurIPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "38. Suchow, J. W. (2023). Scaling up behavioral studies of visual memory. Nature Human Behaviour, 7, 672–673.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "39. Gürkan, N. & Suchow, J. W. (2023). Predicting judgment of food healthiness with deep latent-construct cultural consensus theory. CogSci 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "40. Almaatouq, A., Griffiths, T. L., Suchow, J. W., Whiting, M. E., Evans, J. & Watts, D. J. (2024). Beyond playing 20 questions with nature: Integrative experiment design in the social and behavioral sciences. Behavioral and Brain Sciences, 47, e65.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "41. Almaatouq, A., Griffiths, T. L., Suchow, J. W., Whiting, M. E., Evans, J. & Watts, D. J. (2024). Replies to commentaries on beyond playing 20 questions with nature. Behavioral and Brain Sciences, 47, 1–6.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "42. Todorov, A. T., Uddenberg, S. D., Peterson, J. C., Griffiths, T. L., & Suchow, J. W. (2023) Data-driven, photorealistic social face-trait encoding, prediction, and manipulation using deep neural networks (U.S. Patent No. 11,727,717; Continuation of U.S. Patent No. 11,250,245). U.S. Patent and Trademark Office.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "43. Suchow, J. W., Burton, L. & Ashrafimoghari, V. (2023). The design and operation of digital platforms under folk theories of sociotechnical systems. AMCIS 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "44. Suchow, J. W., McDowell, M., Huang, J. & Haberman, J. (2024). A reflection on faces seen under mirror reversal. Perception, 53 (11–12), 763–774.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "45. Yu, Y. & Suchow, J. W. (2024). Actively learning a Bayesian matrix fusion model with deep side information. CogSci 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "46. Gürkan, N. & Suchow, J. W. (2024). Exploring public opinion on responsible AI through the lens of cultural consensus theory. HICSS 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "47. Yu, Y., et al. (Incl. Suchow, J. W.) (2024). FinCon: A synthesized LLM multi-agent system with conceptual verbal reinforcement for enhanced financial decision making. NeurIPS 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "48. Yu, Y., et al. (Incl. Suchow, J. W.) (2024). FinNLP-AgentScen-2024 shared task: Financial challenges in large language models — FinLLMs. FinNLP workshop at ACL 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "49. Yu, Y., et al. (Incl. Suchow, J. W.) (2024). FinMem: A performance-enhanced LLM trading agent with layered memory and character design. LLMAgents workshop at ICLR 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "50. Yu, Y., et al. (Incl. Suchow, J. W.) (2025). FinMem: A performance-enhanced LLM trading agent with layered memory and character design. IEEE Transactions on Big Data, 11 (6), 3443–3459.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "51. Li, H., et al. (Incl. Suchow, J. W.) (2025). InvestorBench: A benchmark for financial decision-making tasks with LLM-based agents. ACL 2025.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "52. Li, H., Cao, Y., Yu, Y., Suchow, J. W. & Zhu, Z. (2025). Truth neurons. KnowFM workshop at ACL 2025.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "53. Yu, Y., et al. (Incl. Suchow, J. W.) (2025). FinNLP-FNP-LLMFinLegal @ COLING 2025 shared task: Agent-based single cryptocurrency trading challenge. FinNLP workshop at COLING 2025.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "54. Cao, Y., et al. (Incl. Suchow, J. W.) (in press). FinTrace: Holistic trajectory-level evaluation of LLM tool calling for long-horizon financial tasks. COLM 2026.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "55. Suchow, J. W. (2026). Book of Cron Job. Nature. doi:10.1038/d41586-026-01716-0. [Speculative fiction.]",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Published Works Arising from Mass Collaborations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "56. Landy, J. F., et al. (Incl. Suchow, J. W.) (2020). Crowdsourcing hypothesis tests: Making transparent how design choices shape research results. Psychological Bulletin, 146(5), 451–479.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "57. Almaatouq, A., et al. (Incl. Suchow, J. W.) (2021). Scaling up experimental social, behavioral, and economic science. OSF White Paper. https://doi.org/10.17605/OSF.IO/KNVJS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "58. Jones, B. C., et al. (Incl. Suchow, J. W.) (2021). To which world regions does the valence–dominance model of social perception apply? Nature Human Behavior, 5, 159–169.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "59. Wang, K., et al. (Incl. Suchow, J. W.) (2021). A multi-country test of brief reappraisal interventions on emotions during the covid-19 pandemic. Nature Human Behavior, 5, 1089–1110.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "60. Dorison, C. A., et al. (Incl. Suchow, J. W.) (2022). In COVID-19 health messaging, loss framing increases anxiety without concomitant benefits: Experimental evidence from 84 countries. Affective Science. doi:10.1007/s42761-022-00128-3",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "61. Legate, N., et al. (Incl. Suchow, J. W.) (2022). A global experiment on motivating social distancing during the COVID-19 pandemic. Proceedings of the National Academy of Sciences, 119 (22), e2111091119.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "62. Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2023). The Psychological Science Accelerator's COVID-19 rapid-response dataset. Scientific Data, 10, 87.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "63. Breznau, N., et al. (Incl. Suchow, J. W.) (2025). The reliability of replications: A study in computational reproductions. Royal Society Open Science, 12, 241038.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "64. Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2026). Measuring the semantic priming effect across many languages. Nature Human Behaviour, 10, 182–201.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "65. Miske, O., et al. (Incl. Suchow, J. W.) (2026). Investigating the reproducibility of the social and behavioural sciences. Nature, 652, 126–134.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "66. Aczel, B., et al. (Incl. Suchow, J. W.) (2026). Investigating the analytical robustness of the social and behavioural sciences. Nature, 652, 135–142.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2021–2023 Corporate support of research from a Fortune 500 financial services company for research on Bayesian data fusion and related techniques ($210,000; PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020 Subcontract on darpa score program via the Center for Open Science for project “Data Enhancement to the darpa score Claims Dataset” ($15,000; PI).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020 Subcontract on darpa score program via the Center for Open Science for project “Replication of Long et al. (2015)” ($10,000; PI).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019–2020 Phase II of DARPA cooperative agreement awarded under the Defense Sciences Office for the project “Culture on a chip” as part of the Next Generation Social Science (NGS2) program. Sub-award, with UC Berkeley as prime ($606,000; PI).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016–2018 Phase I of DARPA cooperative agreement awarded under the Defense Sciences Office, for project “Culture-on-a-chip computing: crowdsourced simulations of culture, group formation, collective identity,” as part of the Next Generation Social Science (NGS2) program ($2,800,00; co-PI).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2014–2016 NSF Postdoctoral Research Fellowship awarded under the Directorate for Social, Behavioral & Economic Sciences, for the project “The dynamics of updating and transmitting individual and collective memories”($172,000; co-PI).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2026). A tutorial on computationally reproducible research. Half-day tutorial at the 48th Annual Meeting of the Cognitive Science Society, Rio de Janeiro, Brazil.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2025). Coincidental generation by AI. TEDx Stevens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2025). Invited talk on management of A.I. technologies. On the Horizon Summit, New York, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2025). Invited talk. AAPS-NERDG AI Round Table, Mystic, CT.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Gürkan, N. (2025). Coincidental generation by AI. Treo talk at ICIS 2025, Nashville, TN.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Gürkan, N. (2025). Coincidental generation. Poster at the Privacy Preserving Artificial Intelligence workshop at AAAI, Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yu, Y., et al. (Incl. Suchow, J. W.) (2025). FinMem: A performance-enhanced LLM trading agent with layered memory and character design. ICLR Workshop on Large Language Models for Agents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Ashrafimoghari, V. (2024). Are cognitive biases relevant to everyday decision making? Talk at SJDM 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2024). What can we learn about two million priming values? Poster at the Annual Meeting of the Psychonomic Society, New York, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2023). Invited talk on generative AI. SP Jain Institute of Management & Research, Mumbai, India (virtual).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Burton, L., & Ashrafimoghari, V. (2023). The design and operation of digital platforms under folk theories of sociotechnical systems. AMCIS 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2023). Panelist, professional development workshop on experimental digital platforms, Academy of Management CTO division.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2023). What can we learn about two million priming values? An update to SPAML. Big Team Science Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2023). What can we learn about two million priming values? Poster at the Annual Meeting of the Psychonomic Society, San Francisco, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fang, Y., Ortega, J., Gürkan, N., Suchow, J. W., Whitney, D. (2023). Inferential tracking reveals context is more informative than faces in judgments of trustworthiness. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2023). The design and operation of digital platforms under folk theories of sociotechnical systems. Talk at NEDSI 2023 in Arlington, VA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2022). The design and governance of digital platforms under folk theories of sociotechnical systems. Talk at The Eighteenth Annual SIG Cognitive Research Workshop at ICIS 2022 in Copenhagen, Denmark.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gürkan, N., & Suchow, J. W. (2022). The infinite cultural consensus model. Talk at virtual MathPsych / ICCM 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Buchanan, E. M., et al. (Incl. Suchow, J. W.) (2022). Is priming consistent across languages? Preliminary findings from the SPAML: Semantic Priming Across Many Languages. Presented at the Annual Meeting of the Psychonomic Society, Boston, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gürkan, N. & Suchow, J. W. (2022). A virtual assistant for moderators: enforcing social norms in online communities. Presented at NEDSI 2022 in Newark, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ashrafimoghari, V. & Suchow, J. W. (2022). A game-theoretic model of consumer behavior under the Pay-What-You-Want pricing strategy. Presented at NEDSI 2022 in Newark, NJ. *Best paper award in the “Application of theory” category",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yu, Y., Yang, R., Suchow, J. W., & Liu, R. (2022). Deep modular co-attention networks for online product matching. Presented at NEDSI 2022 in Newark, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Burton, L., Ashrafimoghari, V. & Suchow, J. W. (2022). Transparency in online community moderation: the case of shadowbanning. Presented at NEDSI 2022 in Newark, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Saad–Lessler, J., Ashrafimoghari, V., & Suchow, J. W. (2022). Can a virtual ‘pet’ take a bite out of the savings shortfall? Presented as a poster at ASSA 2022 Virtual Annual Meeting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Gürkan, N. & Peterson, J. C. (2021). When synthetic portraits do not preserve privacy. Presented at MathPsych 2021 in a virtual setting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gürkan, N. & Suchow, J. W. (2021). Explaining away differences in face matching. Presented at MathPsych 2021 in a virtual setting.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gürkan, N. & Suchow, J. W. (2021). Causal inference in face identification, matching, and verification. Presented virtually as a poster at the annual Vision Sciences Society conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2020). Closed-loop crowdsourcing and active experiment design. Presented as a talk at the “Optimal experimental design: developments and applications” symposium at MathPsych 2020 in Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2020). Why Bayesian optimal experiment design? Presented as a talk and tutorial at the Scaling Cognitive Science Workshop in Princeton, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2020). Dallinger. Presented as a talk and tutorial at the Scaling Cognitive Science Workshop in Princeton, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pincus, J. & Suchow, J. W. (2020). Estimating the dimensionality of face space empirically. Presented as a poster at the 42nd Annual Conference of the Cognitive Science Society in Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gürkan, N. & Suchow, J. W. (2020). The Adaptive Glasgow Face Matching Task. Presented as a poster at the 42nd Annual Conference of the Cognitive Science Society in Toronto, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pincus, J. & Suchow, J. W. (2020). Estimating the dimensionality of face space empirically. Presented at Neuromatch 2020.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pincus, J. & Suchow, J. W. (2020). Estimating the dimensionality of face space empirically. Presented as a poster at the annual Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Griffiths, T. L. (2020). Memory maintenance in a partially observable mind: rationally deciding what to maintain. Presented as a talk at the 2020 Context and Episodic Memory Symposium (CEMS) in Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2020). Dallinger. Presented as a tutorial at the Max Planck Institute for Empirical Aesthetics in Frankfurt, Germany.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lall, V. H., Suchow, J. W., Malkomes, G., & Griffiths, T. L. (2019).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Automated cognitive modeling with Bayesian active model selection. Presented as a poster at MathPsych 2019 in Montreal, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Langlois, T., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2019). Orthogonal multi-view three-dimensional object representations in memory revealed by serial reproduction. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Langlois, T., Jacoby, N., Suchow, J. W., & Griffiths, T. L. (2019). Biases in visual memory represent precision not prototypes. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lall, V. H., Suchow, J. W., Malkomes, G., & Griffiths, T. L. (2019) Automated cognitive modeling with Bayesian active model selection. Presented as a poster at ICCM 2019 in Montreal, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Griffiths, T. L. (2019). Learning to calibrate age estimates. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Morgan, T. J. H., Lall, V. H., Hamrick, J. B., Meylan, S. C., …, & Griffiths, T. L. (2019) Fully automated behavioral experiments on cultural transmission through crowdsourcing. Presented as a talk at SciPy in Austin, TX.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Morgan, T. J. H., Lall, V. H., Hamrick, J. B., Meylan, S. C., , & Griffiths, T. L. (2019) Fully automated behavioral experiments on cultural transmission through crowdsourcing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Presented as a poster at Collective Intelligence in Pittsburgh, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2019). Scaling up experimental simulations of culture. Presented as a talk at The Transmission of Songs in Birds, Humans, and Other Animals workshop at Columbia University in New York, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peterson, J., Aghi, K., Suchow, J.W., Ku, A., & Griffiths, T.L. (2018). Capturing human category representations by sampling in deep feature spaces. Sixth International Conference on Learning Representations (ICLR), workshop track, in Vancouver, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J.W. (2018). Presented at the New Members Symposium of the 13th International Conference of the Learning Sciences (ICLS) in London, England.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Morgan, T.J.H., Suchow, J.W, & Griffiths, T.L. (2018). Experimental gene-culture coevolution of human social learning in a changing environment. The Cultural Evolution Conference in Tempe, AZ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J.W, Lall, Vishal H., Callaway, F., Pacer, M., & Griffiths, T.L. (2018). Towards closed-loop crowdsourcing and human computation. The International Conference on Probabilistic Programming (PROBPROG) in Cambridge, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Peterson, J. C., & Griffiths, T. L. (2018). A learned generative model of faces for experiments on human identity. Presented as a talk at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peterson, J. C., Aghi, K., Suchow, J. W., Ku, A., Griffiths, T. L. (2018). Sampling from object and scene representations using deep feature spaces. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Paxton, A., Morgan, T. J. H., Suchow, J. W. & Griffiths, T. L. (2018). Low-level coordination in minimally interactive (online) contexts. Presented as a talk at the Guy Van Orden UConn Workshop on Cognition and Dynamics, XIII, in Storrs, CT.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Paxton, A., Suchow, J. W., Morgan, T. J. H., & Griffiths, T. L. (2018). The virtuous cycle of theory-building: improving theoretical understanding in the (online) lab and in the wild. Presented as a talk at the SPSP Annual Convention in Atlanta, GA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J.W. & Griffiths, T. L. (2018). Culture on a chip computing. Presented at the DARPA NGS2 PI meeting in Arlington, VA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2018). Invited talk at Stevens Institute of Technology (Computer Science) in Hoboken, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2017). Algorithmic experimentation with Dallinger. Presented as a tutorial at the 2017 Estes Fund Data on the Mind Workshop in Berkeley, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peterson, J., Abbot, J. Batleday, R., Suchow, J. W. & Griffiths, T. L. (2017). Using large natural image datasets to study cognition. Presented as a poster at the 58th Annual Meeting of the Psychonomic Society in Vancouver, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Paxton, A., Suchow, J. W., Morgan, T. J. H., & Griffiths, T. L. (2017). Exploring social behavior with Dallinger, an open-source experiment automation tool. Presented as a poster at the 58th Annual Meeting of the Psychonomic Society in Vancouver, Canada.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2017). Invited talk at Stevens Institute of Technology (Information Systems) in Hoboken, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "McDowell, M., Suchow, J. W., & Haberman, J. (2017). A preference for flipped depictions of self. Presented as a poster at the Vision Sciences Society conference in St. Pete, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Experiment design, algorithm design, and automation in the behavioral and social sciences. Presented as a talk at the CS Colloquium at Wellesley College in Wellesley, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Invited talk at Stanford University in Stanford, CA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Invited talk at Cornell Tech in New York City, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Fougnie, D., & Alvarez, G.A. (2016). Looking inwards and back: real-time monitoring of visual working memory. Presented as a talk at the 24th Annual Workshop on Object Perception, Attention, and Memory conference in Boston, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Morgan, T. J. H., Hamrick, J., Pacer, M., Meylan, S. C. & Griffiths, T. L. (2016). Wallace: automating cultural evolution experiments through crowdsourcing. Presented as a tutorial at the Proceedings of the 38th Annual Conference of the Cognitive Science Society in Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Griffiths, T. L. (2016). Deciding to remember: memory maintenance as a Markov Decision Process. Presented as a talk at the Proceedings of the 38th Annual Conference of the Cognitive Science Society in Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Griffiths, T. L. (2016). Culture-on-a-chip computing. Presented as a talk and poster at the kickoff meeting for DARPA’s Next Generation Social Science program in Arlington, VA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Pacer, M. D. & Griffiths, T. L. (2016). Design from zeroth principles. Presented as a poster at the Proceedings of the 38th Annual Conference of the Cognitive Science Society in Philadelphia, PA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pacer, M. D. & Suchow, J. W. (2016). Proselint: the linting of science prose and the science of linting prose. Presented as a talk at Scientific Computing with Python 2016 in Austin, TX.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Member of the panel for the session “Extracting knowledge from data: What can we learn from the mind and brain?” at the Data Science Summit for the Moore–Sloan Data Science Environment program.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Invited talk at Wellesley College in Wellesley, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Invited talk at Mount Holyoke College in South Hadley, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2016). Presentation at Proposer’s Day for DARPA’s Next Generation Social Science program in Arlington, VA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Morgan, T. J. H., Hamrick, J., Pacer, M., Meylan, S. C. & Griffiths, T. L. (2015). Wallace: A platform for simulating cultural evolution in structured populations online. Presented as a talk at the Crowdsourcing and Online Behavioral Experiments workshop at the ACM Conference on Economics and Computation in Portland, OR.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2015). Invited talk at Cornell University in Ithaca, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2015). Invited talk at Tufts University in Medford, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2015). Illusory amputation of the eye; adaptive methods for measuring aftereffect decay; the perception of age. Presented as a talk at the Perception and Action seminar at UC Berkeley.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Alvarez, G. A. (2014). The more you try to remember, the faster you forget. Load-dependent forgetting and overreaching. Presented as a talk at the Vision Sciences Society conference in St. Petersburg, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Allen, B., Nowak, M. A. & Alvarez, G. A. (2013). Evolutionary dynamics of visual memory. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2013). Maintaining memories in a partially observable mind. Presented as a talk at the Visual Attention Seminar at Brigham & Women’s Hospital in Cambridge, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Herman, L., Suchow, J. W., & Alvarez, G. A. (2013). Frequency-based synesthetic associations between letters and colors. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fougnie, D., Suchow, J. W., & Alvarez, G. A. (2013). Gradual decay and death by natural causes in visual working memory. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alvarez, G. A., Brady, T. F., Fougnie, D. & Suchow, J. W. (2013). Beyond slots vs. resources. Presented as a talk in the symposium The structure of visual working memory at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Herman, L., Suchow, J. W., & Alvarez, G. A. (2013). Frequency-based synesthetic associations between letters and colors. Presented as a poster at the Seventeenth International Conference on Cognitive and Neural Systems in Boston, MA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Brady, T. F., Suchow, J., Fougnie, D. & Alvarez, G. A. (2012). MemToolbox: A MATLAB toolbox for analyzing visual working memory experiments. Presented as a poster the Portland Working Memory Conference, Portland, OR.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fougnie, D., Suchow, J. W., & Alvarez, G. A. (2012). Gradual decay and death by natural causes in visual working memory. Presented as a poster at the Portland Working Memory Conference, Portland, OR.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., Fougnie, D., & Alvarez, G. A. (2012). Visual working metamemory. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fougnie, D., Suchow, J. W., & Alvarez, G. A. (2012). The volatility of working memory. Presented as a talk at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2012). Metamemory and evolutionary dynamics in cognitive processes. Presented as a talk at the Cognition, Brain, and Behavior Seminar at Harvard.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fougnie, D., Suchow, J. W., & Alvarez, G. A. (2011). Variable precision among working memory representations. Presented as a talk at the Object Perception, Attention, & Memory conference in Seatle, WA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Alvarez, G. A. (2011). Background motion silences awareness of foreground change. Presented as a poster at SIGGRAPH in Vancouver, Canada. Semifinalist, ACM Student research competition",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. & Alvarez, G. A. (2011). Silencing awareness of change by background motion. Presented as a poster at the 15th annual meeting of the Association for the Scientific Study of Consciousness in Kyoto, Japan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Haberman, J., Suchow, J. W., & Alvarez, G. A. (2011). The visual system adapts to mean orientation. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., & Alvarez, G. A. (2011). Which kinds of motion silence awareness of visual change? Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., & Alvarez, G. A. (2010). Silent updating: cross-dimensional change suppression. Journal of Vision, 10(7), 299. Presented as a talk at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., & Pelli, D. G. (2008). Letter learning: feature detection and combination. Journal of Vision, 9(6), 1133. Presented as a poster at the Vision Sciences Society conference in Naples, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2006). Feature integration during letter learning. Presented as a talk at The Leadership Alliance national symposium in Chantilly, VA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2006). Feature integration during letter learning. Presented as a talk at the NYU Summer Undergraduate Research Symposium in New York, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., & Pelli, D. G. (2005). Learning to identify letters: Generalization in high- level perceptual learning. Journal of Vision, 5(8), 712. Presented as a poster at the Vision Sciences Society conference in Sarasota, FL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. “Silencing.” http://visionlab.harvard.edu/silencing/.(with George Alvarez) Presented at the Vision Sciences Society’s Demo Night in 2010. 1st prize, Neural Correlate Society’s 2011 Best visual illusion of the year contest",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. “Disembodied eyes and mouth illusion.” visionlab.harvard.edu/upsidedown/. (with Ken Nakayama and Maryam Vaziri-Pashkam) Presented at the Vision Sciences Society’s Demo Night in 2011.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. “Touching and interpreting hallucinated patterns in dynamic visual noise.”(with Justin Jungé and George Alvarez) Presented at the Vision Sciences Society’s Demo Night in 2012.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. “Reflections on a true mirror.\"(with Jason Haberman) Presented at the Vision Sciences Society’s Demo Night in 2013.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. “SocialGAN.\" (with Josh Peterson and Stefan Uddenberg)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Presented at the Vision Sciences Society’s Demo Night in 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Outreach, Media Coverage, and Gallery Exhibitions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2026, quoted in ConsumerAffairs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2022, Peterson et al. (2022) was covered by Futurism, Tech Xplore, AiThority, and others.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2021, the Mindworks museum in Chicago included a demonstration of the research in Peterson et al. (2022).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang et al. (2021) was covered by Vox.com.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jones et al. (2021) and the PSA were covered by Vox.com.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2018). Haven’t we met before? On doppelgängers and perception. Aeon. http://bit.ly/twinstrangers",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2017, the Carl Bosch Museum in Heidelberg included a demonstration of the silencing illusion in a special exhibit on illusions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W., and Griffiths, T. L. (2016). Rethinking experiment design as algorithm design. Follow the Crowd. https://humancomputation.com/blog/?p=9374",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2016, Proselint was featured on the front page of Hacker News and was covered by Boing Boing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In 2015, Suchow (2011) was translated to audio in episode 397 of StarShipSofa.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow & Pelli (2012) was covered in an interview by Medical Xpress.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow & Alvarez (2011) was covered by Scientific American, New Scientist, The Washington Post, Slashdot, Gizmodo, Wired.co.uk and .it, MSNBC, CVC Radio, CBS, Sciences et Avenir, and others. The Exploratorium, a museum of science, art, and human perception in San Francisco holds a physical installation of silencing in its permanent collection.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. W. (2005). Seeing things: Visual perception research at NYU. Imagine Magazine, March 2005.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Published Works",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts & Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Talks, Presentations, & Posters",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Visual Demonstrations",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Business Analytics & Artificial Intelligence Major Development Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Three Minute Thesis (3MT) Final Competition Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Steering Committee of the Stevens Institute for Artificial Intelligence Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee for Stevens Core Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academic Appeals Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Business Strategic Planning Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate Marketing Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. Program Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BI&A Program Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Computer Science Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI & Cognitive Science Webinar Series Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marketing Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advisor in Summer Scholar Program Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "150th Anniversary Academic Symposium Committee Meeting Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "President's Leadership Council (presentation, not member) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advisor in Pinnacle Scholar Program Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Harvest Day Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ICIS 2025 and 2026 Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scientific due-diligence startup Advisor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ad hoc reviewer for journals, conferences, and grant agencies Reviewer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cognitive Science Society Program Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pushkin Platform Advisory Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The 11th ACM SIGCHI Symposium on Engineering Interactive Computing Systems Program Committee",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "ICIS 2025 Session Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dissertate, https://github.com/suchow/Dissertate Maintainer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "WITS Program Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AMCIS Session Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AOM CTO Co-organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ICIS Associate Editor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Academy of Management Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Association for Information Systems Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Psychological Association Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Association for Computing Machinery Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cognitive Science Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vision Sciences Society Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "INFORMS Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "P1. Todorov, A. T., Uddenberg, S. D., Peterson, J. C., Griffiths, T. L., & Suchow, J. W. (2022) Data-driven, photorealistic social face-trait encoding, prediction, and manipulation using deep neural networks (U.S. Patent No. 11,250,245). U.S. Patent and Trademark Office.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "P2.Todorov, A. T., Uddenberg, S. D., Peterson, J. C., Griffiths, T. L., & Suchow, J. W. (2023) Data-driven, photorealistic social face-trait encoding, prediction, and manipulation using deep neural networks (U.S. Patent No. 11,727,717; Continuation of U.S. Patent No. 11,250,245). U.S. Patent and Trademark Office.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "P3. Suchow, J. W. & Ashrafimoghari, V. (2024). Information systems that detect, diagnose, and mitigate cognitive errors and logical fallacies. U.S. Patent Application No. 18/972,077. Filed by Stevens Institute of Technology. Pending.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "P4. Suchow, J. W. (2025). Systems and method for automated end-to-end computational reproducibility auditing of scientific research. Filed by Stevens Institute of Technology. Pending.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. Dallinger, http://docs.dallinger.io/. Laboratory automation for the behavioral and social sciences; human culture on a chip.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. MemToolbox, http://memtoolbox.org. A Matlab toolbox for Bayesian modeling of visual working memory.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Wallace, http://github.com/suchow/Wallace. A platform for “simulating” cultural evolution in structured populations using crowdsourced experiments with people.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. proselint, http://github.com/amperser/proselint. A linter for prose.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Dissertate, https://github.com/suchow/Dissertate. Beautiful templatesfor a dissertation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. nbgrader, https://nbgrader.readthedocs.io. A tool that facilitates creating and grading assignments in the Jupyter notebook. Project led by Jessica Hamrick and Project Jupyter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. Autonudger. An iPhone-based commitment device that monitors movement and exercise, nudging the user towards better behavior.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. LQQK, an Arduino-based wristband that facilitates visual experience sampling.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. “Antisilencing,” https://vimeo.com/34934039.Invention reported to Harvard’s Office of Technology Development in 2012.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. “Methods and compositions for determining differences in taste perception.” Invention reported to UC Berkeley’s Office of Intellectual Property and Industry Research Alliances in 2015.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Li, H.; Cao, Y.; Yu, Y.; Suchow, J.; Zhu, Z. (2025). Truth Neurons. KnowFM Workshop at ACL 2025. KnowFM Workshop at ACL 2025.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gurkan, N.; Suchow, J. (2024). Exploring Public Opinion on Responsible AI Through The Lens of Cultural Consensus Theory. Proceedings of the Annual Hawaii International Conference on System Sciences. Hawaii International Conference on System Sciences.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yu, Y.; Yao, Z.; Li, H.; Deng, Z.; Jiang, Y.; Cao, Y.; Chen, Z.; Suchow, J.; Cui, Z.; Liu, R.; Xu, Z.; Zhang, D.; Subbalakshmi, K.; Xiong, G.; He, Y.; Huang, J.; Li, D.; Xie, Q.; Globersons, A.; Mackey, L.; Belgrave, D.; Fan, A.; Paquet, U.; Tomczak, J. M.; Zhang, C. (2024). FinCon: A Synthesized LLM Multi-Agent System with Conceptual Verbal Reinforcement for Enhanced Financial Decision Making. Advances in Neural Information Processing Systems 38: Annual Conference on Neural Information Processing Systems 2024, NeurIPS 2024, Vancouver, BC, Canada, December 10 - 15, 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2023). Cultural alignment of machine-vision representations. SVHRM Workshop at NeurIPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2023). Deep tensor factorization models of first impressions. SVRHM 2022 workshop at NeurIPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2022). The paradox of learning categories in a market that values rarity: a case study of NFTs & The Bored Ape Yacht Club. CogSci 2022.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://papers.nips.cc/paper/_files/paper/2024/hash/f7ae4fe91d96f50abc2211f09b6a7e49-Abstract-Conference.html.",
+            "url": "http://papers.nips.cc/paper/_files/paper/2024/hash/f7ae4fe91d96f50abc2211f09b6a7e49-Abstract-Conference.html",
+            "urls": [
+             {
+              "url": "http://papers.nips.cc/paper/_files/paper/2024/hash/f7ae4fe91d96f50abc2211f09b6a7e49-Abstract-Conference.html",
+              "anchor_text": "http://papers.nips.cc/paper/_files/paper/2024/hash/f7ae4fe91d96f50abc2211f09b6a7e49-Abstract-Conference.html"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Aczel, B., et al. (Incl. Suchow, J. W.) (2026). Investigating the analytical robustness of the social and behavioural sciences. Nature (vol. 652, pp. 135–142).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Miske, O., et al. (Incl. Suchow, J. W.) (2026). Investigating the reproducibility of the social and behavioural sciences. Nature (vol. 652, pp. 126–134).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Yu, Y.; Li, H.; Chen, Z.; Jiang, Y.; Li, Y.; Zhang, D.; Liu, R.; Suchow, J.; Khashanah, K. (2024). FinMem: A performance-enhanced LLM trading agent with layered memory and character design. IEEE Transactions on BigData (1 ed., vol. 3, pp. 595--597).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J.; McDowell, M.; Huang, J.; Haberman, J. (2024). A reflection on faces seen under mirror reversal. Perception (11-12 ed., vol. 53, pp. 763-774). SAGE Publications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2022). The experimental evolution of human culture: flexibility, fidelity and environmental instability. Proceedings B.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2021). Scaling up experimental social, behavioral, and economic science. OSF White Paper (pp. https://doi.org/10.17605/OSF.IO/KNVJS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2021). A multi-country test of brief reappraisal interventions on emotions during the covid-19 pandemic. Nature Human Behavior (vol. 5, pp. 1089–1110).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Suchow, J. (2021). Serial reproduction reveals the geometry of visuospatial representations. Proceedings of the National Academy of Sciences (13 ed., vol. 118, pp. e2012938118).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patent",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Suchow, J. (2023). Data-driven, photorealistic social face-trait encoding, prediction, and manipulation using deep neural networks. U.S. Patent and Trademark Office (U.S. Patent No. 11,727,717; Continuation of U.S. Patent No. 11,250,245 ed.).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Published commentary",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Suchow, J.. Shadow banning, astroturfing, catfishing, and other online conflicts where beliefs about group membership diverge. Behavioral and Brain Sciences.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "MGT 451 Computational Models of Thought and Behavior",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BIA 568 Management of AI Technologies (formerly BIA 668)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "BIA 660 Web Mining",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PRV 101 First-Year Experience",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Jordan Suchow",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Babbio Center 634",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Speculative fiction (Nature Futures)",
+          "main_title": "Jordan Suchow",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Suchow, J. (2026). Book of Cron Job. Nature. Nature.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165547",
+          "+12012165547"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

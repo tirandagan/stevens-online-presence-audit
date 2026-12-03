@@ -1,0 +1,3019 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0300 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0267 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/open-enrollment",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 14:28:58 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": null,
+        "main_topic": [
+         {
+          "h_title": "Welcome to the Open Enrollment for 2023 Benefit Plan Year – Deadline November 28, 2022",
+          "main_title": "Open Enrollment",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Welcome to Open Enrollment for 2023! Open Enrollment begins on Monday, November 14th at 8:00 AM and ends Monday, November 28th at 11:59 PM EST. During Open Enrollment, you have the opportunity to evaluate your benefits and choose the plan and coverage levels that best suit your needs for the upcoming calendar year.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Stevens Benefits Guide and this Open Enrollment website were developed to ensure that faculty, staff, and their family members have detailed information about the Institution’s benefit plans in one convenient place. Please read the information provided carefully and familiarize yourself with the benefit options available. Remember, you are accountable for your own benefit enrollment.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Any changes you make to your health and welfare plans must be done during the 2023 Open Enrollment period, with changes going into effect on January 1, 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you choose not to take action, your existing coverage options from 2022 will roll over into 2023, with the exception of the Health Care Flexible Spending Account (HCFSA), Dependent Day Care Flexible Spending Account (DCFSA), and Health Savings Account (H.S.A.) options, which require you to actively re-enroll each year.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Click here to access the 2023 Employee Benefits Guidebook",
+            "url": "https://assets.stevens.edu/mviowpldu823/1pGZpJzrhv0A77u1gPmO8s/acfacd46bbc8bae72d896b9691433496/SIT_BenefitsGuide_2023_v8_102022__002_.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/1pGZpJzrhv0A77u1gPmO8s/acfacd46bbc8bae72d896b9691433496/SIT_BenefitsGuide_2023_v8_102022__002_.pdf",
+              "anchor_text": "Click here to access the 2023 Employee Benefits Guidebook"
+             }
+            ]
+           },
+           {
+            "text": "Click here to access the 2023 Benefits Renewal Announcement",
+            "url": "https://assets.stevens.edu/mviowpldu823/2S6bIA4lkIRZgMEOiM9TPA/b688dd3e2a987056965db262661b4f01/FINAL_VERSION_10.31.22_Updated_2023_Healthcare_Renewal_and_OE_Announcementbmcsgupdated__1_.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2S6bIA4lkIRZgMEOiM9TPA/b688dd3e2a987056965db262661b4f01/FINAL_VERSION_10.31.22_Updated_2023_Healthcare_Renewal_and_OE_Announcementbmcsgupdated__1_.pdf",
+              "anchor_text": "Click here to access the 2023 Benefits Renewal Announcement"
+             }
+            ]
+           },
+           {
+            "text": "Click here to access the 2023 Employee Premiums",
+            "url": "https://assets.stevens.edu/mviowpldu823/2dPyxQLsqdh0z0eBRFINoQ/c69bc1aad7a086df22ed8c2a68f949d9/10.27.22_UPDATED_2023_Employee_Premiums_PRELIMINARY_10.17.22_FINAL_10.20.22.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2dPyxQLsqdh0z0eBRFINoQ/c69bc1aad7a086df22ed8c2a68f949d9/10.27.22_UPDATED_2023_Employee_Premiums_PRELIMINARY_10.17.22_FINAL_10.20.22.pdf",
+              "anchor_text": "Click here to access the 2023 Employee Premiums"
+             }
+            ]
+           },
+           {
+            "text": "Click here to access the 2023 Open Enrollment FAQs",
+            "url": "https://assets.stevens.edu/mviowpldu823/4xl421VAdaNbh2fxglccs2/9f488f312af38d194c23d54e96f99ea6/2023_Open_Enrollment__FAQ_10.21.22.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/4xl421VAdaNbh2fxglccs2/9f488f312af38d194c23d54e96f99ea6/2023_Open_Enrollment__FAQ_10.21.22.pdf",
+              "anchor_text": "Click here to access the 2023 Open Enrollment FAQs"
+             }
+            ]
+           },
+           {
+            "text": "Click Here to access the 2023 Open Enrollment Checklist",
+            "url": "https://assets.stevens.edu/mviowpldu823/1CD4HGa7VktN0QpD3I5gAR/c2f277975361c38bd4aef9cb83f7779a/2023_Open_Enrollment_Check_List.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/1CD4HGa7VktN0QpD3I5gAR/c2f277975361c38bd4aef9cb83f7779a/2023_Open_Enrollment_Check_List.pdf",
+              "anchor_text": "Click Here to access the 2023 Open Enrollment Checklist"
+             }
+            ]
+           },
+           {
+            "text": "Click here to access the 2023 Annual Notices",
+            "url": "https://assets.stevens.edu/mviowpldu823/5q0lzNW6th28278nCdEqzN/0a43311fa3edfea1352fe8b56fc6fb0b/2021_Annual_Notices.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/5q0lzNW6th28278nCdEqzN/0a43311fa3edfea1352fe8b56fc6fb0b/2021_Annual_Notices.pdf",
+              "anchor_text": "Click here to access the 2023 Annual Notices"
+             }
+            ]
+           },
+           {
+            "text": "View Open Enrollment Webinars",
+            "url": "https://assets.stevens.edu/mviowpldu823/4eKHb9ODy1XtOPrVEkl1fd/975645c21ec68675471e152593062f3b/2023_OE_Presentation_Schedule.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/4eKHb9ODy1XtOPrVEkl1fd/975645c21ec68675471e152593062f3b/2023_OE_Presentation_Schedule.pdf",
+              "anchor_text": "View Open Enrollment Webinars"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Open Enrollment for 2023",
+          "main_title": "Open Enrollment",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens values the importance of taking time to focus on your health and well-being goals. Take a moment to review the summary of changes and enhancements to current benefit programs and new programs for the upcoming year.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cigna will continue to be our medical and prescription plan healthcare carrier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Aetna will continue to be our carrier for the PPO and DMO plans.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "There are no changes to the Stevens vision plan offered through Vision Service Plan (VSP).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NEW Cigna Voluntary Benefits: Hospital Indemnity and Accident",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens will now offer supplemental insurance plans from Cigna. These plans provide financial protection against expenses associated with accidents and hospitalization. These plans are 100% employee paid and are post-tax.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Change in Flexible Spending Accounts and Commuter Transit Benefits Administrator to Benefits Resource Inc. (BRI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefit Resource Inc. (BRI) will be the new administrator for our healthcare, limited healthcare, and dependent care flexible spending accounts. Employees enrolled in these benefits will receive new FSA debit cards for the 2023 plan year. Employees can rollover up to $570 into the 2023 plan year for the healthcare and limited healthcare spending accounts. These rollover balances will carry forward to BRI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees can submit qualifying 2022 expenses for their healthcare, limited healthcare, and dependent care accounts to our current administrator Flexible Benefits Administrators (FBA) by April 30, 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Change in the salary-band structure for employee medical plan premiums",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Recognizing the existing salary bands that determine the employee contributions for the medical and Rx plans have not been reviewed in several years, Stevens evaluated the structure and made changes to provide more consistency between range values and add salary bands above $120,000.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Change in Benefit Deductions for Faculty and Staff Moving to Semi-Monthly Payroll Schedule",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Staff and faculty currently paid on a salary basis over 12 months will be paid semi monthly over 24 pay periods. Faculty who are currently paid on a salaried basis over 9 months will be paid semi-monthly over 18 pay periods. Staff currently paid on a salaried basis bi-weekly will be paid semi-monthly over 24 pay periods.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cigna’s Healthy Awards Program rewards our employees who take active steps to ensure their health and wellness. Healthy awards can be applied toward out of pocket medical and vision expenses. Healthy awards will be applied at time of service at the pharmacy. For all other services, members will receive a check in the mail. You can find more information on Cigna’s Healthy Awards Programs on Cigna’s Website.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "* Cigna provides monetary incentives for completion of the following:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Omada Diabetes Prevention Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1st Trimester\n2nd Trimester",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(smoking cessation, stress and weight management)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cigna Centers of Excellence\n(for orthopedic or heart surgeries)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "All plans access the Cigna Open Access Network Plus. To search for an in-network provider or facility, please visit the Cigna Healthcare Provider Directory.",
+            "url": "https://hcpdirectory.cigna.com/web/public/consumer/directory/search?consumerCode=HDC001",
+            "urls": [
+             {
+              "url": "https://hcpdirectory.cigna.com/web/public/consumer/directory/search?consumerCode=HDC001",
+              "anchor_text": "Cigna Healthcare Provider Directory"
+             }
+            ]
+           },
+           {
+            "text": "The Plus and Core plans offers a range of physicians and facilities. Copayment, coinsurance, and deductibles (for certain services) are available for in-network preferred providers. Deductibles and coinsurance are available for out-network non-preferred providers. No referrals are required for the PLUS and CORE Plans. Certain preventive care, such as annual exams, well baby care and certain screenings are available with no cost sharing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The EPO Plan provides a managed network of physicians and facilities in which all care services must be rendered. A primary care physician (PCP) coordinates healthcare. No coinsurance, claim forms, or physical referrals are required. Certain preventative care, such as annual exams, well baby care and certain screenings are covered with no cost sharing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HDHP with a Health Savings Account (HDHP)Plan",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The HDHP has an annual deductible applicable to all services, except preventive care, before the plan pays 70% of eligible facility and prescription drug charges. Office visits and emergency room visits are subject to a co-payment after the deductible is satisfied. If you have family coverage, you must meet the family deductible before benefits are payable.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Out-Network Services are Not Covered",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Primary $25 Copay/ Specialist $50 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Primary $20 Copay/ Specialist $40 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Primary $20 Copay/ Specialist $40 Copay after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible and $100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prescription Drug benefits are included in your medical plan election, for all plans. Prescription benefits will be administered through Cigna prescription partner, Express Scripts. The cost of the prescription drug plan is included with the medical premium.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Core, Plus and EPO Plan",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The prescription drug plan for the Core, Plus and EPO plans is administered through Express Scripts.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "High Deductible Health Plan (HDHP)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prescription drugs are administered through Express Scripts as well and are subject to the plan’s deductible. After your deductible has been met, you are responsible to pay 30% of the full discounted cost of your prescription drug medication.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For information on quantity limits, step therapy and/or pre-certification requirements for certain prescription drugs, please visit the Cigna website or review the Cigna Standard 3 Tier Drug List below:",
+            "url": "https://www.cigna.com/individuals-families/member-resources/prescription/drug-list?consumerID=cigna&indicator=nonIFP&pdlYearType=NY&effectiveDate=2021-01-01",
+            "urls": [
+             {
+              "url": "https://www.cigna.com/individuals-families/member-resources/prescription/drug-list?consumerID=cigna&indicator=nonIFP&pdlYearType=NY&effectiveDate=2021-01-01",
+              "anchor_text": "Cigna website"
+             }
+            ]
+           },
+           {
+            "text": "Mail Order (90 day supply)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023 Flexible Spending Accounts (FSA) Contributions Limits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The annual maximum for the Health Care FSA will increase to $3,050.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The annual maximum for the Dependent Care FSA remains the same at $5,000 (or $2,500 if you and your spouse file separate tax returns).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For 2023, you can carry forward $570 unused 2022 dollars.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2023 Health Savings Account (HSA) Contribution Limits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(Combined employee plus the Stevens employer contribution)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For those with individual HSA coverage, the annual maximum for the HSA will increase by $200, from $3,650 to $3,850.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For those with family HSA coverage, the annual maximum for the HSA will increase from $7,300 to $7,750.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Stevens HSA matching contribution will continue to be $750 for individuals and $1,500 for all other tiers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens employees are required to pay healthcare premiums based on their salaries and dependents.For 2023, your employee premium deductions for medical and prescription benefits will be one deduction.For more information on premium costs, click link below.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees that work at least 30 hours in a regular full-time position are eligible to apply for benefits.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eligible employees may add dependents to their benefits plan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Children (up to age 26)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefits coverage begins on the 1st of the month following date of hire, or the same day if hired on the 1st of the month. Coverage ends on the last day of the month following termination, or the same day if terminated on the last day of the month.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DATE OF HIRE",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DATE OF TERMINATION",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fast Facts About Enrollment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Once benefits are elected or automatically enrolled, they cannot be changed until the next Annual Enrollment period (excluding qualifying life events including marriage, birth/adoption, divorce, death, and loss of coverage).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefits you elect during open enrollment will be effective Jan 1, 2023, through Dec 31, 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review Your Current Benefit Selections and Assess Your Needs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review the current benefit options offered by Stevens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Add any new dependents to your medical, dental, or vision plans.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Re-enroll in the FSA and Dependent care accounts for 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review your current beneficiaries and make updates if necessary.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "How To Enroll",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Go into Workday account.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Go to your Inbox and complete the “Open Enrollment Change” task.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review each plan (Plan Tier, Dependents, Employee Premiums) and confirm.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ensure submission by clicking “Submit”.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Changes can be made to the election until the enrollment session ends on November 28, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For assistance, please contact:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gallagher Benefit Advocate Center (BAC)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cigna Pre-Enrollment Call Center",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Open Enrollment Team",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Deadline to Complete",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eligible Members",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Biometric Screening",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees only",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Health Risk Assessment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees and Spouses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees and Spouses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Healthy Pregnancy Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees and Spouses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lifestyle Management Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees and Spouses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employees and Spouses",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PLUS and CORE",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "EPO Plan",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Plan Designs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Core Plan (In-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Core Plan (Out-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Plus Plan (In-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Plus Plan (Out-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "EPO Plan (In-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "EPO Plan (Out-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HDHP/HSA Plan (In-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HDHP/HSA Plan (Out-Network)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefit %",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% or 80%",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% or 70%",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$500 Single/ $1000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$1500 Single/ $3000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$250 Single/ $500 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$1000 Single/ $2000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$1000 Single/ $2000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$1500 Single/ $3000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Out-of-Pocket Maximums",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$2000 Single/ $4000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$4000 Single/ $8000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$2000 Single/ $4000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$2500 Single/ $5000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$3500 Single/ $7000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$3000 Single/ $6000 Family",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Office Visits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$20 or $40 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Inpatient Stays",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Outpatient Surgeries",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "100% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Emergency Room Visits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "80% after $100 Copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Retail (30 day supply)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$10 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$10 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$10 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$25 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$25 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$25 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$40 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$40 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "$40 copay",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "70% after deductible",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "LINK TO EMPLOYEE PREMIUMS",
+            "url": "https://assets.stevens.edu/mviowpldu823/2dPyxQLsqdh0z0eBRFINoQ/c69bc1aad7a086df22ed8c2a68f949d9/10.27.22_UPDATED_2023_Employee_Premiums_PRELIMINARY_10.17.22_FINAL_10.20.22.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2dPyxQLsqdh0z0eBRFINoQ/c69bc1aad7a086df22ed8c2a68f949d9/10.27.22_UPDATED_2023_Employee_Premiums_PRELIMINARY_10.17.22_FINAL_10.20.22.pdf",
+              "anchor_text": "LINK TO EMPLOYEE PREMIUMS"
+             }
+            ]
+           },
+           {
+            "text": "Are You Eligible?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ELIGIBLE DEPENDENTS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "REQUIRED DOCUMENTATION",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Legal Spouse",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marriage certificate",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Birth certificate",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Benefits Coverage Period",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "COVERAGE BEGINS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "COVERAGE ENDS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "November 4",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "December 1",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "June 19",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "June 30",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "November 1",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "November 1",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "June 30",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "June 30",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Summary of Benefits and Coverage - HSA",
+            "url": "https://assets.stevens.edu/mviowpldu823/ItXPqSEKljvr0HiyR27Mq/ff329cf321e74ca8e7a6763fcb1036ec/Stevens_Benefit_Summary_HSA_IN_Plan_CIGNA_Medical_HSA_20230101.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/ItXPqSEKljvr0HiyR27Mq/ff329cf321e74ca8e7a6763fcb1036ec/Stevens_Benefit_Summary_HSA_IN_Plan_CIGNA_Medical_HSA_20230101.pdf",
+              "anchor_text": "Summary of Benefits and Coverage - HSA"
+             }
+            ]
+           },
+           {
+            "text": "Summary of Benefits and Coverage - OAP Core",
+            "url": "https://assets.stevens.edu/mviowpldu823/36qS9jR049g71O6R8lKW3P/51eb25ce74a9d01b411144fb4e970bc6/Stevens_Benefit_Summary_OAP_Core_Plan_CIGNA_Medical_20230101.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/36qS9jR049g71O6R8lKW3P/51eb25ce74a9d01b411144fb4e970bc6/Stevens_Benefit_Summary_OAP_Core_Plan_CIGNA_Medical_20230101.pdf",
+              "anchor_text": "Summary of Benefits and Coverage - OAP Core"
+             }
+            ]
+           },
+           {
+            "text": "Summary of Benefits and Coverage - OAP Plus",
+            "url": "https://assets.stevens.edu/mviowpldu823/2jsyXI8ewyuZZSmUyKtVQL/9f6f7c0aa86544f324d8826e96cc1ef5/Stevens_Benefit_Summary_OAP_Plus_Plan_CIGNA_Medical_20230101.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2jsyXI8ewyuZZSmUyKtVQL/9f6f7c0aa86544f324d8826e96cc1ef5/Stevens_Benefit_Summary_OAP_Plus_Plan_CIGNA_Medical_20230101.pdf",
+              "anchor_text": "Summary of Benefits and Coverage - OAP Plus"
+             }
+            ]
+           },
+           {
+            "text": "Summary of Benefits and Coverage - OAPIN",
+            "url": "https://assets.stevens.edu/mviowpldu823/3WjKnVNOr7cgxuXVQ7CgkY/73d22603a6518e5f6d4565f343cf53a0/Stevens_Benefit_Summary_OAPIN_Plan_CIGNA_Medical_20230101.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/3WjKnVNOr7cgxuXVQ7CgkY/73d22603a6518e5f6d4565f343cf53a0/Stevens_Benefit_Summary_OAPIN_Plan_CIGNA_Medical_20230101.pdf",
+              "anchor_text": "Summary of Benefits and Coverage - OAPIN"
+             }
+            ]
+           },
+           {
+            "text": "Summary of Benefits and Coverage - PPO Retiree",
+            "url": "https://assets.stevens.edu/mviowpldu823/6YEMRBSYWYDFZFXDyaMYJ2/a1069957d4dc31fffeeee97f0dc53d5c/Stevens_Benefit_Summary_PPO_Retiree_Plan_CIGNA_Medical_20230101.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/6YEMRBSYWYDFZFXDyaMYJ2/a1069957d4dc31fffeeee97f0dc53d5c/Stevens_Benefit_Summary_PPO_Retiree_Plan_CIGNA_Medical_20230101.pdf",
+              "anchor_text": "Summary of Benefits and Coverage - PPO Retiree"
+             }
+            ]
+           },
+           {
+            "text": "Phone: 1-844-647-6571",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Email: [email protected]",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           },
+           {
+            "text": "Phone: 1-800-401-4041",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Email: [email protected]",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "table_content": [
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "Program/Activity",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Deadline to Complete",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Award",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Eligible Members",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Biometric Screening",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "4/30/2023",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees only",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Health Risk Assessment",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "4/30/2023",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees and Spouses",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Omada Diabetes Prevention Program",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "12/31/2023",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$250",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees and Spouses",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Healthy Pregnancy Program",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "1st Trimester\n2nd Trimester",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$150\n$75",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees and Spouses",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Lifestyle Management Program (smoking cessation, stress and weight management)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "12/31/2023",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees and Spouses",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Cigna Centers of Excellence\n(for orthopedic or heart surgeries)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "12/31/2023",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$300",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Employees and Spouses",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           },
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Core Plan (In-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Core Plan (Out-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Plus Plan (In-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Plus Plan (Out-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "EPO Plan (In-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "EPO Plan (Out-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "HDHP/HSA Plan (In-Network)",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "HDHP/HSA Plan (Out-Network)",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Benefit %",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% or 80%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Out-Network Services are Not Covered",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% or 70%",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Out-Network Services are Not Covered",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Deductibles",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$500 Single/ $1000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1500 Single/ $3000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$250 Single/ $500 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1000 Single/ $2000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1000 Single/ $2000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$1500 Single/ $3000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Out-of-Pocket Maximums",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$2000 Single/ $4000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$4000 Single/ $8000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$2000 Single/ $4000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$2500 Single/ $5000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$3500 Single/ $7000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$3000 Single/ $6000 Family",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Office Visits",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Primary $25 Copay/ Specialist $50 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Primary $20 Copay/ Specialist $40 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$20 or $40 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Primary $20 Copay/ Specialist $40 Copay after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Inpatient Stays",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Outpatient Surgeries",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "100% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Emergency Room Visits",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "80% after $100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible and $100 Copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           },
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Core",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "Plus",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "EPO",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "HDHP",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Retail (30 day supply)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$10 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$10 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$10 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Mail Order (90 day supply)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$25 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$25 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$25 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Specialty",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$40 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$40 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "$40 copay",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "70% after deductible",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           },
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "ELIGIBLE DEPENDENTS",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "REQUIRED DOCUMENTATION",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "Legal Spouse",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Marriage certificate",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "Children (up to age 26)",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "Birth certificate",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           },
+           {
+            "header": [
+             {
+              "row_cells": [
+               {
+                "text": "DATE OF HIRE",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "COVERAGE BEGINS",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "DATE OF TERMINATION",
+                "urls": null,
+                "is_header": true
+               },
+               {
+                "text": "COVERAGE ENDS",
+                "urls": null,
+                "is_header": true
+               }
+              ]
+             }
+            ],
+            "body": [
+             {
+              "row_cells": [
+               {
+                "text": "November 4",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "December 1",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "June 19",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "June 30",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             },
+             {
+              "row_cells": [
+               {
+                "text": "November 1",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "November 1",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "June 30",
+                "urls": null,
+                "is_header": false
+               },
+               {
+                "text": "June 30",
+                "urls": null,
+                "is_header": false
+               }
+              ]
+             }
+            ],
+            "footer": null
+           }
+          ]
+         },
+         {
+          "h_title": "Open Enrollment",
+          "main_title": "Open Enrollment",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "© 2026 Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Make a Gift",
+            "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+            "urls": [
+             {
+              "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+              "anchor_text": "Make a Gift"
+             }
+            ]
+           },
+           {
+            "text": "Log In",
+            "url": "https://login.stevens.edu/",
+            "urls": [
+             {
+              "url": "https://login.stevens.edu/",
+              "anchor_text": "Log In"
+             }
+            ]
+           },
+           {
+            "text": "Academics at Stevens",
+            "url": "https://www.stevens.edu/academics/academics-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academics-at-stevens",
+              "anchor_text": "Academics at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Find Your Program",
+            "url": "https://www.stevens.edu/academics/program-finder",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/program-finder",
+              "anchor_text": "Find Your Program"
+             }
+            ]
+           },
+           {
+            "text": "Our Schools",
+            "url": "https://www.stevens.edu/academics/our-schools",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/our-schools",
+              "anchor_text": "Our Schools"
+             }
+            ]
+           },
+           {
+            "text": "Undergraduate Study",
+            "url": "https://www.stevens.edu/academics/undergraduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/undergraduate-study",
+              "anchor_text": "Undergraduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Graduate Study",
+            "url": "https://www.stevens.edu/academics/graduate-study",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/graduate-study",
+              "anchor_text": "Graduate Study"
+             }
+            ]
+           },
+           {
+            "text": "Stevens Online",
+            "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+              "anchor_text": "Stevens Online"
+             }
+            ]
+           },
+           {
+            "text": "Corporate Education",
+            "url": "https://www.stevens.edu/graduate-corporate-education",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/graduate-corporate-education",
+              "anchor_text": "Corporate Education"
+             }
+            ]
+           },
+           {
+            "text": "Samuel C. Williams Library",
+            "url": "https://library.stevens.edu/home",
+            "urls": [
+             {
+              "url": "https://library.stevens.edu/home",
+              "anchor_text": "Samuel C. Williams Library"
+             }
+            ]
+           },
+           {
+            "text": "Academic Catalog",
+            "url": "https://www.stevens.edu/academics/academic-catalog",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/academics/academic-catalog",
+              "anchor_text": "Academic Catalog"
+             }
+            ]
+           },
+           {
+            "text": "Offices and Services",
+            "url": "https://www.stevens.edu/directory",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/directory",
+              "anchor_text": "Offices and Services"
+             }
+            ]
+           },
+           {
+            "text": "Policy Library",
+            "url": "https://www.stevens.edu/policies-library",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/policies-library",
+              "anchor_text": "Policy Library"
+             }
+            ]
+           },
+           {
+            "text": "Consumer Info",
+            "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+              "anchor_text": "Consumer Info"
+             }
+            ]
+           },
+           {
+            "text": "Campus Safety",
+            "url": "https://www.stevens.edu/campus-safety",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/campus-safety",
+              "anchor_text": "Campus Safety"
+             }
+            ]
+           },
+           {
+            "text": "Health Resources and Information",
+            "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+              "anchor_text": "Health Resources and Information"
+             }
+            ]
+           },
+           {
+            "text": "Work at Stevens",
+            "url": "https://www.stevens.edu/hr/careers-at-stevens",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/hr/careers-at-stevens",
+              "anchor_text": "Work at Stevens"
+             }
+            ]
+           },
+           {
+            "text": "Media Relations",
+            "url": "https://www.stevens.edu/media-relations",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/media-relations",
+              "anchor_text": "Media Relations"
+             }
+            ]
+           },
+           {
+            "text": "Privacy Notice",
+            "url": "https://www.stevens.edu/privacy-notice",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/privacy-notice",
+              "anchor_text": "Privacy Notice"
+             }
+            ]
+           },
+           {
+            "text": "Title IX Policy",
+            "url": "https://www.stevens.edu/student-life/title-ix",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-life/title-ix",
+              "anchor_text": "Title IX Policy"
+             }
+            ]
+           },
+           {
+            "text": "Emergency Info",
+            "url": "https://www.stevens.edu/emergency-information",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/emergency-information",
+              "anchor_text": "Emergency Info"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Open Enrollment",
+          "main_title": "Open Enrollment",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

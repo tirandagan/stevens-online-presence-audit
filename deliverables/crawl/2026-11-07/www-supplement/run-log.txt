@@ -1,0 +1,87 @@
+2026-11-07T17:58:26Z build starts
+2026-11-07T17:58:27Z balance (build start): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T17:58:38Z balance (after first /v3/on_page/pages call): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T17:58:59Z balance (after first /v3/on_page/links call): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T19:10:43Z STATE: STOP: retrieval /v3/on_page/links failed: HTTP 0 None
+2026-11-07T19:10:45Z balance (final): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T19:10:45Z run summary written
+2026-11-07T20:29:47Z build starts
+2026-11-07T20:29:47Z member decision: Member answer, 2026-11-07, after the build stopped on a network error at links offset 394000: "Resume both (Recommended)"; saved valid responses are reused
+2026-11-07T20:29:48Z balance (build start): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T20:29:49Z reused 400 saved responses; downloading from offset 394000
+2026-11-07T20:29:59Z balance (after first /v3/on_page/links call): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T20:35:33Z balance (build end): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T20:35:45Z balance (final): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T20:35:45Z run summary written
+2026-11-07T20:36:23Z build starts
+2026-11-07T20:36:23Z offline rebuild from saved responses: sitemap <loc> values now XML-decoded (script fix; the earlier list sent &apos; literally)
+2026-11-07T20:36:23Z offline rebuild: no balance call (build start)
+2026-11-07T20:36:25Z offline rebuild: no balance call (build end)
+2026-11-07T20:36:25Z run summary written
+2026-11-07T20:57:06Z paid run starts
+2026-11-07T20:57:07Z balance (start): 37.794146; drop 0.000000; reported 0.000000
+2026-11-07T20:57:12Z STATE: STOP: instant_pages response is not one page for https://www.stevens.edu/CHI
+2026-11-07T20:57:18Z balance (final): 37.793696; drop 0.000450; reported 0.000450
+2026-11-07T20:57:18Z run summary written
+2026-11-07T20:59:01Z resume at list index 1; prior spend 0.00045 counted toward the cap
+2026-11-07T20:59:01Z member decision: Member answer, 2026-11-07, on the /CHI redirect stop: "Count as results (Recommended)"
+2026-11-07T20:59:01Z paid run starts
+2026-11-07T20:59:02Z balance (start): 37.793696; drop 0.000000; reported 0.000000
+2026-11-07T20:59:42Z balance (after pilot): 37.790696; drop 0.003000; reported 0.003000
+2026-11-07T20:59:42Z pilot: 10 URLs, observed rate 0.0003000
+2026-11-07T20:59:42Z STATE: pilot passed at 0.0003000 per URL
+2026-11-07T21:03:03Z balance (after 60 URLs): 37.775696; drop 0.018000; reported 0.018000
+2026-11-07T21:06:24Z balance (after 110 URLs): 37.760696; drop 0.033000; reported 0.033000
+2026-11-07T21:08:23Z STATE: STOP: instant_pages response is not one page for https://www.stevens.edu/craft/%E2%80%AFhttps://www.linkedin.com/in/satvikgurjar/
+2026-11-07T21:08:24Z balance (final): 37.751846; drop 0.041850; reported 0.041850
+2026-11-07T21:08:24Z run summary written
+2026-11-07T21:41:01Z resume at list index 140; prior spend 0.04185 counted toward the cap
+2026-11-07T21:41:01Z member decision: Member answer, 2026-11-07, on the /CHI redirect stop: "Count as results (Recommended)"
+2026-11-07T21:41:01Z member decision: Member answer, 2026-11-07, on the no-page stop at URL 141: "Record as a result (Recommended)"
+2026-11-07T21:41:01Z paid run starts
+2026-11-07T21:41:02Z balance (start): 37.751846; drop 0.000000; reported 0.000000
+2026-11-07T21:41:04Z no page returned: https://www.stevens.edu/craft/%E2%80%AFhttps://www.linkedin.com/in/satvikgurjar/
+2026-11-07T21:41:42Z balance (after pilot): 37.748846; drop 0.003000; reported 0.003000
+2026-11-07T21:41:42Z pilot: 10 URLs, observed rate 0.0003000
+2026-11-07T21:41:42Z STATE: pilot passed at 0.0003000 per URL
+2026-11-07T21:45:03Z balance (after 60 URLs): 37.733846; drop 0.018000; reported 0.018000
+2026-11-07T21:48:36Z balance (after 110 URLs): 37.718846; drop 0.033000; reported 0.033000
+2026-11-07T21:51:28Z no page returned: https://www.stevens.edu/news/capitol-calling-stevens-student%E2%80%99s-research-prepares-legislators-meet-fed-chief
+2026-11-07T21:52:21Z balance (after 160 URLs): 37.703846; drop 0.048000; reported 0.048000
+2026-11-07T22:22:05Z STATE: STOP: API error on /v3/on_page/content_parsing/live for https://www.stevens.edu/news/four-stevens-faculty-recognized-nsf-air-force-research-excellence: HTTP 0, None None
+2026-11-07T22:22:06Z balance (final): 37.699946; drop 0.051900; reported 0.051750
+2026-11-07T22:22:06Z STATE: final: reconciliation failed (final): drop 0.051900 vs reported 0.051750
+2026-11-07T22:22:06Z run summary written
+2026-11-07T22:26:00Z resume at list index 312; prior spend 0.0942 counted toward the cap
+2026-11-07T22:26:00Z member decision: Member answer, 2026-11-07, on the /CHI redirect stop: "Count as results (Recommended)"
+2026-11-07T22:26:00Z member decision: Member answer, 2026-11-07, on the network-error stop: "Resume, retry once (Recommended)"
+2026-11-07T22:26:00Z member decision: Member answer, 2026-11-07, on the no-page stop at URL 141: "Record as a result (Recommended)"
+2026-11-07T22:26:00Z paid run starts
+2026-11-07T22:26:01Z balance (start): 37.699946; drop 0.000000; reported 0.000000
+2026-11-07T22:26:42Z balance (after pilot): 37.696946; drop 0.003000; reported 0.003000
+2026-11-07T22:26:42Z pilot: 10 URLs, observed rate 0.0003000
+2026-11-07T22:26:42Z STATE: pilot passed at 0.0003000 per URL
+2026-11-07T22:26:48Z no page returned: https://www.stevens.edu/news/hurricane-induced%20coastal%20erosion%20may%20be%20of%20interest:%C2%A0https:/www.nature.com/articles/s41612-023-00416-0
+2026-11-07T22:30:04Z balance (after 60 URLs): 37.681946; drop 0.018000; reported 0.018000
+2026-11-07T22:33:24Z balance (after 110 URLs): 37.666946; drop 0.033000; reported 0.033000
+2026-11-07T22:33:30Z no page returned: https://www.stevens.edu/news/tribute-freedom-and-memory-tom-o%E2%80%99connor-%E2%80%9980-jason-tirri-%E2%80%9900-help-rebuild-world-trade-center
+2026-11-07T22:36:45Z balance (after 160 URLs): 37.651946; drop 0.048000; reported 0.048000
+2026-11-07T22:54:23Z balance (after 210 URLs): 37.636946; drop 0.063000; reported 0.063000
+2026-11-07T22:55:16Z no page returned: https://www.stevens.edu/profile/Dominick,%20P.,%20Iordanoglou,%20D.,%20Reilly,%20R.%20(2020).%20Espoused%20values%20of%20the%20%E2%80%9CFortune%20100%20Best%20Companies%20to%20Work%20For%E2%80%9D:%20Essential%20themes%20and%20implementation%20practices.%20Journal%20of%20Business%20Ethics.%20https://doi.org/10.1007/s10551-020-04564-8
+2026-11-07T22:55:20Z no page returned: https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials
+2026-11-07T22:56:08Z no page returned: https://www.stevens.edu/profile/jrabinov%C2%A0
+2026-11-07T22:57:43Z balance (after 260 URLs): 37.621946; drop 0.078000; reported 0.078000
+2026-11-07T23:01:04Z balance (after 310 URLs): 37.606946; drop 0.093000; reported 0.093000
+2026-11-07T23:07:29Z balance (after 360 URLs): 37.591946; drop 0.108000; reported 0.108000
+2026-11-07T23:21:30Z balance (after 410 URLs): 37.576946; drop 0.123000; reported 0.123000
+2026-11-07T23:24:50Z balance (after 460 URLs): 37.561946; drop 0.138000; reported 0.138000
+2026-11-07T23:28:11Z balance (after 510 URLs): 37.546946; drop 0.153000; reported 0.153000
+2026-11-07T23:28:22Z balance (after batch ending at 510): 37.546946; drop 0.153000; reported 0.153000
+2026-11-07T23:33:25Z balance (after 560 URLs): 37.531946; drop 0.168000; reported 0.168000
+2026-11-08T00:15:46Z no response from /v3/on_page/content_parsing/live for https://www.stevens.edu/school-business/undergraduate-programs/management; retrying once after 60 seconds
+2026-11-08T00:19:30Z balance (after 610 URLs): 37.516796; drop 0.183150; reported 0.183000
+2026-11-08T00:22:55Z balance (after 660 URLs): 37.501796; drop 0.198150; reported 0.198000
+2026-11-08T00:23:06Z balance (after batch ending at 661): 37.501496; drop 0.198450; reported 0.198300
+2026-11-08T00:23:06Z STATE: all 661 URLs fetched
+2026-11-08T00:23:17Z balance (final): 37.501496; drop 0.198450; reported 0.198300
+2026-11-08T00:23:17Z run summary written

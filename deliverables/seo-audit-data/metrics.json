@@ -1,0 +1,1881 @@
+{
+ "generated_from": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07",
+ "hosts": {
+  "www": {
+   "sources": {
+    "summary": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01075-summary-final.json",
+      "sha256": "97567a56cffd9f4a0adb044f1ce853e2d3a4366bbb3365aebfa49b12a09ecd86"
+     }
+    ],
+    "pages": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01076-pages-0.json",
+      "sha256": "3fe180e5869f9949f8875b0853923a21c63004a155283a090463e67dd6c7b0d4"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01078-pages-1000.json",
+      "sha256": "6b8d729ad80b0bb19aabe9f5a2a30e07cde0514bcc5b74a6d431db8a9e9c6e97"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01079-pages-2000.json",
+      "sha256": "72343460714740821b71d026932087411e1124218fa693618412f76118a076b3"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01080-pages-3000.json",
+      "sha256": "d276d90fe78217fcaca63a0e85d49b9017ce0e68f179d093318c5c74809a2e9b"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01081-pages-4000.json",
+      "sha256": "5c99aabcce6e89c587a7bbe68460708d68870b775c8c780ac3b25d140536539b"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01082-pages-5000.json",
+      "sha256": "5c20fc451b825ec6ab213792f925a8272f0c6b11ec143364a979d35fb1e38ac9"
+     }
+    ],
+    "duplicate-title": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01083-duplicate-title-0.json",
+      "sha256": "41e5f2cb4ebf0b58682ba51d901c3a4c292099bbab6f71e2c46b9757ef72a093"
+     }
+    ],
+    "duplicate-description": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01085-duplicate-description-0.json",
+      "sha256": "78a0b27481e001c576b1deb644fadbd64c6c235f649929224d064f9d9de709dc"
+     }
+    ],
+    "redirect-chains": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01087-redirect-chains-0.json",
+      "sha256": "0e9215e5c7d79a79c46e1fb3e1ce662cec347d7eb46cc82ec13a32a2379ded83"
+     }
+    ],
+    "non-indexable": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01089-non-indexable-0.json",
+      "sha256": "30d79274b135a81a9e3db144ee993e13a7bce3375d9cdf216ad41024c8916f66"
+     }
+    ],
+    "broken-links": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01091-broken-links-0.json",
+      "sha256": "fc968fddfe42ecd9fcee9f940dea90b2386303f859e20be180809f582523fc31"
+     },
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/01093-broken-links-1000.json",
+      "sha256": "ba9194d4d3dfb370719d34c647c7c51aad6ba1303f8fa7ed20169249de364b97"
+     }
+    ]
+   },
+   "content_files": 5774,
+   "summary": {
+    "crawl_status": {
+     "max_crawl_pages": 6000,
+     "pages_in_queue": 0,
+     "pages_crawled": 6000
+    },
+    "crawl_stop_reason": "limit_exceeded",
+    "domain_info_checks": {
+     "sitemap": true,
+     "robots_txt": true,
+     "start_page_deny_flag": false,
+     "ssl": true,
+     "http2": true,
+     "test_canonicalization": false,
+     "test_hidden_server_signature": true,
+     "test_page_not_found": true,
+     "test_directory_browsing": true,
+     "test_https_redirect": true
+    },
+    "server": "cloudflare",
+    "page_metrics": {
+     "links_external": 84413,
+     "links_internal": 613411,
+     "duplicate_title": 356,
+     "duplicate_description": 464,
+     "duplicate_content": 2213,
+     "broken_links": 1859,
+     "broken_resources": 27,
+     "links_relation_conflict": 63,
+     "redirect_loop": 0,
+     "onpage_score": 93.21,
+     "non_indexable": 101,
+     "checks": {
+      "canonical": 5711,
+      "duplicate_meta_tags": 0,
+      "no_description": 1300,
+      "frame": 0,
+      "large_page_size": 1,
+      "irrelevant_description": 1,
+      "irrelevant_meta_keywords": 69,
+      "is_https": 5987,
+      "is_http": 13,
+      "title_too_long": 3866,
+      "low_content_rate": 5559,
+      "small_page_size": 0,
+      "no_h1_tag": 206,
+      "recursive_canonical": 0,
+      "no_favicon": 0,
+      "no_image_alt": 611,
+      "no_image_title": 4662,
+      "seo_friendly_url": 5016,
+      "seo_friendly_url_characters_check": 5706,
+      "seo_friendly_url_dynamic_check": 5711,
+      "seo_friendly_url_keywords_check": 5040,
+      "seo_friendly_url_relative_length_check": 5689,
+      "title_too_short": 0,
+      "no_content_encoding": 163,
+      "high_waiting_time": 0,
+      "high_loading_time": 0,
+      "is_redirect": 163,
+      "is_broken": 74,
+      "is_4xx_code": 74,
+      "is_5xx_code": 0,
+      "is_www": 6000,
+      "no_doctype": 0,
+      "no_encoding_meta_tag": 0,
+      "high_content_rate": 0,
+      "low_character_count": 0,
+      "high_character_count": 0,
+      "low_readability_rate": 342,
+      "irrelevant_title": 0,
+      "deprecated_html_tags": 615,
+      "duplicate_title_tag": 0,
+      "no_title": 0,
+      "flash": 0,
+      "lorem_ipsum": 5,
+      "has_misspelling": null,
+      "canonical_to_broken": 0,
+      "canonical_to_redirect": 0,
+      "has_links_to_redirects": 163,
+      "is_orphan_page": 1884,
+      "has_meta_refresh_redirect": 0,
+      "meta_charset_consistency": 0,
+      "size_greater_than_3mb": 0,
+      "has_html_doctype": 5763,
+      "https_to_http_links": 891,
+      "has_render_blocking_resources": 5711,
+      "redirect_chain": 7,
+      "canonical_chain": 0,
+      "is_link_relation_conflict": 63
+     }
+    }
+   },
+   "page_records": 6000,
+   "resource_type": {
+    "broken": 74,
+    "html": 5763,
+    "redirect": 163
+   },
+   "status_code": {
+    "404": 74,
+    "200": 5763,
+    "301": 11,
+    "308": 105,
+    "307": 47
+   },
+   "errors_4xx_5xx": {
+    "count": 74,
+    "examples": [
+     "https://www.stevens.edu/academics/graduate-education/remote-operation",
+     "https://www.stevens.edu/admission-aid/graduate-admissions/application-requirements",
+     "https://www.stevens.edu/admission-aid/graduate-admissions/gradadmissions.stevens.edu/portal/ssb-phd-virtual-open-house?xperson=%7B%7BProspect-ID%7D%7D",
+     "https://www.stevens.edu/campus-life/graduate-student-life/new-graduate-student-information/graduatelife@stevens.edu",
+     "https://www.stevens.edu/cdn-cgi/l/email-protection",
+     "https://www.stevens.edu/college-arts-and-letters/about/strategic-priorities",
+     "https://www.stevens.edu/directory/information-technology/training/security",
+     "https://www.stevens.edu/directory/office-provost/center-faculty-engagement-advancement/online-instruction-resources-faculty",
+     "https://www.stevens.edu/directory/office-provost/stevens-academic-seminar-series",
+     "https://www.stevens.edu/directory/student-health-services/health-advisory-update/coronavirus-2019-covid-19-information/advisories-updates"
+    ],
+    "from_sitemap": 0
+   },
+   "redirect_pages": {
+    "count": 163,
+    "examples": [
+     {
+      "url": "http://www.stevens.edu/",
+      "status": 301,
+      "location": "https://www.stevens.edu/"
+     },
+     {
+      "url": "http://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+      "status": 301,
+      "location": "https://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series"
+     },
+     {
+      "url": "http://www.stevens.edu/about-stevens/rankings-and-recognition",
+      "status": 301,
+      "location": "https://www.stevens.edu/about-stevens/rankings-and-recognition"
+     },
+     {
+      "url": "http://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+      "status": 301,
+      "location": "https://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements"
+     },
+     {
+      "url": "http://www.stevens.edu/algebraic/GTI/index.html",
+      "status": 308,
+      "location": "https://web.stevens.edu/algebraic/GTI/index.html"
+     },
+     {
+      "url": "http://www.stevens.edu/algebraic/SCPQ/index.shtml",
+      "status": 308,
+      "location": "https://web.stevens.edu/algebraic/SCPQ/index.shtml"
+     },
+     {
+      "url": "http://www.stevens.edu/app",
+      "status": 301,
+      "location": "https://www.stevens.edu/app"
+     },
+     {
+      "url": "http://www.stevens.edu/cloudstorage",
+      "status": 301,
+      "location": "https://www.stevens.edu/cloudstorage"
+     },
+     {
+      "url": "http://www.stevens.edu/lecture",
+      "status": 301,
+      "location": "https://www.stevens.edu/lecture"
+     },
+     {
+      "url": "http://www.stevens.edu/news/sandy",
+      "status": 301,
+      "location": "https://www.stevens.edu/news/sandy"
+     }
+    ],
+    "to_other_host": 8,
+    "http_location": 0
+   },
+   "html_200": 5763,
+   "titles": {
+    "missing": 0,
+    "length": {
+     "n": 5763,
+     "median": 80,
+     "p90": 125,
+     "max": 231
+    },
+    "over_60_chars": 4317,
+    "dataforseo_title_too_long": 3866,
+    "duplicate_flag": 356,
+    "bare_brand_name": 1,
+    "bare_brand_name_examples": [
+     "https://www.stevens.edu/"
+    ]
+   },
+   "descriptions": {
+    "missing": 1307,
+    "missing_examples": [
+     "https://www.stevens.edu/2022-2023-housing-and-dining-rates",
+     "https://www.stevens.edu/2024-outstanding-teacher-award-recipient",
+     "https://www.stevens.edu/2024-stevens-alumni-award-recipient",
+     "https://www.stevens.edu/2024-stevens-awards-gala-honorees",
+     "https://www.stevens.edu/2025-outstanding-teacher-award-recipient",
+     "https://www.stevens.edu/2025-stevens-alumni-award-recipient",
+     "https://www.stevens.edu/2026-outstanding-teacher-award-recipient",
+     "https://www.stevens.edu/2026-stevens-alumni-award-recipient",
+     "https://www.stevens.edu/academics/graduate-study/dissertation-information",
+     "https://www.stevens.edu/academics/graduate-study/masters-student-orientation"
+    ],
+    "length": {
+     "n": 4456,
+     "median": 134.0,
+     "p90": 214,
+     "max": 708
+    },
+    "duplicate_flag": 464
+   },
+   "h1": {
+    "missing": 206,
+    "missing_examples": [
+     "https://www.stevens.edu/indicator/fall-2022/1-from-concept-to-completion",
+     "https://www.stevens.edu/indicator/fall-2022/12-student-residences",
+     "https://www.stevens.edu/indicator/fall-2022/13-17-tennis-pizza-gaming-ducks-and-tech-flex",
+     "https://www.stevens.edu/indicator/fall-2022/18-ucc-s-donors",
+     "https://www.stevens.edu/indicator/fall-2022/19-21-the-gallery-inclusive-facilities-and-student-spaces",
+     "https://www.stevens.edu/indicator/fall-2022/2-6-music-art-gathering-places-and-gold-recognition",
+     "https://www.stevens.edu/indicator/fall-2022/22-the-views",
+     "https://www.stevens.edu/indicator/fall-2022/22-things-to-love-about-the-university-center-complex",
+     "https://www.stevens.edu/indicator/fall-2022/7-11-dining-fitness-sustainability-and-empowerment",
+     "https://www.stevens.edu/indicator/fall-2022/a-conversation-with-the-provost"
+    ],
+    "multiple": 546,
+    "multiple_examples": [
+     "https://www.stevens.edu/2024-stevens-awards-gala-honorees",
+     "https://www.stevens.edu/academic-plan",
+     "https://www.stevens.edu/academics/graduate-study/academic-policies-and-procedures",
+     "https://www.stevens.edu/academics/undergraduate-study/study-abroad/getting-started",
+     "https://www.stevens.edu/academics/undergraduate-study/study-abroad/health-and-safety",
+     "https://www.stevens.edu/academics/undergraduate-study/the-first-year-experience",
+     "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-programs/graduate-certificate-programs",
+     "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-programs/graduate-degrees-and-programs",
+     "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/ap-ib-and-college-transfer-credit",
+     "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-application-plans"
+    ]
+   },
+   "canonical": {
+    "missing": 8,
+    "missing_examples": [
+     "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+     "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+     "https://www.stevens.edu/page-webform/grad-marketing-page-exceptional-awareness-form",
+     "https://www.stevens.edu/page-webform/grad-marketing-test-form",
+     "https://www.stevens.edu/page-webform/test-1",
+     "https://www.stevens.edu/page-webform/test-intro",
+     "https://www.stevens.edu/schedule-a-group-visit",
+     "https://www.stevens.edu/slate-embed"
+    ],
+    "self": 5703,
+    "other_url": 52,
+    "other_url_examples": [
+     {
+      "url": "https://www.stevens.edu/directory?letter=a",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=b",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=c",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=d",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=e",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=f",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=g",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=h",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=i",
+      "canonical": "https://www.stevens.edu/directory"
+     },
+     {
+      "url": "https://www.stevens.edu/directory?letter=j",
+      "canonical": "https://www.stevens.edu/directory"
+     }
+    ],
+    "to_index_path": 0
+   },
+   "robots_meta_nofollow_or_noindex": 0,
+   "duplicate_content_flag": 2213,
+   "orphan_pages": {
+    "count": 1884,
+    "examples": [
+     "https://www.stevens.edu/2022-2023-housing-and-dining-rates",
+     "https://www.stevens.edu/academics/graduate-study/graduate-accepted-student",
+     "https://www.stevens.edu/academics/graduate-study/graduate-events",
+     "https://www.stevens.edu/academics/graduate-study/masters-student-orientation",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/for-credit-program/how-courses-transfer-to-majors-at-stevens",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/international-immersion-weekend",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/meet-the-pre-college-staff",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/pre-college-for-credit-program",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/summer-residential-programs/exploring-food-history-and-culture",
+     "https://www.stevens.edu/admission-aid/pre-college-programs/summer-residential-programs/studio-sessions-composing-recording-and-performing-music"
+    ]
+   },
+   "from_sitemap": 5709,
+   "not_from_sitemap": {
+    "count": 54,
+    "examples": [
+     "https://www.stevens.edu/",
+     "https://www.stevens.edu/development-alumni-engagement/news/indicator",
+     "https://www.stevens.edu/directory?letter=a",
+     "https://www.stevens.edu/directory?letter=b",
+     "https://www.stevens.edu/directory?letter=c",
+     "https://www.stevens.edu/directory?letter=d",
+     "https://www.stevens.edu/directory?letter=e",
+     "https://www.stevens.edu/directory?letter=f",
+     "https://www.stevens.edu/directory?letter=g",
+     "https://www.stevens.edu/directory?letter=h"
+    ]
+   },
+   "https_to_http_links_pages": 891,
+   "links_to_redirects_pages": 0,
+   "broken_links_pages": 1790,
+   "broken_resources_pages": 27,
+   "structured_data": {
+    "has_micromarkup": 0,
+    "micromarkup_errors": 0
+   },
+   "social_tags_present": 5763,
+   "images_without_alt_pages": 611,
+   "render_blocking_pages": 5711,
+   "low_content_rate_pages": 5559,
+   "word_count": {
+    "n": 5763,
+    "median": 944,
+    "p90": 1761,
+    "max": 18142
+   },
+   "click_depth": {
+    "0": 2919,
+    "1": 122,
+    "10": 10,
+    "11": 2,
+    "12": 1,
+    "13": 1,
+    "2": 750,
+    "3": 1053,
+    "4": 430,
+    "5": 206,
+    "6": 125,
+    "7": 65,
+    "8": 40,
+    "9": 39
+   },
+   "html_size_bytes": {
+    "n": 5763,
+    "median": 158892,
+    "p90": 185133,
+    "max": 14101893
+   },
+   "largest_html_page": "https://www.stevens.edu/academics/program-finder",
+   "dom_complete_ms_crawler": {
+    "n": 5763,
+    "median": 230,
+    "p90": 709,
+    "max": 23072
+   },
+   "duration_ms_crawler": {
+    "n": 5763,
+    "median": 21,
+    "p90": 28,
+    "max": 1033
+   },
+   "no_content_encoding_pages": 0,
+   "page_template_paths": {
+    "count": 485,
+    "prefixes": {
+     "page-basic": 249,
+     "page-branding-landing": 23,
+     "page-chapter": 32,
+     "page-events-calendar": 3,
+     "page-graduate-admission-landing": 1,
+     "page-landing": 1,
+     "page-marketing-landing": 6,
+     "page-minisite-landing": 15,
+     "page-news": 4,
+     "page-right-nav": 147,
+     "page-webform": 4
+    },
+    "examples": [
+     "https://www.stevens.edu/page-basic/2025-summer-staff-application",
+     "https://www.stevens.edu/page-basic/2026-enterpreneurship-ai-competition-voomi",
+     "https://www.stevens.edu/page-basic/2026-entpreneurship-ai-competition-univalue",
+     "https://www.stevens.edu/page-basic/2026-entreprenurship-ai-competition-gradelift",
+     "https://www.stevens.edu/page-basic/a-grand-and-thought-provoking-launch-of-stevens-center-for-sustainability",
+     "https://www.stevens.edu/page-basic/a-grand-launch-of-stevens-center-for-sustainability",
+     "https://www.stevens.edu/page-basic/a-history-of-the-humanities-at-stevens",
+     "https://www.stevens.edu/page-basic/a-rock-and-a-hard-place-stevens-institute-of-technology-lecture-examines-u-s",
+     "https://www.stevens.edu/page-basic/aacsb-assurance-of-learning",
+     "https://www.stevens.edu/page-basic/aacsb-standards"
+    ]
+   },
+   "lorem_ipsum_pages": {
+    "count": 5,
+    "examples": [
+     "https://www.stevens.edu/alumni-news",
+     "https://www.stevens.edu/page-basic/graduate-events",
+     "https://www.stevens.edu/page-basic/qa-test-page",
+     "https://www.stevens.edu/page-minisite-landing/test-font-changes",
+     "https://www.stevens.edu/test-page"
+    ]
+   },
+   "duplicate_title_groups": {
+    "groups": 146,
+    "pages": 356,
+    "largest": [
+     {
+      "title": "School of Business at Stevens Institute of Technology | Stevens Institute of Technology",
+      "pages": 23
+     },
+     {
+      "title": "Undergraduate Research Programs | Stevens Institute of Technology",
+      "pages": 12
+     },
+     {
+      "title": "Office of Technology Commercialization & New Ventures | Stevens Institute of Technology",
+      "pages": 9
+     },
+     {
+      "title": "Scholarships at the Stevens Center for Sustainability | Stevens Institute of Technology",
+      "pages": 7
+     },
+     {
+      "title": "Office of Residence Life & Dining | Stevens Institute of Technology",
+      "pages": 5
+     },
+     {
+      "title": "Office of Student Affairs | Stevens Institute of Technology",
+      "pages": 4
+     },
+     {
+      "title": "The State of Cybersecurity at Stevens | Stevens Institute of Technology",
+      "pages": 4
+     },
+     {
+      "title": "Castle Point | Stevens Institute of Technology",
+      "pages": 3
+     },
+     {
+      "title": "Contact Us | Stevens Institute of Technology",
+      "pages": 3
+     },
+     {
+      "title": "Office of Academic Administration | Stevens Institute of Technology",
+      "pages": 3
+     }
+    ]
+   },
+   "duplicate_description_groups": {
+    "groups": 83,
+    "pages": 464,
+    "largest": [
+     {
+      "description": "Assistant Professor",
+      "pages": 75
+     },
+     {
+      "description": "Associate Professor",
+      "pages": 50
+     },
+     {
+      "description": "Professor",
+      "pages": 26
+     },
+     {
+      "description": "Teaching Associate Professor",
+      "pages": 25
+     },
+     {
+      "description": "Stevens School of Business is a top-ranked university offering undergraduate and graduate programs in MBA, Executive MBA",
+      "pages": 23
+     },
+     {
+      "description": "Teaching Assistant Professor",
+      "pages": 22
+     },
+     {
+      "description": "Teaching Professor",
+      "pages": 19
+     },
+     {
+      "description": "Lecturer",
+      "pages": 16
+     },
+     {
+      "description": "Explore undergraduate research programs and other experiential learning opportunities at Stevens, collaborating with fac",
+      "pages": 12
+     },
+     {
+      "description": "Senior Lecturer",
+      "pages": 12
+     }
+    ]
+   },
+   "redirect_chains": {
+    "count": 9,
+    "examples": [
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+        "https://www.stevens.edu/office-president/the-presidents-distinguished-lecture-series"
+       ],
+       [
+        "http://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series",
+        "https://www.stevens.edu/about-stevens/leadership/office-president/presidents-distinguished-lecture-series"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/about-stevens/rankings-and-recognition",
+        "https://www.stevens.edu/page-branding-landing/rankings-recognition"
+       ],
+       [
+        "http://www.stevens.edu/about-stevens/rankings-and-recognition",
+        "https://www.stevens.edu/about-stevens/rankings-and-recognition"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+        "https://www.stevens.edu/page-basic/english-language-proficiency-policy"
+       ],
+       [
+        "http://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements",
+        "https://www.stevens.edu/admissions/graduate-admissions/international-students/english-language-proficiency-requirements"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/cloudstorage",
+        "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative"
+       ],
+       [
+        "http://www.stevens.edu/cloudstorage",
+        "https://www.stevens.edu/cloudstorage"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/commencement",
+        "https://www.stevens.edu/student-life/commencement"
+       ],
+       [
+        "https://www.stevens.edu/campus-life/commencement",
+        "https://www.stevens.edu/commencement"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/governance-and-policy/digital-copyright-and-dmca",
+        "https://www.stevens.edu/it/governance-policy-standards/digital-copyright-and-dmca"
+       ],
+       [
+        "https://www.stevens.edu/directory/information-technology/cyber-security-and-information-security/digital-copyright-and-dmca",
+        "https://www.stevens.edu/governance-and-policy/digital-copyright-and-dmca"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative",
+        "https://www.stevens.edu/it/programs-projects/cloud-storage-service-consolidation-initiative"
+       ],
+       [
+        "https://www.stevens.edu/cloudstorage",
+        "https://www.stevens.edu/initiatives/cloud-storage-service-consolidation-initiative"
+       ],
+       [
+        "http://www.stevens.edu/cloudstorage",
+        "https://www.stevens.edu/cloudstorage"
+       ]
+      ],
+      "hops": 3,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/school-engineering-science/departments/systems-enterprises",
+        "https://www.stevens.edu/school-engineering-science/departments/systems-engineering"
+       ],
+       [
+        "https://www.stevens.edu/school-systems-enterprises",
+        "https://www.stevens.edu/school-engineering-science/departments/systems-enterprises"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     },
+     {
+      "hop_pairs": [
+       [
+        "https://www.stevens.edu/tuition-fees-and-costs",
+        "https://www.stevens.edu/admission-aid/tuition-financial-aid"
+       ],
+       [
+        "https://www.stevens.edu/admissions/tuition-financial-aid/tuition-fees-costs",
+        "https://www.stevens.edu/tuition-fees-and-costs"
+       ]
+      ],
+      "hops": 2,
+      "loop": false
+     }
+    ]
+   },
+   "non_indexable": {
+    "count": 101,
+    "reasons": {
+     "attribute": 100,
+     "meta_tag": 1
+    },
+    "examples": [
+     {
+      "url": "https://www.stevens.edu/academic-plan",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/academics/academic-catalog",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/academics/program-finder?degrees=Graduate&degrees=Doctorate",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/academics/program-finder?locations=Online",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/accelerated-masters-program",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-programs/academic-discussions",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid/the-stevens-investment",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/first-year-students",
+      "reason": "attribute"
+     },
+     {
+      "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/pre-professional-and-accelerated-programs",
+      "reason": "attribute"
+     }
+    ]
+   },
+   "broken_links": {
+    "records": 1859,
+    "unique_targets": 74,
+    "internal": 1859,
+    "external": 0,
+    "by_type": {
+     "anchor": 1851,
+     "image": 7,
+     "redirect": 1
+    },
+    "target_status": {
+     "404": 1859
+    },
+    "top_targets": [
+     [
+      "https://www.stevens.edu/cdn-cgi/l/email-protection",
+      1749
+     ],
+     [
+      "https://www.stevens.edu/student-health-services",
+      8
+     ],
+     [
+      "https://www.stevens.edu/schaefer-school-engineering-science/departments/civil-environmental-ocean-engineering/graduate-programs/environmental-engineering-masters-program",
+      6
+     ],
+     [
+      "https://www.stevens.edu/schaefer-school-engineering-science/departments/civil-environmental-ocean-engineering/graduate-programs/ocean-engineering-masters-program",
+      5
+     ],
+     [
+      "https://www.stevens.edu/schaefer-school-engineering-science/departments/electrical-computer-engineering/graduate-programs/electrical-engineering-masters-program",
+      5
+     ],
+     [
+      "https://www.stevens.edu/page-basic/[slug]",
+      3
+     ],
+     [
+      "https://www.stevens.edu/schaefer-school-engineering-science/departments/chemical-engineering-materials-science/graduate-programs/chemical-engineering-masters-program",
+      3
+     ],
+     [
+      "https://www.stevens.edu/page-basic/information-security",
+      3
+     ],
+     [
+      "https://www.stevens.edu/student-life/the-stevens-experience/housing",
+      3
+     ],
+     [
+      "https://www.stevens.edu/campus-life/graduate-student-life/new-graduate-student-information/graduatelife@stevens.edu",
+      2
+     ]
+    ]
+   },
+   "sitemap_coverage": {
+    "sitemap_urls": 5711,
+    "crawled_in_main_crawl": 5710,
+    "status_of_crawled_sitemap_urls": {
+     "200": 5710
+    },
+    "non_200_examples": [],
+    "page_template_prefix_in_sitemap": 465
+   },
+   "robots": {
+    "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/002-robots.txt",
+    "groups": {
+     "*": [
+      "allow: /"
+     ]
+    },
+    "sitemaps": [
+     "https://www.stevens.edu/sitemap.xml"
+    ],
+    "crawl_delay": []
+   },
+   "sitemap": {
+    "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/003-sitemap.xml",
+    "sitemap_urls": 5711,
+    "crawled": 5710,
+    "status_of_crawled_sitemap_urls": {
+     "200": 5710
+    },
+    "lastmod_count": 5711,
+    "lastmod_distinct_dates": 1,
+    "lastmod_min": "2026-11-06T22:48:58.718Z",
+    "lastmod_max": "2026-11-06T22:50:37.288Z"
+   }
+  },
+  "admissions": {
+   "sources": {
+    "summary": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06870-summary-final.json",
+      "sha256": "68eb0fa6e08088632077c10b6740a7a6eead55e4a71e1ecb98799deb5d2925e4"
+     }
+    ],
+    "pages": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06871-pages-0.json",
+      "sha256": "6a76a3a3e13bb6dff69bf46d3c79d513e6e55a8b9b6d2f9985276744c438f96f"
+     }
+    ],
+    "duplicate-title": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06873-duplicate-title-0.json",
+      "sha256": "d0c5dcea2ad35fdb952cd949bdd88e07ddf0259e21c226e3d8263d26dc548384"
+     }
+    ],
+    "duplicate-description": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06875-duplicate-description-0.json",
+      "sha256": "5c961ebd2079d7fe7f0e0b2d412ee3c08d51a462d1eaeb72252b89af5f7ec138"
+     }
+    ],
+    "redirect-chains": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06877-redirect-chains-0.json",
+      "sha256": "7b74dc4b4d77a8676b44745d53d0b195b6796cd6ad215f20c74a87b600289f4b"
+     }
+    ],
+    "non-indexable": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06879-non-indexable-0.json",
+      "sha256": "80d70a2b6ca847d3aa0749e1087505a107e4117f75947b21a6cb0018821ccfca"
+     }
+    ],
+    "broken-links": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/06881-broken-links-0.json",
+      "sha256": "51e8774727fd41eeff1c76e9463c6d1df8d63f8b5e6b06994870e041a40e7f6f"
+     }
+    ]
+   },
+   "content_files": 1,
+   "summary": {
+    "crawl_status": {
+     "max_crawl_pages": 100,
+     "pages_in_queue": 0,
+     "pages_crawled": 2
+    },
+    "crawl_stop_reason": "empty_queue",
+    "domain_info_checks": {
+     "sitemap": false,
+     "robots_txt": true,
+     "start_page_deny_flag": false,
+     "ssl": true,
+     "http2": true,
+     "test_canonicalization": false,
+     "test_page_not_found": true,
+     "test_directory_browsing": true,
+     "test_https_redirect": true
+    },
+    "server": null,
+    "page_metrics": {
+     "links_external": 3,
+     "links_internal": 2,
+     "duplicate_title": 0,
+     "duplicate_description": 0,
+     "duplicate_content": 0,
+     "broken_links": 1,
+     "broken_resources": 1,
+     "links_relation_conflict": 0,
+     "redirect_loop": 0,
+     "onpage_score": 40.55,
+     "non_indexable": 0,
+     "checks": {
+      "canonical": 1,
+      "duplicate_meta_tags": 0,
+      "no_description": 1,
+      "frame": 0,
+      "large_page_size": 0,
+      "irrelevant_description": 0,
+      "irrelevant_meta_keywords": 0,
+      "is_https": 2,
+      "is_http": 0,
+      "title_too_long": 0,
+      "low_content_rate": 1,
+      "small_page_size": 0,
+      "no_h1_tag": 1,
+      "recursive_canonical": 0,
+      "no_favicon": 0,
+      "no_image_alt": 0,
+      "no_image_title": 0,
+      "seo_friendly_url": 0,
+      "seo_friendly_url_characters_check": 1,
+      "seo_friendly_url_dynamic_check": 1,
+      "seo_friendly_url_keywords_check": 0,
+      "seo_friendly_url_relative_length_check": 1,
+      "title_too_short": 1,
+      "no_content_encoding": 1,
+      "high_waiting_time": 0,
+      "high_loading_time": 0,
+      "is_redirect": 0,
+      "is_broken": 1,
+      "is_4xx_code": 1,
+      "is_5xx_code": 0,
+      "is_www": 0,
+      "no_doctype": 0,
+      "no_encoding_meta_tag": 1,
+      "high_content_rate": 0,
+      "low_character_count": 1,
+      "high_character_count": 0,
+      "low_readability_rate": 0,
+      "irrelevant_title": 0,
+      "deprecated_html_tags": 0,
+      "duplicate_title_tag": 0,
+      "no_title": 0,
+      "flash": 0,
+      "lorem_ipsum": 0,
+      "has_misspelling": null,
+      "canonical_to_broken": 0,
+      "canonical_to_redirect": 0,
+      "has_links_to_redirects": 0,
+      "is_orphan_page": 0,
+      "has_meta_refresh_redirect": 0,
+      "meta_charset_consistency": 0,
+      "size_greater_than_3mb": 0,
+      "has_html_doctype": 1,
+      "https_to_http_links": 0,
+      "has_render_blocking_resources": 1,
+      "redirect_chain": 0,
+      "canonical_chain": 0,
+      "is_link_relation_conflict": 0
+     }
+    }
+   },
+   "page_records": 2,
+   "resource_type": {
+    "broken": 1,
+    "html": 1
+   },
+   "status_code": {
+    "404": 1,
+    "200": 1
+   },
+   "errors_4xx_5xx": {
+    "count": 1,
+    "examples": [
+     "https://undergradadmissions.stevens.edu/portal/stevens.edu/undergrad"
+    ],
+    "from_sitemap": 0
+   },
+   "redirect_pages": {
+    "count": 0,
+    "examples": [],
+    "to_other_host": 0,
+    "http_location": 0
+   },
+   "html_200": 1,
+   "titles": {
+    "missing": 0,
+    "length": {
+     "n": 1,
+     "median": 16,
+     "p90": 16,
+     "max": 16
+    },
+    "over_60_chars": 0,
+    "dataforseo_title_too_long": 0,
+    "duplicate_flag": 0,
+    "bare_brand_name": 0,
+    "bare_brand_name_examples": []
+   },
+   "descriptions": {
+    "missing": 1,
+    "missing_examples": [
+     "https://undergradadmissions.stevens.edu/portal/campus-visit"
+    ],
+    "length": {
+     "n": 0,
+     "median": null,
+     "p90": null,
+     "max": null
+    },
+    "duplicate_flag": 0
+   },
+   "h1": {
+    "missing": 1,
+    "missing_examples": [
+     "https://undergradadmissions.stevens.edu/portal/campus-visit"
+    ],
+    "multiple": 0,
+    "multiple_examples": []
+   },
+   "canonical": {
+    "missing": 1,
+    "missing_examples": [
+     "https://undergradadmissions.stevens.edu/portal/campus-visit"
+    ],
+    "self": 0,
+    "other_url": 0,
+    "other_url_examples": [],
+    "to_index_path": 0
+   },
+   "robots_meta_nofollow_or_noindex": 0,
+   "duplicate_content_flag": 0,
+   "orphan_pages": {
+    "count": 0,
+    "examples": []
+   },
+   "from_sitemap": 0,
+   "not_from_sitemap": {
+    "count": 1,
+    "examples": [
+     "https://undergradadmissions.stevens.edu/portal/campus-visit"
+    ]
+   },
+   "https_to_http_links_pages": 0,
+   "links_to_redirects_pages": 0,
+   "broken_links_pages": 1,
+   "broken_resources_pages": 1,
+   "structured_data": {
+    "has_micromarkup": 0,
+    "micromarkup_errors": 0
+   },
+   "social_tags_present": 0,
+   "images_without_alt_pages": 0,
+   "render_blocking_pages": 1,
+   "low_content_rate_pages": 1,
+   "word_count": {
+    "n": 1,
+    "median": 82,
+    "p90": 82,
+    "max": 82
+   },
+   "click_depth": {
+    "0": 1
+   },
+   "html_size_bytes": {
+    "n": 1,
+    "median": 41211,
+    "p90": 41211,
+    "max": 41211
+   },
+   "largest_html_page": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+   "dom_complete_ms_crawler": {
+    "n": 1,
+    "median": 599,
+    "p90": 599,
+    "max": 599
+   },
+   "duration_ms_crawler": {
+    "n": 1,
+    "median": 220,
+    "p90": 220,
+    "max": 220
+   },
+   "no_content_encoding_pages": 0,
+   "page_template_paths": {
+    "count": 0,
+    "prefixes": {},
+    "examples": []
+   },
+   "lorem_ipsum_pages": {
+    "count": 0,
+    "examples": []
+   },
+   "duplicate_title_groups": {
+    "groups": 0,
+    "pages": 0,
+    "largest": []
+   },
+   "duplicate_description_groups": {
+    "groups": 0,
+    "pages": 0,
+    "largest": []
+   },
+   "redirect_chains": {
+    "count": 0,
+    "examples": []
+   },
+   "non_indexable": {
+    "count": 0,
+    "reasons": {},
+    "examples": []
+   },
+   "broken_links": {
+    "records": 1,
+    "unique_targets": 1,
+    "internal": 1,
+    "external": 0,
+    "by_type": {
+     "anchor": 1
+    },
+    "target_status": {
+     "404": 1
+    },
+    "top_targets": [
+     [
+      "https://undergradadmissions.stevens.edu/portal/stevens.edu/undergrad",
+      1
+     ]
+    ]
+   },
+   "robots": {
+    "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-01/002-robots.txt",
+    "groups": {
+     "gsa-crawler": [
+      "disallow: /"
+     ],
+     "GPTBot": [
+      "disallow: /"
+     ],
+     "*": [
+      "disallow: "
+     ]
+    },
+    "sitemaps": [],
+    "crawl_delay": []
+   }
+  },
+  "online": {
+   "sources": {
+    "summary": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06885-summary-final.json",
+      "sha256": "e4e39d45d7467117de1e830222de5eafc0276df991268b8d19de17464fa12bfe"
+     }
+    ],
+    "pages": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06886-pages-0.json",
+      "sha256": "8c7df71e4c9b15a53384568d37a3168914f0ebfee8b35e4bbe830e14cdc32015"
+     }
+    ],
+    "duplicate-title": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06888-duplicate-title-0.json",
+      "sha256": "72e293e93d5dc6c29d5bf53d0627d8ff6e47a50bbe1e7933fe71f159850a150d"
+     }
+    ],
+    "duplicate-description": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06890-duplicate-description-0.json",
+      "sha256": "c237d55f3f4558546bb698f8ec8f5d81f3d02f07a9b79cee3f357d9f17a2adcf"
+     }
+    ],
+    "redirect-chains": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06892-redirect-chains-0.json",
+      "sha256": "5e29780862d140b01e78bf165fa40a3995f5f8451bc9e118a6c1d9a90a3988b6"
+     }
+    ],
+    "non-indexable": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06894-non-indexable-0.json",
+      "sha256": "809fcc1dcc369ade6b1728283e8811f89000003bbd44e4d590a8c7ecdbc30075"
+     }
+    ],
+    "broken-links": [
+     {
+      "file": "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/06896-broken-links-0.json",
+      "sha256": "3a49e164c67c0c683947fa7ec5da8c5d5f7e6eacbcf7b4ebfee0773c260e34bc"
+     }
+    ]
+   },
+   "content_files": 120,
+   "summary": {
+    "crawl_status": {
+     "max_crawl_pages": 300,
+     "pages_in_queue": 0,
+     "pages_crawled": 122
+    },
+    "crawl_stop_reason": "empty_queue",
+    "domain_info_checks": {
+     "sitemap": true,
+     "robots_txt": true,
+     "start_page_deny_flag": false,
+     "ssl": true,
+     "http2": true,
+     "test_canonicalization": false,
+     "test_hidden_server_signature": true,
+     "test_page_not_found": false,
+     "test_directory_browsing": true,
+     "test_https_redirect": true
+    },
+    "server": "cloudflare",
+    "page_metrics": {
+     "links_external": 1676,
+     "links_internal": 2269,
+     "duplicate_title": 2,
+     "duplicate_description": 2,
+     "duplicate_content": 0,
+     "broken_links": 120,
+     "broken_resources": 0,
+     "links_relation_conflict": 0,
+     "redirect_loop": 0,
+     "onpage_score": 93.41,
+     "non_indexable": 1,
+     "checks": {
+      "canonical": 108,
+      "duplicate_meta_tags": 0,
+      "no_description": 0,
+      "frame": 120,
+      "large_page_size": 0,
+      "irrelevant_description": 0,
+      "irrelevant_meta_keywords": 0,
+      "is_https": 122,
+      "is_http": 0,
+      "title_too_long": 50,
+      "low_content_rate": 40,
+      "small_page_size": 0,
+      "no_h1_tag": 0,
+      "recursive_canonical": 0,
+      "no_favicon": 0,
+      "no_image_alt": 31,
+      "no_image_title": 108,
+      "seo_friendly_url": 105,
+      "seo_friendly_url_characters_check": 108,
+      "seo_friendly_url_dynamic_check": 108,
+      "seo_friendly_url_keywords_check": 105,
+      "seo_friendly_url_relative_length_check": 108,
+      "title_too_short": 0,
+      "no_content_encoding": 1,
+      "high_waiting_time": 0,
+      "high_loading_time": 0,
+      "is_redirect": 1,
+      "is_broken": 1,
+      "is_4xx_code": 1,
+      "is_5xx_code": 0,
+      "is_www": 0,
+      "no_doctype": 0,
+      "no_encoding_meta_tag": 0,
+      "high_content_rate": 0,
+      "low_character_count": 3,
+      "high_character_count": 0,
+      "low_readability_rate": 11,
+      "irrelevant_title": 0,
+      "deprecated_html_tags": 0,
+      "duplicate_title_tag": 0,
+      "no_title": 0,
+      "flash": 0,
+      "lorem_ipsum": 0,
+      "has_misspelling": null,
+      "canonical_to_broken": 0,
+      "canonical_to_redirect": 0,
+      "has_links_to_redirects": 1,
+      "is_orphan_page": 18,
+      "has_meta_refresh_redirect": 0,
+      "meta_charset_consistency": 0,
+      "size_greater_than_3mb": 0,
+      "has_html_doctype": 120,
+      "https_to_http_links": 1,
+      "has_render_blocking_resources": 108,
+      "redirect_chain": 0,
+      "canonical_chain": 0,
+      "is_link_relation_conflict": 0
+     }
+    }
+   },
+   "page_records": 122,
+   "resource_type": {
+    "broken": 1,
+    "html": 120,
+    "redirect": 1
+   },
+   "status_code": {
+    "404": 1,
+    "200": 120,
+    "308": 1
+   },
+   "errors_4xx_5xx": {
+    "count": 1,
+    "examples": [
+     "https://online.stevens.edu/cdn-cgi/l/email-protection"
+    ],
+    "from_sitemap": 0
+   },
+   "redirect_pages": {
+    "count": 1,
+    "examples": [
+     {
+      "url": "https://online.stevens.edu/compare-our-programs/",
+      "status": 308,
+      "location": "https://online.stevens.edu/explore-programs/"
+     }
+    ],
+    "to_other_host": 0,
+    "http_location": 0
+   },
+   "html_200": 120,
+   "titles": {
+    "missing": 0,
+    "length": {
+     "n": 120,
+     "median": 59.5,
+     "p90": 95,
+     "max": 117
+    },
+    "over_60_chars": 58,
+    "dataforseo_title_too_long": 50,
+    "duplicate_flag": 2,
+    "bare_brand_name": 0,
+    "bare_brand_name_examples": []
+   },
+   "descriptions": {
+    "missing": 0,
+    "missing_examples": [],
+    "length": {
+     "n": 120,
+     "median": 152.0,
+     "p90": 379,
+     "max": 795
+    },
+    "duplicate_flag": 2
+   },
+   "h1": {
+    "missing": 0,
+    "missing_examples": [],
+    "multiple": 0,
+    "multiple_examples": []
+   },
+   "canonical": {
+    "missing": 0,
+    "missing_examples": [],
+    "self": 108,
+    "other_url": 12,
+    "other_url_examples": [
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-ads",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-ai-ds",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-ai-software",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-cs",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-eai",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-em",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=cert-mba",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=mba",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=meads",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     },
+     {
+      "url": "https://online.stevens.edu/accelerated-application/?program=mem",
+      "canonical": "https://online.stevens.edu/accelerated-application/"
+     }
+    ],
+    "to_index_path": 0
+   },
+   "robots_meta_nofollow_or_noindex": 0,
+   "duplicate_content_flag": 0,
+   "orphan_pages": {
+    "count": 18,
+    "examples": [
+     "https://online.stevens.edu/academic-calendar/",
+     "https://online.stevens.edu/blog/highest-paying-computer-science-skills/",
+     "https://online.stevens.edu/blog/online-mscs-develops-skills-required-for-remote-computer-science-jobs/",
+     "https://online.stevens.edu/blog/prepare-for-remote-computer-science-jobs-with-an-mscs/",
+     "https://online.stevens.edu/blog/remote-computer-jobs-online-msds-grads/",
+     "https://online.stevens.edu/blog/safer-and-more-secure-software-design/",
+     "https://online.stevens.edu/blog/steven-mscs-focus-areas/",
+     "https://online.stevens.edu/blog/stevens-master-of-science-in-data-science-hands-on-skills/",
+     "https://online.stevens.edu/blog/tech-management-jobs/",
+     "https://online.stevens.edu/blog/the-true-benefits-for-online-mba-graduates/"
+    ]
+   },
+   "from_sitemap": 106,
+   "not_from_sitemap": {
+    "count": 14,
+    "examples": [
+     "https://online.stevens.edu/",
+     "https://online.stevens.edu/accelerated-application/?program=cert-ads",
+     "https://online.stevens.edu/accelerated-application/?program=cert-ai-ds",
+     "https://online.stevens.edu/accelerated-application/?program=cert-ai-software",
+     "https://online.stevens.edu/accelerated-application/?program=cert-cs",
+     "https://online.stevens.edu/accelerated-application/?program=cert-eai",
+     "https://online.stevens.edu/accelerated-application/?program=cert-em",
+     "https://online.stevens.edu/accelerated-application/?program=cert-mba",
+     "https://online.stevens.edu/accelerated-application/?program=mba",
+     "https://online.stevens.edu/accelerated-application/?program=meads"
+    ]
+   },
+   "https_to_http_links_pages": 1,
+   "links_to_redirects_pages": 0,
+   "broken_links_pages": 120,
+   "broken_resources_pages": 0,
+   "structured_data": {
+    "has_micromarkup": 0,
+    "micromarkup_errors": 0
+   },
+   "social_tags_present": 120,
+   "images_without_alt_pages": 31,
+   "render_blocking_pages": 108,
+   "low_content_rate_pages": 40,
+   "word_count": {
+    "n": 120,
+    "median": 1162.5,
+    "p90": 2916,
+    "max": 2916
+   },
+   "click_depth": {
+    "0": 47,
+    "1": 31,
+    "2": 22,
+    "3": 16,
+    "4": 4
+   },
+   "html_size_bytes": {
+    "n": 120,
+    "median": 52124.5,
+    "p90": 230806,
+    "max": 230806
+   },
+   "largest_html_page": "https://online.stevens.edu/accelerated-application/",
+   "dom_complete_ms_crawler": {
+    "n": 120,
+    "median": 819.0,
+    "p90": 938,
+    "max": 1384
+   },
+   "duration_ms_crawler": {
+    "n": 120,
+    "median": 20.0,
+    "p90": 26,
+    "max": 62
+   },
+   "no_content_encoding_pages": 0,
+   "page_template_paths": {
+    "count": 0,
+    "prefixes": {},
+    "examples": []
+   },
+   "lorem_ipsum_pages": {
+    "count": 0,
+    "examples": []
+   },
+   "duplicate_title_groups": {
+    "groups": 1,
+    "pages": 2,
+    "largest": [
+     {
+      "title": "Stevens Online | Online Master's Degrees & Certificates",
+      "pages": 2
+     }
+    ]
+   },
+   "duplicate_description_groups": {
+    "groups": 1,
+    "pages": 2,
+    "largest": [
+     {
+      "description": "Stevens Online offers accredited online master's degrees and graduate certificates from Stevens Institute of Technology ",
+      "pages": 2
+     }
+    ]
+   },
+   "redirect_chains": {
+    "count": 0,
+    "examples": []
+   },
+   "non_indexable": {
+    "count": 1,
+    "reasons": {
+     "http_header": 1
+    },
+    "examples": [
+     {
+      "url": "https://online.stevens.edu/program-recommender/",
+      "reason": "http_header"
+     }
+    ]
+   },
+   "broken_links": {
+    "records": 120,
+    "unique_targets": 1,
+    "internal": 120,
+    "external": 0,
+    "by_type": {
+     "anchor": 120
+    },
+    "target_status": {
+     "404": 120
+    },
+    "top_targets": [
+     [
+      "https://online.stevens.edu/cdn-cgi/l/email-protection",
+      120
+     ]
+    ]
+   },
+   "robots": {
+    "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/002-robots.txt",
+    "groups": {
+     "*": [
+      "allow: /"
+     ]
+    },
+    "sitemaps": [
+     "https://online.stevens.edu/sitemap.xml"
+    ],
+    "crawl_delay": []
+   },
+   "sitemap": {
+    "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/003-sitemap.xml",
+    "sitemap_urls": 107,
+    "crawled": 107,
+    "status_of_crawled_sitemap_urls": {
+     "200": 107
+    },
+    "lastmod_count": 107,
+    "lastmod_distinct_dates": 64,
+    "lastmod_min": "2021-06-03",
+    "lastmod_max": "2026-11-05"
+   }
+  }
+ },
+ "www_supplement": {
+  "list": 973,
+  "with_record": 966,
+  "no_page": [
+   "https://www.stevens.edu/craft/%E2%80%AFhttps://www.linkedin.com/in/satvikgurjar/",
+   "https://www.stevens.edu/news/capitol-calling-stevens-student%E2%80%99s-research-prepares-legislators-meet-fed-chief",
+   "https://www.stevens.edu/news/hurricane-induced%20coastal%20erosion%20may%20be%20of%20interest:%C2%A0https:/www.nature.com/articles/s41612-023-00416-0",
+   "https://www.stevens.edu/news/tribute-freedom-and-memory-tom-o%E2%80%99connor-%E2%80%9980-jason-tirri-%E2%80%9900-help-rebuild-world-trade-center",
+   "https://www.stevens.edu/profile/Dominick,%20P.,%20Iordanoglou,%20D.,%20Reilly,%20R.%20(2020).%20Espoused%20values%20of%20the%20%E2%80%9CFortune%20100%20Best%20Companies%20to%20Work%20For%E2%80%9D:%20Essential%20themes%20and%20implementation%20practices.%20Journal%20of%20Business%20Ethics.%20https://doi.org/10.1007/s10551-020-04564-8",
+   "https://www.stevens.edu/profile/Proceedings%20of%20the%20American%20Society%20for%20Composites%E2%80%94Thirty-Fifth%20Technical%20Conference%20on%20Composite%20Materials",
+   "https://www.stevens.edu/profile/jrabinov%C2%A0"
+  ],
+  "missing_response": [],
+  "returned_other_url": 359,
+  "returned_other_url_examples": [
+   {
+    "requested": "https://www.stevens.edu/CHI",
+    "returned": "https://www.stevens.edu/center-for-healthcare-innovation"
+   },
+   {
+    "requested": "https://www.stevens.edu/GradAcademics@stevens.edu",
+    "returned": "https://www.stevens.edu/gradacademics@stevens.edu"
+   },
+   {
+    "requested": "https://www.stevens.edu/GraduateLife@stevens.edu",
+    "returned": "https://www.stevens.edu/graduatelife@stevens.edu"
+   },
+   {
+    "requested": "https://www.stevens.edu/LGBTQ",
+    "returned": "https://www.stevens.edu/student-life/office-of-student-culture-belonging/belonging-resources-support"
+   },
+   {
+    "requested": "https://www.stevens.edu/LoreEl",
+    "returned": "https://www.stevens.edu/lore-el-center"
+   },
+   {
+    "requested": "https://www.stevens.edu/Martha-Connolly",
+    "returned": "https://www.stevens.edu/martha-connolly"
+   },
+   {
+    "requested": "https://www.stevens.edu/SIAI",
+    "returned": "https://www.stevens.edu/stevens-institute-for-artificial-intelligence"
+   },
+   {
+    "requested": "https://www.stevens.edu/SummerResearchInstitute",
+    "returned": "https://www.stevens.edu/page-basic/msc-summer-research-institute"
+   },
+   {
+    "requested": "https://www.stevens.edu/WhiteFire",
+    "returned": "https://www.stevens.edu/whitefire"
+   },
+   {
+    "requested": "https://www.stevens.edu/about-stevens/accreditation",
+    "returned": "https://www.stevens.edu/office-of-institutional-research-and-effectiveness/accreditation"
+   }
+  ],
+  "status_code": {
+   "200": 342,
+   "404": 623,
+   "406": 1
+  },
+  "errors_4xx": [
+   "https://www.stevens.edu/gradacademics@stevens.edu",
+   "https://www.stevens.edu/graduatelife@stevens.edu",
+   "https://www.stevens.edu/martha-connolly",
+   "https://www.stevens.edu/page-basic/msc-summer-research-institute",
+   "https://www.stevens.edu/whitefire",
+   "https://www.stevens.edu/about-stevens/community-engagement/programs-partnerships/k-12-education",
+   "https://www.stevens.edu/about-stevens/leadership/presidents-cabinet/beth-mcgrath",
+   "https://www.stevens.edu/about-stevens/leadership/presidents-cabinet/susan-staffin-metz",
+   "https://www.stevens.edu/about-stevens/leadership/presidents-leadership-council",
+   "https://www.stevens.edu/about-stevens/leadership/presidents-leadership-council/virginia-p-ruesterholz"
+  ],
+  "html_200_unique_returned": 272,
+  "html_200_missing_description": 86,
+  "html_200_missing_h1": 3,
+  "sections": [
+   [
+    "news",
+    172
+   ],
+   [
+    "schaefer-school-engineering-science",
+    152
+   ],
+   [
+    "school-business",
+    82
+   ],
+   [
+    "directory",
+    52
+   ],
+   [
+    "research-entrepreneurship",
+    49
+   ],
+   [
+    "profile",
+    42
+   ],
+   [
+    "page-right-nav",
+    32
+   ],
+   [
+    "school-systems-enterprises",
+    30
+   ],
+   [
+    "academics",
+    27
+   ],
+   [
+    "admissions",
+    26
+   ],
+   [
+    "about-stevens",
+    23
+   ],
+   [
+    "campus-life",
+    22
+   ],
+   [
+    "events",
+    21
+   ],
+   [
+    "development-alumni-engagement",
+    19
+   ],
+   [
+    "page-basic",
+    18
+   ]
+  ],
+  "email_like_paths": 25,
+  "links_to_404_targets": {
+   "targets_404": 623,
+   "targets_404_after_redirect": 67,
+   "after_redirect_case_only": 31,
+   "after_redirect_other_path": 36,
+   "after_redirect_off_host": 1,
+   "after_redirect_other_path_examples": [
+    {
+     "requested": "https://www.stevens.edu/SummerResearchInstitute",
+     "returned": "https://www.stevens.edu/page-basic/msc-summer-research-institute"
+    },
+    {
+     "requested": "https://www.stevens.edu/about-stevens/sustainability/recycling/recyclemania",
+     "returned": "https://www.stevens.edu/sustainability/stevens-sustainability-initiatives"
+    },
+    {
+     "requested": "https://www.stevens.edu/academics/undergraduate-studies/engineering-design-spine",
+     "returned": "https://www.stevens.edu/page-basic/engineering-design-spine"
+    },
+    {
+     "requested": "https://www.stevens.edu/admissions/tuition-financial-aid",
+     "returned": "https://www.stevens.edu/page-landing/tuition-and-financial-aid"
+    },
+    {
+     "requested": "https://www.stevens.edu/campus-life/diversity-and-inclusion/www.hobokensynagogue.org",
+     "returned": "https://www.hobokensynagogue.org/"
+    },
+    {
+     "requested": "https://www.stevens.edu/college-arts-and-letters/undergraduate-programs/music-technology",
+     "returned": "https://www.stevens.edu/academics/program/music-technology"
+    },
+    {
+     "requested": "https://www.stevens.edu/college-arts-and-letters/undergraduate-programs/visual-arts-technology",
+     "returned": "https://www.stevens.edu/academics/program/visual-arts-technology"
+    },
+    {
+     "requested": "https://www.stevens.edu/directory/division-facilities-campus-operations/transportation-and-parking/stevens-shuttles",
+     "returned": "https://www.stevens.edu/page-minisite-landing/facilities"
+    },
+    {
+     "requested": "https://www.stevens.edu/directory/office-innovation-and-entrepreneurship",
+     "returned": "https://www.stevens.edu/innovation-entrepreneurship"
+    },
+    {
+     "requested": "https://www.stevens.edu/directory/undergraduate-academics/dual-enrollment-program-new-jersey-high-school-students",
+     "returned": "https://www.stevens.edu/page-basic/dual-enrollment-program-for-new-jersey-high-school-students"
+    }
+   ],
+   "linking_pages_under_news": 732,
+   "links_from_news_pages": 1383,
+   "internal_anchor_links_to_them": 1480,
+   "pages_linking_to_them": 816,
+   "top_linking_pages": [
+    [
+     "https://www.stevens.edu/news/8-reasons-newark-and-new-jersey-are-perfect-amazon-hq2",
+     17
+    ],
+    [
+     "https://www.stevens.edu/news/building-community-molecular-cellular-and-computational-minds",
+     8
+    ],
+    [
+     "https://www.stevens.edu/news/fall-2021-incoming-class-arrives-stevens-largest-most-diverse-and-accomplished",
+     8
+    ],
+    [
+     "https://www.stevens.edu/news/how-healthcare-technologies-are-accelerating-during-covid-19-pandemic",
+     8
+    ],
+    [
+     "https://www.stevens.edu/craft/craft-talent-network",
+     7
+    ],
+    [
+     "https://www.stevens.edu/news/englot-sabau-secure-nsf-career-awards-pursue-robotics-systems-research",
+     7
+    ],
+    [
+     "https://www.stevens.edu/news/landmark-200-million-power-stevens-campaign-closes-surpassing-target",
+     7
+    ],
+    [
+     "https://www.stevens.edu/news/business-aacsb-international-digital-transformation",
+     6
+    ],
+    [
+     "https://www.stevens.edu/news/business-ustc-agreement",
+     6
+    ],
+    [
+     "https://www.stevens.edu/news/race-against-time-deans-lecture-series-explains-astrazenecas-efforts-deliver-three-billion-doses",
+     6
+    ]
+   ],
+   "link_pages_read": 601
+  },
+  "list_summary": {
+   "built": "2026-11-07T20:36:25Z",
+   "pages_records": 6000,
+   "internal_anchor_links": 600908,
+   "sitemap_urls": 5711,
+   "crawled_keys": 6000,
+   "removed": {
+    "crawled match": 594642,
+    "query string": 8846,
+    "other host or scheme": 86,
+    "file extension": 49,
+    "link scheme": 0,
+    "duplicate": 2023
+   },
+   "from_sitemap": 1,
+   "from_links": 972,
+   "list_count": 973,
+   "beyond_cap": 0,
+   "list_sha256": "653f0c347dbed74a4bceb56703f1fc4016c30cf33d3235ee98fe61e7c48f021b",
+   "first": [
+    "https://www.stevens.edu/school-business/unlock-ai-expertise-for-your-organization-tailored-programs-to-drive"
+   ],
+   "last": [
+    "https://www.stevens.edu/zahmed2@stevens.edu"
+   ]
+  },
+  "list_case_duplicates": 1
+ },
+ "pilot": {
+  "task_folder": "pilot-www",
+  "crawl_status": {
+   "max_crawl_pages": 10,
+   "pages_in_queue": 0,
+   "pages_crawled": 10
+  },
+  "crawl_stop_reason": "limit_exceeded"
+ }
+}

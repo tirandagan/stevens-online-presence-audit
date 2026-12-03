@@ -1,0 +1,2202 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0184 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0148 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/tnakra",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:36:56 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2000) Massachusetts Institute of Technology (Media Arts & Sciences)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1996) Massachusetts Institute of Technology (Media Arts & Sciences)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.A. (1992) Harvard University (Music (magna cum laude))",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Widely recognized as an expert in technologies for learning and performing music, Teresa Marrin Nakra has made important research contributions in the study of musical expression and gesture. She is best known for her work to quantify the gestures of conductors and apply this data to the development of real-time music systems. She has twice presented her work in concert with Keith Lockhart and the Boston Pops, and undertook a large-scale experiment with the Boston Symphony Orchestra in 2006. Since 2003, she has built interactive conducting systems for the public to experience in museums and concert halls. Current initiatives include a design collaboration on music & health with the Robert Wood Johnson University Hospital in Hamilton, NJ.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Teresa M. Nakra is Program Director and Professor of Music and Technology at Stevens Institute of Technology. She previously served as Professor of Music, Design, and Creative Technology at The College of New Jersey, where for 19 years she helped build new degree programs in music, music technology, and interactive multimedia. Teresa has presented her work in concerts with the Boston Pops and Boston Symphony Orchestras, as well as in museums, music festivals, and performance venues across the United States, Europe, and Japan. Her students have gone on to prestigious graduate programs and careers in music technology, audio/media production, acoustics, robotics, and composition for films and video games. She earned PhD and MS degrees from the MIT Media Lab, and a BA in Music (magna cum laude) from Harvard College. Her book, Constructing Music: Musical Explorations in Creative Coding (2024), is published by Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "While studying music at Harvard, Teresa founded a conductor training orchestra, conducted/directed three opera productions, and was a recipient of the Doris Cohen Levi Prize, the David McCord Prize, and the Michael Rockefeller Memorial Fellowship. After college, she earned M.S. and Ph.D. degrees at the MIT Media Lab with research fellowships from IBM, Motorola, and Interval Research Corporation. During her time at MIT, she appeared in 160 performances of Tod Machover’s Brain Opera and served as a musical coach for Penn & Teller. Teresa then served for five years as the Assistant Conductor of the Boston Modern Orchestra Project, widely recognized as the leading orchestra in the United States dedicated exclusively to performing and recording new music. She also founded and ran a non-profit organization (Immersion Music, Inc.) that designed music technologies for performing artists and cultural institutions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teresa has made important research contributions in the study of musical expression and gesture. She is best known for her quantitative analyses of orchestral conducting and their application to interactive music systems. Her invention, the “Conductor’s Jacket,” was featured in the MIT150 Exhibition celebrating MIT's founding, and is now held in the permanent collection of the MIT Museum. Her U.S. patent for the Digital Baton was cited as prior art by Nintendo for the Wii-mote and was used to defend Nintendo patents in cases heard by the International Trade Commission.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Current projects include a music & health design collaboration with the Robert Wood Johnson University Hospital in Hamilton, NJ.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "SIAI Steering Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HASS Undergraduate Curriculum Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "School of Computing Dean Search Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HASS Promotion & Tenure Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HASS Promotion & Tenure Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Program Director Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Program Director Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2020-2021 Consultant, Baton-X Project, Johns Hopkins U./Peabody Conservatory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Principal Investigators: Thomas Dolby, Marin Alsop, and Stephen Zeiler",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020-2021 curriculum redesign 6 th grade General Music, Hopewell Valley Regional School District, NJ",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2019 Consultant, Music Technology Program, University of Kentucky School of Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018 Invited Proposal Reviewer, Research Foundation Flanders (Belgium)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 Participant, NSF STC Pre-Proposal, ExCITe Center Drexel Univ. (not funded)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2012 Participant, NSF STC Pre- & Full Proposal, ExCITe Ctr. Drexel (not funded)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2012 Advisory Board member, Georgia Institute of Technology NSF Grant Proposal",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(Andrea Brown, “Using Technology to Improve Kinesthetic Skill Learning of",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Music Conductors”) (not funded)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2012 Fact Witness, International Trade Commission (prior art on Nintendo Wii patents)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2011 Legal consultant to Cooley LLC for Nintendo Corporation (Wii IP)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2009 Leonard Bernstein Office, NYC (advised on interactive conducting systems)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2024- Professor and Director of Music & Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The College of New Jersey (TCNJ)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2022- Professor, Departments of Music and Design and Creative Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015- Joint Appointment, Department of Interactive Multimedia",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2010- Associate Professor, Department of Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2005-2010 Assistant Professor, Department of Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Worcester Polytechnic Institute",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000-2005 Adjunct Assistant Professor, Department of Humanities and Arts",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Massachusetts College of Art",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2004-2005 Visiting Assistant Professor and Visiting Artist, Dynamic Media Institute",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Massachusetts Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2003 Interim Technical Director, Electronic Music Studio, Department of Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2002 Clifton Artist in Residence, Harvard Office for the Arts",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Harvard University",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Founder and Artistic Director, Immersion Music, Inc. (1999-2021)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin, T., et al. (1999). Apparatus for Controlling Continuous Behavior Through Hand & Arm Gestures. U.S. Patent no. 5,875,257, February 23, 1999. (188 citations)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Issued patent:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2024 inducted into Epsilon Pi Tau national honor society for technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018 inducted into Phi Kappa Phi national honor society",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2011 Conductor’s Jacket invention selected for MIT150 Exhibition through public nomination and online vote by the MIT community; identified as one of the top 150 projects in MIT’s 150-year history. Displayed in the Compton Gallery January 8-December 31, 2011. Subsequently acquired by the MIT Museum and inventoried in its permanent collection, representing the “Uniquely MIT” theme and Tech Night at the Pops concerts: http://museum.mit.edu/150/55 2010 inducted into Pi Kappa Lambda national music honor society",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2008 Excellence in Technology Education Award, New Jersey Technology Council",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2000 Young Investigator Travel Award, Acoustical Society of America",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1999 Best Student Paper Award in Musical Acoustics, Acoustical Society of America",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1998-1999 IBM Research Fellowship, MIT Media Laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1996-1997 Motorola Research Fellowship, MIT Media Laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1994-1996 Interval Research Fellowship, MIT Media Laboratory",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1992 Doris Cohen Levi Prize, Harvard University",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1992 David McCord Prize, Lowell House, Harvard University",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1992 Perkins Scholarship, Harvard University",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1989 Columbia Scholastic Press Association Gold Circle Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1988 National Scholar, Harvard University (highest honor awarded entering students)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "1988 National Merit Scholarship",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AES – Audio Engineering Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JATMI – Journal of the Association for Technology in Music Instruction (Editorial Board Member) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ATMI – Association for Technology in Music Instruction Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Harvard Alumni Association (volunteer interviewer) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MIT Club of Princeton Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CMS – College Music Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Perkins Advisory Board member, Brookdale Community College (Music Technology program) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "GPYO – Greater Princeton Youth Orchestra Board of Directors (Secretary) Senior member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "College Music Society Journal \"Symposium\" (Editorial Board member) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "HVEF – Hopewell Valley Education Foundation, Board of Directors (secretary 6 years) Senior member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2024 Colgate-Palmolive funded health communication project for TCNJ MUSE program (PI; $20,000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2020 co-author, proposal to establish the TCNJ Center for Creative Technology & Emerging Media ($60,000 from alumnus donor)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2018 TCNJ Cultural-Intellectual Community funds (PI; $2,000), Michael Ray concert",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016 Major Grant Award, New Jersey Council for the Humanities (co-PI; $10,000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2016 Don Evans Memorial Fund (co-PI; $1,150) for Trenton Makes Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 College Music Society Community Engagement Seed Grant (co-PI; $200)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 TCNJ Cultural-Intellectual Comm. funds (co-PI; $1,912), Trenton Makes Music2015 Engagement Mini-Grant, TCNJ Student Affairs (PI; $2334), Sound Thinking",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2011 National Science Foundation (NSF) award supplement (co-PI; $29,802), plus $4,000 from Deans of Science, Engineering, & ArtsComm for MMI workshop 2011 TCNJ Cultural-Intellectual Comm. “Innovation” grant (PI; $1,000), MMI wkshop2009 NSF Creative IT RUI, Conducting Robots (co-PI; $359,477) 1992-1993 Michael C. Rockefeller Memorial Fellowship ($10,000), Harvard University",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1988 National Endowment for the Humanities Younger Scholars Program ($1,600)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Marrin, T., et al. (1999). Apparatus for Controlling Continuous Behavior Through Hand & Arm Gestures. U.S. Patent no. 5,875,257, February 23, 1999. (188 citations)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Nakra, T.M. (2024) Constructing Music: Musical Explorations in Creative Coding. New York, Oxford University Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Johannsen, G., & Nakra, T. (2010). Conductors’ Gestures and Their Mapping to Sound Synthesis. Musical Gestures: Sound, movement, and meaning, Routledge, 264-298.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ault, C., Warner-Ault, A., Wolz, U., & Nakra, T.M. (2010). Kinesthetic Communication for Learning in Immersive Worlds. Serious Game Design and Development: Technologies for Training and Learning, IGI Global.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin Nakra, T. (2000). Searching for meaning in gestural data: interpretive feature extraction and signal processing for affective and expressive content. Trends in Gestural Control of Music. IRCAM, Centre Pompidou.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2020). Maximizing Student Outcomes During a Period of Disruption:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Insights from a Music Technologist. College Music Symposium, 60:2, pp. 1-4.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. & BuSha, B.F. (2014). Synchronous Sympathy at the Symphony: Conductor and Audience Accord. Music Perception Journal 32(2), 109–124, ISSN 0730-7829, DOI: 10.1525/MP.2014.32.2.109.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2014). Interactive Conducting Systems Overview and Assessment. Journal of the Acoustical Society of America 135 (4), p. 2377. (invited paper; abstract only)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wolz, U., Ault, C., & T.M. Nakra (2007). Teaching Game Design through Cross-Disciplinary Content and Individualized Student Deliverables. Journal of Game Development 2(1).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T. M. (2002). Synthesizing Expressive Music through the Language of Conducting. Journal of New Music Research, 31 (1), 11-26.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2001). The Concerto for Conductor: a new musical form. Journal of the Acoustical Society of America 110 (5), p. 2691. (abstract only, no full paper)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. & Hill, G. (2000). Quantitative Practice for Students at the Digital Conducting Laboratory. Journal of the Acoustical Society of America 108 (5), p. 2538. (abstract only, no full paper)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (1999). Incorporating gestures into the musical control stream with the Conductor's Jacket. Journal of the Acoustical Society of America 106 (4), p. 2161. (awarded Best Student Paper in Musical Acoustics; abstract only, no full paper)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2020). Teaching Interactive Music Programming: easing into creative coding skills for music majors. Joint meeting, Association for Technology in Music Instruction and The College Music Society, Miami, FL (online presentation).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2019). Podcasting for Trenton: a template for student engagement with local musical histories. Joint meeting, Association for Technology in Music Instruction and The College Music Society, Louisville, KY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2018). Immersive Pedagogy for Music Technology. Joint meeting, Assoc. for Technology in Music Instruction and The College Music Society, Vancouver, BC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2015). Improved Methods for Measuring Synchronous Sympathy. 4 th International Conference on Music and Emotion (ICME4), University of Geneva.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kuiphoff, J. & Nakra, T.M. (2014). Promoting Digital Lit. &Cultural Diversity through Develop. of Interactive Wall Mural. Creative Engagemt.: Thinking w/Children, Prague.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Nakra, T.M., Ault, C., and Wang, Y. (2013). Conducting Robots – Bridging the Gap between Science, Technology and the Arts in the Undergraduate Curriculum. IEEE Integrated STEM Education Conference, Princeton NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Nakra, T.M., Ault, C., and Wang, Y. (2013). Teaching Creativity in Computer Science. ACM Technical Symposium on Computer Science Education.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Nakra, T.M., Ault, C., Wang, Y., and Stone, M. (2012). A Theory of Multiple Creativities: Outcomes from an Undergraduate Seminar in Conducting",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Robots. Proceedings, Music, Mind, and Invention Workshop, Ewing, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rahimi, N., Mastro, M., Nakra, T.M., and BuSha, B. (2012). Correlating Emotional Arousal to Musician Performance. Proceedings, Music, Mind, & Invention Workshop.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Ault, C., Nakra, T., Wang, J., and Stone, M. (2011). Multidisciplinary Computer Science through Conducting Robots. ACM Technical Symposium on Computer Science Education (SIGCSE), March 2011.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ault, C., Salgian, A., Nakra, T.M., and Wang, J. (2011). The Mechanical Maestro with a Human Heart: Interdisciplinary Collaboration through Orchestra-Conducting Robots. New Media Consortium Summer Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, J., Ault, C., Nakra, T.M., Salgian, A. and M. Stone (2011). The Outcomes of an Interdisciplinary Undergraduate Course Involving Engineering, Science and Arts. American Society for Engineering Education Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M., Wang, Y., Salgian, A., and C. Ault (2010). Orchestral Conducting for Non-Humans: its Impact in Interdisciplinary Education. Proceedings of the IROS (Int. Conf. on Intelligent Robots & Systems) Workshop on Robots and Musical Expression.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M., Tilden, D. and A. Salgian (2010). Improving Upon Musical Analyses of Conducting Gestures Using Computer Vision. Proceedings of the Int. Computer Music Conf., SUNY Stony Brook. ISBN: 0-9713192-8-6. (https://youtu.be/WAfgnRyHq3Q)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wang, J., Ault, C., Nakra, T.M., Salgian, A. and M. Stone (2010). An Interdisciplinary Undergraduate Course Bridging the Gaps Between Engineering, Science and the Arts. American Society for Engineering Education Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M., Y. Ivanov, P. Smaragdis, and C. Ault (2009). The UBS Virtual Maestro: An Interactive Conducting System. NIME 2009 International Conference of New Interfaces for Musical Expression, Carnegie Mellon University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M., A. Salgian, and M. Pfirrmann (2009). Musical Analysis of Conducting Gestures Using Methods from Computer Vision. Int. Computer Music Conference. (https://youtu.be/KOVWlPv3DYs)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hashida, M., Nakra, T.M., Katayose, H., Murao, T. Hirata, K., Suzuki, K, Kitahara, T. (2008). Rencon: Performance Rendering Contest for Automated Music Systems. International Conference on Music Perception and Cognition, Sapporo Japan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wolz, U., Ault, A.W., Ault, C., Nakra, T.M., and K. Pearson (2008). Immersive Modern Language Learning with Principled Pedagogy. Breakout session (75 minutes), New Media Consortium Summer Conference, Princeton University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wolz, U., Ault, C., and Nakra, T.M. (2008). What WE can do with the Wii. ‘5 Minutes of Fame’ presentation, New Media Consortium Summer Conference, Princeton Univ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Pfirrmann, M. and T.M. Nakra (2007). Follow the Beat? Understanding Conducting Gestures from Video. 3rd International Symposium on Visual Computing, Lecture Notes in Computer Science Series, Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wolz, U., Ault, C. and T. Nakra (2007). Teaching Game Design Through Cross-Disciplinary Content and Individualized Student Deliverables. Microsoft Academic Days on Game Development in Computer Science Education.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ault, C., Nakra, T., Pearson, K., Sanders, P., and Wolz, U. (2006). Collaborative Learning via 3-D Game Development. ACM SIGGRAPH Conference Proceedings.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wolz, U., Ault, C., Nakra, T., Sanders, P. and Pearson, K. (2006). Video Game Design as a Vehicle for Multidisciplinary Collaboration. New Media Center Summer Conference Proceedings, Case Western University.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lee, E., Nakra, T.M., & Borchers, J. (2004). You’re the Conductor: A Realistic Interactive Conducting System for Children. International Conference on New Interfaces for Musical Expression, Hamamatsu, Japan, pp. 68-73.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2003). Immersion Music: A Progress Report. New Instruments for Musical Expression Conference, McGill University, Montreal.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2002). Musical Performance Applications of Affective Computing. Invited paper, Physiological Computing Workshop, CHI Human Factors Comp. Systems, WI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2001). Translating Conductors’ Gestures to Sound. International Workshop on Human Supervision and Control in Engineering and Music, pp. 139–144.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin, T. & Picard, R. (1998). The Conductor's Jacket: a Device for Recording Expressive Musical Gestures. Int. Computer Music Conf., Ann Arbor, pp. 215-219.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin, T. & Picard, R. (1998). Analysis of Affective Musical Expression with the Conductor's Jacket. XII Colloquium for Musical Informatics, Gorizia, Italy, pp. 61-64.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Blumberg, B., M. Johnson, M. Hlavac, C. Kline, K. Russel, B. Tomlinson, S. Yoon, A. Wilson, T. Marrin, et al. (1998). Swamped! Using Plush Toys to Direct Autonomous Animated Characters. ACM SIGGRAPH Enhanced Realities, Orlando.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin, T. & Paradiso, J. (1997). The Digital Baton: a Versatile Performance Instrument. Int. Computer Music Conference, Thessaloniki, Greece, pp. 313-316.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Marrin, T. (1997). Possibilities for the Digital Baton as a General-Purpose Gestural Interface. CHI Conference on Human Factors in Computing Systems, pages 311-312.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peer-Reviewed Posters and Workshops",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2023). Teach Music Theory and Creative Composition concepts through Coding! New Jersey Music Education Association State Conference, Atlantic City, NJ.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. (2021). Human-Centered Musical Design. Joint meeting, Association for Technology in Music Instruction and The College Music Society, Rochester, NY.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. & Pearson, K. (2017). Trenton Makes Music: the Sound of a City. Speech & Audio in the Northeast Workshop, Google NYC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Salgian, A., Agina, L., & T.M. Nakra (2014). Teaching Robots to Conduct: Automatic Extraction of Conducting Info. from Sheet Music. Int. Computer Music Conf., Athens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rahimi, N., Mastro, M., Nakra, T. and B. BuSha (2011). A Low-cost and Unobtrusive System to Measure Emotional Arousal. Biomedical Engineering Society, Hartford, CT.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Warner-Ault, A., Ault, C., Wolz, U., and T. M. Nakra (2011). Language Learning through Kinesthetic Interfaces. Northeast Assoc. for Language Learning Tech., UPenn.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. and C. Ault (2008). WiiConduct – Teaching Classical Music through Interface Design. NJEdge.Net Conference 5.0.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nakra, T.M. & R. McMahan (2007). Student Composers & Sound Designers in the Context of a Game Design Course. Microsoft Academic Days, Game Dev in CS Educ.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Book chapters",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peer-reviewed journal articles",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Peer-Reviewed Conference Papers",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "courses taught at Stevens:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Designing Music for Wellness",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Music Performance: Recital (coordinated private lessons)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Image-Movement-Sound Lab (cross-listed in Art, Music, and IMM)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI & Machine Learning in Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Design Perspectives in IMM",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Live Electronic Music Performance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New Interfaces for Musical Expression",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Conducting Robots (NSF grant funded)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Audio Recording and Production",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Programming in Max",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "courses taught previously (2000-2024):",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Interactive Music Programming",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Audio Signal Processing",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Electronic Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Senior Thesis (IMM)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scoring for Media",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "User-Centered Musical Design",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sound Springs Eternal",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Composing Ambient Soundscapes",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Trenton Makes Music",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Musicianship 1, 2, 3, and 4",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Teresa Nakra",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor of Music & Technology",
+          "main_title": "Teresa Nakra",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "School of Humanities, Arts and Social Sciences",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Morton 110",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168501",
+          "+12012168501"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

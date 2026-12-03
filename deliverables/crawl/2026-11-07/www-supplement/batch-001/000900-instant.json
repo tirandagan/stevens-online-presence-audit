@@ -1,0 +1,83 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "2.0209 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072108-2176-0275-0000-f14c3d000f6b",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "1.9584 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/compsci/diversity"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.141.170",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "broken",
+       "status_code": 200,
+       "location": null,
+       "url": "https://plans.bpcnet.org/StevensInstituteOfTechnology_ComputerScience_DepartmentalBPCPlan.pdf",
+       "size": 107501,
+       "encoded_size": 107501,
+       "total_transfer_size": 107715,
+       "fetch_time": "2026-11-07 21:08:15 +00:00",
+       "fetch_timing": {
+        "duration_time": 1278,
+        "fetch_start": 0,
+        "fetch_end": 0
+       },
+       "cache_control": {
+        "cachable": false,
+        "ttl": 0
+       },
+       "checks": {
+        "no_content_encoding": true,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false
+       },
+       "resource_errors": {
+        "errors": null,
+        "warnings": null
+       },
+       "content_encoding": null,
+       "media_type": "application/pdf",
+       "server": "Apache",
+       "is_resource": false,
+       "last_modified": {
+        "header": "2024-01-17 21:57:48 +00:00",
+        "sitemap": null,
+        "meta_tag": null
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

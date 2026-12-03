@@ -1,0 +1,1662 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0160 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0127 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/smahler",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:31:30 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Assistant Professor",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Biomedical Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "McLean Hall 303",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2021) Weizmann Institute of Science (Optical Physics and Complex System)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (2017) University Paris-Saclay (Physics of Complex System)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (2017) University Paris-Sud (Magister Degree - Fundemental Physics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.S. (2015) Aix Marseille Université (Physics)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "My speckle imaging lab at Stevens concentrates on the intersection of bio-imaging and optics, with focus on how light interacts with biological samples (biophotonics) and interests in engineering, device design, the integration of artificial intelligence, the development of novel light sources, and translational research. Our goal is to develop innovative imaging techniques to visualize dynamic biological processes, such as blood dynamics with applications ranging from neurological diseases to embryonic development. For that, we are using laser speckle imaging.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you are interested in further details of any of my work or just want to connect, feel free to contact me!",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology, Schaefer School of Engineering and Science (SES)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "California Institute of Technology (Caltech), Division of Engineering and Applied Science (EAS)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "• Assistant Professor: 2025-present",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Postdoctoral Research Associate: 2022-2025",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Graduate Curriculum Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Semcer Center for Healthcare Innovation (CHI) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alpha Eta Mu Beta BME Honor Soc Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AHA – American Heart Association Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE – The international society for optics and photonics Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "APS – American Physical Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Optica – The Optical Society of America Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "A compact laser speckle system for longitudinal, non-invasive imaging of the developing chick heart, extraembryonic vasculature, and chorioallantoic membrane (CAM) Z Dong, S Mahler, C Readhead, C Yang",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provisional Patent, submited August 14th, 2026.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Non-invasive laser speckle imaging of extra-embryonic blood vessels",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Z Dong, S Mahler, C Readhead, C Yang",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Compact laser-powered speckle visibility spectroscopy devices",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "S Mahler, YX Huang, C Yang",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Physiological metrics for determining stroke risk",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "YX Huang, S Mahler, C Yang, C Liu",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "US Patent App. 19/056,6222025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Patent App. 18/935,1592025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Patent App. 18/934,954",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Liu, N.; Huang, Y.; Mahler, S.; Yang, C.; Kainerstorfer, J. M.; Buckley, E. M.; Srinivasan, V. J. (2026). Optimized cerebral blood flow measurement in speckle contrast optical spectroscopy via refinement of noise calibration. Clinical and Translational Neurophotonics 2026 (pp. 10). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Houston, J. P.; Su, X. (2026). Automated noninvasive laser speckle imaging of the chick blood vessels and heart rate during antihypertensive drug injection. Imaging, Manipulation, and Analysis of Biomolecules, Cells, and Tissues XXIV (pp. 23). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Wax, A.; Backman, V. (2026). Human scalp and brain blood flow SCOS sensitivities via superficial temporal artery occlusion. Biomedical Light Scattering XVI (pp. 11). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. X.; Mahler, S.; Yang, C.; Baba, J. S.; Coté, G. L. (2025). Correlating stroke risk with noninvasive tracing of brain blood dynamic via a portable speckle contrast optical spectroscopy laser device (Conference Presentation). Optical Diagnostics and Sensing XXV: Toward Point-of-Care Diagnostics (pp. 1). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Huang, Y. X.; Yang, C.; Baba, J. S.; Coté, G. L. (2025). Six-channel laser device for cerebral blood flow and volume measurement with potential application in traumatic brain injury detection (Conference Presentation). Optical Diagnostics and Sensing XXV: Toward Point-of-Care Diagnostics (pp. 3). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Huang, Y. X.; Dickson, M.; Yang, C. (2024). Speckle visibility spectroscopy laser-device for cerebral blood flow measurement. Optica Biophotonics Congress: Biomedical Optics 2024 (Translational, Microscopy, OCT, OTS, BRAIN) (pp. BTu4C.3). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Huang, Y. X.; Yang, C.; Baba, J. S.; Coté, G. L. (2024). An affordable and compact laser device for real-time cerebral blood flow monitoring. Optical Diagnostics and Sensing XXIV: Toward Point-of-Care Diagnostics (pp. 19). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reddy, A. N.; Pal, V.; Mahler, S.; Friesem, A. A.; Davidson, N. (2019). Flat-top laser beams over an extended range. Journal of Physics: Conference Series (1 ed., vol. 1410, pp. 012126).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Liu, Q.; Fu, X.; Zhang, Z.; Forbes, A.; Mahler, S.; Friesem, A.; Davidson, N.; Sheng, Q.; Shi, W.; Yao, J.; Pal, V.; Qiao, Z.; Xie, G.; Fu, S.; Zhang, Z.; Gao, C. Q.; Liu, C.; Liao, J.; He, Z.; Xiao, Q.; Xudong, Z.; Yang, Y.; Xiao, S.; Kivshar, Y. S.; Song, Q.; Han, S.; Wang, Q. J.; Kim, H.; Park, H.; Ma, R.; Gao, C.; Gao, B.; Zhang, Z.; Yang, C.; Bao, C.; Zhang, Y.; Chen, P.; Zhang, Y.; Lu, P.; Yang, Y.; Omatsu, T.; Ren, Y.; Liu, T.; Zhao, C.; Lu, X.; Wang, Z.; Hu, Y.; Shen, Y. (2026). Roadmap on structured light lasers. Journal of Optics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fernandes, M.; Huang, Y. X.; Xu, I.; Saigua, C. N.; Li, J.; Mahler, S. (2026). Noninvasive monitoring of rat brain blood volume during intracerebral injection with SCOS. Opt. Continuum (8 ed., vol. 5, pp. 2745--2757). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Arora, A.; Readhead, C.; Yin, S.; Hari, S. N.; Wang, E.; Moxley, C. I.; Adeboye, A. A.; Dong, Z.; Zhou, H.; Chen, X.; Bronner, M.; Yang, C. (2026). Detection of non-invasive sexing of early chick embryos in intact eggs using laser speckle contrast imaging and deep neural networks. PLOS ONE (6 ed., vol. 21, pp. 1-19). Public Library of Science.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Stroev, N.; Abu Rmilah, M.; Friesem, A.; Davidson, N. (2026). Percolation with coupled lasers: effect of non-linearities on the phase transition. Reports on Progress in Physics (6 ed., vol. 89, pp. 067901). IOP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Readhead, C.; Mahler, S.; Dong, Z.; Sato, Y.; Yang, C.; Bronner, M. E. (2025). Automated non-invasive laser speckle imaging of the chick heart rate and extraembryonic blood vessels and their response to Nifedipine and Amlodipine drugs. Developmental Biology (vol. 519, pp. 46--54). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, N.; Huang, Y. X.; Mahler, S.; Yang, C. (2025). Optimized cerebral blood flow measurement in speckle contrast optical spectroscopy via refinement of noise calibration. Optics Letters (17 ed., vol. 50, pp. 5382--5385). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Huang, Y. X.; Ismagilov, M.; \\'Alvarez-Chou, David; Abedi, A.; Tyszka, J. M.; Lo, Y. T.; Russin, J.; Pantera, R. L.; Liu, C.; others (2025). Portable six-channel laser speckle system for simultaneous measurement of cerebral blood flow and volume with potential applications in characterization of brain injury. Neurophotonics (1 ed., vol. 12, pp. 015003--015003). Society of Photo-Optical Instrumentation Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Bernstein, E.; Gadasi, S.; Arwas, G.; Friesem, A. A.; Davidson, N. (2025). Programmable All-Optical Spin Simulator with Artificial Gauge Fields. Physical Review Letters (8 ed., vol. 135, pp. 083804). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. X.; Mahler, S.; Dickson, M.; Abedi, A.; Lo, Y. T.; Lyden, P. D.; Russin, J.; Liu, C.; Yang, C. (2025). Assessing human scalp and brain blood flow sensitivities via superficial temporal artery occlusion using speckle contrast optical spectroscopy. APL Bioengineering (4 ed., vol. 9, pp. 046106).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Zhou, H.; Watson, M.; Bernadt, C. T.; Lin, S.; Lin, C.; Ritter, J. H.; Wein, A.; Mahler, S.; Rawal, S.; Govindan, R.; others (2024). AI-guided histopathology predicts brain metastasis in lung cancer patients. The Journal of pathology (1 ed., vol. 263, pp. 89--98). John Wiley \\& Sons, Ltd Chichester, UK.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. X.; Mahler, S.; Dickson, M.; Abedi, A.; Tyszka, J. M.; Lo, Y. T.; Russin, J.; Liu, C.; Yang, C. (2024). Compact and cost-effective laser-powered speckle contrast optical spectroscopy fiber-free device for measuring cerebral blood flow. Journal of Biomedical Optics (6 ed., vol. 29, pp. 067001--067001). Society of Photo-Optical Instrumentation Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. X.; Mahler, S.; Abedi, A.; Tyszka, J. M.; Lo, Y. T.; Lyden, P. D.; Russin, J.; Liu, C.; Yang, C. (2024). Correlating stroke risk with non-invasive cerebrovascular perfusion dynamics using a portable speckle contrast optical spectroscopy laser device. Biomedical Optics Express (10 ed., vol. 15, pp. 6083--6097). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dong, Z.; Mahler, S.; Readhead, C.; Chen, X.; Dickson, M.; Bronner, M.; Yang, C. (2024). Non-invasive laser speckle contrast imaging (LSCI) of extra-embryonic blood vessels in intact avian eggs at early developmental stages. Biomedical Optics Express (8 ed., vol. 15, pp. 4605).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Huang, Y. X.; Liang, M.; Avalos, A.; Tyszka, J. M.; Mertz, J.; Yang, C. (2023). Assessing depth sensitivity in laser interferometry speckle visibility spectroscopy (iSVS) through source-to-detector distance variation and cerebral blood flow monitoring in humans and rabbits. Biomedical Optics Express (9 ed., vol. 14, pp. 4964--4978). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Huang, Y. X.; Mahler, S.; Mertz, J.; Yang, C. (2023). Interferometric speckle visibility spectroscopy (iSVS) for measuring decorrelation time and dynamics of moving samples with enhanced signal-to-noise ratio and relaxed reference requirements. Optics Express (19 ed., vol. 31, pp. 31253--31266). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eliezer, Y.; Mahler, S.; Friesem, A. A.; Cao, H.; Davidson, N. (2022). Controlling nonlinear interaction in a many-mode laser by tuning disorder. Physical review letters (14 ed., vol. 128, pp. 143901). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar Reddy, A. N.; Mahler, S.; Goldring, A.; Pal, V.; Friesem, A. A.; Davidson, N. (2022). Phase locking of lasers with Gaussian coupling. Optics express (2 ed., vol. 30, pp. 1114--1129). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chriki, R.; Mahler, S.; Tradonsky, C.; Friesem, A. A.; Davidson, N. (2022). Real-time full-field imaging through scattering media by all-optical feedback. Physical Review A (3 ed., vol. 105, pp. 033527). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Davidson, N.; Mahler, S.; Friesem, A.; Forbes, A. (2022). Complex-Light Lasers. Optics and Photonics News (5 ed., vol. 33, pp. 26). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tradonsky, C.; Mahler, S.; Cai, G.; Pal, V.; Chriki, R.; Friesem, A. A.; Davidson, N. (2021). High-resolution digital spatial control of a highly multimode laser. Optica (6 ed., vol. 8, pp. 880--884). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Piccardo, M.; Ginis, V.; Forbes, A.; Mahler, S.; Friesem, A. A.; Davidson, N.; Ren, H.; Dorrah, A. H.; Capasso, F.; Dullo, F. T.; others (2021). Roadmap on multimode light shaping. Journal of Optics (1 ed., vol. 24, pp. 013001). IOP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Eliezer, Y.; Y\\ilmaz, Hasan; Friesem, A. A.; Davidson, N.; Cao, H. (2020). Fast laser speckle suppression with an intracavity diffuser. Nanophotonics (1 ed., vol. 10, pp. 129--136). De Gruyter.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Goh, M. L.; Tradonsky, C.; Friesem, A. A.; Davidson, N. (2020). Improved phase locking of laser arrays with nonlinear coupling. Physical Review Letters (13 ed., vol. 124, pp. 133901). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pal, V.; Mahler, S.; Tradonsky, C.; Friesem, A. A.; Davidson, N. (2020). Rapid fair sampling of the XY spin Hamiltonian with a laser simulator. Physical Review Research (3 ed., vol. 2, pp. 033008). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Tradonsky, C.; Chriki, R.; Friesem, A. A.; Davidson, N. (2019). Coupling of laser arrays with intracavity elements in the far-field. OSA continuum (6 ed., vol. 2, pp. 2077--2084). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahler, S.; Pal, V.; Tradonsky, C.; Chriki, R.; Friesem, A. A.; Davidson, N. (2019). Dynamics of dissipative topological defects in coupled phase oscillators. Journal of Physics B: Atomic, Molecular and Optical Physics (20 ed., vol. 52, pp. 205401). IOP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chriki, R.; Mahler, S.; Tradonsky, C.; Pal, V.; Friesem, A. A.; Davidson, N. (2018). Spatiotemporal supermodes: Rapid reduction of spatial coherence in highly multimode lasers. Physical Review A (2 ed., vol. 98, pp. 023812). APS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kamsap, M. R.; Champenois, C.; Pedregosa-Gutierrez, J.; Mahler, S.; Houssin, M.; Knoop, M. (2017). Experimental demonstration of an efficient number diagnostic for long ion chains. Physical Review A (1 ed., vol. 95, pp. 013413). APS.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f.",
+            "url": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f",
+            "urls": [
+             {
+              "url": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f",
+              "anchor_text": "http://iopscience.iop.org/article/10.1088/2040-8986/ae9f6f"
+             }
+            ]
+           },
+           {
+            "text": "https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2745.",
+            "url": "https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2745",
+            "urls": [
+             {
+              "url": "https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2745",
+              "anchor_text": "https://opg.optica.org/optcon/abstract.cfm?URI=optcon-5-8-2745"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Simon Mahler",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Simon Mahler",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

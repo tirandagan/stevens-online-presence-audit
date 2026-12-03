@@ -1,0 +1,2322 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0656 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0597 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/eyang",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:32:38 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Professor",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Carnegie Laboratory 206",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8315",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Other (2000) Caltech Postdoc at JPL (MEMS)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Other (1998) JSPS Postdoc Fellow at The University of Tokyo (MEMS)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. (1996) Ajou University (MEMS/Electrical Engineering)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "We advance the fields of nanotechnology through targeted research with an emphasis on 0D, 1D and 2D materials. We aim to make meaningful contributions to these areas, fostering innovation and shaping future solutions. We are currently investigating the underlying mechanisms and novel phenomena governing the behavior of nanomaterials toward spintronics and bioelectronics.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Professor, Mechanical Eng., Stevens Inst. Technology 2014-Current, Mechanical Eng., Stevens Inst. Technology 2006-2012",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Senior Member of Eng. Staff, NASA Jet Propulsion Laboratory 2003-2006",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Member of Eng. Staff, NASA Jet Propulsion Laboratory 2001-2003",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Visiting Professor, Physics Dept., Kyunghee University (2023)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Visiting Scholar, Electrical Eng., Columbia University (2014)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Associate Professor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Editor-in-Chief, IEEE Sensors Reviews (2026 - current), Synthesis, Modeling and Characterization of Two-Dimensional Materials and Their Heterostructures, Micro and Nano Technologies, Elsevier, 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Founding Chair, IEEE Nanotechnology Council (NTC) North Jersey Chapter (2022 - current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NAI Fellows Advisory Committee, National Academy of Inventors (2019-current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selection Committee, IEEE Sensors Council Technical Achievement Award (2021)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Sensors Journal (2008-current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME Journal of Electrochemical Energy Conversion and Storage (2018-2021)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nanoscience and Nanotechnology Letters (2010-2016)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editorial Board Member Scientific Reviews (2026-current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lead Guest Editor, NANOSO, Special Issue on 1D and 2D Materials – Modeling, Fabrication and Characterization, published in Dec 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Guest Editor, Nanoscience and Nanotechnology Letters, Special Issue on Nanoscale Materials, Structures and Devices for Sensors and Systems Applications, published in July 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Director, Micro Device Laboratory at Stevens Inst. Technology (2007-2014)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Advisor, National Research Council (2002-2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Technical Monitor for NASA SBIR projects (2001-2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Division Past Chair, ASME MEMS Division (2014-2015)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Division Chair, ASME MEMS Division (2012-2014)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Division Vice-Chair, ASME MEMS Division (2011-2012)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Member of Executive Committee, ASME MEMS Division (2009-2015)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee Chair, Program and Editorial Committee, ASME MEMS Division, 2009, 2010, 2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Standing Member, Executive Committee, ASME MEMS Division 2009, 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Track Chair, Micro and Nano Systems Track, ASME International Mechanical Engineering Congress and Exposition (IMECE) 2009, 2010, 2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(Nano and Micro Systems at the ASME International Mechanical Engineering Congress and Exposition consisted of approximately 50 sessions and over 250 presentations related to advances in Nano and Micro Systems.)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Track Co-Chair, Micro and Nano Systems Track in IMECE 2012",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Track Co-Chair ; Nanoengineering for Biology and Medicine Track in IMECE 2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Committee Member, ASME Society-Wide Micro/Nano Technology Forum, 2008-2012",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE Defense and Security Symposium (MEMS and Nanotechnology), Orlando, Florida, USA, March 2008-2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Sensors Conference, Atlanta, Georgia, USA, Oct. 2007; Daegu, Korea, Oct. 2006; Irvine, CA, Oct. 2005; Vienna, Austria, Oct. 2004",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE MEMS/MOEMS Components and Their Applications Conference, San Jose, California, USA, January 2003-2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Metro Area MEMS/NEMS workshop, July 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Micro and Nano Devices Symposium, Miniaturization for Space, ASME International Mechanical Engineering Congress and Exposition, Vancouver, Canada, Nov. 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Micro and Nano Devices Symposium, ASME International Mechanical Engineering Congress and Exposition, 2006-2009",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Metro Area MEMS/NEMS workshop, July 2007",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Co-Organizer, Micro and Nano Devices Topic, MEMS Division, ASME International Mechanical Engineering Congress and Exposition, Orlando, FL, Nov. 2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Session Chair and Organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE Defense and Security Symposium (MEMS and Nanotechnology), Orlando, Florida, USA, March 2007-2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME International Mechanical Engineering Congress and Exposition, Orlando, FL, Nov. 2009; Boston, MA, Nov. 2008; Seattle, Washington, Nov. 2007; Chicago, IL, Nov. 2006; Orlando, FL, Nov. 2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Sensors Conference, Daegu, Korea, Oct. 2006; Irvine, CA, Oct. 2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPIE MEMS/MOEMS Components and Their Applications Conference, San Jose, California, USA, Jan. 2004-2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advisory Board, Lab-on-a-Chip & Microarray World Congress",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reviewed MEMS mirror array technologies developed for NASA’s Multi-Object Spectrometer project for the James Webb Space Telescope.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Developed and led the MEMS-based actuator thrust supported by the National Reconnaissance Office, NASA Code R Enabling Technology Program, and DARPA to develop MEMS deformable mirrors, microvalves, and microactuators at NASA/JPL.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journals (Alphabetical order) - ACS NANO, Accounts of Chemical Research, ACS Applied Materials and Interfaces, ACS Photonics, Advanced Materials, Advanced Functional Materials, Analytical Chemistry, Analyst, Applied Physics Letters, ASME Journal of Dynamic Systems, Measurement and Control, BioNanoScience, Carbon, Chemistry of Materials, Electroanalysis, IEEE Sensors Journal, IEEE/ASME Journal of Microelectromechanical Systems, IEEE/ASME Transactions on Mechatronics, IEEE EDS Electron Device Letters, IEEE Trans. Control Systems Technology, IEEE Trans. Electron Devices, IEEE Trans. Nanotechnology, International Journal of Optomechatronics, JACS, Journal of Abrasive Technology, Journal of Applied Physics, Journal of Colloidal and Interfacial Science, Journal of Composite Materials, Journal of Intelligent Material Systems and Structures, Journal of Material Science, Journal of Materials Chemistry C, Journal of Magnetism and Magnetic Materials, Journal of Mechanical Science and Technology, Journal of Micromechanics and Microengineering, Journal of Micro/Nanolithography, MEMS, and MOEMS (JM3), Journal of Nanoengineering and Nanosystems, Journal of Optics A: Pure and Applied Optics, Journal of Physics: Condensed Matter, Journal of Physics D: Applied Physics, Journal of Physical Chemistry, Journal of Sensors and Materials, Journal of Thermal Engineering, The Journal of the Electrochemical Society, Journal of the American Chemical Society, Lab Chip, Langmuir, Materials, Material Express, Materials Today, Materials, Chemistry and Physics, Measurement Science and Technology, Micro and Nano Systems Letters, Microelectronic Engineering, Microfluidics and Nanofluidics, Micromachines, Micromechatronics, Nano Letters, Nano Research, Nanoscale, Nanoscale Research Letters, Nanoscience and Nanotechnology Letters, Nanotechnology, Nature Nanotechnology, Nature Communications, Nature Synthesis, Optics Communications, Physical Chemistry Chemical Physics, Polymer Chemistry, RSC Advances, Science Advances, Scientific Reports, Sensors, Sensors and Actuators A, Sensors and Actuators B, Sensors and Materials, Small, Smart Mater. Struct., Thin Solid Films, 2D Materials",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Swiss National Science Foundation, NSF Advanced Manufacturing, DOE BES (Division of Materials Sciences and Engineering), NSF Major Research Instruments, CASIS, Research Opportunities for International Space Station Utilization, Maryland Industrial Partnerships Program (MIPS), DOE BES (Division of Materials Sciences and Engineering, Physical Behavior of Materials), Israeli Ministry of Science and Technology, NSF DMR EPM, Israeli Ministry of Science, Technology and Space, Memorial Sloan Kettering Cancer Center, NSF DMR, February ACS Petroleum Research Fund, NSF CAREER, NSF EPSCoR, DOE EPSCoR, NTU of the Tier 1 Grant, NSF SBIR Panel, NSF Nanomanufacturing Panel, NSF Scalable Nanomanufacturing Panel, NSF Major Research Instruments Panel, NSF International Research Experience for Students (IRES) Program, Army Research Office, National Project Competition in Antarctic Science (Chile), NSF CAREER Panel, Micro and Nano Systems (IHCS), Center for Functional Nanomaterials, NSF CAREER Panel, Chemical and Biological Separations, Cooperative Grants Program (CGP)-A of the U.S. Civilian Research and Development Foundation (CRDF), NASA SBIR Phase I and II, JPL Research and Technology Development, Ireland Science Foundation",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Micromachines (2019-2024)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scientific Reports (2016-current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Elsevier NANOSO (2017-2019)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Technical Program Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Workshop/Symposia Organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Proposals -",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ME Award Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University Committee on Promotion and Tenure Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME Department Nomination Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institute Promotion and Tenure Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME Department Research Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for Associate Dean of Research Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Search Committee for ME Department Chair Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Co-Director, Center for Distributed Quantum Computing Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institute Tenure and Promotion Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Summer Task Force on Doctoral Experience Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research and Entrepreneurship Committee Chair",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research and Entrepreneurship Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Faculty Academic Entrepreneurship Task Force Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mechanical Engineering Research Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate Promotions Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mechanical Engineering Communications Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "IEEE Sensors Reviews Editor-in-Chief",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Academy of Inventors NAI Fellows Advisory Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scientific Reports Editorial Board",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Sensors Journal Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scientific Reviews Editorial Board",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASME Journal of Electrochemical Energy Conversion and Storage Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Elsevier NANOSO Editorial Board Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Micromachines Associate Editor",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Fellow, National Academy of Inventors (2018) of IEEE Nanotechnology Council (2025-current)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Distinguished Lecturer of IEEE Sensors Council (2023-2025)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Technical Achievement Award (2020), IEEE Sensors Council American Society of Mechanical Engineers (2019)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": ", (2023), Stevens Inst. Technology (2018), Stevens Inst. Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Master of Engineering Honoris Causa",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Jess H. Davis Memorial Award for Research Excellence",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lew Allen Award for Excellence (2004), NASA JPL NASA ICB Space Act Award (2005), NASA JPL (2003), NASA JPL (2003), NASA JPL (2001), NASA JPL (2001-2008), NASA JPL",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA ICB Space Act Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Class 1 NASA Tech Brief Awards ( 28 awards).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JSPS Postdoctoral Fellowship (1996-1998), Japan Society for the Promotion of Science (The University of Tokyo, Japan)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Summa Cum Laude Honor (1990), Ajou University, Korea",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Distinguished Lecturer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Level C Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Level B Bonus Award",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "National Academy of Inventors Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASEE – American Society for Engineering Education Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New York Academy of Science Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "ASME Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Senior member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "APS Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MRS Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AVS Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "US Army-CCDC-AC, 2D Material-based Extraordinary Magnetoresistance (EMR) Sensors, PI, P26-0059-SubP04 (2025~ 2026)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army- DEVCOM, Quantum & Artificial Intelligence Technologies for Next Generation Armament Systems, co-PI, ACC-New Jersey under Contract No. W15QKN-18-D-0040 (2023-2025)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army- DEVCOM, Graphene Rings for Atomically Thin Matter-Wave Interferometer, PI, HQ003419D0003; DO HQ003421F0515 (2021~ 2023) : Advanced Materials for Quantum Sensing (under Quantum Technologies for Armament Systems), co-PI, under #: W15QKN-18-D-0040 (2021~ 2023)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army, Material Development and Nanofabrication of Graphene Structures, PI (2020-2021), Sensor Development for Precision Munitions, (2019-2020)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, I-Corps™: Flexible and Stretchy Electronic Skin Sensor, PI (2019-2020) (IIP-1933645)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SPRINT/Quantum Seedling Grant, Integration of 2D Crystals toward Photonic Computing (2019)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACS PRF, Rejuvenating Conjugated Polymer Membranes for Oily Water Treatment: PI, (with Choi) (2016~2019) (PRF# 56455-ND5)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, MRI: Acquisition of Cryogen-free Low-temperature Scanning-probe Spectroscopy System for Nanophotonic and Nanoelectronic Device Characterization, co-PI (PI: Strauf) (2015~2017) (ECCS-1531237)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AFOSR : Wavelength-Tunable IR Detector based on Suspended Bilayer Graphene Micro Ribbons: PI, (with Strauf) (2012~2015) (FA9550-12-1-0326)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, Tunable Wetting on Smart Polymers for Ultra-Low Voltage Digital Microfluidics, PI, (with Choi) (2012~2015) (ECCS-1202269)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, Bandgap-Tunable Graphene Nanoribbons for High Speed, Ultra-Wide-Band Photodetectors, PI (with Strauf), (2011~2015) (ECCS-1104870)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, NUE: Nanotechnology EXposure for Undergraduate Students (NUE-NEXUS), PI (with Fisher, Choi, Besser, and Sheppard), (2011~2015) (EEC-1138244)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AFOSR, DURIP: Instrumentation for Atomic Lattice Imaging of Graphitic Materials for Advanced Nanoelectronics and Nanosensing Systems, PI (2011~2013) (FA9550-11-1-0272)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, MRI: Acquisition of a Nanoimprint Lithography System for Nanoscience Research and Education based on Low-Dimensional Materials, PI (with Choi, Strauf, Cappelleri and Besser), (2011~2012) (ECCS-1040007)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA GSFC IRA D, Ultra-Low Leak Rate Piezoelectrically Actuated Microvalves for Controlled Sampling by Mass Spectrometers, Stevens PI (PI: Manuel Balvin, NASA Goddard Space Flight Center)(2010~2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA GSFC IRAD, Graphene as Transparent Conductive Electrodes for High-Density Focal Plane Assemblies, Stevens PI (PI: Mary Li, NASA Goddard Space Flight Center)(2010~2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Arm y ARDEC, Carbon-based Electron Wave Interferometer for Chip-Scale Gyroscopes for Guided, Gun Launched Munitions and Missiles, PI (with Strauf and Search) (2009~2011) (W15QKN-05-D-0011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army ARDEC, MicroSystems for Energy Harvesting, Co-PI (PI: Manoochehri) (2010~2011).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF, MRI: Acquisition of an Inductively Coupled Plasma (ICP) Etching System for Nano/Micro Device Fabrication: Co-PI (PI: Yong Shi) (2008~2010) (ECCS-0821606)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA SBIR Phase II, Micromachined Piezoelectric Multi-layer Actuators for Cryogenic Adaptive Optics: Stevens PI, (PI: Xiaoning Jiang, TRS Technologies) (2009~2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AFOSR, Ultra-High-Speed Single-Electron Memory Devices based on Carbon Nanotube Quantum Dots: PI, (2008~2011) (FA9550-08-1-0134)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA SBIR Phase I, Micromachined Piezoelectric Multi-layer Actuators for Cryogenic Adaptive Optics: Stevens PI, (PI: Xiaoning Jiang, TRS Technologies) (2008~2008) (NASA Contract No. NNX09CA83C)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DARPA TTO, Large Aperture Space Surveillance (Optical) (LASSO) Phase I, BAA04-36: In-space Optics Manufacturing and Precision Deployment for Large Aperture Space Surveillance, Co-PI (PI: John Hong) (2005)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Spontaneous Concept s, Director's Research and Development Fund: Piezoelectric Nanowire Resonator Sensor Arrays for Biochemical Detection, PI (2005~2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Research and Technology Development, Cryogenic, Large-Travel, Latching-Type Microactuator for Re-Configurable, Ultra-Large, Ultra-Lightweight Space Telescopes, PI (2004~2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Reconnaissance Office, Director’s Innovation Initiatives, Title: Miniaturized, Lightweight, Latching-Type Inchworm Actuator for Active Shape Correction of Ultra-Large Space Telescope Mirrors, PI (2004~2005)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA NRA, Astrobiology Science, and Technology Instrument Development, Bio/Nano Technology Program: Ultra-small Force-Detected Nuclear Magnetic Resonance Spectrometer system for Biological/Astrobiological Investigations, Co-PI (PI: Thomas George) (2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Physical Optics Corporation, Fabrication of Membrane Arrays for Differencing Electrostatic Optical Sensors, PI (2004~2005)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Spontaneous Concepts, Research and Technology Development: Inchworm Actuator for Future Ultra-Large Space Telescopes, PI (2004~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Reconnaissance Offic e, Title: Vertical Inchworm Microactuator, PI (2003~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA Code R Enabling Concepts and Technologies, Integrated Piezoelectric MEMS Microvalve for LCAM, PI (2003~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Reconnaissance Office, Director’s Innovation Initiatives: Deployment and Shape Control for Configurable Large Aperture Telescopes, PI (2003~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Spontaneous Concepts, Director's Research and Development Fund: Wireless IOP sensor, Co-PI (PI: Wolfgang Fink) (2003~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Caltech President Funding, Wireless IOP sensor, Co-PI (PI: Wolfgang Fink) (2003~2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IOCC, Assessment and Preliminary Design of MEMS-actuated Optical Waveguide Device, PI (2003)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Director's Research and Development Fund, Large-Stroke, Large-Area, Continuous Membrane MEMS Deformable Mirror for Ultra-Large, Ultra-Lightweight Telescopes, PI (2002~2005)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA Code R Enabling Concepts and Technologie s, Integrated Piezoelectric MEMS Microvalve for Microspacecraft Test Bed, PI (2002~2003)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "JPL Director's Research and Development Fund, Membrane Transfer Technology for Continuous Membrane Deformable Mirrors, PI (2001~2002)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NSF Center for Adaptive Optics, Development of the Fabrication Process for Deformable Mirrors, PI (2001~2002)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA Gossamer Space Telescope Technology NRA, Advanced Segmented Silicon Space Telescope, Co-PI (PI: Richard Dekany) (2001~2002)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Xinetics, Mirror Wafer Transfer Process, PI (2001~2002)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA Cross Enterprise Technology Development Program, MEMS Microvalve for Space Applications, PI (2000~2002)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NASA Cross Enterprise Technology Development Progra m, Thin-film PZT Microactuators, PI (2000~2002)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Total: ~ $12M (PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army- DEVCOM",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "US Army PI",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "19. S. Bhawsar and E. H. Yang, “OpticalGPT for 2D Materials,” Provisional Patent App. 63/992,459",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18. S. Chen, Z. Tang, M. Fang and E. H. Yang, “Spin-orbit torque switching toward magnetoresistive random-access memory based on two-dimensional dilute magnetic semiconductors,” US 63/775,453",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17. S. Fu, K. Kang and E. H. Yang, “ i n situ Doping of Metal Atoms into TMDs - 2D Dilute Magnetic Semiconductors at Room Temperature,” US 20230290636A1",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16. E. H. Yang, R. Besser, J. Xu, W. Xu, B. Englot, and C.-H. Choi “ in situ Oil Cleanup and Recovery Using Smart Polymer Integrated Surface Vessels,” US 12,221,363",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15. J. Xu, W. Xu, B. Englot, C.-H. Choi, and E. H. Yang, “ in situ Oil Cleanup and Recovery Using Smart Polymer Integrated Surface Vessels,” US 12,054,406",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14. R. Zhang, J. Ding and E. H. Yang, “Stretchable Supercapacitors with Vertically-Aligned Embedded Carbon Nanotubes,” US 11,961,669",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13. R. Zhang and E. H. Yang, “VACNT-based Flexible Electronics for Sensing and Capacitance Applications,” US 11,541,648",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12. X. Wang, K. Kang, S. Chen, G. Hader and E. H. Yang, “Location-Specific Growth and Transfer of Single-Crystalline TMD Monolayer Arrays,” US 10,889,914",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11. Y. Kim, K. Kumar, F. Fisher, and E. H. Yang, “Popcorn-like Growth of Graphene-Carbon Nanotubes Multi-stack Hybrid for Energy Storage Applications,” US 9,738,526",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. K. Kang and E. H. Yang, “Direct and Pre-patterned Synthesis of 2-Dimensional Heterostructures,” US 9,640,391",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. V. Patil, Y. Kim, K. Kumar and E. H. Yang, “High-Throughput Graphene Printing and Selective Transfer Using a Localized Laser Heating Technique,” US 9,573,814",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. V. Patil, S. Strauf and E. H. Yang, “Active Bandgap Tuning of Materials for Tunable Photodetection Applications,” US 8,878,120",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. E. H. Yang, “A PZT Unimorph based, High Stroke MEMS Deformable Mirror with Continuous Membrane and Methods of Making the Same,” US 7,336,412",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. E. H. Yang, “Wafer Level Transfer of Membranes with Gas-Phase Etching and Wet Etching Methods,” US 7,268,081",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. W. Fink, E. H. Yang, C. Lee, M. Humayun, and G. Y. Fujii, “Optically Powered and Optically Data-Transmitting Wireless Intraocular Pressure Sensor Device,” US 7,131,945",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. E. H. Yang and D. Wiberg, “A Wafer-Level Transfer of Membranes in Semiconductor Processing,” US 6,777,312",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Y. -T. Tsai, C.-H. Choi, and E. H. Yang, “Marangoni Stress-Driven Droplet Manipulation on Smart Polymers for Ultra-Low Voltage Digital Microfluidics,\" Patent application number: 13/434082",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. K. Kumar and E. H. Yang, “A High-throughput Local Oxidation Patterning Process,” Patent application number: 12/732518",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. C. P. Search, S. Strauf and E. H. Yang, “Phase Coherent Solid-State Electron Gyroscope Array,” Patent application number: 12/908419",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Published over a hundred twenty journal papers, two hundred fifty refereed conference papers and presentations, with over a hundred forty keynote/invited talks at conferences, workshops and university seminars. Published 2 books (one textbook).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- E. H. Yang, “Introduction to Nanotechnology and Quantum Phenomena,” Kendal Hunt Publishing, 2023, 1 st Edition (ISBN 9798385134748)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- E. H. Yang ( Editor-in-Chief ), J. Ding, G. Hader, and D. Datta, “Synthesis, Modeling and Characterization of Two-Dimensional Materials and Their Heterostructures,” Elsevier, 2020, 1 st Edition (ISBN 9780128184752)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- S. Fu, K. N. Kang, K. Shayan, A. Yoshimura, S. Dadras, X. Wang, L. H. Zhang, A. Jindal, X. Li, S. Chen, A. Pasupathy, N. Vamivakas, V. Meunier, S. Strauf and E. H. Yang, “Enabling Room Temperature Ferromagnetism in Monolayer MoS 2 via in Situ Iron-Doping,” Nature Communications, 11, 2034 (2020)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- K. Kang, K. Godin, Y. D. Kim, S. Fu, W. Jang, J. Hone and E. H. Yang “Graphene-Assisted Anti-Oxidation of Tungsten Disulfide Monolayers: Substrate and Electric Field Effect,” Advanced Materials, 18, 1603898 (2017) Cover Article",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- S. S. Mohajerani, A. Noual, Y. Ma, D. Koneru, P. Kumar, Y. Tang, L. Xiao, S. Chen, Y. Liu, J. Hone, E. H. Yang, and S. Strauf, “Acoustic Manipulation of Deterministic Quantum Emitters in WSe 2,” ACS NANO, 19(28), 25851 (2025)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- H. Mustafa, C. Nnokwe, G. Ye, M. Fang, S. Chaudhary, J.-A. Yan, K.-M. Law, A. Stollenwerk, P. M. Shand, E. H. Yang, G. A. Fiete, R. He and W. Jin, “Origin of Large Effective Phonon Magnetic Moments in Monolayer MoS 2,” ACS NANO, 19(11), 11241 (2025)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- S. Chen, C. Tang, M. Fang, Z. Tang, R. Sun, X. Zhang, L. Xiao, N. Liu, Y. Zhang, A. S. Sarkar, D. Sun, S. Strauf, and E. H. Yang, “ Magnetic Switching in Monolayer 2D Diluted Magnetic Semiconductors via Spin-to- Spin Conversion,” Advanced Functional Materials (2025)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- M. Belgiarbekov, K. Sasaki, O. Sul, E. H. Yang, and S. Strauf, “Optical Control of Edge Chirality in Graphene,” Nano Letters, 11, 4874 (2011) - M. Belgiarbekov, O. Sul, J. Santanello, N. Ai, X. Zhang, E. H. Yang, and S. Strauf, “Localized States and Resultant Band Bending in Graphene Antidot Superlattices,” 11(3), 1254 (2011)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- C. Lee, E. H. Yang, N.V. Myung, and T. George, “A Nanochannel Fabrication Technology without Nanolithography,” Nano Letters, 3(10), 1339 (2003).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Selected Journals:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nano Letters,",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ENGR 211 : Engineering Statics : Intro to Nanotechnology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME 581 : Introduction to Bio Micro Electro Mechanical Systems",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NANO 325 : Introduction to Nanofabrication and Characterization",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NANO 600 : Nanoscale Science and Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME 681 : Applications of Advanced Micro/Nano Materials, Structures, and Devices",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "NANO 200",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ME 483 : Control Systems",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Eui-Hyeok Yang",
+          "main_title": "Eui-Hyeok Yang",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165597",
+          "+12012165597"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

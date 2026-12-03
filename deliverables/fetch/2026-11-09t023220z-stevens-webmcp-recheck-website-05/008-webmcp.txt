@@ -1,0 +1,311 @@
+Skip to main content
+Docs
+Case studies
+Blog
+New in Chrome
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Nederlands
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어
+Docs
+Chrome DevTools
+DevTools
+Get started
+AI assistance
+Panels
+Settings
+Accessibility
+For agents
+Docs
+More
+DevTools
+Get started
+AI assistance
+More
+Panels
+More
+Settings
+Accessibility
+For agents
+Case studies
+Blog
+New in Chrome
+Elements
+Overview
+DOM
+View and change the DOM
+View properties of DOM objects
+Badges reference
+CSS
+View and change CSS
+Find invalid, overridden, inactive, and other CSS
+Inspect and debug with the Color Picker
+Inspect grid layouts
+Inspect and debug flexbox layouts
+Inspect and debug container queries
+Feature reference
+Console
+Overview
+Understand errors and warnings with console insights
+Log messages
+Run JavaScript
+Watch JavaScript in real-time
+Format and style messages
+Feature reference
+API reference
+Utilities API reference
+Sources
+Overview
+Debug JavaScript
+Pause your code with breakpoints
+Run snippets of JavaScript
+Debug original code instead of deployed with source maps
+ignoreList source map extension
+Set up workspaces to save changes to source files
+Override web content and HTTP response headers locally
+JavaScript debugging reference
+Debug C/C++ WebAssembly
+Network
+Overview
+Inspect network activity
+Features reference
+View page resources
+Performance
+Overview
+Analyze runtime performance
+Annotate and share your performance findings
+Features reference
+Timeline event reference
+Analyze CSS selector performance
+Profile Node.js performance
+Customize your performance data with extensibility API
+Get actionable insights on your website's performance
+Save performance traces
+Lighthouse
+Optimize web speed
+Memory
+Overview
+Memory terminology
+Fix memory problems
+Record heap snapshots
+Allocation Profiler tool
+Application
+Overview
+Debug Progressive Web Apps
+View and edit
+Local storage
+Session storage
+Extension storage
+IndexedDB data
+Web SQL data
+View, add, edit, and delete cookies
+View cache data
+Test back/forward caching
+Debugging speculation rules
+Debug WebMCP tools
+Debug background services
+View frame details
+View Application Cache data
+Recorder
+Overview
+Record, replay, and measure user flows
+Features reference
+Customize the Recorder with extensions
+Rendering
+Overview
+Discover issues with rendering performance
+Emulate CSS media features
+Apply rendering effects
+More panels
+Inspect and debug saved addresses with the Autofill panel
+Understand security issues with the Security panel
+Emulate device sensors with the Sensors panel
+View WebAudio API metrics with the WebAudio panel
+Emulate authenticators with the WebAuthn panel
+Inspect and modify animations with the Animations panel
+Track changes to HTML, CSS, and JavaScript with the Changes panel
+Find and analyze unused code with the Coverage panel
+View and manually load source maps with the Developer Resources panel
+Identify potential CSS improvements with the CSS Overview panel
+Find and fix problems with the Issues panel
+Analyze the layers of your website with the Layers panel
+Debug media players with the Media panel
+Inspect ArrayBuffer, TypedArray, DataView or Wasm memory with the Memory inspector panel
+Override the user agent string with the Network conditions panel
+Selectively block or throttle resources with the Request Conditions panel
+Analyze runtime performance in real-time with the Performance monitor panel
+View and send CDP requests with the Protocol monitor panel
+View source files while having access to other tools with the Quick source panel
+What's new
+Remote debugging
+Remote debug Android devices
+Access local servers and Chrome instances with port forwarding
+Remote debugging WebViews
+Accessibility
+Features reference
+Contrast and readability
+Track elements focus
+Navigate DevTools with assistive technology
+Settings
+Overview
+All settings
+Preferences
+Workspace
+AI innovations
+Experiments
+Ignore list
+Devices
+Throttling
+Locations
+Shortcuts
+Resources
+Engineering blog
+Home
+Docs
+Chrome DevTools
+Panels
+Debug WebMCP tools
+Use the WebMCP panel in Chrome DevTools to inspect, debug, and test the
+client-side AI tools your website exposes to AI agents. The panel provides full
+end-to-end visibility into the tool lifecycle, including registration, schema
+validation, and invocation history.
+Open the WebMCP pane
+The WebMCP pane is located within the
+Application panel. To open it, follow these
+steps:
+Open Chrome DevTools on a page that uses WebMCP
+tools.
+Click the Application tab.
+In the top level of the sidebar, select the WebMCP pane.
+The DevTools Application panel with the WebMCP pane selected in
+the Application sidebar.
+Interface overview
+The WebMCP panel uses a dual-pane layout to help you manage and monitor your
+tools:
+Invoked Tools: A chronological log of interactions between the AI agent
+and the page.
+Available Tools: A live list of all WebMCP tools detected on the active
+tab.
+Available tools
+The Available tools section displays the tool names and descriptions as they
+appear to the AI agent. It also includes an invocation counter for each
+tool, which shows how many times a tool was called during the current session.
+Tip: The status icons in the invocation counter are clickable. Clicking a status
+icon filters the Invoked Tools list to show only the calls with that specific
+status.
+The Available Tools list showing the invocation counter with
+clickable status icons for filtering.
+Invoked tools
+The Invoked tools log provides a persistent record of tool interactions.
+When you select an entry in the log, you can inspect the following details:
+Status: The result of the invocation (Completed, Canceled, In Progress,
+or Error.)
+Input: The exact parameters the agent predicted and sent to the tool.
+Output: The return value or error message provided by the tool.
+Filter the log
+Use the Filter bar to narrow down the list of invoked tools based on the
+following criteria:
+Name or description: Enter text to find tools matching a specific name
+or purpose.
+Status type: Filter calls by their current state, such as Completed,
+Error, Cancelled, or In Progress.
+Tool type: Select to filter Declarative tools defined in HTML and
+Imperative tools defined in JavaScript. To see all tool types, ensure
+neither filter is active.
+Test tools manually
+You can bypass the AI agent's decision logic to test your tool's reliability
+independently. This is useful for verifying function logic without waiting for a
+specific agent prompt.
+In the Available Tools list, click the tool you want to test.
+Alternatively, in the Invoked Tools log, hover over a tool to reveal the
+Play (➜) icon and click it. The manual test area opens.
+Note: If you select the tool from the Available tools list, the parameters
+in the manual test area are empty. Otherwise, if you select an invoked tool,
+the manual test area opens with the parameters from that session already
+pre-populated.
+In the manual test area, enter or adjust parameters in the input fields.
+Click Run tool.
+Hovering over an item in the Invoked Tools list to reveal the
+Play icon and opening the pre-populated manual test area.
+Troubleshoot integration issues
+The WebMCP panel helps you diagnose common integration failures:
+Schema violations: The output pane displays error messages if the tool
+parameters or return values don't match the defined schema.
+Agent rejection: Check the invocation counter in the Available Tools
+list to see if the agent ever considered your tool for a given prompt.
+Automation and agents
+WebMCP is designed for the agentic web, where AI agents can discover and
+interact with your site's tools. For agent-assisted development, the Chrome
+DevTools for agents
+project provides a specialized interface that uses this protocol to help AI
+agents test and use your WebMCP tools.
+Command-line flags
+The WebMCP tools in Chrome DevTools for agents (list_webmcp_tools and
+execute_webmcp_tool) are turned off by default. To enable them, add the
+--categoryExperimentalWebmcp flag to your server arguments:
+"args": ["chrome-devtools-mcp@latest", "--categoryExperimentalWebmcp"]
+For more options, see
+Configuration.
+Related resources
+To learn more about WebMCP and the agentic web, see the following resources:
+WebMCP Specification (Explainer)
+WebMCP documentation
+WebMCP Demos and Tools on GitHub
+Chrome DevTools MCP for agentic automation
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+Last updated 2026-05-12 UTC.
+Contribute
+File a bug
+See open issues
+Related content
+Chromium updates
+Case studies
+Archive
+Podcasts & shows
+Follow
+@ChromiumDev on X
+YouTube
+Chrome for Developers on LinkedIn
+RSS
+Terms
+Privacy
+English
+Deutsch
+Español – América Latina
+Français
+Indonesia
+Italiano
+Nederlands
+Polski
+Português – Brasil
+Tiếng Việt
+Türkçe
+Русский
+עברית
+العربيّة
+فارسی
+हिंदी
+বাংলা
+ภาษาไทย
+中文 – 简体
+中文 – 繁體
+日本語
+한국어

@@ -1,0 +1,83 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.6856 sec.",
+ "cost": 0.00015,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11072149-2176-0275-0000-6c5173d67fd8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.6689 sec.",
+   "cost": 0.00015,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "instant_pages"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "instant_pages",
+    "url": "https://www.stevens.edu/map"
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": null,
+     "crawl_gateway_address": "168.119.141.170",
+     "items_count": 1,
+     "items": [
+      {
+       "resource_type": "broken",
+       "status_code": 200,
+       "location": null,
+       "url": "https://assets.ctfassets.net/mviowpldu823/3JYj17jfyZTrHLsCdfqSIf/e0f8e8967c5778d9bf68798e87d00df5/Stevens-Campus-map-2026-08.pdf",
+       "size": 306367,
+       "encoded_size": 0,
+       "total_transfer_size": 0,
+       "fetch_time": "2026-11-07 21:49:50 +00:00",
+       "fetch_timing": {
+        "duration_time": 131,
+        "fetch_start": 0,
+        "fetch_end": 0
+       },
+       "cache_control": {
+        "cachable": true,
+        "ttl": 2592000
+       },
+       "checks": {
+        "no_content_encoding": false,
+        "high_loading_time": false,
+        "from_sitemap": false,
+        "is_redirect": false,
+        "is_4xx_code": false,
+        "is_5xx_code": false,
+        "is_broken": false,
+        "is_www": false,
+        "is_https": true,
+        "is_http": false
+       },
+       "resource_errors": {
+        "errors": null,
+        "warnings": null
+       },
+       "content_encoding": "gzip",
+       "media_type": "application/pdf",
+       "server": "AmazonS3",
+       "is_resource": false,
+       "last_modified": {
+        "header": "2026-08-31 17:20:55 +00:00",
+        "sitemap": null,
+        "meta_tag": null
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

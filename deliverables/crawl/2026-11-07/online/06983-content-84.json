@@ -1,0 +1,466 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0167 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0115 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/will-ai-replace-data-analysts/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:49 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ AI & Emerging Technology",
+           "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+             "anchor_text": "AI & Emerging Technology"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "No, AI is not replacing data analysts as a profession. It is replacing the most routine layer of what data analysts do: templated SQL queries, scheduled dashboard builds, and standardized reports that follow the same format every week. What is not being replaced - and is growing in demand - is the work that requires judgment: choosing the right question to ask, interpreting ambiguous results, communicating findings to stakeholders, and identifying what the data does not show.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Tasks Is AI Actually Automating for Data Analysts?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Routine SQL query generation. Tools like GitHub Copilot for SQL and AI assistants built into data platforms can produce well-structured SQL from natural language descriptions in seconds.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dashboard and visualization creation. Tableau AI can suggest chart types and summarize dashboards in natural language. Power BI Copilot can generate visualizations from conversational prompts. Looker's AI features can answer ad hoc questions without requiring users to understand the underlying data model.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Standardized reporting. Weekly status reports, monthly board deck updates, recurring operational reports - formats run before and being run again to the same specification - are the highest-automation targets in the analyst workflow.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Basic data cleaning and transformation. AI-assisted tools increasingly identify common data quality issues and suggest or execute corrections for well-structured datasets.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Agentic analytics workflows. Tools embedded in platforms like Databricks, Snowflake Cortex, and Microsoft Fabric can now receive a high-level analytical objective and execute a sequence of steps autonomously: profiling a dataset, generating and running queries, producing visualizations, and returning a narrative summary. The analyst's role shifts from execution to problem framing and output review.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Parts of Data Analysis Is AI Not Replacing?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Defining the right question. A tool that generates visualizations cannot determine which question is worth asking. The analyst who identifies the analytical question that actually matters - not the one that was asked but the one behind the one that was asked - is doing work no current AI tool can replicate.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Interpreting ambiguous or unexpected results. When an analysis returns a surprising outcome, determining whether that result is real or artifactual requires domain knowledge, institutional context, and reasoning under uncertainty.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Communicating findings to non-technical stakeholders. Translating a quantitative result into a recommendation a business leader can act on - calibrating certainty, anticipating objections, making stakes concrete - is a skill that develops through relationship and organizational context.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Validating AI-generated analysis. As AI-assisted analytics become standard, organizations need people who can read the output of those tools critically: Is the query correct? Is the visualization accurately representing the data? Is the trend real or a confound?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cross-functional translation. Data work in most organizations requires fluency in both analytical and business domains. AI tools have no organizational context. This is a human-owned function.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How Are Real Analysts Using These Tools Right Now?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The most productive analysts in 2026 have integrated AI assistance into specific parts of their workflow where it provides real leverage and maintained human judgment everywhere else.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A recurring stakeholder report that used to take three hours now takes forty-five minutes.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ad hoc queries that used to require thirty minutes of SQL iteration now take five.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Exploratory analysis on a new dataset now starts with an AI-assisted profile of data structure and quality issues, which the analyst reviews and extends rather than builds from scratch.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The time freed up goes back into the work that matters: deeper analysis, better stakeholder communication, and exploratory thinking that produces insights not in the original request.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Which Data Analysts Are Most at Risk - and Which Are Most Protected?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Most at risk: Analysts whose work is primarily routine reporting - generating the same outputs on the same schedule from the same data sources - and who are not building skills in statistical analysis, stakeholder communication, or AI tool direction.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Moderately at risk: Analysts who do meaningful exploratory work but rely heavily on manual execution and have not adopted AI tools to accelerate the mechanical layer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Most protected: Analysts who combine technical data skills with strong stakeholder communication, business domain knowledge, and AI tool fluency.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gaining the most: Analysts who move into AI-adjacent specializations - building and evaluating ML models, designing automated analytics pipelines, or specializing in the governance of AI-generated analysis.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Skills Should Data Analysts Build Right Now?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "AI tool fluency. Use the tools your organization has deployed (Tableau AI, Power BI Copilot, Looker) deliberately and critically. Understand what they do well and where they fail.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Python for data automation and ML. The analyst who can automate repetitive workflows, build reproducible analysis pipelines, and apply basic machine learning to business problems has a skill set that AI tools currently cannot replicate.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Statistical reasoning and experimentation. A/B testing design, statistical significance, causal reasoning, and the ability to correctly interpret probabilistic results become more valuable as organizations produce more AI-generated analyses that need expert review.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cloud platform literacy. Most production data now lives in cloud environments. Analysts who understand the basics of AWS, Azure, or GCP can work more effectively with data engineers and navigate modern data stacks without requiring a handoff at every step.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens' Professional Graduate Certificate in Enterprise AI provides graduate-level instruction and applied projects for professionals who want to move beyond routine work and build AI-ready skills.",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is a data analyst job still worth pursuing in 2026?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes, with eyes open about what the role is becoming. Pure routine reporting roles are under more pressure than three years ago. Strategic analysis, stakeholder communication, and AI-augmented data work are in growing demand. The U.S. Bureau of Labor Statistics projects data scientist employment to grow 34% from 2024 to 2034, much faster than the average for all occupations, reflecting sustained demand for workers who can extract meaningful insight from data. Entering the field with SQL, Python, and AI tool skills is the investment that makes the career trajectory strong.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Which AI tools are replacing data analysts?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "No tool is replacing data analysts as professionals, but specific tools are automating specific tasks. Tableau AI, Power BI Copilot, and Looker's AI features automate routine visualization and dashboard work. AI-assisted SQL generators automate standard query writing. DataRobot and AutoML platforms automate basic model selection. The analyst who understands what these tools do and can direct, validate, and extend their output is more productive, not redundant.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Should data analysts learn Python?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes. Python is the skill most consistently separating analysts who are exposed to automation from analysts who are not. Analysts who automate their own workflows, build ML-augmented analyses, and integrate AI APIs into their toolset have a meaningfully different career trajectory than those who rely exclusively on BI tools.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How long does it take to upskill from data analyst to data scientist?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Most data analysts with a quantitative background can build data scientist-level skills in 12–24 months of deliberate, applied upskilling. Structured programs that provide expert instruction, project experience, and a formal credential compress this timeline. Stevens' Applied Data Science Professional Graduate Certificate is designed for exactly this transition.",
+            "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+              "anchor_text": "Applied Data Science Professional Graduate Certificate"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What is the salary difference between a data analyst and a data scientist?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Data scientists consistently earn more than data analysts in the same market. According to the U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics (May 2024), data scientists earned a median annual wage of $112,590. Data analyst median wages vary widely; roles in financial services and technology are at the higher end of the range.",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Business Analytics & AI?",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Frequently Asked Questions",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Explore the Professional Graduate Certificate in Enterprise AI",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Explore the program and see how Stevens Online can help you build AI-ready skills.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "main_title": "Will AI Replace Data Analysts? Here's What's Actually Happening",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

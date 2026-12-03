@@ -1,0 +1,4326 @@
+{
+ "generated_from": "saved Project files only; see the module docstring of analyze.py",
+ "groups": {
+  "program": 215,
+  "online_offer": 12,
+  "news": 2439,
+  "online_blog": 69
+ },
+ "offer_pages_total": 227,
+ "op08_descriptions": {
+  "program": {
+   "n": 215,
+   "detail_not_on_page": 2,
+   "no_detail": 196,
+   "detail_on_page": 13,
+   "no_description": 4,
+   "examples_no_detail": [
+    "https://www.stevens.edu/program/actuarial-mathematics-quantitative-risk-masters",
+    "https://www.stevens.edu/program/advanced-certificate-executives-construction-management-graduate-certificate",
+    "https://www.stevens.edu/program/aerospace-engineering-graduate-certificate",
+    "https://www.stevens.edu/program/ai-driven-software-systems-architecture",
+    "https://www.stevens.edu/program/ai-enabled-systems-engineering-graduate-certificate"
+   ]
+  },
+  "online_offer": {
+   "n": 12,
+   "detail_on_page": 7,
+   "detail_not_on_page": 1,
+   "no_detail": 4,
+   "examples_no_detail": [
+    "https://online.stevens.edu/online-masters-business-analytics-ai/",
+    "https://online.stevens.edu/online-masters-computer-science-mscs/",
+    "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+    "https://online.stevens.edu/online-masters-engineering-management/"
+   ]
+  }
+ },
+ "offer_h1": {
+  "n": 227,
+  "exactly_one_h1": 226
+ },
+ "offer_content": {
+  "program": {
+   "n": 215,
+   "with_limit_or_exclusion_words": 7,
+   "with_prerequisite_word": 22,
+   "with_next_step_words": 74,
+   "with_dollar_figure": 69,
+   "under_300_characters": 6
+  },
+  "online_offer": {
+   "n": 12,
+   "with_limit_or_exclusion_words": 7,
+   "with_prerequisite_word": 0,
+   "with_next_step_words": 2,
+   "with_dollar_figure": 12,
+   "under_300_characters": 0
+  }
+ },
+ "authors": {
+  "program": {
+   "n": 215,
+   "with_parser_author": 0,
+   "distinct_author_values": 0,
+   "top_author_values": []
+  },
+  "online_offer": {
+   "n": 12,
+   "with_parser_author": 0,
+   "distinct_author_values": 0,
+   "top_author_values": []
+  },
+  "news": {
+   "n": 2439,
+   "with_parser_author": 2436,
+   "distinct_author_values": 2,
+   "top_author_values": [
+    [
+     "Stevens Institute of Technology",
+     2435
+    ],
+    [
+     "School of Engineering and Science",
+     1
+    ]
+   ]
+  },
+  "online_blog": {
+   "n": 69,
+   "with_parser_author": 7,
+   "distinct_author_values": 3,
+   "top_author_values": [
+    [
+     "Naveen Mathews Renji",
+     3
+    ],
+    [
+     "Naveen Mathews Renji, College of Professional Education",
+     3
+    ],
+    [
+     "Alkis Vazacopoulos",
+     1
+    ]
+   ]
+  }
+ },
+ "privacy_notice": {
+  "url": "https://www.stevens.edu/privacy-notice",
+  "parsed_characters": 3370,
+  "file": "crawl/2026-11-07/www/05529-content-4426.json",
+  "term_counts": {
+   "inquiry": 1,
+   "event": 4,
+   "enrich": 0,
+   "CRM": 0,
+   "customer relationship": 0,
+   "third party": 1,
+   "GDPR": 0,
+   "European": 0,
+   "California": 0,
+   "retention": 0,
+   "rights": 1,
+   "Google AdWords": 1
+  }
+ },
+ "accessibility_statement": {
+  "url": "https://www.stevens.edu/accessibility-statement",
+  "parsed_characters": 1922,
+  "file": "crawl/2026-11-07/www/00144-content-59.json",
+  "term_counts": {
+   "WCAG 2.1": 1,
+   "WCAG 2.2": 0,
+   "contact": 1,
+   "updated": 0,
+   "reviewed": 0,
+   "tested on": 0
+  }
+ },
+ "psi_accessibility": {
+  "runs": 22,
+  "distinct_urls": 11,
+  "score_min": 0.77,
+  "score_max": 1,
+  "runs_with_a_failing_audit": 6,
+  "failing_audit_counts": [
+   [
+    "target-size",
+    3
+   ],
+   [
+    "heading-order",
+    3
+   ],
+   [
+    "aria-hidden-focus",
+    2
+   ],
+   [
+    "aria-required-children",
+    2
+   ],
+   [
+    "aria-valid-attr-value",
+    2
+   ],
+   [
+    "button-name",
+    2
+   ],
+   [
+    "link-name",
+    2
+   ],
+   [
+    "tabindex",
+    2
+   ],
+   [
+    "landmark-one-main",
+    2
+   ],
+   [
+    "color-contrast",
+    1
+   ]
+  ],
+  "by_url": {
+   "https://www.stevens.edu/": {
+    "scores": [
+     0.88,
+     0.91
+    ],
+    "failing_audits": [
+     "aria-hidden-focus",
+     "aria-required-children",
+     "target-size"
+    ]
+   },
+   "https://online.stevens.edu/": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://undergradadmissions.stevens.edu/portal/campus-visit": {
+    "scores": [
+     0.77,
+     0.77
+    ],
+    "failing_audits": [
+     "aria-valid-attr-value",
+     "button-name",
+     "heading-order",
+     "landmark-one-main",
+     "link-name",
+     "tabindex",
+     "target-size"
+    ]
+   },
+   "https://www.stevens.edu/academics/program-finder": {
+    "scores": [
+     0.98,
+     1
+    ],
+    "failing_audits": [
+     "heading-order"
+    ]
+   },
+   "https://www.stevens.edu/program/computer-science-masters": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://online.stevens.edu/explore-programs/": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://online.stevens.edu/online-masters-computer-science-mscs/": {
+    "scores": [
+     1,
+     0.97
+    ],
+    "failing_audits": [
+     "color-contrast"
+    ]
+   },
+   "https://www.stevens.edu/admission-aid/request-information": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   },
+   "https://online.stevens.edu/request-information/": {
+    "scores": [
+     1,
+     1
+    ],
+    "failing_audits": []
+   }
+  },
+  "per_run": [
+   {
+    "file": "01-desktop.json",
+    "url": "https://www.stevens.edu/",
+    "score": 0.88,
+    "failing_audits": [
+     "aria-hidden-focus",
+     "aria-required-children",
+     "target-size"
+    ]
+   },
+   {
+    "file": "01-mobile.json",
+    "url": "https://www.stevens.edu/",
+    "score": 0.91,
+    "failing_audits": [
+     "aria-hidden-focus",
+     "aria-required-children"
+    ]
+   },
+   {
+    "file": "02-desktop.json",
+    "url": "https://online.stevens.edu/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "02-mobile.json",
+    "url": "https://online.stevens.edu/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "03-desktop.json",
+    "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+    "score": 0.77,
+    "failing_audits": [
+     "aria-valid-attr-value",
+     "button-name",
+     "heading-order",
+     "link-name",
+     "tabindex",
+     "target-size",
+     "landmark-one-main"
+    ]
+   },
+   {
+    "file": "03-mobile.json",
+    "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+    "score": 0.77,
+    "failing_audits": [
+     "aria-valid-attr-value",
+     "button-name",
+     "heading-order",
+     "link-name",
+     "tabindex",
+     "target-size",
+     "landmark-one-main"
+    ]
+   },
+   {
+    "file": "04-desktop.json",
+    "url": "https://www.stevens.edu/academics/program-finder",
+    "score": 0.98,
+    "failing_audits": [
+     "heading-order"
+    ]
+   },
+   {
+    "file": "04-mobile.json",
+    "url": "https://www.stevens.edu/academics/program-finder",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "05-desktop.json",
+    "url": "https://www.stevens.edu/program/computer-science-masters",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "05-mobile.json",
+    "url": "https://www.stevens.edu/program/computer-science-masters",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "06-desktop.json",
+    "url": "https://online.stevens.edu/explore-programs/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "06-mobile.json",
+    "url": "https://online.stevens.edu/explore-programs/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "07-desktop.json",
+    "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "07-mobile.json",
+    "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+    "score": 0.97,
+    "failing_audits": [
+     "color-contrast"
+    ]
+   },
+   {
+    "file": "08-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/request-information",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "08-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/request-information",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "09-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "09-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "10-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "10-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "11-desktop.json",
+    "url": "https://online.stevens.edu/request-information/",
+    "score": 1,
+    "failing_audits": []
+   },
+   {
+    "file": "11-mobile.json",
+    "url": "https://online.stevens.edu/request-information/",
+    "score": 1,
+    "failing_audits": []
+   }
+  ]
+ },
+ "home_source_signals": {
+  "www": {
+   "social_urls": [
+    "https://twitter.com/followstevens",
+    "https://www.facebook.com/Stevens1870",
+    "https://www.instagram.com/followstevens/",
+    "https://www.linkedin.com/school/stevens-institute-of-technology/",
+    "https://www.youtube.com/c/stevensinstituteoftechnology"
+   ],
+   "tags": {
+    "GTM-WZCLP6": 1
+   },
+   "consent_tool_strings": 0
+  },
+  "online": {
+   "social_urls": [
+    "https://www.facebook.com/FollowStevens",
+    "https://www.facebook.com/Stevens1870",
+    "https://www.instagram.com/followstevens/",
+    "https://www.linkedin.com/school/stevens-institute-of-technology/",
+    "https://www.linkedin.com/school/stevens-institute-of-technology/posts/",
+    "https://www.youtube.com/c/stevensinstituteoftechnology",
+    "https://www.youtube.com/user/StevensTech",
+    "https://x.com/followstevens"
+   ],
+   "tags": {
+    "GTM-MFCT65FZ": 3,
+    "AW-392135590": 3,
+    "chat.learnwise.ai": 1
+   },
+   "consent_tool_strings": 0
+  }
+ },
+ "offer_source": {
+  "computer_science_masters": {
+   "url": "https://www.stevens.edu/program/computer-science-masters",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.body",
+   "word_breadcrumb_in_served_html": 0,
+   "breadcrumb_nav_with_aria_label": false,
+   "linked_parent_steps": [],
+   "aria_current_page_steps": [],
+   "breadcrumblist_json_ld_names": [],
+   "ld_names_match_visible_steps": false,
+   "main_content_lists": [
+    {
+     "tag": "ul",
+     "heading_before": "Areas of Focus",
+     "placement": "heading_directly_above",
+     "starts": "Cloud Computing DatabasesSoftware DevelopmentVisual Computing and Info"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "The Stevens Advantage: Widen Your Career Options",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Graduate Cooperative Education Program: Available with two tracks, you"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "More opportunities for Stevens graduate students include:",
+     "placement": "heading_directly_above",
+     "starts": "Wide selection of Graduate CertificatesStudent OrganizationsOptional r"
+    },
+    {
+     "tag": "ol",
+     "heading_before": "An NCAE-Validated Program",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Be able to acquire new skills and knowledge on one's own (Skills Devel"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "An NCAE-Validated Program",
+     "placement": "shares_heading_with_the_list_before",
+     "starts": "An ability to apply knowledge of computing and mathematics appropriate"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Program Admission Requirements",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Transcripts from all post-secondary institutions attended Two letters "
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Program Admission Requirements",
+     "placement": "shares_heading_with_the_list_before",
+     "starts": "Master's funding opportunities Ph.D. funding opportunities"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Graduate Programs That Advance Your Career",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Computer Systems AnalystProgrammerDatabase AdministratorSoftware Devel"
+    }
+   ],
+   "list_placement": {
+    "heading_directly_above": 2,
+    "heading_then_lead_in_text": 4,
+    "shares_heading_with_the_list_before": 2
+   },
+   "option_headings_without_a_list": [],
+   "text_directly_after_h1": "Program Details Degree Master of Science School School of Computing Available Online &amp; On Campus Contact Graduate Admissions 1-888.783.8367 [email&#160;protected] Request Information Apply Now Ear",
+   "profile_links": 0,
+   "img_elements": 10,
+   "inline_background_image": 0
+  },
+  "computer_science_bachelor": {
+   "url": "https://www.stevens.edu/program/computer-science-bachelor-degree",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/008-computer-science-bachelor-degree.html",
+   "word_breadcrumb_in_served_html": 0,
+   "breadcrumb_nav_with_aria_label": false,
+   "linked_parent_steps": [],
+   "aria_current_page_steps": [],
+   "breadcrumblist_json_ld_names": [],
+   "ld_names_match_visible_steps": false,
+   "main_content_lists": [
+    {
+     "tag": "ul",
+     "heading_before": "Focus Areas",
+     "placement": "heading_directly_above",
+     "starts": "AI and Machine LearningApplication DevelopmentSystems SecurityTheory"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "An ABET Accredited Program",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Have acquired new skills and knowledge on one's own (Skills Developmen"
+    },
+    {
+     "tag": "ol",
+     "heading_before": "An ABET Accredited Program",
+     "placement": "shares_heading_with_the_list_before",
+     "starts": "Analyze a complex computing problem and apply principles of computing "
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Putting You on Track for Professional Success",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Software DeveloperWeb DeveloperData ScientistDatabase ManagerSystems A"
+    }
+   ],
+   "list_placement": {
+    "heading_directly_above": 1,
+    "heading_then_lead_in_text": 2,
+    "shares_heading_with_the_list_before": 1
+   },
+   "option_headings_without_a_list": [],
+   "text_directly_after_h1": "Program Details Degree Bachelor of Science School School of Computing Available On Campus Contact Undergraduate Admissions 1.201.216.5194 [email&#160;protected] Request Information Apply Now The compu",
+   "profile_links": 0,
+   "img_elements": 8,
+   "inline_background_image": 0
+  },
+  "online_mscs": {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "file": "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.body",
+   "word_breadcrumb_in_served_html": 3,
+   "breadcrumb_nav_with_aria_label": true,
+   "linked_parent_steps": [
+    "Home",
+    "Explore Programs",
+    "Master's Degrees"
+   ],
+   "aria_current_page_steps": [
+    "M.S. Computer Science"
+   ],
+   "breadcrumblist_json_ld_names": [
+    "Home",
+    "Explore Programs",
+    "Master's Degrees",
+    "M.S. Computer Science"
+   ],
+   "ld_names_match_visible_steps": true,
+   "main_content_lists": [
+    {
+     "tag": "ol",
+     "heading_before": "Is this the right program for you?",
+     "placement": "heading_then_lead_in_text",
+     "starts": "1Answer 5 questionsYour goals, background, and pace2Get a place to sta"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Learning Outcomes",
+     "placement": "heading_directly_above",
+     "starts": "Design and implement backend services for cloud-based, distributed sys"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Learning Outcomes",
+     "placement": "heading_directly_above",
+     "starts": "Build mobile applications using platforms such as Android and iOS whil"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Learning Outcomes",
+     "placement": "heading_directly_above",
+     "starts": "Apply agile frameworks like Scrum, XP and Lean to real-world software "
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Learning Outcomes",
+     "placement": "heading_directly_above",
+     "starts": "Design and analyze advanced algorithms, including graph traversal, has"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Learning Outcomes",
+     "placement": "heading_directly_above",
+     "starts": "Understand and implement foundational ML techniques like decision tree"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Traditional Graduate Application",
+     "placement": "heading_directly_above",
+     "starts": "2-3 letters of recommendationStatement of purpose / personal essayGRE "
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Accelerated Application",
+     "placement": "heading_directly_above",
+     "starts": "No recommendation letters requiredNo essays or personal statementsNo G"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "PROFESSIONAL BACKGROUND",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Upload your résumé – Highlight your work experience, leadership roles,"
+    },
+    {
+     "tag": "ul",
+     "heading_before": "Exceptional Value for a Top-Tier Computer Science Degree",
+     "placement": "heading_then_lead_in_text",
+     "starts": "Stevens Alumni Discount (15%): Stevens graduates receive 15% off tuiti"
+    }
+   ],
+   "list_placement": {
+    "heading_then_lead_in_text": 3,
+    "heading_directly_above": 7
+   },
+   "option_headings_without_a_list": [
+    "Areas of Focus"
+   ],
+   "text_directly_after_h1": "AI/ML, data, systems-top-tier, flexible, industry-aligned. Request Information Take the next step in your career. <input name=\"sk\" type=\"hidden\" value=\"\" data-se",
+   "profile_links": 0,
+   "img_elements": 30,
+   "inline_background_image": 0
+  }
+ },
+ "article_source": {
+  "url": "https://www.stevens.edu/news/stevens-research-enterprise-sets-new-records",
+  "file": "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/019-stevens-research-enterprise-sets-new-records.html",
+  "datePublished": "2026-10-05T00:00:00.000-04:00",
+  "dateModified": "2026-10-05T00:00:00.000-04:00",
+  "markup_author_is_empty_list": true,
+  "full_dates_in_visible_text_before_related_stories": 0,
+  "by_line_in_visible_text_before_related_stories": 0,
+  "full_dates_on_related_story_cards": 8
+ },
+ "events": {
+  "event_pages": 345,
+  "with_registration_wording": 62,
+  "with_photo_and_video_notice": 61,
+  "with_privacy_policy_pointer": 61,
+  "with_words_on_use_of_registration_details": 0,
+  "stating_a_session_is_recorded": [
+   {
+    "url": "https://www.stevens.edu/events/inaugural-aibc-community-workshop",
+    "file": "crawl/2026-11-07/www/00800-content-714.json"
+   }
+  ],
+  "example_notice": {
+   "url": "https://www.stevens.edu/events/2025-mens-and-womens-fencing-alumni-meet-and-dinner",
+   "file": "crawl/2026-11-07/www/00670-content-584.json"
+  }
+ },
+ "surveys": {
+  "pages_naming_techpulse": 28,
+  "with_full_method_statement": [
+   {
+    "url": "https://www.stevens.edu/news/enthusiasm-for-green-energy-varies-and-few-are-willing-to-pay-more-for-it",
+    "file": "crawl/2026-11-07/www/03149-content-2050.json",
+    "margin_of_error_stated": true,
+    "sample_stated": true,
+    "percent_figure_near_the_mention": false,
+    "links_to_a_techpulse_page": true
+   },
+   {
+    "url": "https://www.stevens.edu/news/new-survey-americans-think-ai-threat-democracy-will-become-smarter-humans-and-overtake-jobs-yet",
+    "file": "crawl/2026-11-07/www/03674-content-2574.json",
+    "margin_of_error_stated": true,
+    "sample_stated": true,
+    "percent_figure_near_the_mention": true,
+    "links_to_a_techpulse_page": true
+   },
+   {
+    "url": "https://www.stevens.edu/news/stevens-techpulse-report-reveals-increased-pessimism-about-ais-impact-on",
+    "file": "crawl/2026-11-07/www/04643-content-3541.json",
+    "margin_of_error_stated": true,
+    "sample_stated": true,
+    "percent_figure_near_the_mention": true,
+    "links_to_a_techpulse_page": true
+   },
+   {
+    "url": "https://www.stevens.edu/news/stevens-techpulse-report-reveals-the-changing-landscape-of-americans-outlook",
+    "file": "crawl/2026-11-07/www/04644-content-3542.json",
+    "margin_of_error_stated": true,
+    "sample_stated": true,
+    "percent_figure_near_the_mention": false,
+    "links_to_a_techpulse_page": true
+   }
+  ],
+  "figure_near_the_mention_without_method": [
+   {
+    "url": "https://www.stevens.edu/indicator/fall-2023/campus-news",
+    "file": "crawl/2026-11-07/www/02147-content-1050.json",
+    "margin_of_error_stated": false,
+    "sample_stated": true,
+    "percent_figure_near_the_mention": true,
+    "links_to_a_techpulse_page": true
+   },
+   {
+    "url": "https://www.stevens.edu/news/exploring-how-the-universe-of-ai-can-help-address-societal-challenges",
+    "file": "crawl/2026-11-07/www/03168-content-2069.json",
+    "margin_of_error_stated": false,
+    "sample_stated": false,
+    "percent_figure_near_the_mention": true,
+    "links_to_a_techpulse_page": true
+   },
+   {
+    "url": "https://www.stevens.edu/news/when-you-think-of-ai-think-of-stevens-relaunching-the-stevens-institute-for",
+    "file": "crawl/2026-11-07/www/04895-content-3793.json",
+    "margin_of_error_stated": false,
+    "sample_stated": false,
+    "percent_figure_near_the_mention": true,
+    "links_to_a_techpulse_page": true
+   }
+  ]
+ },
+ "testimonials": {
+  "https://www.stevens.edu/school-business/industry-capstone-program-testimonials": {
+   "file": "crawl/2026-11-07/www/06251-content-5146.json",
+   "parsed_characters": 9410,
+   "words_on_how_collected_or_checked": 0
+  },
+  "https://www.stevens.edu/craft/industry-testimonials": {
+   "file": "crawl/2026-11-07/www/00443-content-358.json",
+   "parsed_characters": 15,
+   "words_on_how_collected_or_checked": 0
+  }
+ },
+ "named_employer_pages": {
+  "pages": 20,
+  "urls": [
+   "https://www.stevens.edu/corporate-education-for-picatinny-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-aig-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-bae-systems-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-bank-of-america-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-boeing-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-general-dynamics-mission-systems-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-guild",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-jp-morgan-chase-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-l3harris-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-langan-engineering-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-lockheed-martin-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-navair-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-northrop-grumman-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-pfizer-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-raytheon-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-sandia-national-laboratories-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-ubs-employees",
+   "https://www.stevens.edu/page-branding-landing/corporate-education-for-verizon-employees",
+   "https://www.stevens.edu/page-branding-landing/graduate-corporate-education-bristol-myers-squibb-landing-page",
+   "https://www.stevens.edu/page-branding-landing/graduate-corporate-education-pseg-landing-page"
+  ],
+  "example_file": "crawl/2026-11-07/www/00407-content-322.json",
+  "partner_page": {
+   "url": "https://www.stevens.edu/corporate-education-partnership",
+   "file": "crawl/2026-11-07/www/00408-content-323.json",
+   "offers_dedicated_partner_landing_page": true
+  }
+ },
+ "international_signals": {
+  "student_body": {
+   "url": "https://www.stevens.edu/admission-aid/international-students",
+   "file": "crawl/2026-11-07/www/00157-content-72.json",
+   "quote": "f Technology is home to a diverse student body representing more than 50 countries. Stevens welcomes the talents, experience and perspectives "
+  },
+  "degrees_from_uk_canada_australia": {
+   "url": "https://www.stevens.edu/admissions-aid/graduate-admissions/test-score-exemptions-and-waivers",
+   "file": "crawl/2026-11-07/www/00285-content-200.json",
+   "quote": " have completed or will complete a bachelor's degree in the United Kingdom, Canada, Australia, or New Zealand. Please note that completion of a master’s "
+  },
+  "citizens_of_canada": {
+   "url": "https://www.stevens.edu/admission-aid/pre-college-programs/pre-college-international-students",
+   "file": "crawl/2026-11-07/www/00171-content-86.json",
+   "quote": "for Travel Authorization (ESTA) approval before you travel. Citizens of Canada and Bermuda generally do not need tourist visas to enter th"
+  },
+  "gdpr_faq": {
+   "url": "https://www.stevens.edu/it/governance-policy-standards/european-union-general-data-protection-regulation-gdpr-faq",
+   "file": "crawl/2026-11-07/www/02390-content-1293.json",
+   "quote": "stry recognized information security best practices such as ISO27001:2103, NIST SP 800-53, NIST 800-171, and Center for Internet"
+  },
+  "governance_page_lists_gdpr_faq": {
+   "url": "https://www.stevens.edu/it/governance-policy-standards",
+   "file": "crawl/2026-11-07/www/02387-content-1290.json",
+   "quote": " and DMCA Endpoint Protection and Management European Union General Data Protection Regulation (GDPR) FAQ Guide to Data Security and Protection in AI Tools Identity "
+  }
+ },
+ "social_directory": {
+  "file": "crawl/2026-11-07/www/06528-content-5423.json",
+  "urls": [
+   "http://instagram.com/followstevens/",
+   "http://twitter.com/FollowStevens",
+   "http://www.youtube.com/user/EdwinAStevens70",
+   "https://twitter.com/CALatStevens",
+   "https://twitter.com/StevensBusiness",
+   "https://twitter.com/StevensDucks",
+   "https://twitter.com/StevensGreeks",
+   "https://twitter.com/StevensNewsroom",
+   "https://twitter.com/StevensStudents",
+   "https://www.facebook.com/Business.Stevens",
+   "https://www.facebook.com/Stevens1870",
+   "https://www.facebook.com/StevensGreeks",
+   "https://www.facebook.com/StevensStudentLife",
+   "https://www.facebook.com/presidentfarvardin",
+   "https://www.facebook.com/stevens.alumni",
+   "https://www.facebook.com/stevensathletics2",
+   "https://www.instagram.com/hassatstevens/",
+   "https://www.instagram.com/stevensalumni/",
+   "https://www.instagram.com/stevensstudents/",
+   "https://www.linkedin.com/company/stevens-alumni-association/",
+   "https://www.linkedin.com/company/stevens-institute-of-technology",
+   "https://www.linkedin.com/in/nariman-farvardin-50035937/",
+   "https://www.tiktok.com/@stevensinstituteoftech"
+  ]
+ },
+ "description_dates": {
+  "offer_pages": 227,
+  "with_a_year_or_season": [
+   {
+    "url": "https://www.stevens.edu/program/bachelors-degree-aerospace-engineering",
+    "description": "Earn a Bachelor's in Aerospace Engineering at Stevens. Train in Hypersonics, Autonomous Systems, Dynamic Controls, Artificial Intelligence, UAVs and Space Systems. Launching Fall 2027.",
+    "file": "crawl/2026-11-07/www/05908-content-4804.json"
+   },
+   {
+    "url": "https://www.stevens.edu/program/masters-in-aerospace-engineering",
+    "description": "Earn a Master's in Aerospace Engineering at Stevens. Train in aerodynamics, propulsion, structures & space systems. Launching Fall 2026.",
+    "file": "crawl/2026-11-07/www/06026-content-4922.json"
+   }
+  ],
+  "articles_counted_but_not_read": {
+   "news": {
+    "pages": 2439,
+    "with_a_description": 2207,
+    "with_a_year_or_season": 207
+   },
+   "online_blog": {
+    "pages": 69,
+    "with_a_description": 69,
+    "with_a_year_or_season": 8
+   }
+  }
+ },
+ "ad_tags_in_pagespeed_runs": {
+  "runs": 22,
+  "runs_with_any_ad_tag": 20,
+  "urls_with_no_ad_tag": [
+   "https://undergradadmissions.stevens.edu/portal/campus-visit"
+  ],
+  "runs_by_vendor": {
+   "google_ads": 20,
+   "linkedin": 20,
+   "meta": 12,
+   "tiktok": 12
+  },
+  "runs_with_a_consent_tool_request": 0,
+  "containers_by_host": {
+   "www.stevens.edu": [
+    "GTM-WZCLP6"
+   ],
+   "online.stevens.edu": [
+    "GTM-MFCT65FZ"
+   ],
+   "undergradadmissions.stevens.edu": []
+  },
+  "third_party_cookies_audit": {
+   "runs_with_the_audit": 22,
+   "runs_reporting_a_cookie": 0
+  },
+  "per_run": [
+   {
+    "file": "01-desktop.json",
+    "url": "https://www.stevens.edu/",
+    "requests": 277,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 27,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "01-mobile.json",
+    "url": "https://www.stevens.edu/",
+    "requests": 181,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 27,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "02-desktop.json",
+    "url": "https://online.stevens.edu/",
+    "requests": 166,
+    "ad_requests": {
+     "google_ads": 20,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "02-mobile.json",
+    "url": "https://online.stevens.edu/",
+    "requests": 164,
+    "ad_requests": {
+     "google_ads": 20,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "03-desktop.json",
+    "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+    "requests": 48,
+    "ad_requests": {
+     "google_ads": 0,
+     "linkedin": 0,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "03-mobile.json",
+    "url": "https://undergradadmissions.stevens.edu/portal/campus-visit",
+    "requests": 48,
+    "ad_requests": {
+     "google_ads": 0,
+     "linkedin": 0,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "04-desktop.json",
+    "url": "https://www.stevens.edu/academics/program-finder",
+    "requests": 184,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "04-mobile.json",
+    "url": "https://www.stevens.edu/academics/program-finder",
+    "requests": 146,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "05-desktop.json",
+    "url": "https://www.stevens.edu/program/computer-science-masters",
+    "requests": 194,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "05-mobile.json",
+    "url": "https://www.stevens.edu/program/computer-science-masters",
+    "requests": 174,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 26,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "06-desktop.json",
+    "url": "https://online.stevens.edu/explore-programs/",
+    "requests": 147,
+    "ad_requests": {
+     "google_ads": 20,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "06-mobile.json",
+    "url": "https://online.stevens.edu/explore-programs/",
+    "requests": 147,
+    "ad_requests": {
+     "google_ads": 20,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "07-desktop.json",
+    "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+    "requests": 165,
+    "ad_requests": {
+     "google_ads": 17,
+     "linkedin": 9,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "07-mobile.json",
+    "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+    "requests": 165,
+    "ad_requests": {
+     "google_ads": 17,
+     "linkedin": 8,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "08-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/request-information",
+    "requests": 188,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 26,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "08-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/request-information",
+    "requests": 163,
+    "ad_requests": {
+     "google_ads": 26,
+     "linkedin": 14,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "09-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+    "requests": 235,
+    "ad_requests": {
+     "google_ads": 27,
+     "linkedin": 14,
+     "meta": 26,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "09-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/request-undergraduate-info",
+    "requests": 212,
+    "ad_requests": {
+     "google_ads": 27,
+     "linkedin": 10,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "10-desktop.json",
+    "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+    "requests": 237,
+    "ad_requests": {
+     "google_ads": 27,
+     "linkedin": 14,
+     "meta": 25,
+     "tiktok": 11
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "10-mobile.json",
+    "url": "https://www.stevens.edu/admission-aid/graduate-admissions/request-graduate-info",
+    "requests": 213,
+    "ad_requests": {
+     "google_ads": 27,
+     "linkedin": 12,
+     "meta": 25,
+     "tiktok": 9
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-WZCLP6"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "11-desktop.json",
+    "url": "https://online.stevens.edu/request-information/",
+    "requests": 137,
+    "ad_requests": {
+     "google_ads": 16,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   },
+   {
+    "file": "11-mobile.json",
+    "url": "https://online.stevens.edu/request-information/",
+    "requests": 137,
+    "ad_requests": {
+     "google_ads": 16,
+     "linkedin": 10,
+     "meta": 0,
+     "tiktok": 0
+    },
+    "consent_tool_requests": 0,
+    "tag_manager_containers": [
+     "GTM-MFCT65FZ"
+    ],
+    "third_party_cookies_audit_present": true,
+    "third_party_cookies_reported": 0
+   }
+  ]
+ },
+ "calculator_pages": {
+  "corporate_students": {
+   "url": "https://online.stevens.edu/corporate-students/",
+   "file": "crawl/2026-11-07/online/06996-content-97.json",
+   "quote": "le certificate. Step 3 - Calculate your actual cost Use our interactive calculator to see your out-of-pocket cost after workforce partner disc"
+  },
+  "net_price": {
+   "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+   "file": "crawl/2026-11-07/www/00201-content-116.json",
+   "quote": "tion Cost of Attendance: Undergraduate and Graduate Stevens Net Price Calculator (NPC) Textbook Information Tuition and Fees Refund Authoriz"
+  }
+ },
+ "op18_reading_sample": [
+  {
+   "url": "https://www.stevens.edu/program/accelerated-chemical-biology-bachelor-degree",
+   "h1": [
+    "Accelerated Bachelor’s Degree in Chemical Biology"
+   ],
+   "opening": "This accelerated pre-med program gives exceptionally qualified students the opportunity to earn a B.S. degree at Stevens and a medical degree in seven years, saving one year in time and expe"
+  },
+  {
+   "url": "https://www.stevens.edu/program/algorithmic-trading-strategies",
+   "h1": [
+    "Certificate in Algorithmic Trading Strategies"
+   ],
+   "opening": "The evolution of financial systems technology has made algorithmic trading a dominant component of trade volumes on exchanges. Professionals working in algorithmic finance must be able to im"
+  },
+  {
+   "url": "https://www.stevens.edu/program/applied-business-analytics-certificate-ssb",
+   "h1": [
+    "Certificate in Applied Business Analytics"
+   ],
+   "opening": "Success in the workplace today comes from having better business intelligence that allows you to make smarter decisions in real time. This has long been the territory of specialized analysts"
+  },
+  {
+   "url": "https://www.stevens.edu/program/bachelor-of-technology-and-m-s-in-information-systems-accelerated-masters",
+   "h1": [
+    "Bachelor's in Technology and Master's in Information Systems - Accelerated Master's Program"
+   ],
+   "opening": "Stevens School of Business and SKVM's NMIMS Deemed-to-be University offer a highly-coordinated Information Systems Accelerated Master's Program. In the first year, you will enroll full-time "
+  },
+  {
+   "url": "https://www.stevens.edu/program/bachelors-degree-in-ocean-engineering",
+   "h1": [
+    "Bachelor's Degree in Ocean Engineering"
+   ],
+   "opening": "Engineer the future of our oceans, from marine technology to coastal resilience. Ocean, coastal and naval engineers develop solutions for the complex challenges associated with the growing u"
+  },
+  {
+   "url": "https://www.stevens.edu/program/business-intelligence-and-analytics-and-marketing-dual-masters-degree",
+   "h1": [
+    "Master's in Business Intelligence & Analytics And Master's in Marketing Dual Degree Program"
+   ],
+   "opening": "Stevens School of Business and Universidad Carlos III de Madrid (UC3M) offer a highly-coordinated dual degree program in Business Intelligence and Analytics and Marketing enabling you to und"
+  },
+  {
+   "url": "https://www.stevens.edu/program/certificate-in-fundamentals-in-ai-for-business",
+   "h1": [
+    "Certificate in Fundamentals in AI for Business"
+   ],
+   "opening": "How companies boost productivity, enhance products and services, and drive innovation looks fundamentally different today than it did just a few years ago – and artificial intelligence is wh"
+  },
+  {
+   "url": "https://www.stevens.edu/program/chemical-engineering-phd",
+   "h1": [
+    "Ph.D. in Chemical Engineering"
+   ],
+   "opening": "Advance independent research that addresses some of society’s biggest challenges in the entrepreneurial environment of Stevens’ chemical engineering Ph.D. program. Approximately 100 graduate"
+  },
+  {
+   "url": "https://www.stevens.edu/program/civil-engineering-masters",
+   "h1": [
+    "Master's Degree in Civil Engineering"
+   ],
+   "opening": "There’s no better laboratory to nurture your civil engineering career than New York City. Located just across the river, Stevens’ civil engineering master’s program gives you the unparallele"
+  },
+  {
+   "url": "https://www.stevens.edu/program/computer-science-doctoral-program",
+   "h1": [
+    "Ph.D. in Computer Science"
+   ],
+   "opening": "Prepare to make an enduring impact in fields like machine learning, artificial intelligence and cybersecurity with a Ph.D. in computer science from Stevens. All Stevens computer science doct"
+  },
+  {
+   "url": "https://www.stevens.edu/program/cybersecurity-graduate-certificate",
+   "h1": [
+    "Cybersecurity Graduate Certificate"
+   ],
+   "opening": "As digital systems increasingly underpin commerce, communication and critical infrastructure, security and privacy have become foundational concerns for organizations and society. As digital"
+  },
+  {
+   "url": "https://www.stevens.edu/program/drug-discovery-graduate-certificate",
+   "h1": [
+    "Drug Discovery Graduate Certificate"
+   ],
+   "opening": "Learn the skills and knowledge essential for a career in early, preclinical drug discovery. The drug discovery graduate certificate program prepares students with skills and knowledge essent"
+  },
+  {
+   "url": "https://www.stevens.edu/program/dual-ms-mba-in-finance-masters-program",
+   "h1": [
+    "MBA and Master's in Finance Dual Degree Program"
+   ],
+   "opening": "This dual program provides an exceptional combination of management skills with deep and practical knowledge of all relevant aspects of Finance. The dual MSFIN-MBA degree equips you with a c"
+  },
+  {
+   "url": "https://www.stevens.edu/program/dual-ms-mba-in-sustainability-management-masters-programs",
+   "h1": [
+    "MBA and Master's in Sustainability Management Dual Degree Program"
+   ],
+   "opening": "The dual MS-MBA degree will hone your business and management skills while providing a deep understanding of the science and technology that drives sustainability initiatives and sustainable"
+  },
+  {
+   "url": "https://www.stevens.edu/program/engineering-bachelors-program",
+   "h1": [
+    "Bachelor's Degree in Engineering (General)"
+   ],
+   "opening": "Gain valuable engineering design skills and also specialize in naval engineering through the Engineering Program at Stevens Institute of Technology. Stevens Institute of Technology has a lon"
+  },
+  {
+   "url": "https://www.stevens.edu/program/enterprise-project-management-masters-program",
+   "h1": [
+    "Master's in Enterprise Project Management"
+   ],
+   "opening": "The program’s mission is to teach students to become project managers capable of effectively leading people, projects and processes to accomplish complex tasks, drive change and make smarter"
+  },
+  {
+   "url": "https://www.stevens.edu/program/environmental-management-graduate-certificate",
+   "h1": [
+    "Environmental Management Graduate Certificate"
+   ],
+   "opening": "The environmental management certificate equips you with tools to manage environmental problems. The Stevens graduate certificate in Environmental Management equips students and professional"
+  },
+  {
+   "url": "https://www.stevens.edu/program/financial-engineering-masters-program",
+   "h1": [
+    "Master's in Financial Engineering"
+   ],
+   "opening": "Bring a quantitative approach to the complex technical challenges facing the finance industry, ensuring you can create value throughout your career. The Confluence of Math and Business: The "
+  },
+  {
+   "url": "https://www.stevens.edu/program/financial-technology-and-analytics-masters-ses-grad-online",
+   "h1": [
+    "Online Financial Technology & Analytics Master's Program"
+   ],
+   "opening": "The Financial Technology and Analytics Master’s degree is designed to impart all skills necessary to become a “P-quant.” Specifically, you will learn to forecast and estimate using models cr"
+  },
+  {
+   "url": "https://www.stevens.edu/program/healthcare-systema-data-analytics-graduate-certificate",
+   "h1": [
+    "Healthcare Systems and Data Analytics Graduate Certificate"
+   ],
+   "opening": "Healthcare is one of the world's most complex systems — and it needs engineers who can reimagine it. The Graduate Certificate in Healthcare Systems and Data Analytics prepares professionals "
+  },
+  {
+   "url": "https://www.stevens.edu/program/information-systems-masters-program-ssb-grad-online",
+   "h1": [
+    "Online Information Systems Master's Program"
+   ],
+   "opening": "With a focus on practical skills and cutting-edge technology, the MSIS program equips students with the tools they need to succeed in a rapidly evolving global business environment. The onli"
+  },
+  {
+   "url": "https://www.stevens.edu/program/m-s-in-business-intelligence-and-analytics-and-graduate-management-program",
+   "h1": [
+    "Master's in Business Intelligence and Analytics and Master's in Graduate Management Dual Degree Program"
+   ],
+   "opening": "Stevens School of Business and SP Jain Institute of Management and Research (SPJIMR) offer a highly-coordinated dual degree program in Master of Business Intelligence and Analytics and Gradu"
+  },
+  {
+   "url": "https://www.stevens.edu/program/machine-learning-masters-ses-grad-online",
+   "h1": [
+    "Online Machine Learning Master's Program"
+   ],
+   "opening": "Our Machine Learning Master's program is designed to equip students with the knowledge and skills to pioneer the next technological revolution. As machine learning and related disciplines co"
+  },
+  {
+   "url": "https://www.stevens.edu/program/master-of-science-in-accounting-and-analytics",
+   "h1": [
+    "Master's in Accounting and Analytics"
+   ],
+   "opening": "Stevens 30-credit master’s offers a unique opportunity to build analytical abilities essential to future success. Master Analytics-Driven Accounting Skills: The innovative Accounting and Ana"
+  },
+  {
+   "url": "https://www.stevens.edu/program/materials-technology-energy-sustainability-graduate-certificate",
+   "h1": [
+    "Graduate Certificate in Materials Technology for Energy and Sustainability"
+   ],
+   "opening": "Analyze the challenges and opportunities of materials design and processing in the energy sector. Technology that enables clean power generation is key to sustaining global society and shapi"
+  },
+  {
+   "url": "https://www.stevens.edu/program/mba-and-m-e-or-m-s-in-computer-engineering-dual-degree-masters-program",
+   "h1": [
+    "MBA and Master's in Computer Engineering Dual Degree Program"
+   ],
+   "opening": "The dual MS/ME-MBA degree will enhance your strategic thinking, and management skills while providing you with technical expertise in areas such as computer architecture, embedded systems, n"
+  },
+  {
+   "url": "https://www.stevens.edu/program/mechanical-engineering-masters",
+   "h1": [
+    "Master's Degree in Mechanical Engineering"
+   ],
+   "opening": "Gain the expertise in research, design, production and testing you need to set yourself apart in the increasingly competitive mechanical engineering field. Whether you plan to pursue a termi"
+  },
+  {
+   "url": "https://www.stevens.edu/program/network-communication-management-services-masters-program-ssb-grad",
+   "h1": [
+    "Network & Communication Management & Services Master's Program"
+   ],
+   "opening": "The Network & Communication Management & Services Master's program is designated to be sunset as of Spring 2023 and we do not accept any new students into the program. We remain committed to"
+  },
+  {
+   "url": "https://www.stevens.edu/program/pharmaceutical-manufacturing-graduate-certificate",
+   "h1": [
+    "Graduate Certificate in Pharmaceutical Manufacturing"
+   ],
+   "opening": "This graduate certificate provides an introductory overview of the pharmaceutical, touching on all basic manufacturing processes, facility design issues, validation, compliance, and quality "
+  },
+  {
+   "url": "https://www.stevens.edu/program/physics-phd",
+   "h1": [
+    "Ph.D. in Physics"
+   ],
+   "opening": "Gain the kind of leading-edge research experience that’s coveted by academic and industrial employers alike in the Stevens physics Ph.D. program. Our Department of Physics is committed to ad"
+  },
+  {
+   "url": "https://www.stevens.edu/program/robotics-masters-ses-grad-online",
+   "h1": [
+    "Online Robotics Master's Program"
+   ],
+   "opening": "Application of mathematical optimization techniques, including linear and nonlinear methods, to design and manufacture of devices and systems of interest to mechanical engineers; optimizatio"
+  },
+  {
+   "url": "https://www.stevens.edu/program/software-engineering-bachelor-degree",
+   "h1": [
+    "Bachelor's Degree in Software Engineering"
+   ],
+   "opening": "Engineer the software behind the systems that power the world in Stevens' software engineering bachelor's program. In today’s world, software isn’t just part of the system—it is the system. "
+  },
+  {
+   "url": "https://www.stevens.edu/program/space-systems-engineering-masters-ses-grad-online",
+   "h1": [
+    "Online Space Systems Engineering Master's Program"
+   ],
+   "opening": "The degree allows professionals working in government and industry to combine a robust technical education in space systems design and development, as well as key space system engineering pr"
+  },
+  {
+   "url": "https://www.stevens.edu/program/ssb-financial-statistics-certificate",
+   "h1": [
+    "Certificate in Financial Statistics"
+   ],
+   "opening": "The introduction of new and ever-faster technologies into the finance industry means the ability to draw conclusions and set strategies based on the data is of utmost importance to professio"
+  },
+  {
+   "url": "https://www.stevens.edu/program/system-analytics-masters-ses-grad-online",
+   "h1": [
+    "Online System Analytics Master's Program"
+   ],
+   "opening": "Intended to meet the need for professionals who can harness complex data and convert it into meaningful information, the master’s in systems analytics at the Department of Systems Engineerin"
+  },
+  {
+   "url": "https://www.stevens.edu/program/systems-supportability-engineering-graduate-certificate",
+   "h1": [
+    "Graduate Certificate in Systems Supportability Engineering"
+   ],
+   "opening": "Develop practices to integrate reliability, maintainability and supportability into systems engineering. The Graduate Certificate in Systems Supportability Engineering prepares professionals"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+   "h1": [
+    "Applied Data Science Professional Graduate Certificate"
+   ],
+   "opening": "Python, SQL, and machine learning. Nine graduate credits toward the Online M.Eng. Applied Data Science Graduate Certificate Explore Programs Online Graduate Certificates The Online Applied D"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+   "h1": [
+    "Computer Science Professional Graduate Certificate"
+   ],
+   "opening": "Three graduate computer science courses. Nine credits toward the Online M.S. Computer Science Graduate Certificate Explore Programs Online Graduate Certificates The Online Computer Science G"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+   "h1": [
+    "Engineering Management Professional Graduate Certificate"
+   ],
+   "opening": "Technical leadership for engineers. Nine graduate credits toward the Online M.Eng. Engineering Management Graduate Certificate Explore Programs Online Graduate Certificates The Online Engine"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai-data-scientists/",
+   "h1": [
+    "Enterprise AI for Data Scientists Professional Graduate Certificate"
+   ],
+   "opening": "A 9-credit certificate for data scientists moving from analysis into production AI and MLOps. Enterprise AI for Data Scientists Explore Programs AI Upskilling Certificates Take the next step"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai-software-engineering/",
+   "h1": [
+    "Enterprise AI for Software Engineers Professional Graduate Certificate"
+   ],
+   "opening": "A 9-credit certificate for software engineers moving from AI tool use to production AI system design, evaluation, and operations. Enterprise AI for Software Engineers Explore Programs AI Ups"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+   "h1": [
+    "Enterprise AI Professional Graduate Certificate"
+   ],
+   "opening": "Build AI that works at work. In 9 credits, go from idea to a scheduled, monitored AI workflow-no CS degree required. Enterprise AI Explore Programs AI Upskilling Certificates Employers are h"
+  },
+  {
+   "url": "https://online.stevens.edu/certificates/mba-pathway/",
+   "h1": [
+    "Business Administration Professional Graduate Certificate"
+   ],
+   "opening": "Three graduate MBA courses. Nine credits toward the Stevens Online MBA. Business Administration Graduate Certificate Explore Programs Online Graduate Certificates The Online Graduate Certifi"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-business-analytics-ai/",
+   "h1": [
+    "Earn Your M.S. in Business Analytics & Artificial Intelligence Online Turn Data Into Decisions."
+   ],
+   "opening": "AI, deep learning, predictive analytics - AACSB accredited, 100% online. M.S. Business Analytics & AI Explore Programs Master's Degrees The M.S. in Business Analytics & Artificial Intelligen"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+   "h1": [
+    "Earn Your Master of Science in Computer Science (MSCS) Online Build What's Next."
+   ],
+   "opening": "AI/ML, data, systems-top-tier, flexible, industry-aligned. M.S. Computer Science Explore Programs Master's Degrees Start with 9 credits The Stevens Institute of Technology Master of Science "
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+   "h1": [
+    "Earn Your M.Eng. in Applied Data Science Online. Build AI-Powered Systems."
+   ],
+   "opening": "Master machine learning, LLMs, and AI engineering. Turn data into intelligent systems that shape the future of technology. M.Eng. Applied Data Science Explore Programs Master's Degrees Start"
+  },
+  {
+   "url": "https://online.stevens.edu/online-masters-engineering-management/",
+   "h1": [
+    "Earn Your Master of Engineering in Engineering Management (MEEM) Online Lead Engineering Teams Anywhere."
+   ],
+   "opening": "Tech-driven leadership. 100% online. Designed for working engineers. M.Eng. Engineering Management Explore Programs Master's Degrees Start with 9 credits The Stevens Institute of Technology "
+  },
+  {
+   "url": "https://online.stevens.edu/online-mba/",
+   "h1": [
+    "Earn Your MBA Online. Build Your Career Anywhere."
+   ],
+   "opening": "Tech-driven curriculum. AACSB accredited. Rated one of the best MBA programs in NYC region. Explore Programs Master's Degrees Start with 9 credits The Online MBA at Stevens empowers ambitiou"
+  }
+ ],
+ "form_screens": {
+  "09-desktop.webp": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/09-desktop.webp",
+   "shows": "undergraduate request form"
+  },
+  "10-desktop.webp": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/10-desktop.webp",
+   "shows": "graduate request form"
+  },
+  "11-desktop.webp": {
+   "file": "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/11-desktop.webp",
+   "shows": "online request form, first step only"
+  },
+  "read_by_eye": {
+   "undergraduate": "required fields include birthdate, permanent address and current school; a consent line above Submit points to stevens.edu/it/governance-policy-standards; the Privacy Notice link is in the footer",
+   "graduate": "required fields are name, email, country of primary citizenship and degree of interest; mobile number has no required mark; no consent line beside the form; the Privacy Notice link is in the footer",
+   "online": "first step asks first and last name, and says an admissions advisor will contact you shortly; a Schedule a Consultation button sits beside it; no consent line beside the first step; the Privacy Notice link is in the footer"
+  }
+ },
+ "comparison_urls": [
+  "https://online.stevens.edu/blog/engineering-management-vs-mba/",
+  "https://online.stevens.edu/blog/graduate-certificate-vs-masters-degree/",
+  "https://online.stevens.edu/blog/online-data-science-vs-computer-science/"
+ ],
+ "review_platform_mentions": {
+  "trustpilot": 0,
+  "niche\\.com": 0,
+  "g2\\.com": 0
+ },
+ "run_state": {
+  "items_in_scope": 208,
+  "answered": 208,
+  "by_status_and_evaluation": {
+   "To do / Not checked": 178,
+   "In progress / Can be improved": 16,
+   "To do / Not relevant": 11,
+   "To do / Can be improved": 2,
+   "In progress / Good": 1
+  },
+  "no_data_notes": 178,
+  "by_sheet": {
+   "B2B Pages & On-Page SEO": {
+    "To do / Not checked": 7,
+    "In progress / Can be improved": 5,
+    "To do / Can be improved": 1
+   },
+   "Technical SEO": {
+    "To do / Not checked": 5,
+    "In progress / Can be improved": 3
+   },
+   "Performance & CWV": {
+    "To do / Not checked": 2
+   },
+   "AI Search & Agents": {
+    "To do / Not checked": 6
+   },
+   "ICP & Buying Groups": {
+    "To do / Not checked": 15
+   },
+   "Offers & Lead Magnets": {
+    "To do / Not checked": 16,
+    "In progress / Can be improved": 3
+   },
+   "Case Studies & Proof": {
+    "To do / Not relevant": 8,
+    "To do / Not checked": 7,
+    "In progress / Can be improved": 1
+   },
+   "LinkedIn & ABM": {
+    "To do / Not checked": 12
+   },
+   "Qualification & Sales Handoff": {
+    "To do / Not checked": 20,
+    "To do / Not relevant": 1
+   },
+   "Pipeline Analytics & Conversion": {
+    "To do / Not checked": 14,
+    "To do / Not relevant": 1
+   },
+   "B2B Ads": {
+    "To do / Not checked": 8
+   },
+   "Social & Video": {
+    "To do / Not checked": 10,
+    "In progress / Can be improved": 1
+   },
+   "Authority & PR": {
+    "To do / Not checked": 7,
+    "In progress / Good": 1
+   },
+   "Automations & AI Ops": {
+    "To do / Not checked": 10
+   },
+   "Competition": {
+    "To do / Not checked": 12
+   },
+   "B2B Outreach Compliance": {
+    "To do / Not checked": 17
+   },
+   "Trust, Legal & Security": {
+    "To do / Not checked": 10,
+    "In progress / Can be improved": 3,
+    "To do / Can be improved": 1,
+    "To do / Not relevant": 1
+   }
+  },
+  "earlier_notes_checked": 79,
+  "earlier_notes_changed": [],
+  "run_page_progress": "4 of 287 items done (1%), 56 open Essentials, 30 open legal-risk items.",
+  "dashboard_total_row": "| 287 | 4 | 62 | 1% | ░░░░░░░░░░░░░░░░░░░░ | 56 | 30 | 185 |",
+  "rows": [
+   {
+    "id": "OP-01",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' sales-call and inquiry questions and Search Console queries.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-02",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console queries and Google Ads Keyword Planner.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-03",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console impressions and position, and Stevens' own topic scoring.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-06",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console Performance data and a log of Stevens' title changes.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-08",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Of the 227 offer pages, 20 have a meta description with an evaluation detail that also appears on the page: 13 of 215 www program pages and 7 of 12 online program pages. 196 www and 4 online descriptions have no such detail, 4 www pages have no description, and on 3 pages (2 www, 1 online) the detail was not found on the page. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json op08_descriptions. [INFER] Offer pages are the /program/ pages and the online program pages. An evaluation detail is a keyword test for credits, length, price, a stated format such as 100% online or part-time, or accreditation; the bare words online and on-campus are not counted. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-09",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] 2 of the 227 offer-page descriptions name a year or season, and both are launch notices: the aerospace master's says \"Launching Fall 2026\" and the aerospace bachelor's says \"Launching Fall 2027\". Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json description_dates. [INFER] The crawl is dated 2026-11-07, after Fall 2026 began, so the first notice may be out of date; that page's text says the same. [RAW] Of the saved article descriptions, 207 of 2,207 on news stories and 8 of 69 on online blog posts name a year or season; whether each fits its content was not read. no data for Stevens' CMS revision history. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-15",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console URL Inspection, crawled as a smartphone, for an offer page, a case study and the inquiry page.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-17",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Source is saved for three of the 227 offer pages. The one numbered process found, a three-step path on the online MSCS page, is an ol list, and most option sets, such as focus areas and application routes, are ul lists. The exception is the online MSCS page's Areas of Focus, which is plain div and span elements, not a list. Of the 22 main-content lists, 10 have a heading directly above, 9 have a heading and then lead-in text, and 3 share a heading with the list before. On the two www pages the only ol is a list of student outcomes. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source, list_placement and option_headings_without_a_list on each page. [INFER] Three pages stand in for 227. no data for the other 224 offer pages.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-18",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[INFER] The H1 and opening of 48 offer pages were read: every sixth www program page with parsed text and all 12 online offer pages. Opening means the first 190 characters of the page's parsed text. Every H1 names the offer in plain words and no opening lists cities or regions, but most openings describe the program and do not state the question a prospective student is asking. At least three openings repeat a phrase in consecutive sentences (drug discovery, general engineering and environmental management). One opening is a course description, and one page says it no longer accepts new students. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json op18_reading_sample. [RAW] 226 of 227 offer pages have exactly one H1. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_h1. no data for the other 179 offer pages and for subheadings. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-20",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The one news article with saved source has Article markup with datePublished and dateModified of 2026-10-05, not in the future, but its served text shows no date beside the headline or anywhere before its Related Stories block, where other stories' dates do appear. Locators: deliverables/checklists/b2b-remaining-items-data/metrics.json article_source; deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/019-stevens-research-enterprise-sets-new-records.html. [INFER] One article stands in for the news template. The saved source is served HTML, which does not include anything added by JavaScript. no data for two more articles or guides and for the Rich Results Test.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-21",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The one news article with saved source has an empty author list in its markup and no byline in its served text. The three offer pages with saved source name no author or reviewer in their served HTML and have no link to a /profile/ page. Locators: deliverables/checklists/b2b-remaining-items-data/metrics.json article_source, offer_source. [INFER] Those pages stand in for their templates. The saved source is served HTML, which does not include anything added by JavaScript. no data for other pages: accepted On-page SEO batch 02 says content parsing does not keep bylines, so the crawler's author field, which names only the institution on 2,435 of 2,439 news stories and a person on 7 of 69 online blog posts (deliverables/checklists/b2b-remaining-items-data/metrics.json authors), cannot show whether other pages have one. Those two figures read the 2026-11-07 crawl output, which the member has not accepted as such.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-22",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs browser DevTools or the style sheets for key team and product images. [RAW] The three offer pages with saved source have img elements and no inline background-image (deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source), but style sheets were not saved.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OP-24",
+    "sheet": "B2B Pages & On-Page SEO",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' list of old URLs and redirect map; no migration is known.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-02",
+    "sheet": "Technical SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Bing Webmaster Tools.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-07",
+    "sheet": "Technical SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a logged-out visit to Stevens' proposal, client and staging areas, which are not known; see SEO health audit F5 for the public test pages.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-08",
+    "sheet": "Technical SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console, Bing Webmaster Tools and Stevens' change process.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-10",
+    "sheet": "Technical SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' search reporting and change log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-16",
+    "sheet": "Technical SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Of the three offer pages with saved source, the online MSCS page shows a trail of Home, Explore Programs, Master's Degrees and the page, with every parent step linked; the www computer science master's and bachelor's pages have no breadcrumb in their served HTML. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source. [INFER] Those pages stand in for their templates. The served HTML does not include anything added by JavaScript. no data for a resource and a case study.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-17",
+    "sheet": "Technical SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The online MSCS page puts its breadcrumb in a nav element labelled Breadcrumb, links each parent step and marks the current step aria-current=page. The www computer science master's and bachelor's pages have no breadcrumb nav in their served HTML. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source. [INFER] Those pages stand in for their templates; the check passes on the online template and fails on the www template.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-18",
+    "sheet": "Technical SEO",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The online MSCS page has BreadcrumbList JSON-LD whose four names match its visible steps. The www computer science master's and bachelor's pages have no BreadcrumbList. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source. [INFER] Those pages stand in for their templates. no data for the Rich Results Test and for a case study.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TS-27",
+    "sheet": "Technical SEO",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs visits from two countries and with another browser language.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "PF-04",
+    "sheet": "Performance & CWV",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a Chrome DevTools back/forward cache test on an offer page and a case study.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "PF-17",
+    "sheet": "Performance & CWV",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs which downloaded font files each page actually uses; the saved runs list the files but not their use.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-05",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs server or CDN logs.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-07",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console settings.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-10",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' SEO and AI visibility proposals and invoices.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-13",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Bing Webmaster Tools AI Performance.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-14",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' GA4 channel group settings.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AI-16",
+    "sheet": "AI Search & Agents",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs GA4 AI Assistants referrals joined to Stevens' CRM inquiries.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-01",
+    "sheet": "ICP & Buying Groups",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an ideal customer profile worksheet and 12 months of won and rejected records from Stevens' CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-02",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a written fit rubric and the deals or discovery notes behind it.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-03",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a fit rubric and 10 scored inbound accounts.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-04",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs closed-won accounts and delivery records for the last year.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-05",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a buying-role map and 10 closed opportunities in the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-06",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a role map with buyer questions linked to calls or emails.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-07",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a deal map of open opportunities.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-08",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the CRM stage guide and 10 recent opportunities.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-09",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the last 10 commercial reviews.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-10",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the last 10 deal histories.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-11",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an objection log for the last 10 lost deals.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-12",
+    "sheet": "ICP & Buying Groups",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an interview register.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-13",
+    "sheet": "ICP & Buying Groups",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a qualification guide and last month's routing log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-14",
+    "sheet": "ICP & Buying Groups",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' capacity record compared with its public pages and ads.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "IBG-15",
+    "sheet": "ICP & Buying Groups",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' market and sector list and its active campaigns.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-01",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] On the two www offer pages with saved source, Request Information and Apply Now sit directly below the heading, and the online MSCS page shows Request Information there. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_source, text_directly_after_h1 on each page. In the crawl's parsed text, which leaves out page buttons, clear next-step wording appears on 76 of 227 offer pages and words about limits or exclusions on 14. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_content. The bare words apply and prerequisite are not counted. [INFER] These are keyword tests of whether the words are present, on the /program/ and online program pages standing in for offer pages. no data for whether each page states the buyer's problem and the deliverable, and for the comparison with a current proposal template, because none is saved. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-02",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' offer records with scope, commitment and approval owner.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-03",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the intake form and proposal template. [RAW] A dollar figure appears on 81 of 227 offer pages (deliverables/checklists/b2b-remaining-items-data/metrics.json offer_content; 2026-11-07 crawl, not itself accepted), which does not answer this item.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-04",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' delivery brief to compare with the offer page.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-05",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the consultation booking page. [RAW] The online request page shows a Schedule a Consultation button (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye), but the page it leads to is not saved.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-06",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test request from each offer page; this task makes no outside submission.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-07",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test of the non-meeting contact route; this task makes no outside submission.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-08",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the forms' confirmation copy. [RAW] The three request forms as loaded state no qualification step (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye), but the online form's later steps and any confirmation were not seen.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-09",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] With no login or form, the crawler received parsed text for all 227 offer pages; 6 www program pages have under 300 characters of it. Words about limits or exclusions appear on 14 of the 227. Locators: deliverables/checklists/b2b-remaining-items-data/metrics.json offer_h1.n, offer_content. [INFER] The pages are publicly readable without contact details, but limitations are stated on few of them. This is a keyword test, and the crawl did not run JavaScript. no data for whether scope and proof can be read in full on each page. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-10",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs last quarter's sales notes.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-11",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the brief for each gated asset.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-12",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs gated-asset landing pages; none was identified in the saved pages.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-13",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the documented use of each form field. [RAW] The saved screenshots and the online lead form's field list show what is asked, for example birthdate and permanent address on the undergraduate form (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye; deliverables/checklists/ai-search-agents-batch-04-data/metrics.json url7_form), but not why each is needed.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-14",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test submission and its follow-up email; this task makes no outside submission.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-15",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the calculator and its model file with a named owner. [RAW] Stevens publishes cost calculators: a page for employer-sponsored students says \"Use our interactive calculator to see your out-of-pocket cost after workforce partner discounts and employer reimbursement\", and the financial aid pages list a Net Price Calculator (deliverables/checklists/b2b-remaining-items-data/metrics.json calculator_pages; 2026-11-07 crawl, not itself accepted). The calculators themselves are not saved. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-16",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a run of the calculator with test inputs. [RAW] Stevens publishes cost calculators: a page for employer-sponsored students says \"Use our interactive calculator to see your out-of-pocket cost after workforce partner discounts and employer reimbursement\", and the financial aid pages list a Net Price Calculator (deliverables/checklists/b2b-remaining-items-data/metrics.json calculator_pages; 2026-11-07 crawl, not itself accepted). The calculators themselves are not saved. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-17",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the brief for each scheduled event.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-18",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Of 345 saved event pages, 62 use registration wording. 61 of those carry a photo and video notice that says \"By registering for and/or attending this event, you consent\" and \"See Stevens' Privacy Policy\". One states that some sessions \"will be audio recorded\". By a keyword test, none of the 62 says how registration details will be used. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json events. [INFER] Pages under /events/ stand in for registration pages. no data for the sign-up forms themselves, which were not saved. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "OLM-19",
+    "sheet": "Offers & Lead Magnets",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the last event report and the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-02",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the last 20 posted review replies and an approval log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-05",
+    "sheet": "Case Studies & Proof",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the reviews shared on social profiles and the full review profile.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-06",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' review invitation template and sending rules. [RAW] Trustpilot is not mentioned in the saved page text (deliverables/checklists/b2b-remaining-items-data/metrics.json review_platform_mentions; 2026-11-07 crawl, not itself accepted).",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-07",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Stevens publishes testimonials, including an Industry Capstone Program testimonials page. None of the words collected, verified, submitted, permission or moderated appears on it, so no line there says how the quotes were collected or whether they are checked. A CRAFT Industry Testimonials page is also saved, but only 15 characters of its text were parsed. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json testimonials. [INFER] Student and partner testimonials stand in for customer reviews. no data for whether critical comments were received and for source profiles. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-09",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a dated review log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-10",
+    "sheet": "Case Studies & Proof",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-11",
+    "sheet": "Case Studies & Proof",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-12",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-13",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs logo permission records.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-14",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a quote rights file.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-15",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a claim register with source record, formula and date window.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CSP-16",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-17",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-18",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-19",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "CSP-20",
+    "sheet": "Case Studies & Proof",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Case studies (8 items)\". This item is about published customer case studies. On-page SEO batch 02 found no Stevens page type that matches, and the member ruled it out.",
+    "answered": true
+   },
+   {
+    "id": "LA-01",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a channel brief with CRM source fields and sales notes.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-02",
+    "sheet": "LinkedIn & ABM",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a program brief showing a named account list and its owner, or a dated decision naming which is missing. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-03",
+    "sheet": "LinkedIn & ABM",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an owner register and the live LinkedIn page.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-04",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the drafts of the last five expert posts.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-05",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a target account list with a fit reason and an exclusion check for each account. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-06",
+    "sheet": "LinkedIn & ABM",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an account list with a source and refresh date for each targeting fact. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-07",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the last five expert posts and their links.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-08",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a content test log and spend brief.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-09",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the content brief, vendor contracts and any group chats used for distribution.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-10",
+    "sheet": "LinkedIn & ABM",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an account-based marketing report separating reach, engagement and opportunities. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-11",
+    "sheet": "LinkedIn & ABM",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an account-based marketing analysis with stated cohorts for targeted and untargeted accounts. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "LA-12",
+    "sheet": "LinkedIn & ABM",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a list review with sales feedback on named accounts. [RAW] The saved crawl holds 20 corporate education pages for named organisations such as Boeing and Pfizer, and a partner page offering a dedicated partner landing page (deliverables/checklists/b2b-remaining-items-data/metrics.json named_employer_pages; 2026-11-07 crawl, not itself accepted). They do not show LinkedIn or ad campaigns aimed at those companies, or an account list and its owner. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\".",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-01",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sales-reviewed objection record and CRM objections from the last quarter.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-02",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an answer library with fact owners and review dates.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-03",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs three recent opportunities with a logged objection.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-04",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Proposals and ROI (5)\". This item is about versioning sales proposals, which the member ruled out for Stevens.",
+    "answered": true
+   },
+   {
+    "id": "QSH-05",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the CRM stage guide.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-07",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a metric dictionary.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-08",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the CRM status list.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-10",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a fallback test in Stevens' routing tool.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-11",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the routing rules and the last 20 routed inquiries.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-12",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test merge in the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-13",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the handoff queue and 20 routed inquiries.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-14",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a dispute log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-15",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample of rejected CRM records.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-16",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the CRM status list and a sample of closed leads.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-18",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs ten recent first replies and their inquiries.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-19",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test of each automated sequence stop trigger.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-20",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a no-show record.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-21",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs deals closed lost in the last quarter with their sales notes.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-22",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a cohort report of accepted leads.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-23",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs CRM stage history.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "QSH-24",
+    "sheet": "Qualification & Sales Handoff",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample of stalled opportunities in the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-03",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Tag Manager Preview and Versions. [RAW] The saved PageSpeed runs request one Google Tag Manager container per site, GTM-WZCLP6 on www and GTM-MFCT65FZ on online, and none on the campus-visit portal, and they list the tags requested (deliverables/checklists/b2b-remaining-items-data/metrics.json ad_tags_in_pagespeed_runs). This does not show whether each tag is intended, or how changes are tested and named.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-04",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a fresh browser test from the EEA or UK with Tag Assistant. [RAW] No common consent tool appears in the saved home page source (deliverables/checklists/b2b-remaining-items-data/metrics.json home_source_signals) or in the requests of the 22 saved PageSpeed runs (deliverables/checklists/b2b-remaining-items-data/metrics.json ad_tags_in_pagespeed_runs). Those runs do not record where they ran from, so this does not show what a visitor there gets.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-05",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test call, Google Ads call conversions and the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-06",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test form submission with a GCLID and the CRM record.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-07",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a Tag Assistant or GA4 DebugView test of a form.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-08",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test inquiry and the platform's event log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-09",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test upload and Google Ads diagnostics.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-10",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs last quarter's opportunities and their inquiry IDs.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-11",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a funnel report by cohort and source.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-12",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Proposals and ROI (5)\". This item is about reporting booked contract value, annual recurring revenue and margin, which the member ruled out for Stevens.",
+    "answered": true
+   },
+   {
+    "id": "TC-13",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a cohort report.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-14",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs last month's form logs and CRM intake.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-16",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample of CRM contact-to-account links.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-17",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the report definition.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TC-18",
+    "sheet": "Pipeline Analytics & Conversion",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the reporting dashboard and its legend.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-01",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the Google Ads account page. [RAW] Stevens' privacy notice names Google AdWords (deliverables/checklists/b2b-remaining-items-data/metrics.json privacy_notice.term_counts; 2026-11-07 crawl, not itself accepted) and the online home page loads the tag AW-392135590 (deliverables/checklists/b2b-remaining-items-data/metrics.json home_source_signals). [INFER] Stevens advertises with Google.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-02",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an audience brief and an ideal customer profile.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-03",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' active ads and their landing pages.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-04",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the Google Ads search terms view.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-05",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs campaign audience exclusions and the customer list permission record.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-07",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs last month's platform leads and CRM accepted leads.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-09",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the campaign review.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AD-10",
+    "sheet": "B2B Ads",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the campaign change log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-01",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs each active profile and the approved image versions.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-02",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs each active social bio; no profile page is saved.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-03",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The saved www and online home pages link to followstevens on X and Instagram; Stevens1870 and, from the online site only, FollowStevens on Facebook; stevens-institute-of-technology on LinkedIn; and stevensinstituteoftechnology and, from the online site only, StevensTech on YouTube. Stevens' social media directory adds @stevensinstituteoftech on TikTok and EdwinAStevens70 on YouTube. Locators: deliverables/checklists/b2b-remaining-items-data/metrics.json home_source_signals, social_directory. The handles differ across platforms. no data for a record explaining why, and for which profiles are active. The directory reading comes from the 2026-11-07 crawl, not itself accepted.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-04",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a click-through from each profile and GA4.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-05",
+    "sheet": "Social & Video",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a testimonial rights record.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-06",
+    "sheet": "Social & Video",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs video briefs.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-07",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs recent posts and Instagram's account status screen.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-09",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the moderation queue.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-10",
+    "sheet": "Social & Video",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Instagram insights and a qualified-inquiry report.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-11",
+    "sheet": "Social & Video",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs source videos and their clips.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "SV-12",
+    "sheet": "Social & Video",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs each platform's admin settings.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-01",
+    "sheet": "Authority & PR",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs issuer registers and permission records for each displayed membership or accreditation.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-02",
+    "sheet": "Authority & PR",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs licences or usage terms for analyst quotes and logos.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-03",
+    "sheet": "Authority & PR",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs SEO agency contracts and invoices.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-04",
+    "sheet": "Authority & PR",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs which press releases Stevens distributed and where. [RAW] Stevens' news stories and their link text are saved in the crawl (2026-11-07 crawl, not itself accepted), but nothing saved shows which were distributed as press releases.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-05",
+    "sheet": "Authority & PR",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Search Console Links.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-06",
+    "sheet": "Authority & PR",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a pitch file.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-07",
+    "sheet": "Authority & PR",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a mention and correction request log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AP-08",
+    "sheet": "Authority & PR",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Good",
+    "evidence": "[RAW] Four saved Stevens news stories on its TechPulse polls give the dates, the sample (2,200 adults in 2021, 2,210 in 2022, 2,200 in 2023 and 2,132 in 2024), online interviews, weighting and a margin of error. Three other saved pages give a percentage near a TechPulse mention with no margin of error in their text, and each links to a TechPulse page. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json surveys. [INFER] Margin of error is the only limitation stated. The status is In progress because other survey-led claims on the site were not checked and the full reports are not saved. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-01",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test inquiry through each automated reply.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-02",
+    "sheet": "Automations & AI Ops",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test submission and the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-03",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test ownership change in the CRM.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-06",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a transcript review log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-07",
+    "sheet": "Automations & AI Ops",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test of the chat on desktop and mobile. [RAW] The online site's saved home page loads chat.learnwise.ai (deliverables/checklists/b2b-remaining-items-data/metrics.json home_source_signals), but its behaviour was not tested.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-08",
+    "sheet": "Automations & AI Ops",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample of recent CRM records.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-09",
+    "sheet": "Automations & AI Ops",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a vendor register.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-10",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a fact register and the agent's configuration.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-11",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an out-of-scope test of the automated system.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "AO-12",
+    "sheet": "Automations & AI Ops",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test lead taken through deletion or export across connected tools.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-01",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs written competitor conduct rules and a sign-off list.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-02",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an evidence file for comparative claims.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-03",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a competitor-contact policy and briefing log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-04",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' own dated competitor list; the peer list in this Project is the member's choice for this audit, not a Stevens record.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-05",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' competitor evidence file.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-06",
+    "sheet": "Competition",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a pricing comparison sheet.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-07",
+    "sheet": "Competition",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a competitor campaign log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-08",
+    "sheet": "Competition",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs competitor ranking data from an SEO tool; none is saved in this Project.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-09",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an ad test plan.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-10",
+    "sheet": "Competition",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a research log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-11",
+    "sheet": "Competition",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample of staff group posts.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "CO-12",
+    "sheet": "Competition",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs comparison pages with evidence files. [RAW] Three online blog posts compare degree types, not named alternatives (deliverables/checklists/b2b-remaining-items-data/metrics.json comparison_urls; 2026-11-07 crawl, not itself accepted).",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-01",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test objection traced through CRM, email, dialer and vendor tools.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-02",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an unsubscribe test from a live email.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-03",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test objection carried into a new campaign.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-04",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the import record for the latest contact list.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-06",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the data model or CRM field list.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-07",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample commercial email.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-08",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs contact and message records for Canadian recipients, showing consent or an exemption. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-09",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs UK recipient records showing each subscriber's type and basis. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-10",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a market register of the EU countries Stevens emails or calls, with each national rule, lawful basis and notice. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-11",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a sample email and SMS to Australian recipients with recorded consent. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-12",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a source and notice log for EU and UK contacts from enrichment or third-party lists. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-13",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a dial list.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-14",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a call file with TPS and CTPS screening results for UK numbers. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-15",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs calling lists with dated Do Not Call Register checks for Australia and the internal list for Canada. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-16",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an outreach tool inventory.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-17",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Advanced",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the file for the last campaign.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "BBOC-18",
+    "sheet": "B2B Outreach Compliance",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs five contacts traced from a recent campaign.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-02",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a backup restore test and recovery objectives.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-03",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the CMS updates screen and update log.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-04",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an uptime and expiry monitor test.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-06",
+    "sheet": "Trust, Legal & Security",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs the control register behind Stevens' published security claims, with an owner, a current evidence record and a review date for each. [RAW] The claim itself is saved: Stevens' GDPR FAQ says its security program is based on practices \"such as ISO27001:2103, NIST SP 800-53, NIST 800-171\" (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals.gdpr_faq; 2026-11-07 crawl, not itself accepted).",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-07",
+    "sheet": "Trust, Legal & Security",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Stevens' privacy notice covers \"admission applications, subscriptions and web inquiry forms\", web analytics, Google remarketing and event photography. It does not mention enrichment or CRM sharing, and it names no market or law such as GDPR or California. Locators: deliverables/crawl/2026-11-07/www/05529-content-4426.json; deliverables/checklists/b2b-remaining-items-data/metrics.json privacy_notice.term_counts. A separate GDPR FAQ is saved, and the undergraduate form's consent line points to the governance page that lists it. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals. [RAW] Read by eye from the saved screenshots of the three request forms as loaded (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens): the graduate form and the online form's first step show no notice beside the form, and all three link the Privacy Notice only in the page footer. no data for the online form's later steps. General information, not legal advice. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-08",
+    "sheet": "Trust, Legal & Security",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] The 22 saved PageSpeed runs are fresh-browser loads that record their network requests, and they made no choice on any banner. Advertising tags were requested in 20 of the 22, on every page tested except the campus-visit portal, including all four request-information pages: Google Ads and LinkedIn in all 20, Meta and TikTok in the 12 www runs. No common consent tool appears in any run's requests. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json ad_tags_in_pagespeed_runs. [INFER] On these loads the tags were requested with no opt-in. no data for what a visitor in the EU or UK gets, because the runs do not record where they ran from; for what happens after a visitor declines; and for cookies as such, because this shows tags requested and Lighthouse's third-party cookies audit reports none on any run. General information, not legal advice.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-09",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a test load of the site as a new visitor from Quebec. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-10",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a list of US states where Stevens has leads, and a state-by-state review.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-11",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' answers on annual turnover and trade in personal information, or its record of whether the Australian Privacy Act applies. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-12",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] Automated Lighthouse accessibility scores for the four request-information pages are all 1, on desktop and mobile, with no failing audit. Across all 11 saved URLs, in 22 runs, scores range from 0.77 to 1. The 6 runs with a failing audit are on the www home page, the campus-visit portal, the program finder and one colour-contrast result on the online MSCS page; the audits include target-size, heading-order, button-name and link-name. Locator: deliverables/checklists/b2b-remaining-items-data/metrics.json psi_accessibility.by_url. [INFER] An automated scan cannot show WCAG 2.2 AA conformance. no data for the manual keyboard and screen-reader tests of the inquiry forms and booking flow.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-13",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs a service record with a dated decision for each EU member state served. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-14",
+    "sheet": "Trust, Legal & Security",
+    "level": "Essential",
+    "old": "To do / Not checked",
+    "status": "In progress",
+    "evaluation": "Can be improved",
+    "evidence": "[RAW] stevens.edu has an accessibility statement that names WCAG 2.1 AA and gives a contact route: \"please contact the Division of Information Technology\". The saved text shows no test or review date. Locators: deliverables/crawl/2026-11-07/www/00144-content-59.json; deliverables/checklists/b2b-remaining-items-data/metrics.json accessibility_statement.term_counts. no data for a dated WCAG check of the inquiry form and booking flow. General information, not legal advice. This reads the 2026-11-07 crawl output, which the member has not accepted as such; accepted reports were built on it.",
+    "notes": "",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-15",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs Stevens' employee count and website scope, and a dated decision on whether Ontario's rules apply. [RAW] Saved pages show Stevens recruits people from abroad: a student body from more than 50 countries, admissions rules for degrees from the UK, Canada and Australia, and a GDPR FAQ (deliverables/checklists/b2b-remaining-items-data/metrics.json international_signals; 2026-11-07 crawl, not itself accepted). The request forms also ask for country (deliverables/checklists/b2b-remaining-items-data/metrics.json form_screens, read by eye). None of this shows whether Stevens' marketing email or calls reach people there, or how this rule is handled. Member's decision on 2026-11-08, after seeing this: \"Change to no data (Recommended)\". General information, not legal advice.",
+    "reason": "",
+    "answered": true
+   },
+   {
+    "id": "TL-17",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not relevant",
+    "evidence": "",
+    "notes": "",
+    "reason": "Member decision in chat, 2026-11-08, answering which groups do not apply to Stevens: \"Proposals and ROI (5)\". This item is about proposal and contract templates for sales, which the member ruled out for Stevens.",
+    "answered": true
+   },
+   {
+    "id": "TL-18",
+    "sheet": "Trust, Legal & Security",
+    "level": "Growth",
+    "old": "To do / Not checked",
+    "status": "To do",
+    "evaluation": "Not checked",
+    "evidence": "",
+    "notes": "no data: needs an event rights file and published assets. [RAW] Stevens' privacy notice has a general photography notice, deliverables/crawl/2026-11-07/www/05529-content-4426.json (2026-11-07 crawl, not itself accepted), which is not a per-use record.",
+    "reason": "",
+    "answered": true
+   }
+  ]
+ },
+ "sources": {
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/*-pages-*.json": {
+   "files": 13,
+   "sha256_of_sorted_path_and_hash": "6e854d5d33d33786996697a9fa801d40dc723170973754dd53ccbfffd1648868"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/*-content-*.json": {
+   "files": 6764,
+   "sha256_of_sorted_path_and_hash": "7e741cea48d23671b086269a6e29cff4e598a09b8091ef4b9a503abc30a0f450"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/*-pages-*.json": {
+   "files": 1,
+   "sha256_of_sorted_path_and_hash": "43640ee60cc69da904bfa77e7c0fd101edb7b49c9e46328959ee7524dce15272"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/online/*-content-*.json": {
+   "files": 120,
+   "sha256_of_sorted_path_and_hash": "683a7c6e91b8564cf0aba5a59a383bf4a1c9fbcbd7a934609ad8f57f2bee06c5"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/*-pages-*.json": {
+   "files": 1,
+   "sha256_of_sorted_path_and_hash": "9459342c7c92b6da357afeef8d3292202904e34bb951136af6b90ff88cb1ccde"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/admissions/*-content-*.json": {
+   "files": 1,
+   "sha256_of_sorted_path_and_hash": "62fee7a2aecd00ef73bf0a83fe9a210842af03327eaa9de896d32cd7d2a0deb3"
+  },
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/01-desktop.json": "b01a54e020203d0c1201712f79161c3e31deaf43f013d5f46e2994fd36f1d3db",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/01-mobile.json": "a060e6f7437310f24ea241b82853e9b6654075fb42b82930ebfd31717c0a5af6",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/02-desktop.json": "979e9abb0015362fc7b8fa83604fa3abf843664fee7d38365bf47eaf27c29147",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/02-mobile.json": "664be08614aee02cda11af3b1e751a3f38e7201f9662a8fdb59f7067b07321e6",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/03-desktop.json": "223406e8b83af6807409ca7fc7b7a743a565b6b5f6cf5b9f930645507003be50",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/03-mobile.json": "a4a4b265c8b2be71bb1b3546533b0747f49c3168ccd26fd3387e82b8ae6a3c42",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/04-desktop.json": "c5360cae5ee70805fb4ba145f5e5f21291b045f89dd12f82b17db9518b7b0978",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/04-mobile.json": "0763a1d6952243df01a457d29b539a23c9a28f6d2ad3c383d4af10631331e883",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/05-desktop.json": "288b09c6b515a5e077b6e6e451ffbb5302fe92e1ae50bc3c06098ffd4085f3a0",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/05-mobile.json": "7bdec4d7a27a4f8329d3d55e9482c66bcedfb7750f61f4fba11db834b1259928",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/06-desktop.json": "ae6a657e3ff0fd43d9b04287e135ec0b13d040033bc7763bd648d471bc408875",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/06-mobile.json": "d18549809b94a132fc60a141e54abebf46b5ea7467fd76d40da30f7068425b50",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/07-desktop.json": "21e3fe902dd56c87ef7e5a73b749a767073c1e1ee87d4decf375f0ff8a0a41ce",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/07-mobile.json": "b72f498487ce2c8f9f04b8fbed20fa69dfd2c7c2e117aeb3cc0842da66c0eadb",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/08-desktop.json": "0df7269d41587dbaf80b2a5db98ee38d8a3786c231cb38209dd8d017de9f2f0c",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/08-mobile.json": "ea832ca6586b2dae03b83a96a4e7ecc163eac1de78bd5f71d26f5b11544a882d",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/09-desktop.json": "c83f943f184eeab0da87578ca5d8719b9c187aaffdcf5c51771027c55568fe03",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/09-mobile.json": "04b9bbd770247379c9a998a334d1625bd223013224ed9069a61d8d7975b38260",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/10-desktop.json": "3850cc5d728013a9ad27c98c62d4a2b6932551515be1d13da041a217a09c00e8",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/10-mobile.json": "cb6f4c5367ed0611f18f9050b20f1b1998ddd129d0cc13f80ee0e8d2eceb7d06",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/11-desktop.json": "351d51f8ab64587b056aee0a55dc5b47ee48e94532f50bbf38cc0655fe82c41a",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/psi-key/11-mobile.json": "8fdf39ec0797c366223fed6ca8c9fe7467da95de0be21cac433936fc13489a35",
+  "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t104532z-stevens-online-presence-audit-website-01/001-index.html": "ba2e6886386dce5f9fc68e42ae27094c9e41e5c5df974016afd8408c9be68c0b",
+  "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-07t113009z-stevens-crawl-plan-website-02/001-index.html": "c5407878519654cfb1ad9ac996da7884d185ae2351f65debae637b89e8970017",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/05-accept-markdown.body": "5487b23d6e6724d2c378927d1e90f5dd0a02cfcbbfc9ca725dae891534a045c8",
+  "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/008-computer-science-bachelor-degree.html": "12f9f75ee61ef411174666be144583c92f39152f5b39c28746b3bce71eb5103a",
+  "Projects/Active/Stevens online presence audit/deliverables/agent-readiness/raw/markdown/07-accept-markdown.body": "c99eb165953285be769640867f3745a80f9afe24a1088627ee497c628484ae38",
+  "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/019-stevens-research-enterprise-sets-new-records.html": "1c8058be3d1d6324c454a9abe2d56290bdb39d0e9da8d96aaab3737c1aab3ceb",
+  "Projects/Active/Stevens online presence audit/deliverables/fetch/2026-11-08t235917z-stevens-capture-chosen-pages-website-01/019-stevens-research-enterprise-sets-new-records.txt": "07b171aa905f686ddee89ca2d7196968385231379b279f4412a9fdb34840b51d",
+  "Projects/Active/Stevens online presence audit/deliverables/crawl/2026-11-07/www/06528-content-5423.json": "41f57b19ac83bf94d21a2ac9f1af584afd6e7441e7c6e60346455e6faf72b109",
+  "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/09-desktop.webp": "a10631b1ff57d8f8a81a84312405d08018876765899a01fbeef47f7784b7749b",
+  "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/10-desktop.webp": "0ad22c9b7e878131d2390ef4a3b38a299c647386920696586dc9e5860ac0cb0e",
+  "Projects/Active/Stevens online presence audit/deliverables/checklists/ai-search-agents-batch-04-data/screens/11-desktop.webp": "7baa34380947ece94fb46ebf2af9bd444f6ed9d1b96d9b6daa239d51534a3c39",
+  "Projects/Active/Stevens online presence audit/deliverables/checklists/b2b-remaining-items-data/starting-state.json": "91b3c2542c01c0857d5e7c92586f78984e9c4543546847088269043f7e1a2e21",
+  "Workspaces/AI Marketing Hub/Checklists/_data/b2b-lead-gen-manifest.json": "9c095b1bfb7769a2f92e37eb1827f72d0f6f86ed4c733378606197046f6c21ab",
+  "Projects/Active/Stevens online presence audit/Checklists/b2b-lead-gen-2026-11-07-01/Run.md": "f9ad993b1dfa76d4a47049b89680e600c0566620e5ea09f66cdd6ee78225c0a6",
+  "Projects/Active/Stevens online presence audit/Checklists/b2b-lead-gen-2026-11-07-01/Dashboard.md": "130c44e976ea8bf8a290ca3773e6939dd28e5553e6a61b6d883011ae54919928"
+ }
+}

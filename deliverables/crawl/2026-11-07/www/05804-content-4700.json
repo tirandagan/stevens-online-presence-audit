@@ -1,0 +1,2411 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0222 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0156 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/smalinov",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:36:58 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (1993) Novosibirsk State University and The Institute of Chemical Kinetics and Combustion, Russian Academy of Sciences (Physics and Mathematics)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Atomic, Molecular and Optical Physics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stimulated Raman spectroscopy, CARS, STIRAP",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "X-ray and Auger spectroscopy",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum many-body physics with trapped Rydberg atoms",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Coherence, entanglement and decoherence",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dynamical symmetry breaking; non-adiabatic effects",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Photo-induced reactions in biomolecules",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Frequency Comb spectroscopy",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Molecular cooling",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Quantum control",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dynamics of collisions",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Prof. Svetlana Malinovskaya is a leading physicist specializing in quantum science, ultrafast optics, and quantum control. She is currently a Professor in the Department of Physics at Stevens Institute of Technology. Over the course of her career, she has held prominent research and faculty positions, including appointments at the University of Michigan and collaborations with Harvard University’s ITAMP. She earned her Ph.D. in Physics and Mathematics from Novosibirsk State University and the Institute of Chemical Kinetics and Combustion. Prof. Malinovskaya’s research focuses on advancing quantum sensing, imaging, and control, supported by major awards from ONR, NSF, DARPA, and the Alexander von Humboldt Foundation. She actively leads interdisciplinary research initiatives and fosters strong mentorship of undergraduate and graduate students. Her service to the scientific community includes leadership roles in the American Physical Society (APS), such as Member-at-Large of the DAMOP Executive Committee and Chair of TAMOC. She has organized major scientific conferences, including the 2025 APS Conference for Undergraduate Women and Gender Minorities in Physics, Physics of Quantum Electronics and Topical Workshop in ITAMP. Prof. Malinovskaya’s contributions are recognized internationally, reflecting her commitment to scientific excellence, collaboration, and innovation. She continues to advance the frontiers of quantum science while supporting the next generation of scientists.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Professor Svetlana Malinovskaya has over two decades of experience in research and teaching in quantum science, ultrafast optics, and quantum control. Her career includes prior faculty appointments at the University of Michigan and visiting research positions at Harvard University’s ITAMP. She has led competitive, federally funded research projects supported by the Office of Naval Research, the National Science Foundation, and DARPA. Her research spans quantum sensing, ultrafast coherent control, and multiphoton processes, with applications in remote detection and quantum information science. She has established and led research clusters at Stevens, promoting interdisciplinary collaboration in quantum technologies. Professor Malinovskaya has a strong record of mentoring students, including award-winning Ph.D. graduates who have received prestigious recognitions for their research excellence. She has served in leadership roles in the American Physical Society, including as Member-at-Large of the DAMOP Executive Committee and Chair of TAMOC. She has organized national and international conferences, workshops, and seminar series to advance research and professional development in physics. Through her work, she continues to contribute to scientific advancement, education, and leadership within the broader physics community.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Advances in Quantum Chemistry Editorial Board Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "American Physical Society Member-at-Large of the DAMOP Executive Committee",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Annual Winter Colloquium on Physics of Quantum Electronics Organizer",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "National Science Foundation Referee, member of a Review Panel",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Physical Review, Optics Letters, Frontiers of Physics Peer Reviewed Scientific Journals",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Center for Quantum Science and Engineering at Stevens Leader of the Cluster on Quantum Sensing and Imaging",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Professor Svetlana Malinovskaya offers expert consulting services in quantum sensing and imaging, ultrafast laser control, coherent spectroscopy, and quantum information science. She provides strategic advice on the design and optimization of quantum-based remote sensing technologies and multiphoton detection systems. Her consulting work extends to developing solutions for chemical and biological threat detection using quantum-enhanced spectroscopic methods. Professor Malinovskaya also provides scientific review services, external evaluations for academic and industrial R&D programs, and mentorship support for research groups building quantum control and sensing capabilities. She is available for collaborative consulting on interdisciplinary projects that integrate quantum optics, machine learning, and ultrafast photonics.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Professor, Department of Physics, Stevens Institute of Technology, Hoboken, NJ (Sept 2021 – present)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Professor, Department of Physics, Stevens Institute of Technology, Hoboken, NJ (Aug 2007 – Aug 2021)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Adjunct Associate Professor, Electrical Engineering and Computer Science Department, University of Michigan, Ann Arbor, MI (Oct 2018 – Oct 2019)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Associate Professor, Department of Physics, Stevens Institute of Technology, Hoboken, NJ (June 2006 – Aug 2007)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lecturer in Physics and FOCUS Fellow, Department of Physics, University of Michigan, Ann Arbor, MI (Sept 2004 – May 2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Visiting Research Scientist, ITAMP, Harvard-Smithsonian Center for Astrophysics, Harvard University (various periods: Oct–Nov 2003, July 2004, June 2006)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Postdoctoral Fellow, FOCUS Center and Department of Physics, University of Michigan, Ann Arbor, MI (Jan 2002 – July 2004)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Postdoctoral Associate, Quantum Theory Project, University of Florida, Gainesville, FL (July 2000 – Dec 2001)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alexander von Humboldt Fellow and Research Scientist, Physical Chemistry Institute, University of Heidelberg, Germany (Aug 1996 – July 2000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Scientist, Institute of Chemical Kinetics and Combustion and International Tomography Center, Novosibirsk, Russia (Sept 1985 – Dec 1998)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Alexander von Humboldt Research Award 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Helmholtz Institute Mainz Visiting Program Scholarship 2022-2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Teaching Faculty Award from the Student Government Association at Stevens Institute of Technology, May 2011.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honor Award from the Society of Graduate Physics Students of Stevens Institute of Technology, May 2011.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "SPIE – Society of Photo-Optical Instrumentation Engineers Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Optica – OPTICA (former Optical Society of America) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "APS – American Physical Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACS – American Chemical Society Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "-ONR STTR Award 2024-2025 with Rochester Scientific LLC; PI S. Rochester, Co-PI S. Malinovskaya. Title: Remote magnetometry with resonantly enhanced multiphoton ionization (REMPI) readout.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "-ONR Award 2022-2025; PI S. Malinovskaya. Title: Broad frequency range chemical and biochemical material remote detection using quantum-enhanced FAST CARS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "-ONR Award 2020-2023; PI S. Malinovskaya. Title: Quantum-enhanced FAST CARS for remote detection using a multi-static platform.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- ONR Award 2017-2020; PI S. Malinovskaya. Title: Remote detection of chem/bio hazards via coherent anti-Stokes Raman spectroscopy.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- ONR Award 2016; PI S. Malinovskaya. Title: Remote detection of chem/bio hazards via coherent anti-Stokes Raman spectroscopy.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Alexander von Humboldt Award 2014; Three-months research visit (sabbatical) of the University of Kassel, Germany.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- NSF Award 2012-2016; PI S. Malinovskaya. Title: Control of Ultracold Dynamics and Decoherence Using Optical Frequency Combs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- NSF Award 2009-2012; PI S. Malinovskaya. Title: Ultrafast Control of Raman Transitions Using Frequency Combs:Prevention of Decoherence.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- DARPA Award 2009-2010; Title: Entanglement dynamics of qubit systems, Collaborative grant with Ting Yu, Norman Horing, Joe Eberly (University of Rochester) and Bela Hu (University of Maryland).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- NSF sponsored visits of Kavli Institute for Theoretical Physics (KITP) and Scientific Programs on i) Frontiers of Intense Laser Physics (July - Sept. 2014); ii) Fundamental Science and Applications of Ultra-Cold Polar Molecules, (March 2013); iii) Quantum Control (August 2009).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "S.A. Malinovskaya, V.S. Malinovsky, \"CARS microscopy and spectroscopy using ultrafast chirped pulses,\" USP 7847933 (2010). Description: The invention is a method that uses ultrafast pulse shaping techniques that allow for selective excitation of molecules in a sample in order to generate a signal that can be processed to perform CARS microscopy or CARS spectroscopy of the sample. Two linearly chirped pulses in a Raman scheme provide selective excitation of only one target transition without disturbing any other transitions or molecules. Selectivity is guaranteed by the adiabaticity of the pulse excitation. The large bandwidth of the intense femtosecond pulse provides the flexibility necessary to manipulate by frequency components and to apply a time-dependent phase on the pulse. The importance of the method is in its unique ability to distinguish between molecules or molecular groups having very similar structural properties reflected in close vibrational frequencies, whose difference may be less than 3 cm-1.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Malinovskaya, S.; Novikova, I. (2015). From atomic to mesoscale: The role of quantum coherence in systems of various complexities. From Atomic to Mesoscale: The Role of Quantum Coherence in Systems of Various Complexities (pp. 1-262).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Book Chapter",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Chathanathil, J.; Malinovskaya, S. (2024). Chirped pulse control of Raman coherence in atoms and molecules. Advances in Quantum Chemistry (pp. 225-289). Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S. (2022). Control with EIT: High Energy Charged Particle Detection. Topics in Applied Physics (pp. 363-392). Springer International Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S. (2022). Control with EIT: High Energy Charged Particle Detection. Topics in Applied Physics (vol. 144, pp. 363-392).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sola, I. R.; Chang, B. Y.; Malinovskaya, S.; Malinovsky, V. S. (2018). Quantum Control in Multilevel Systems. Advances In Atomic, Molecular, and Optical Physics (vol. 67, pp. 151--256). Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Liu, G. (2018). Adiabatic Passage Control Methods for Ultracold Alkali Atoms and Molecules via Chirped Laser Pulses and Optical Frequency Combs. Advances in Quantum Chemistry. Advances in Quantum Chemistry (vol. 77, pp. 241--294). Uppsala, Sweden: Academic Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Liu, G. (2018). Adiabatic Passage Control Methods for Ultracold Alkali Atoms and Molecules via Chirped Laser Pulses and Optical Frequency Combs. Advances in Quantum Chemistry (vol. 77, pp. 241-294).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Collins, T.; Patel, V. (2012). Ultrafast Manipulation of Raman Transitions and Prevention of Decoherence Using Chirped Pulses and Optical Frequency Combs. Advances in Quantum Chemistry (vol. 64, pp. 211-258).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84864298372&origin=inward.",
+            "url": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84864298372&origin=inward",
+            "urls": [
+             {
+              "url": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84864298372&origin=inward",
+              "anchor_text": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84864298372&origin=inward"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Malinovskaya, S.; Malinovsky, V.; Carrasco, S.; Goerz, M.; Vuletić, V.; Schleich, W. (2026). Optimizing Quantum Fisher Information for Quantum Metrology. no. 57th Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics. Hoboken: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Malinovsky, V.; Carrasco, S.; Chathanathil, J.; Sola, I. (2026). Single-Operation Phase Gates via Dynamic Population Suppression for Arbitrary Rydberg-Rydberg Interactions. no. APS Global Physics Summit 2026. Hoboken: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A.; Malinovsky, V. V. (2026). Cavity-mediated generation of multipartite photonic entanglement for sensing and metrology. Proceedings of SPIE the International Society for Optical Engineering (vol. 13920).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carrasco, S.; Lourette, S.; Jarmola, A.; Chathanathil, J.; Budker, D.; Malinovskaya, S.; Sola, I. R.; Birdwell, A. G.; Ivanov, T. G.; Malinovsky, V. S.; Shahriar, S. M. (2025). Advanced Ramsey interferometry with tailored pulses. Quantum Sensing, Imaging, and Precision Metrology III (pp. 189). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Ramaswamy, A.; Budker, D.; Narducci, F. A.; Malinovskaya, S.; Shahriar, S. M. (2025). Remote sensing with quantum-enhanced Raman spectroscopy. Quantum Sensing, Imaging, and Precision Metrology III (pp. 190). SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Averett, T.; Zhang, S.; Camsonne, A.; Park, G.; Ramaswamy, A.; Malinovskaya, S.; Novikova, I.; Mikhailov, E.; Aubin, S. (2024). Electron Beam Profiling Using Coherent Atomic Magnetometry. CLEO 2024 (pp. SM1R.4). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Averett, T.; Zhang, S.; Camsonne, A.; Ramaswamy, A.; Malinovskaya, S.; Novikova, I.; Mikhailov, E.; Aubin, S. (2024). Electron Beam Profiling Using Coherent Atomic Magnetometry. Frontiers in Optics + Laser Science 2024 (FiO, LS) (pp. JTu4A.16). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S. (2024). State field relative phase conditions for all-optical switching using two level systems. Frontiers in Optics + Laser Science 2024 (FiO, LS) (pp. JD4A.104). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovsky, V. S.; Carrasco, S.; Goerz, M. H.; Malinovskaya, S.; Vuletic, V.; Schleich, W. P.; Shahriar, S. M.; Scheuer, J. (2024). Spin squeezing via rapid adiabatic passage between Dicke states. Quantum Sensing, Imaging, and Precision Metrology II. SPIE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Averett, T.; Zhang, S.; Camsonne, A.; Park, G.; Ramaswamy, A.; Malinovskaya, S.; Novikova, I.; Mikhailov, E.; Aubin, S. (2024). Electron Beam Profiling Using Coherent Atomic Magnetometry. CLEO Science and Innovations CLEO S and I 2024 in Proceedings CLEO 2024 Part of Conference on Lasers and Electro Optics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Averett, T.; Zhang, S.; Camsonne, A.; Park, G.; Ramaswamy, A.; Malinovskaya, S.; Novikova, I.; Mikhailov, E.; Aubin, S. (2024). Electron Beam Profiling Using Coherent Atomic Magnetometry. 2024 Conference on Lasers and Electro Optics CLEO 2024.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Pegahan, S.; Novikova, I.; Mikhailov, E.; Aubin, S.; Averett, T.; Zhang, S.; Park, G.; Camsonne, A.; Ramaswamy, A.; Malinovskaya, S. (2023). Imaging Charged Particle Beams With Atomic Magnetometry. Morressier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Ramaswamy, A.; Malinovskaya, S. (2023). Selective excitation for imaging via chirped fractional stimulated Raman adiabatic passage. Biophotonics Congress: Optics in the Life Sciences 2023 (OMA, NTM, BODA, OMP, BRAIN) (pp. NTu3C.3). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A. (2022). Transparency in a two-level system using state phase control. Frontiers in Optics + Laser Science 2022 (FIO, LS). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Malinovskaya, S. (2022). Chirped Pulse Control in CARS with Applications to Remote Detection. Frontiers in Optics + Laser Science 2022 (FIO, LS). Frontiers in Optics and Laser Science Conference (pp. FM4C.2). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Novikova, I.; Malinovskaya, S. (2022). Controlling optical response to charged particles in EIT media. 53rd Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics. Bulletin of the American Physical Society 2022 (7 ed., vol. 67, pp. 402952). Washington DC: The American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil , J.; Narducci, F.; Malinovskaya, S. (2022). The detuning controlled maximum coherence via C-CARS. 53rd Annual Meeting of the APS Division of Atomic, Molecular and Optical Physics . Bulletin of the American Physical Society 2022 (7 ed., vol. 67, pp. 387770). Washington DC: The American Physical Society .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Malinovskaya, S. (2022). Chirped Pulse Control in CARS with Applications to Remote Detection. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Liu, G.; Malinovskaya, S. (2022). Remote detection using maximal coherence control technique in coherent anti-Stokes Raman spectroscopy. Optical Sensors and Sensing Congress 2022 (AIS, LACSEA, Sensors, ES) (pp. LM3B.5). Optica Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A. (2022). Transparency in a two-level system using state phase control. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pachniak, E.; Rostovtsev, Y. V.; Malinovskaya, S. (2019). Quantum Control of Entanglement Using Spin States in Rydberg Atoms. Rochester Conference on Coherence and Quantum Optics (CQO-11). OSA.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pachniak, E.; Rostovtsevy, Y. V.; Malinovskaya, S. (2019). Quantum control of entanglement using spin states in Rydberg Atoms© OSA 2019. Proceedings Rochester Conference on Coherence and Quantum Optics, CQO 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pachniak, E.; Rostovtsev, Y. V.; Malinovskaya, S. (2019). Quantum control of entanglement using spin states in Rydberg atoms. Optics InfoBase Conference Papers (vol. Part F141-CQO 2019).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovsky, V. S.; Malinovskaya, S. A.; Chang, B. Y.; Sola, I. R.; Garraway, B. M. (2018). From Rabi oscillations to adiabatic passage in multi-level quantum systems with a train of weak pulses. Latin America Optics and Photonics Conference (pp. W4A--2). Optical Society of America (OSA).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Pachniak, E. (2018). Many-Body Physics with Spin States of Rydberg Atoms. 2018 IEEE Photonics Society Summer Topical Meeting Series (SUM) (pp. 221--221). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2016). Enhanced contrast CARS for biochemical and environmental analysis. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2011). Theory of molecular cooling using optical frequency combs in the presence of decoherence. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2008). Optimal coherence using chirped pulse trains for enhanced imaging. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2007). Chirped pulse adiabatic passage in CARS for imaging of biological structure and dynamics. AIP Conference Proceedings (2 ed., vol. 963, pp. 216-218).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2007). Chirped pulse adiabatic passage in CARS. Optics InfoBase Conference Papers.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://meetings-archive.aps.org/damop/2026/e07/7/.",
+            "url": "https://meetings-archive.aps.org/damop/2026/e07/7/",
+            "urls": [
+             {
+              "url": "https://meetings-archive.aps.org/damop/2026/e07/7/",
+              "anchor_text": "https://meetings-archive.aps.org/damop/2026/e07/7/"
+             }
+            ]
+           },
+           {
+            "text": "https://meetings-archive.aps.org/smt/2026/mar-j06/1/.",
+            "url": "https://meetings-archive.aps.org/smt/2026/mar-j06/1/",
+            "urls": [
+             {
+              "url": "https://meetings-archive.aps.org/smt/2026/mar-j06/1/",
+              "anchor_text": "https://meetings-archive.aps.org/smt/2026/mar-j06/1/"
+             }
+            ]
+           },
+           {
+            "text": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1.",
+            "url": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1",
+              "anchor_text": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial Foreword to the Book",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Malinovskaya, S.; Novikova, I. (2015). Foreword. From Atomic to Mesoscale: The Role of Quantum Coherence in Systems of Various Complexities (pp. v-vi).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Malinovskaya, S.; Carrasco, S.; Chathanathil, J.; Sola, I.; Malinovsky, V. (2026). Single-operation Rydberg phase gates via dynamic population suppression. no. Nature Physics Journal: Quantum Information (vol. https://doi.org/10.1038/s41534-026-01329-5). Nature Publishing Group UK.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A.; Budker, D.; Rochester, S.; Papoyan, A.; Shmavonyan, S.; Parashar, H.; Malinovskay, V. (2026). Degenerate mirrorless lasing in thermal vapors. no. Physical Review A (4 ed., vol. 113, pp. 043733). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Chang, B.; Sola, I.; Carrasco, S.; Malinovsky, V. (2026). Digitizing ultrafast adiabatic passage with a pulse train. no. ArXiv (vol. Journal arXiv preprint arXiv:2602.13592).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A. (2025). Phase-dependent transparency in a two-level system with applications to all-optical switching. no. Frontiers in Quantum Science and Technology (vol. 4, pp. 1526469). Clifton: Frontiers Media S.A. (Switzerland).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S. (2025). Entanglement transfer of a Rydberg W-state to a multi-mode photonic state. Physical Review Research (1 ed., vol. 7).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Lourette, S.; Jarmola, A.; Chathanathil, J.; Carrasco, S. C.; Budker, D.; Malinovskaya, S.; Birdwell, A. G.; Ivanov, T. G.; Malinovsky, V. S. (2025). Ramsey interferometry of nuclear spins in diamond using stimulated Raman adiabatic passage. Quantum Science and Technology (1 ed., vol. 10, pp. 015032). IOP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeStefano, N.; Pegahan, S.; Ramaswamy, A.; Aubin, S.; Averett, T.; Camsonne, A.; Malinovskaya, S.; Mikhailov, E. E.; Park, G.; Zhang, S.; Novikova, I. (2024). Electron beam characterization via quantum coherent optical magnetometry. Applied Physics Letters (26 ed., vol. 125). AIP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carrasco, S. C.; Goerz, M. H.; Malinovskaya, S.; Vuletić, V.; Schleich, W. P.; Malinovsky, V. S. (2024). Dicke State Generation and Extreme Spin Squeezing via Rapid Adiabatic Passage. Physical Review Letters (15 ed., vol. 132). American Physical Society (APS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Ramaswamy, A.; Malinovsky, V. S.; Budker, D.; Malinovskaya, S. (2023). Chirped fractional stimulated Raman adiabatic passage. Physical Review A (4 ed., vol. 108, pp. 043710). American Physical Society (APS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Chathanathil, J.; Kanta, D.; Klinger, E.; Papoyan, A.; Shmavonyan, S.; Khanbekyan, A.; Wickenbrock, A.; Budker, D.; Malinovskaya, S. (2023). Mirrorless Lasing: A Theoretical Perspective. Optical Memory and Neural Networks Information Optics (vol. 32, pp. S443-S466).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Budker, D.; Malinovskaya, S. (2023). Quantum control via chirped coherent anti-Stokes Raman spectroscopy. Quantum Science and Technology (4 ed., vol. 8, pp. 045005). IOP Publishing.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Chathanathil, J.; Kanta, D.; Klinger, E.; Papoyan, A.; Shmavonyan, S.; Khanbekyan, A.; Wickenbrock, A.; Budker, D.; Malinovskaya, S. A. (2023). Mirrorless lasing: a theoretical perspective. Optical Memory and Neural Networks (3 ed., vol. 32 (2023), pp. S443-S466). Springer.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Chathanathil, J.; Kanta, D.; Klinger, E.; Papoyan, A.; Shmavonyan, S.; Wickenbrock, A.; Budker, D.; Malinovskaya, S. (2023). Mirrorless lasing: a theoretical perspective. ArXiv (vol. arXiv:2308.07969).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carrasco, S. C.; Goerz, M. H.; Malinovskaya, S.; Vuletic, V.; Schleich, W.; Malinovsky, V. S. (2023). Dicke State Generation and Extreme Spin Squeezing via Rapid Adiabatic Passage. ArXiv (quant-ph ed., vol. arXiv:2306.03190 ).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Ramaswamy, A.; Malinovsky, V. S.; Budker, D.; Malinovskaya, S. A. (2023). Chirped Fractional Stimulated Raman Adiabatic Passage. ArXiv (quant-ph ed., vol. arXiv:2305.18652 ). Hoboken.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sola, I. R.; Chang, B. Y.; Malinovskaya, S.; Carrasco, S. C.; Malinovsky, V. S. (2022). Stimulated Raman adiabatic passage with trains of weak pulses* * This work is dedicated to Bruce Shore, a brilliant and inspiring physicist, a pioneer in coherent light-matter interaction theory, a mentor and a friend.. Journal of Physics B: Atomic, Molecular and Optical Physics (23 ed., vol. 55).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Latypov, A. F.; Malinovskaya, S. A. (2022). Generation of the GHZ and the W State in a Series of Rydberg Atoms Trapped in Optical Lattices. Advances in Theoretical & Computational Physics (3 ed., vol. 5, pp. 476-484). Opast Publishing Group.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Liu, G.; Malinovskaya, S. (2022). Remote detection using maximal coherence control technique in coherent anti-Stokes Raman spectroscopy. Optical sensors and Sensing Congress 2022 (AIS, LACSEA, Sensors, ES). Technical Digest Series (Optica Publishing Group) (vol. LM3B.5. (2022)). Optica.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A. (2021). Many-body physics with spin states of trapped Rydberg atoms. Mid-Atlantic Section Meeting 2021. Bulletin of the American Physical Society 2021 (18 ed., vol. 66, pp. 000051). Washington DC: The American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2021). Laser cooling using adiabatic rapid passage. Frontiers of Physics (5 ed., vol. 16). Springer Science and Business Media LLC.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Liu, G.; Malinovskaya, S. (2021). Semiclassical control theory of coherent anti-Stokes Raman scattering maximizing vibrational coherence for remote detection. Physical Review A (4 ed., vol. 104). American Physical Society (APS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Ramaswamy, A.; Novikova, I. (2021). Developing a quantum control scheme for the detection of high energy charged particles using the strong non-linear optical response response of atomic media in EIT states. Bulletin of the American Physical Society. Washington DC: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Chathanathil, J.; Liu, G. (2021). Effects of decoherence and propagation in remote detection of molecules using CARS. Bulletin of the American Physical Society 2021. Washington DC: American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pachniak, E.; Malinovskaya, S. (2021). Creation of quantum entangled states of Rydberg atoms via chirped adiabatic passage. Scientific Reports (1 ed., vol. 11).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2021). Laser cooling using adiabatic rapid passage. Frontiers of Physics (5 ed., vol. 16).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2021). Laser cooling using adiabatic rapid passage. Frontiers of Physics (5 ed., vol. 16, pp. 52601). Higher Education Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chathanathil, J.; Liu, G.; Narducci, F.; Malinovskaya, S. (2020). A semi-classical theory of backscattering in Coherent anti-Stokes Raman Spectroscopy for remote detection. Bulletin of the American Physical Society. American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S.; Novikova, I. (2020). A model of electromagnetically induced transparency and high energy charged particles in atomic media. Bulletin of the American Physical Society. American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ramaswamy, A.; Malinovskaya, S. (2020). Femtosecond optical frequency combs and applications to quantum control of three-level atomic systems. Bulletin of the American Physical Society. American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pandya, N.; Liu, G.; Narducci, F.; Chathanathil, J.; Malinovskaya, S. (2020). Creation of the maximum coherence via adiabatic passage in the four-wave mixing process of coherent anti-Stokes Raman scattering. Chemical Physics Letters (vol. 738, pp. 136763). Elsevier BV.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, G.; Narducci, F. A.; Malinovskaya, S. (2020). Limits to remote molecular detection via coherent anti-Stokes raman spectroscopy using a maximal coherence control technique. Journal of Modern Optics (1 ed., vol. 67, pp. 21-25).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, G.; Narducci, F. A.; Malinovskaya, S. (2020). Limits to remote molecular detection via coherent anti-Stokes Raman spectroscopy using a maximal coherence control technique. Journal of Modern Optics (1 ed., vol. 67, pp. 21-25). Taylor & Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pandya, N.; Liu, G.; Narducci, F. A.; Chathanathil, J.; Malinovskaya, S. (2020). Creation of the maximum coherence via adiabatic passage in the four-wave mixing process of coherent anti-Stokes Raman scattering. Chemical Physics Letters (vol. 738).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Pandya, N.; Liu, G.; Narducci, F. A.; Chathanathil, J.; Malinovskaya, S. (2020). Creation of the maximum coherence via adiabatic passage in the four-wave mixing process of coherent anti-Stokes Raman scattering. Chemical Physics Letters (vol. 738, pp. 136763). Amsterdam: Elsevier.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Pachniak, E. (2019). Generation of entanglement in spin states of Rydberg atoms by chirped optical pulses. Advanced Materials Letters (9 ed., vol. 10, pp. 619-621). International Association of Advanced Materials.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Chathanathil, J.; Liu, G. (2019). The application of coherent anti-Stokes Raman spectroscopy for remote molecular detection. Bulletin of the American Physical Society (pp. V06. 00007). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Pandya, N. (2019). Decoherence analysis in a super-effective two level CARS scheme. Bulletin of the American Physical Society (pp. V06. 00007). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Pachniak, E. (2019). Quantum Control Methodology for Creation of GHZ and W states of Rydberg atoms. Bulletin of the American Physical Society (pp. H05. 00006). American Physical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Pachniak , E. (2019). Generation of entanglement in spin states of Rydberg atoms by chirped optical pulses. Advanced Materials Letters (9 ed., vol. 10, pp. 619-621). VBRI Press .",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Pachniak, E.; Rostovtsev, Y. V. (2019). Generation of entanglement in spin states of Rydberg Rb atoms by chirped optical pulses. arXiv preprint arXiv:1902.00584.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, G.; Narducci, F. A.; Malinovskaya, S. (2018). Limits to remote molecular detection via coherent anti-Stokes raman spectroscopy using a maximal coherence control technique. Journal of Modern Optics (pp. 1--5). Taylor and Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. A.; Liu, G. (2018). Creation of ultracold molecules within the lifetime scale by direct implementation of an optical frequency comb. Journal of Modern Optics (11 ed., vol. 65, pp. 1309--1317). Taylor and Francis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2017). Design of many-body spin states of Rydberg atoms excited to highly tunable magnetic sublevels. Optics Letters (2 ed., vol. 42, pp. 314-317).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Liu, G. (2016). Harmonic spectral modulation of an optical frequency comb to control the ultracold molecules formation. Chemical Physics Letters (vol. 664, pp. 1-4).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, G.; Malinovskaya, S. (2015). Two-photon adiabatic passage in ultracold Rb interacting with a single nanosecond, chirped pulse. Journal of Physics B: Atomic, Molecular and Optical Physics (19 ed., vol. 48).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sukharev, M.; Malinovskaya, S. (2015). Collective effects in subwavelength hybrid systems: A numerical analysis. Molecular Physics (vol. 113, pp. 392-396).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Malinovskaya, S.; Malinovsky, V. S. (2014). Optimal control of multilevel quantum systems in the field-interaction representation. Physical Review A - Atomic, Molecular, and Optical Physics (3 ed., vol. 90).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liu, G.; Zakharov, V.; Collins, T.; Gould, P.; Malinovskaya, S. (2014). Population inversion in hyperfine states of Rb with a single nanosecond chirped pulse in the framework of a four-level system. Physical Review A - Atomic, Molecular, and Optical Physics (4 ed., vol. 89).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Malinovskaya, S.; Sola, I. R.; Malinovsky, V. S. (2014). Selective creation of maximum coherence in multi-level Λ system. Molecular Physics (3-4 ed., vol. 112, pp. 326-331).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kuznetsova, E.; Liu, G.; Malinovskaya, S. (2014). Adiabatic rapid passage two-photon excitation of a Rydberg atom. Physica Scripta (vol. T160).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Horton, S. L. (2013). Impact of decoherence on internal state cooling using optical frequency combs. Journal of the Optical Society of America B: Optical Physics (3 ed., vol. 30, pp. 482-488). Optical Society of America.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Collins, T. A.; Malinovskaya, S. (2013). Robust control in ultracold alkali metals using a single linearly chirped pulse. Journal of Modern Optics (1 ed., vol. 60, pp. 28-35).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patel, V.; Malinovskaya, S. (2012). Realization of population inversion under nonadiabatic conditions induced by the coupling between vibrational modes via Raman fields. International Journal of Quantum Chemistry (24 ed., vol. 112, pp. 3739-3743).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sukharev, M.; Malinovskaya, S. (2012). Stimulated Raman adiabatic passage as a route to achieving optical control in plasmonics. Physical Review A - Atomic, Molecular, and Optical Physics (4 ed., vol. 86).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Collins, T. A.; Malinovskaya, S. (2012). Manipulation of ultracold Rb atoms using a single linearly chirped laser pulse. Optics Letters (12 ed., vol. 37, pp. 2298-2300).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hawkins, P. E.; Malinovskaya, S.; Malinovsky, V. S. (2012). Ultrafast geometric control of a single qubit using chirped pulses. Physica Scripta (T147 ed.).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Malinovskaya, S.; Malinovsky, V. S. (2011). Optimal control of population and coherence in three-level Λ systems. Journal of Physics B: Atomic, Molecular and Optical Physics (15 ed., vol. 44, pp. 154010).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patel, V.; Malinovskaya, S. (2011). Nonadiabatic effects induced by the coupling between vibrational modes via Raman fields. Physical Review A - Atomic, Molecular, and Optical Physics (1 ed., vol. 83). American Physical Society (APS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Patel, V.; Collins, T. (2010). Internal state cooling with a femtosecond optical frequency comb. International Journal of Quantum Chemistry (15 ed., vol. 110, pp. 3080-3085).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Shi, W. (2010). Feshbach-to-ultracold molecular state Raman transitions via a femtosecond optical frequency comb. Journal of Modern Optics (19 ed., vol. 57, pp. 1871-1876).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kumar, P.; Malinovskaya, S. (2010). Quantum dynamics manipulation using optimal control theory in the presence of laser field noise. Journal of Modern Optics (14-15 ed., vol. 57, pp. 1243-1250).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Shi, W.; Malinovskaya, S. (2010). Implementation of a single femtosecond optical frequency comb for rovibrational cooling. Physical Review A - Atomic, Molecular, and Optical Physics (1 ed., vol. 82).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patel, V.; Malinovsky, V. S.; Malinovskaya, S. (2010). Effects of phase and coupling between the vibrational modes on selective excitation in coherent anti-Stokes Raman scattering microscopy. Physical Review A - Atomic, Molecular, and Optical Physics (6 ed., vol. 81).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corn, B.; Malinovskaya, S. (2009). An Ab initio analysis of charge redistribution upon isomerization of retinal in rhodopsin and bacteriorhodopsin. International Journal of Quantum Chemistry (13 ed., vol. 109, pp. 3131-3141).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2009). Optimal coherence via adiabatic following. Optics Communications (17 ed., vol. 282, pp. 3527-3529).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2009). Robust control by two chirped pulse trains in the presence of decoherence. Journal of Modern Optics (6 ed., vol. 56, pp. 784-789).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; S. Malinovsky, V. (2008). Optimal coherence via chirped pulse adiabatic passage in the presence of dephasing. Journal of Modern Optics (19-20 ed., vol. 55, pp. 3101-3108).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2008). Prevention of decoherence by two femtosecond chirped pulse trains. Optics Letters (19 ed., vol. 33, pp. 2245-2247).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Malinovsky, V. S. (2007). Chirped-pulse adiabatic control in coherent anti-Stokes Raman scattering for imaging of biological structure and dynamics. Optics Letters (6 ed., vol. 32, pp. 707-709).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2007). Chirped pulse control methods for imaging of biological structure and dynamics. International Journal of Quantum Chemistry (15 ed., vol. 107, pp. 3151-3158). Wiley.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2006). Mode-selective excitation using ultrafast chirped laser pulses. Physical Review A - Atomic, Molecular, and Optical Physics (3 ed., vol. 73).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S. (2005). Pulse function for control of the coherent excitation in stimulated raman spectroscopy. International Journal of Quantum Chemistry (3 ed., vol. 102, pp. 313-317).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Bucksbaum, P. H.; Berman, P. R. (2004). On the role of coupling in mode selective excitation using ultrafast pulse shaping in stimulated Raman spectroscopy. Journal of Chemical Physics (8 ed., vol. 121, pp. 3434-3437).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Bucksbaum, P. H.; Berman, P. R. (2004). Theory of selective excitation in stimulated Raman scattering. Physical Review A - Atomic, Molecular, and Optical Physics (1 ed., vol. 69, pp. 5).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kollmar, M.; Steinhagen, H.; Janssen, J. P.; Goldfuss, B.; Malinovskaya, S.; Vázquez, J.; Rominger, F.; Helmchen, G. (2002). (η 3 -phenylallyl)(phosphanyloxazoline)palladium complexes: X-ray crystallographic studies, NMR investigations, and Ab initio/DFT calculations. Chemistry - A European Journal (14 ed., vol. 8, pp. 3103-3114).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Cabrera-Trujillo, R.; Sabin, J. R.; Deumens, E.; Öhrn, Y. (2002). Dynamics of proton-acetylene collisions at 30 eV. Journal of Chemical Physics (3 ed., vol. 117, pp. 1103-1108).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Cederbaum, L. S. (2000). Role of coherence and time in the mechanism of dynamical symmetry breaking and localization. International Journal of Quantum Chemistry (4-5 ed., vol. 80, pp. 950-957).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Cederbaum, L. S. (2000). Violation of electronic optical selection rules in x-ray emission by nuclear dynamics: Time-dependent formulation. Physical Review A - Atomic, Molecular, and Optical Physics (4 ed., vol. 61, pp. 427061-4270616).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Cederbaum, L. S. (2000). Violation of electronic optical selection rules in x-ray emission by nuclear dynamics: Time-dependent formulation. Physical Review A - Atomic, Molecular, and Optical Physics (4 ed., vol. 61, pp. 16).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Schastnev, P. V.; Ikorskii, V. N. (1996). Magnetic susceptibility and parameters of exchange interactions between octahedral Co(II) complexes and nitroxyl imidazoline radical. Chemical Physics Reports (8 ed., vol. 15, pp. 1171-1179).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Musin, R. N.; Schastnev, P. V. (1995). Analytical approximation of the conformational dependence of the exchange interaction parameters for axially coordinated Cu(II) complexes with nitroxides. Journal of Structural Chemistry (1 ed., vol. 36, pp. 23-28).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Schastnev, P. V.; Musin, R. N.; Ikorsky, V. N. (1993). Exchange parameters of five-spin clusters of Cu(II) coordination compounds with imidazoline nitroxide radicals. Journal of Structural Chemistry (3 ed., vol. 34, pp. 398-401).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Malinovskaya, S.; Schastnev, P. V. (1993). Method and program for magnetic susceptibility calculation of a system of clusters composed of exchange-interacting paramagnetic species including the anisotropy of g-factor and zero-field splittings. Journal of Structural Chemistry (3 ed., vol. 34, pp. 394-397).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://journals.aps.org/pra/abstract/10.1103/q121-sm9j.",
+            "url": "https://journals.aps.org/pra/abstract/10.1103/q121-sm9j",
+            "urls": [
+             {
+              "url": "https://journals.aps.org/pra/abstract/10.1103/q121-sm9j",
+              "anchor_text": "https://journals.aps.org/pra/abstract/10.1103/q121-sm9j"
+             }
+            ]
+           },
+           {
+            "text": "https://www.opastpublishers.com/open-access-articles/generation-of-the-ghz-and-the-w-state-in-a-series-of-rydberg-atoms-trapped-in-optical-lattices.pdf.",
+            "url": "https://www.opastpublishers.com/open-access-articles/generation-of-the-ghz-and-the-w-state-in-a-series-of-rydberg-atoms-trapped-in-optical-lattices.pdf",
+            "urls": [
+             {
+              "url": "https://www.opastpublishers.com/open-access-articles/generation-of-the-ghz-and-the-w-state-in-a-series-of-rydberg-atoms-trapped-in-optical-lattices.pdf",
+              "anchor_text": "https://www.opastpublishers.com/open-access-articles/generation-of-the-ghz-and-the-w-state-in-a-series-of-rydberg-atoms-trapped-in-optical-lattices.pdf"
+             }
+            ]
+           },
+           {
+            "text": "https://www.researchgate.net/publication/351036569,%20%20https://doi.org/10.1007/s11467-021-1071-z.",
+            "url": "https://www.researchgate.net/publication/351036569,%20%20https://doi.org/10.1007/s11467-021-1071-z",
+            "urls": [
+             {
+              "url": "https://www.researchgate.net/publication/351036569,%20%20https://doi.org/10.1007/s11467-021-1071-z",
+              "anchor_text": "https://www.researchgate.net/publication/351036569,%20%20https://doi.org/10.1007/s11467-021-1071-z"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Technical Report",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Malinovskaya, S. N. (2023). Quantum-Enhanced FAST CARS for Remote Detection Using a Multi-Static Platform.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "posted-content",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "DeStefano, N.; Pegahan, S.; Novikova, I.; Mikhailov, E.; Aubin, S.; Averett, T.; Zhang, S.; Park, G.; Camsonne, A.; Ramaswamy, A.; Malinovskaya, S. (2023). Imaging Charged Particle Beams With Atomic Magnetometry. Morressier.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1.",
+            "url": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1",
+              "anchor_text": "http://dx.doi.org/10.26226/m.6466362c4d8a9d00129321e1"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "PEP-680, PEP-642, PEP-538, PEP-509, PEP-111, PEP-112, PEP-690, PEP-777, PEP-187",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Svetlana Malinovskaya",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Burchard 509",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-5638",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Svetlana Malinovskaya",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168094",
+          "+12012168094"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

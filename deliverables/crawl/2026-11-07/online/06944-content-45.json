@@ -1,0 +1,365 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0204 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0126 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/hidden-economics-ai-agents-token-costs-latency/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:59 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ AI & Emerging Technology",
+           "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+             "anchor_text": "AI & Emerging Technology"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The shift to agentic AI is not just technical. It is economic. The cost model of software is changing from fixed infrastructure to variable intelligence, and engineering leaders must understand the hidden economics that can make or break an AI deployment. As organizations move pilots into production, they encounter what researchers call the Unreliability Tax.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Unreliability Tax",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Agentic systems introduce probabilistic uncertainty into previously deterministic software stacks. This creates an Unreliability Tax, the additional cost in compute, latency, and engineering required to mitigate the risk of failure. A demo that works 80 percent of the time is impressive. A production system that fails 20 percent of the time is useless.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The sources of unreliability are well documented. Hallucination occurs when the agent invents facts or code libraries. Looping happens when the agent gets stuck trying the same failed action repeatedly. Context overflow occurs when the agent accumulates so much history that it forgets the original instruction or exceeds the token window. Tool misuse happens when the agent calls an API with the wrong schema.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Latency Versus Accuracy Trade-off",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "In 2026, the primary engineering constraint for AI agents is the tension between latency and accuracy. Multi-agent systems are inherently slower. A single LLM call might take 800 milliseconds. An Orchestrator-Worker flow with a Reflexion loop might take 10 to 30 seconds. For user-facing applications like customer support, this latency is often unacceptable.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "However, without the multi-turn reasoning and tool use, the accuracy of a single-shot LLM on complex tasks plateaus at roughly 60 to 70 percent. To achieve the 95 percent or higher accuracy required for enterprise processes, the system must think longer.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Thinking Budget",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Research from Google's Gemini Robotics team introduces the concept of a flexible thinking budget. This allows developers to tune the system based on task requirements. For reactive tasks like turning on the lights, skip the Orchestrator and use a rule-based or single LLM approach for low latency. For reasoning tasks like planning a supply chain route, allocate more tokens and time for the Orchestrator to decompose and reflect.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The strategic insight here is that one size does not fit all. A robust system must employ a Routing Pattern that classifies the complexity of an incoming query and routes it to the appropriate tier of agent. Cheap and fast for simple queries. Deep and slow for complex ones.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Quadratic Cost of Multi-Turn Loops",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The most dangerous economic trap in agent design is quadratic token growth. In a multi-turn conversation, the cost accumulates rapidly. Turn 1 takes 100 input tokens and 100 output tokens for a total context of 200. Turn 2 takes 200 history tokens plus 100 new, adding 100 output. By Turn 3, the context has grown to 500 tokens and continues expanding.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Because LLMs charge for every input token sent in every turn, the cost accumulates rapidly. Long reflection loops can consume many times the tokens of a single linear pass, and research shows that unconstrained agents can incur several dollars in model costs for a single software-engineering task.",
+            "url": "https://arxiv.org/html/2510.14278v1",
+            "urls": [
+             {
+              "url": "https://arxiv.org/html/2510.14278v1",
+              "anchor_text": "research shows that unconstrained agents can incur several dollars in model costs"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Optimization Strategies for 2026",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "To survive the cost of autonomy, systems must employ several optimization strategies. These approaches can dramatically reduce costs while maintaining or improving performance.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Prompt Caching",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "If an agent always starts with the same system instruction or knowledge base, the LLM provider can cache these tokens. Subsequent calls reference the cache rather than reprocessing the text. Provider documentation and published tests show that prompt caching can substantially reduce repeated-input costs and may also improve latency. For an orchestrator that spawns many workers sharing the same context, caching reduces the redundancy penalty.",
+            "url": "https://sylphai.substack.com/p/the-complete-guide-to-prompt-caching",
+            "urls": [
+             {
+              "url": "https://sylphai.substack.com/p/the-complete-guide-to-prompt-caching",
+              "anchor_text": "prompt caching can substantially reduce repeated-input costs"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Dynamic Turn Limits",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Instead of relying only on a hard cap on iterations, systems can use dynamic turn limits based on the probability of success. This can reduce unnecessary model calls while preserving useful work. The key is to recognize when additional iterations are unlikely to succeed and exit gracefully.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Agentic RAG",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "The standard RAG pipeline of Vector DB to Top K to LLM is being replaced by Agentic RAG. Instead of a single retrieval, the agent uses a multi-step planner. It first hypothesizes a potential answer to guide the search. Then it retrieves documents. It verifies whether the documents actually contain the answer. If not, it rewrites the search query and tries again. This solves the lost in the middle phenomenon and dramatically improves recall for complex queries.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Memory Layers",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "To solve the latency versus accuracy tradeoff, implement a distinct Memory Layer. Store not just documents, but past user interactions and successful plans in a vector store. Before asking the Orchestrator to plan at high cost, query the Memory Layer : Have we solved a similar problem before? If a match is found, retrieve the cached plan. This reduces latency from 30 seconds to 300 milliseconds and reduces cost to near zero.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Path Forward",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The Agentic Shift validates the systems engineering approach. The problems of the past including hallucination, brittleness, and lack of state are being solved not by larger models, but by better architecture. The Unreliability Tax is the cost of entry. But by paying this tax through rigorous design, we can build AI systems that are not only autonomous but also dependable, efficient, and transformative.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For engineering leaders evaluating AI adoption, the economics are clear. Understand the hidden costs. Implement caching and memory layers. Use routing patterns to match complexity to resources. And most importantly, invest in the systems architecture that makes AI reliable at scale.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Business Analytics & AI?",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "main_title": "The Hidden Economics of AI Agents: Managing Token Costs and Latency Trade-offs",
+          "author": "Naveen Mathews Renji",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

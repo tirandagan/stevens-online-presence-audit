@@ -1,0 +1,2229 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1885 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0838 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/dzanotto",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:32:52 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Associate Professor",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Edwin A. Stevens Hall 320",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "(201) 216-8315",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Other (2016) Columbia University (Postdoctoral Fellowship in Mech. Engineering - Robotics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Other (2013) University of Delaware (Postdoctoral Fellowship in Mech. Engineering - Robotics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. (2011) University of Padua (Mechatronics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (2007) University of Padua (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.S. (2005) Univerisity of Padua (Mechanical Engineering)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Lower-extremity powered orthoses/exoskeletons for locomotor assistance and rehabilitation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Wearable sensor–based digital health technologies and machine learning models for real-world, stride-level, spatiotemporal and kinetic gait monitoring, movement disorder evaluation, and injury prevention",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Cable-driven parallel robots and suspended-load transportation systems",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "• Physical human-robot interaction",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Associate Research Scientist, Columbia University, New York, NY, 2013-16",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Postdoctoral Fellow, University of Delaware, Newark, DE, 2011-13",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Ph.D., Mechatronics, University of Padua (Italy), 2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• M.S., Mechanical Engineering, University of Padua (Italy), 2007",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• B.S., Mechanical Engineering, University of Padua (Italy), 2005",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Financial Conflict of Interest (FCOI) Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "IEEE Robotics and Automation Letters (RAL) Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Wearable Technologies, Cambridge University Press Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Frontiers in Electronics - Wearable Electronics Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE-RAS Technical Committee on Mechanisms and Design Junior Co-Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Associate Professor (with tenure), Department of Mechanical Engineering, Stevens Institute of Technology, 2022-Present",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Assistant Professor, Department of Mechanical Engineering, Stevens Institute of Technology, 2016-2022",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Associate Research Scientist, Department of Mechanical Engineering, Columbia University, 2013-2016",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Postdoctoral Research Fellow, Department of Mechanical Engineering, University of Delaware, 2011-2013",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Graduate Research Assistant (PhD Program), Dept. of Innovation in Mechanics and Management, University of Padua, Italy, 2008-2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Graduate Research Assistant (M.S. Thesis), Dept. of Innovation in Mechanics and Management, University of Padua, Italy, 2007",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Graduate Research Assistant (B.S. Thesis), Dept. of Innovation in Mechanics and Management, University of Padua, Italy, 2005",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• NIH Concept to Clinic: Commercializing Innovation Education (eC3i), Summer 2026",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Tech Connect Discovery Bootcamp, Empire Corps, Summer 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• NSF National I-Corps Program Cohort #3, 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Gotham Innovation Gambit - I-Corps Lean Bootcamp Spring, 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Wharton Princeton Entrepreneurship Program, 2021",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Columbia University - Coulter Translational Research Partnership, 2015",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Best Application Paper Award, IEEE RAS/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Outstanding Associate Editor, IEEE Robotics and Automation Letters, 2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Outstanding Associate Editor, IEEE Robotics and Automation Letters, 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Best IEEE Robotics and Automation Letters paper award (BioRob), 2nd prize, 2022",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Columbia University Translational Fellow Program, 2015-16 Fellowship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Aldo Gini Foundation Scholarship, 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Aldo Gini Foundation Scholarship, 2009",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "• NSF CAREER Award, 2020",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ASME – American Society of Mechanical Engineers Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE – Institute of Electrical and Electronics Engineers Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• 2024, National Institutes of Health (NIH), 1R01HD112908-01A1, Establishing Walking-related Digital Biomarkers in Rare Childhood Onset Progressive Neuromuscular Disorders (Role: MPI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2023, National Science Foundation, NSF 2322980, I-Corps: AI-Enabled Shoe Insoles to Assess Walking Function in Real Life Environments (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2022, Congressionally Directed Medical Research Programs (CDMRP/PRORP), W81XWH2210193, Machine Learning Methods to Individualize Powered Orthotic Intervention for Improved Functional Recovery After Lower Extremity Trauma (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2022, National Science Foundation, NSF 2229538, NSF/FDA SIR: Towards the Establishment of a Validation Framework for Wearable Motion Analysis Systems: Development and Evaluation of an Open-Design Sync Platform (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2021, New Jersey Department of Health, CAUT22ACP004, Making Strides Toward Identifying Objective Behavioral Signatures of ASD Severity: A Micro-Movement Gait Analysis Approach (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2020, National Science Foundation, NSF 1944203, CAREER: Reinforcement-Learning Assist-As-Needed Control For Robot-Assisted Gait Training (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2019, National Science Foundation, NSF 1838799, SCH: INT: Collaborative Research: Aging In Place Through Enhanced Mobility and Social Connectedness: An Integrated Robot and Wearable Sensor Approach (Role: Co-PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2019, U.S. Muscular Dystrophy Association, MDA 629259, Wearable Technology to Assess Gait Function in SMA and DMD (Role: PI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 2018, New Jersey Health Foundation, PC 6-18, Gait Training After Stroke Using an Affordable Powered AFO with Somatosensory Stimulation (Role: PI)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• Zanotto, D. , Zhang, H., Duong, T. H. Accurate Ambulatory Gait Analysis with Wearable Sensors Using Transductive Learning Inference Models, U.S. 63/182,723, Filed April 30, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Zanotto, D., Agrawal, S. K., Zhang, H., Wireless and Retrofittable In-shoe System for Real-time Estimation of Kinematic and Kinetic Gait Parameters, Patent No. US11439325B2, September 13, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Zanotto D., Duong, T. H. An Outsole-embedded Optoelectronic Sensor To Measure Shear Ground Reaction Forces During Locomotion, PCT/US2021/035004, Published Dec 02, 2021.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Agrawal, S.K., Zanotto, D., Boggs, E.M., Prado de la Mora, A. J., Gait Analysis Devices, Methods and Systems, US Patent 2020/0000373A1, Published Jan 02, 2020.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• Agrawal, S.K., Zanotto, D., Stegall, P., Active Movement Training Devices, Methods, and Systems, US Patent 2015/0297934 A1, issued May 30, 2017",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "1. Magun C, Duong T, Kanner CH, Rodriguez-Torres R, Harding E, Young SD, Farooquee R, de Monts C, Pasternak A, Fragala-Pinkham M, Zanotto D, Montes J. Gait speed in spinal muscular atrophy: A key vital sign linked to strength and fatigability. Muscle & Nerve. 2026 Sep 12.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. Duong TTH, Liu K-C, Uher D, Young SD, Farooquee R, Druffner A, Pasternak A, Kanner CH, Fragala-Pinkham M, Montes J, Zanotto D. Validity of insole-derived spatiotemporal and center-of-pressure metrics in ambulatory Duchenne muscular dystrophy and spinal muscular atrophy. Scientific Reports. Sep 10, 2026.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. De Marzi L, Liu K-C, Duong T, Zanotto D. A long-duration, free-living, multimodal dataset with frame-level ground-truth annotations for real-world human activity recognition. Scientific Data. 2026 Aug 26.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. Hernandez-Rocha MH, Teker A, Li A, Gebre B, Zanotto D, Pochiraju K. Automated parametric design framework for patient-customized wearable devices. International Journal on Interactive Design and Manufacturing (IJIDeM). 2026 Aug 16.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Li S, Duong TTH, Zanotto D. Task-Adaptive Admittance Control for Human-Quadrotor Cooperative Load Transportation With Dynamic Cable-Length Regulation. IEEE Robotics and Automation Letters. 2026 May 11.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. Li A, Minto R, Dolling M, Boschetti G, Zanotto D. Personalized Adaptive Assistance with Reinforcement Learning Control Enhances Engagement, Performance, and Retention in Robot-Assisted Arm-Reaching Exercises. IEEE transactions on neural systems and rehabilitation engineering. 2025 Dec 31",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. Guan Z, Cai J, Wang J, Li Y, Song R, Zanotto D, Agrawal SK, Zhang H. Accuracy and precision of wearable-derived gait parameters: How these affect the performance of models for fall prediction in the elderly. IEEE Transactions on Neural Systems and Rehabilitation Engineering. 2025 Oct 20.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. Montes J, Kanner CH, Duong T, Rodriguez‐Torres R, Uher D, Young SD, Farooquee R, Druffner A, Pasternak A, Fragala‐Pinkham M, Zanotto D. Wearable‐Derived Patterns of Performance Fatigability During Gait in Spinal Muscular Atrophy. Muscle & Nerve. 2025 Jun 27.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. Zhang H, Wu C, Huang Y, Song R, Zanotto D, Agrawal SK. Fall risk prediction using instrumented footwear in institutionalized older adults. IEEE Transactions on Neural Systems and Rehabilitation Engineering. 2024 Dec 2.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. S. Li, T. T. H. Duong and D. Zanotto, \"In-Flight Cable Length Control for Improved Quadrotor-Based Suspended Load Transportation,\" in IEEE Robotics and Automation Letters, vol. 9, no. 1, pp. 667-674, Jan. 2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11. Duong, T.T., Uher, D., Dunaway Young, S., Farooquee, R., Druffner, A., Pasternak, C., Kanner, C., Fragala-Pinkham, M., Montes, J. and Zanotto, D., 2023. Accurate COP Trajectory Estimation in Healthy and Pathological Gait Using Multimodal Instrumented Insoles and Deep Learning Models, in IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 31, pp. 4801-4811, 2023.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12. Leong, S., Teh, B.M., Duong, T., Hu, D., Chui, A., Chen, J.S., Sisti, M.B., Wang, T.J., Zanotto, D. and Lalwani, A.K., 2023. Instrumented insoles for assessment of gait in patients with vestibular schwannoma. Wearable Technologies, 4, p.e14.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13. Duong, T.T., Uher, D., Montes, J. and Zanotto, D., 2022. Ecological validation of machine learning models for spatiotemporal gait analysis in free-living environments using instrumented insoles. IEEE Robotics and Automation Letters, 7(4), pp.10834-10841.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14. Zhang, H., Li, S., Zhao, Q., Rao, A.K., Guo, Y. and Zanotto, D., 2022. Reinforcement learning-based adaptive biofeedback engine for overground walking speed training. IEEE Robotics and Automation Letters, 7(3), pp.8487-8494.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15. Chen, Z., Zhang, H., Zaferiou, A., Zanotto, D. and Guo, Y., 2022. Mobile robot assisted gait monitoring and dynamic margin of stability estimation. IEEE Transactions on Medical Robotics and Bionics, 4(2), pp.460-471.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16. Zhang, H., Duong, T.T., Rao, A.K., Mazzoni, P., Agrawal, S.K., Guo, Y. and Zanotto, D., 2022. Transductive learning models for accurate ambulatory gait analysis in elderly residents of assisted living facilities. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 30, pp.124-134.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17. Zhao, Q., Chen, Z., Landis, C.D., Lytle, A., Rao, A.K., Zanotto, D. and Guo, Y., 2022. Gait monitoring for older adults during guided walking: An integrated assistive robot and wearable sensor approach. Wearable Technologies, 3, p.e28.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18. Zhang, Y., Li, S., Nolan, K.J. and Zanotto, D., 2021. Shaping individualized impedance landscapes for gait training via reinforcement learning. IEEE Transactions on Medical Robotics and Bionics, 4(1), pp.194-205.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "19. Bermperidis, T., Rai, R., Ryu, J., Zanotto, D., Agrawal, S.K., Lalwani, A.K. and Torres, E.B., 2021. Optimal time lags from causal prediction model help stratify and forecast nervous system pathology. Scientific Reports, 11(1), p.20904.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "20. Szeto B., Zanotto D., Lopez EM, Stafford JA, Nemer JS, Chambers AR, Agrawal SK, Lalwani AK, 2021. Hearing loss is associated with increased variability in double support period in the elderly. Sensors, 21(1), p.278.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "21. Zhang, H., Yin, Y., Chen, Z., Zhang, Y., Rao, A.K., Guo, Y. and Zanotto, D., 2020. Wearable Biofeedback System to Induce Desired Walking Speed in Overground Gait Training. Sensors, 20(14), p.4002.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "22. Zhang, H., Guo, Y. and Zanotto, D., 2020. Accurate ambulatory gait analysis in walking and running using machine learning models. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 28(1), pp.191-202.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "23. Scalera, L., Gasparetto, A. and Zanotto, D., 2019. Design and experimental validation of a 3-dof underactuated pendulum-like robot. IEEE/ASME Transactions on Mechatronics, 25(1), pp.217-228.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "24. Zhang, Y., Kleinmann, R.J., Nolan, K.J. and Zanotto, D., 2019. Preliminary validation of a cable-driven powered ankle–foot orthosis with dual actuation mode. IEEE Transactions on Medical Robotics and Bionics, 1(1), pp.30-37.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25. Zhang, Y., Nolan, K.J. and Zanotto, D., 2018. Oscillator-based transparent control of an active/semiactive ankle-foot orthosis. IEEE Robotics and Automation Letters, 4(2), pp.247-253.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "26. Passarini C, Zanotto D, Boschetti G. Dynamic trajectory planning for failure recovery in cable-suspended camera systems. ASME Journal of Mechanisms and Robotics. 2019 Apr 1;11(2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27. Zhang, H., Zanotto, D. and Agrawal, S.K., 2017. Estimating CoP trajectories and kinematic gait parameters in walking and running using instrumented insoles. IEEE Robotics and Automation Letters, 2(4), pp.2159-2165.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "28. Stegall, P., Zanotto, D. and Agrawal, S.K., 2017. Variable damping force tunnel for gait training using ALEX III. IEEE Robotics and Automation Letters, 2(3), pp.1495-1501.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "29. Barbazza, L., Zanotto, D., Rosati, G. and Agrawal, S.K., 2017. Design and optimal control of an underactuated cable-driven micro–macro robot. IEEE Robotics and Automation Letters, 2(2), pp.896-903.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30. Zanotto, D., Mamuyac, E.M., Chambers, A.R., Nemer, J.S., Stafford, J.A., Agrawal, S.K. and Lalwani, A.K., 2017. Dizziness handicap inventory score is highly correlated with markers of gait disturbance. Otology & Neurotology, 38(10), pp.1490-1499.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "31. Ligorio, G., Zanotto, D., Sabatini, A.M. and Agrawal, S.K., 2017. A novel functional calibration method for real-time elbow joint angles estimation with magnetic-inertial sensors. Journal of biomechanics, 54, pp.106-110.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "32. Abdolshah, S., Zanotto, D., Rosati, G. and Agrawal, S.K., 2017. Optimizing stiffness and dexterity of planar adaptive cable-driven parallel robots. ASME Journal of Mechanisms and Robotics, 9(3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "33. Montes, J., Zanotto, D., Dunaway Young, S., Salazar, R., De Vivo, D.C. and Agrawal, S., 2017. Gait assessment with SoleSound instrumented footwear in spinal muscular atrophy. Muscle & nerve, 56(2), pp.230-236.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "34. Youssofzadeh, V., Zanotto, D., Wong-Lin, K., Agrawal, S.K. and Prasad, G., 2016. Directed functional connectivity in fronto-centroparietal circuit correlates with motor adaptation in gait training. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 24(11), pp.1265-1275.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "35. Turchet, L., Zanotto, D., Minto, S., Roda, A. and Agrawal, S.K., 2016. Emotion rendering in plantar vibro-tactile simulations of imagined walking styles. IEEE Transactions on Affective Computing, 8(3), pp.340-354.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "36. Minto, S., Zanotto, D., Boggs, E.M., Rosati, G. and Agrawal, S.K., 2015. Validation of a footwear-based gait analysis system with action-related feedback. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 24(9), pp.971-980.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "37. Zanotto, D., Akiyama, Y., Stegall, P. and Agrawal, S.K., 2015. Knee joint misalignment in exoskeletons for the lower extremities: Effects on user's gait. IEEE Transactions on Robotics, 31(4), pp.978-987.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "38. Srivastava, S., Kao, P.C., Kim, S.H., Stegall, P., Zanotto, D., Higginson, J.S., Agrawal, S.K. and Scholz, J.P., 2014. Assist-as-needed robot-aided gait training improves walking function in individuals following stroke. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 23(6), pp.956-963.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "39. Shaharudin, S., Zanotto, D. and Agrawal, S., 2014. Muscle synergy during Wingate anaerobic rowing test of collegiate rowers and untrained subjects. International Journal of Sports Science, 4(5), pp.165-172.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "40. Shaharudin, S., Zanotto, D. and Agrawal, S., 2014. Muscle synergies of untrained subjects during 6 min maximal rowing on slides and fixed ergometer. Journal of sports science & medicine, 13(4), p.793.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "41. Zanotto, D., Rosati, G., Minto, S. and Rossi, A., 2014. Sophia-3: A semiadaptive cable-driven rehabilitation device with a tilting working plane. IEEE Transactions on Robotics, 30(4), pp.974-979.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "42. Masiero, S., Poli, P., Rosati, G., Zanotto, D., Iosa, M., Paolucci, S. and Morone, G., 2014. The value of robotic systems in stroke rehabilitation. Expert review of medical devices, 11(2), pp.187-198.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "43. Stegall, P., Winfree, K., Zanotto, D. and Agrawal, S.K., 2013. Rehabilitation exoskeleton design: Exploring the effect of the anterior lunge degree of freedom. IEEE Transactions on Robotics, 29(4), pp.838-846.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "44. Zanotto, D., Rosati, G., Spagnol, S., Stegall, P. and Agrawal, S.K., 2013. Effects of complementary auditory feedback in robot-assisted lower extremity motor adaptation. IEEE Transactions on Neural Systems and Rehabilitation Engineering, 21(5), pp.775-786.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "45. Zanotto, D., Rosati, G. and Agrawal, S.K., 2013. A Higher-Order Method for Dynamic Optimization of Controllable Linear Time-Invariant Systems. Journal of Dynamic Systems, Measurement, and Control, 135(2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "46. Rosati, G., Zanotto, D. and Agrawal, S.K., 2011. On the design of adaptive cable-driven systems. Journal of mechanisms and robotics, 3(2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. Zhao Q, Liu K-C, De Marzi L, Behere SG, Harding ER, Magun C, Kanner CH, Lutzker MS, Rodriguez-Torres RS, Dunaway Young S, Farooquee R, de Monts C, Fragala-Pinkham M, Pasternak A, Montes J, Zanotto D. Towards Real-World, Stride-Level Spatiotemporal and Kinetic Gait Monitoring with AI-Sole: Ecological Validation of COP-Derived Gait Metrics. In 2026 11th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. Zhao Q, Duong TTH, Liu K-C, Kontson K, Zanotto D. Lab2Wear: an Open-Design Synchronization Platform for Off-the-Shelf Wearable Motion Analysis Systems. In 2026 11th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Hernandez Rocha M, Teker A, Bose S, Zanotto D, Pochiraju K. Learning Compact Parametric Representations from Anatomical Scans for Robotic Prosthetic Design. In 2026 11th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. Li A, Li H, Teker A, Hernandez-Rocha MH, Gebre BA, Nolan KJ, Pochiraju K, Zanotto D. Reinforcement Learning Control Outperforms Iterative Learning in Exoskeleton-Assisted Gait Training. In 2026 IEEE/RAS International Conference on Robotics and Automation (ICRA 2026). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Eraky MT, Li A, Gebre BA, Pochiraju K, Zanotto D. A Compact Rotary Series Elastic Actuator with Wide Deflection Range and Linear Torque Response for pHRI Applications. In 2026 IEEE/RAS International Conference on Robotics and Automation (ICRA 2026). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. Hernandez Rocha, M. et al. (2025). Optimized Design Workflow for Patient-Customized Composite Orthotics. In: Zobeiry, N., Liu, X. (eds) Design and Analysis of Composites. ASC 2024. Proceedings of the American Society for Composites Annual Technical Conferences. Springer, Cham.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "7. Li, A., Li, H., Teker, A., Hernandez-Rocha, M., Gebre, B., Nolan J., K., Pochiraju, K., Zanotto, D., “Reinforcement Learning Assist-As-Needed Control Promotes Recovery of Walking Speed Following Ankle Weight Perturbations”, In 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "8. Schmidt HM, Li A, Teker A, Rocha MH, Gebre BA, Nolan KJ, Pochiraju K, Zanotto D. Digital Design Workflow for Individualized 2-DOF Ankle Exoskeletons. In 2025 International Conference On Rehabilitation Robotics (ICORR) 2025 May 12 (pp. 1-6). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9. Zhao Q, Deepak R, Gebre BA, Nolan KJ, Pochiraju K, Zanotto D. Gaussian Process Regression Models for On-Line Ankle Moment Estimation in Exoskeleton-Assisted Walking. In 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) 2024 Sep 1 (pp. 1171-1176). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "10. Eraky MT, Li A, Rocha MH, Teker A, Gebre BA, Nolan KJ, Pochiraju K, Zanotto D. A Novel Personalized Ankle Exoskeleton with Co-Located SEA for Gait Training. In 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) 2024 Sep 1 (pp. 1715-1720). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11. Hernandez M, Teker A, Eraky M, Li A, Gebre B, Zanotto D, Pochiraju K. Optimized Design Workflow for Patient-Customized Composite Orthotics. In: 2024 American Society for Composites Technical Conference, US-Japan Joint Symposium.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "12. Zhao, Q., Chen, Z., Landis, C.D., Lytle, A., Rao, A.K., Guo, Y. and Zanotto, D., 2022, August. Gait Analysis with an Integrated Mobile Robot and Wearable Sensor System Reveals Associations Between Cognitive Ability and Dynamic Balance in Older Adults. In 2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (pp. 1-6). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "13. Gibson, M.R., Boergers, R.J. and Zanotto, D., 2022, August. CyberCoach: a Wearable Biofeedback System for Runners. In 2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (pp. 1-6). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "14. Duong, T.T., Musacchia, L., Uher, D., Montes, J. and Zanotto, D., 2022, August. Free-living ambulatory activity classification: A comparative analysis of wrist-worn, insole-embedded, and phone-embedded sensors. In 2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (pp. 01-06). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "15. Duong, T.H., Uher, D., Dunaway Young, S., Duong, T., Sango, M., Cornett, K., Montes, J. and Zanotto, D., “Gaussian Process Regression for COP Trajectory Estimation in Healthy and Pathological Gait Using Instrumented Insoles”, In 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "16. Gebre, B.A., Nogueira, R., Patidar, S., Belle-Isle, R., Nolan, K., Pochiraju, K. and Zanotto, D., 2021. Efficient Digital Modeling and Fabrication Workflow for Individualized Ankle Exoskeletons. In 2021 ASME International Mechanical Engineering Congress and Exposition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "17. Shuai, L. and Zanotto, D., 2021. Multi-UAV Cooperative Transportation Using Dynamic Control Allocation and a Reinforcement Learning Compensator. In ASME 2021 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "18. Duong, T., Whittaker, D. R., Zanotto, D. 2020. An Outsole-Embedded Optoelectronic Sensor to Measure Shear Ground Reaction Forces During Locomotion. In 2020 IEEE International Conference on Robotics and Automation (ICRA). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "19. Zhang, H., Chen, Z., Zanotto, D., Y. Guo, 2020. Robot-Assisted and Wearable Sensor-Mediated Autonomous Gait Analysis. In 2020 IEEE International Conference on Robotics and Automation (ICRA). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "20. Duong, T., Goldman, S., Zhang, H., Salazar, R., Beenders, S., Cornett, K. M., Bain, J. M., Montes, J., Zanotto, D., 2020. Validation of Insole-based Gait Analysis System in Young Children with a Neurodevelopmental Disorder and Autism Traits. In 2020 IEEE International Conference on Biomedical Robotics and Biomechatronics (Biorob). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "21. Zhang, Y., Li, S., Nolan, K.J. and Zanotto, D., 2020. Reinforcement Learning Assist-as-needed Control for Robot Assisted Gait Training, In 2020 IEEE International Conference on Biomedical Robotics and Biomechatronics (Biorob). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "22. Zhang, Y., Li, S., Nolan, K.J. and Zanotto, D., Adaptive Assist-as-needed Control Based on Actor-Critic Reinforcement Learning. In 2019 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) pp. 4066-407 (IROS).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "23. Li, S. and Zanotto, D., 2019, November. Tracking Control of Fully-Constrained Cable-Driven Parallel Robots using Adaptive Dynamic Programming. In 2019 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 6781-6787).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "24. Zhang, Y., Nolan, K.J. and Zanotto, D., 2019, June. Immediate effects of force feedback and plantar somatosensory stimuli on inter-limb coordination during perturbed walking. In 2019 IEEE 16th International Conference on Rehabilitation Robotics (ICORR) (pp. 252-257). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "25. Duong, T.T., Zhang, H., Lynch, T.S. and Zanotto, D., 2019, June. Improving the accuracy of wearable sensors for human locomotion tracking using phase-locked regression models. In 2019 IEEE 16th International Conference on Rehabilitation Robotics (ICORR) (pp. 145-150). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "26. Zhang, Y., Kleinmann, R.J., Nolan, K.J. and Zanotto, D., 2018, August. Design and evaluation of an active/semiactive ankle-foot orthosis for gait training. In 2018 7th IEEE International Conference on Biomedical Robotics and Biomechatronics (Biorob) (pp. 544-549). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27. Zhang, H., Tay, M.O., Suar, Z., Kurt, M. and Zanotto, D., 2018, August. Regression models for estimating kinematic gait parameters with instrumented footwear. In 2018 7th IEEE International Conference on Biomedical Robotics and Biomechatronics (Biorob) (pp. 1169-1174). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "28. Chen, Y.F., Napoli, D., Agrawal, S.K. and Zanotto, D., 2018, August. Smart crutches: towards instrumented crutches for rehabilitation and exoskeletons-assisted walking. In 2018 7th IEEE International Conference on Biomedical Robotics and Biomechatronics (Biorob) (pp. 193-198). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "29. Fürth, M., Raleigh, K., Duong, T. and Zanotto, D., 2018, June. SmartPFD: Towards an actively controlled inflatable life jacket to reduce death at sea. In Marine Design XIII, Volume 2: Proceedings of the 13th International Marine Design Conference (IMDC 2018), June 10-14, 2018, Helsinki, Finland (p. 737). CRC Press.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30. Abdolshah, S., Zanotto, D., Rosati, G. and Agrawal, S., 2017, May. Performance evaluation of a new design of cable-suspended camera system. In 2017 IEEE International Conference on Robotics and Automation (ICRA) (pp. 3728-3733). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "31. Youssofzadeh, V., Zanotto, D., Stegall, P., Naeem, M., Wong-Lin, K., Agrawal, S.K. and Prasad, G., 2014, August. Directed neural connectivity changes in robot-assisted gait training: a partial Granger causality analysis. In 2014 36th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (pp. 6361-6364). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "32. Zanotto, D., Stegall, P. and Agrawal, S.K., 2014, May. Adaptive assist-as-needed controller to improve gait symmetry in robot-assisted gait training. In 2014 IEEE international conference on robotics and automation (ICRA) (pp. 724-729). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "33. Lenzo, B., Zanotto, D., Vashista, V., Frisoli, A. and Agrawal, S., 2014, May. A new Constant Pushing Force Device for human walking analysis. In 2014 IEEE International Conference on Robotics and Automation (ICRA) (pp. 6174-6179). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "34. Zanotto, D., Turchet, L., Boggs, E.M. and Agrawal, S.K., 2014, August. SoleSound: Towards a novel portable system for audio-tactile underfoot feedback. In 5th IEEE RAS/EMBS International Conference on Biomedical Robotics and Biomechatronics (pp. 193-198). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "35. Park, J.H., Zanotto, D., Vashista, V., Jin, X., Stegall, P. and Agrawal, S.K., 2014, August. Second Spine: a Device to relieve stresses on the upper body during loaded walking. In 5th IEEE RAS/EMBS International Conference on Biomedical Robotics and Biomechatronics (pp. 689-694). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "36. Park, J.H., Stegall, P., Zanotto, D., Vashista, V., Jin, X. and Agrawal, S.K., 2013, August. Design of the second spine: A secondary pathway to transfer loads from the shoulders to the pelvis. In International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (Vol. 55942, p. V06BT07A008). American Society of Mechanical Engineers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "37. Zanotto, D., Lenzi, T., Stegall, P. and Agrawal, S.K., 2013, June. Improving transparency of powered exoskeletons using force/torque sensors on the supporting cuffs. In 2013 IEEE 13th International Conference on Rehabilitation Robotics (ICORR) (pp. 1-6). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "38. Zanotto, D., Stegall, P. and Agrawal, S.K., 2013, May. ALEX III: A novel robotic platform with 12 DOFs for human gait training. In 2013 IEEE International Conference on Robotics and Automation (pp. 3914-3919). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "39. Lenzi, T., Zanotto, D., Stegall, P., Carrozza, M.C. and Agrawal, S.K., 2012, September. Reducing muscle effort in walking through powered exoskeletons. In 2012 Annual International Conference of the IEEE Engineering in Medicine and Biology Society (pp. 3926-3929). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "40. Zanotto, D., Rosati, G., Avanzini, F., Stegall, P. and Agrawal, S.K., 2012, June. Robot-assisted gait training with complementary auditory feedback: Results on short-term motor adaptation. In 2012 4th IEEE RAS & EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob) (pp. 1388-1393). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "41. Zanotto, D., Agrawal, S.K. and Rosati, G., 2011, January. A Higher-Order Method for Dynamic Optimization of Controllable LTI Systems. In Dynamic Systems and Control Conference (Vol. 54754, pp. 613-620).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "42. Zanotto, D., Rosati, G. and Agrawal, S.K., 2011, May. Modeling and control of a 3-DOF pendulum-like manipulator. In 2011 IEEE International Conference on Robotics and Automation (pp. 3964-3969). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "43. Zanotto, D., Rosati, G. and Rossi, A., 2010, January. Performance analysis of planar cable-based parallel manipulators. In Engineering Systems Design and Analysis (Vol. 49170, pp. 789-798).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "44. Cenci, S., Rosati, G., Zanotto, D., Oscari, F. and Rossi, A., 2010, January. First test results of a haptic tele-operation system to enhance stability of telescopic handlers. In Engineering Systems Design and Analysis (Vol. 49170, pp. 907-914).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "45. Rosati, G., Zanotto, D., Secoli, R. and Rossi, A., 2009, June. Design and control of two planar cable-driven robots for upper-limb neurorehabilitation. In 2009 IEEE International Conference on Rehabilitation Robotics (pp. 560-565). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "46. Rosati, G., Cenci, S., Boschetti, G., Zanotto, D. and Masiero, S., 2009, June. Design of a single-dof active hand orthosis for neurorehabilitation. In 2009 IEEE International Conference on Rehabilitation Robotics (pp. 161-166). IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "47. Rosati, G., Zanotto, D. and Rossi, A., 2008, January. Performance assessment of a 3d cable-driven haptic device. In ASME International Mechanical Engineering Congress and Exposition (Vol. 48739, pp. 597-606).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "48. Rosati, G. and Zanotto, D., 2008, January. A novel perspective in the design of cable-driven systems. In ASME International Mechanical Engineering Congress and Exposition (Vol. 48739, pp. 617-625).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "49. Rosati, G., Secoli, R., Zanotto, D., Rossi, A. and Boschetti, G., 2008, January. Planar robotic systems for upper-limb post-stroke rehabilitation. In ASME international mechanical engineering congress and exposition (Vol. 48630, pp. 115-124).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1. Zhang Q, Zanotto D, Sharifi M, Kim M, Li Z. Closing the loop between wearable robots and machine learning: A new paradigm for steering assistance personalization control. InDiscovering the Frontiers of Human-Robot Interaction: Insights and Innovations in Collaboration, Communication, and Control 2024 Jul 24 (pp. 65-101). Cham: Springer Nature Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. Fraize, J., Furth, M. and Zanotto, D., 2018, Design and Preliminary Validation of a Smart Personal Flotation Device. In: Carrozza M., Micera S., Pons J. (eds) Wearable Robotics: Challenges and Trends. WeRob 2018. Biosystems & Biorobotics, vol 22. Springer, Cham.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Boschetti, G., Passarini, C., Trevisani, A. and Zanotto, D., 2018. A fast algorithm for wrench exertion capability computation. In Cable-Driven Parallel Robots (pp. 292-303). Springer, Cham.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "4. Mamuyac, E.M., Zanotto, D., Rao, A.K., Agrawal, S.K. and Lalwani, A.K., 2017. Gait Disturbance in the Elderly. Recent Advances in Otolaryngology Head & Neck Surgery: Volume 6, 6, p.57.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Barbazza, L., Zanotto, D., Rosati, G. and Agrawal, S.K., 2017. Optimal design of a reconfigurable end-effector for cable-suspended parallel robots. In Advances in Italian mechanism science (pp. 267-275). Springer, Cham.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "REFEREED CONFERENCE PROCEEDINGS:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BOOK CHAPTERS:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "• ME-960, Research in Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-900, Thesis in Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-800, Special Problems in Mechanical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-655 (BME-656), Wearable Robotics and Sensors",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-464, Research in Mechanical Engineering II",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-463, Research in Mechanical Engineering I",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-401, Special Problems in Mechanical Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "• ME-654, Advanced Robotics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-651, Analytic Dynamics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ME-483, Control Systems",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Damiano Zanotto",
+          "main_title": "Damiano Zanotto",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168296",
+          "+12012168296"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

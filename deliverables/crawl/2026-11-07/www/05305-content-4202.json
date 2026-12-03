@@ -1,0 +1,2268 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0230 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0162 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/page-chapter/jed-campus-at-stevens",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 15:10:25 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          },
+          {
+           "text": "The Jed Campus Approach",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Jed Campus 2.0 (2023 - Present)",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Jed Campus 1.0 (2013 - 2023)",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "President's Mental Health Task Force (2019)",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "The Jed Campus Approach",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Since 2013, Stevens has received guidance and consultation from the Jed Foundation, the nation's leading organization dedicated to young adult mental health. Stevens has continuously strived to adopt the best practices and recommendations contained within the Jed Comprehensive Approach, while also adhering to the two core principles of the Jed Campus program. These principles are that first, support for emotional well-being and prevention of suicide and serious substance misuse must be seen as a campus-wide responsibility. Second, efforts to promote emotional health, suicide prevention and substance misuse prevention must have the strong support of campus leadership.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jed Campus 2.0 (2023 - Present)",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "In 2023, Stevens was awarded more than $333,000 by the Office of the Secretary of Higher Education of New Jersey. The aim of this grant was to drive sustainable and innovative change in the area of student mental health, with a focus on establishing community partnerships. Using a portion of these funds, Stevens became one of the first institutes of higher education to partner with the Jed Foundation to co-create a Jed Campus 2.0 program. The goal of the Jed Campus 2.0 program was to reflect on progress and achievements since our initial enrollment in Jed Campus in 2013 while also looking ahead to additional areas for growth.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jed 2.0 Mental Health Task Force",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Eve Riskin, Ph.D., Dean of Undergraduate Education (Co-Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eric Rose, Ph.D., Executive Director of Student Wellness (Co-Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sara Klein, Ph.D., Vice President for Student Affairs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "David Zeng, Ph.D., Senior Vice Provost for Academic Innovation and Faculty Affairs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Susan Metz, Executive Director for University Culture and Engagement",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dibs Sarkar, Ph.D., Professor, Department of Civil, Environmental and Ocean Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Joelle Saad-Lessler, Ph.D., Industry Professor and Associate Dean of Undergraduate Studies in the School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kristen Daily, Assistant Vice President, Strategic Communication & Public Relations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nathalie Waite, Assistant Dean of Students and Director of Graduate Student Life",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Phillip Gehman, Director of Disability Services",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Liliana Delman, Director of Student Culture and Belonging",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Vicky Ocasio, Assistant Vice President of Financial Aid",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Kyle Weisholtz, DNP, APN-C, Director of Student Health Services",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Gabrielle Guider Gallagher, Director of Student Support",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cynthia Eubanks, Director of Residential Education and Deputy Title IX Coordinator",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Robert Digenova, Deputy Chief of Police",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rebecca Los, SGA Campus Wellness Committee Head",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bitla Aditya Jeetendra Reddy, Graduate Student Representative",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Arik Zeevy, Head Women's Tennis Coach",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "The Health Minds Study at Stevens (Spring, 2024)",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "The Healthy Minds Study provides a detailed picture of mental health and related issues in college student populations. Schools typically use their data for some combination of the following purposes: to identify needs and priorities; benchmark against peer institutions; evaluate programs and policies; and plan for services and programs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Study recruiting at Stevens took place for one month, between February and March, 2024. Students were invited to take part in the study via email using personalized URLs. As an incentive, participants were entered into a national sweepstakes and also had the chance to win one of fifty vouchers to the Pi Kitchen restaurant on campus. More than 1000 students completed the survey, leading to a 15% response rate. Stevens' received results that allowed for comparison against a large national sample, as well as a smaller sample of peer schools (11 private universities with populations greater than 5000 students).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Results showed that outside of a handful of exceptions, the mental health experience of Stevens' undergraduate students is highly consistent with trends nationally and among our peer sample. Further analysis of findings also showed that undergraduate and graduate populations at Stevens have significant differences when it comes to their mental health. For a more detailed presentation of findings from the Healthy Minds Study at Stevens please email [email protected] to the attention of Dr. Eric Rose, Executive Director of Student Wellness.",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Additional Self-Evaluation and Focus Groups",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "As part of the Jed 2.0 process, in Spring 2024, the Task Force completed a self-evaluation comprised of over 115 questions on a broad range of topics, including: strategic planning, life-skill development, social connectedness, identifying students at risk, increasing help-seeking behavior, clinical services and mental health, substance abuse, crisis management, means restriction and environmental safety, incidents on campus and service utilization. The self-evaluation allowed the Task Force to identify areas of strength and areas for improvement.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Additionally, in Nov 2024, Stevens' Jed Campus advisor led a day of in-person focus groups. Four different groups met with our Jed Campus advisor: undergraduate students, graduate students, staff, and faculty. Feedback from the focus groups was then incorporated into Jed's feedback report.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jed 2.0 Feedback Report",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "In January 2025, Stevens received a feedback report from Jed that incorporated data from the Healthy Minds Study, Stevens' self-evaluation, and the day-long focus groups. The feedback report highlighted numerous strengths and accomplishments including:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens' campus-wide approach to supporting student mental health",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Implementation of new opportunities for student life-skill development",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The creation of living-learning communities",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Growth in mental health training for faculty and staff and establishment of the Duck Support Network",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The 2019 launch of the President's mental health task force",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "High level and comprehensive crisis management procedures",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In addition to these strengths, the feedback report highlighted a number of emerging priorities, including:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Addressing student loneliness and isolation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Additional support for at-risk populations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increased mental health training and education for faculty",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Implementation of additional mental health campaigns",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Reviewing alcohol and drug policies and prevention efforts",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "To learn more about the Jed 2.0 feedback report at Stevens please email [email protected], to the attention of Dr. Eric Rose, Executive Director of Student Wellness",
+            "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jed Campus 1.0 (2013 - 2023)",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "In 2013, Stevens became part of a small group of institutes of higher education that comprised Jed's inaugural class of Jed Campuses. In the years that followed, attention to the mental health crisis in higher education took on a heightened national awareness. Beginning in 2019, Stevens began sharing updates with the Stevens community that highlighted progress on adhering to the Jed Comprehensive Approach. An archive of these updates are collected below.",
+            "url": "https://www.prnewswire.com/news-releases/the-jed-foundation-announces-inaugural-colleges-and-universities-awarded-jedcampus-seal-225949641.html",
+            "urls": [
+             {
+              "url": "https://www.prnewswire.com/news-releases/the-jed-foundation-announces-inaugural-colleges-and-universities-awarded-jedcampus-seal-225949641.html",
+              "anchor_text": "Jed's inaugural class of Jed Campuses"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "April 15, 2019 Update",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Promote Social Connectedness - No Duck Left Behind",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens restructured its support for residential students and created the Office of Residential Education (August 2018) to offer enhanced student programming with a greater emphasis on meaningful connections between students and staff.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In addition to the campus-wide Club Fair held each fall, 3 additional days of specialized involvement fairs were initiated in January 2019 to provide more opportunities for students to be engaged in campus life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A traveling exhibit, “Send Silence Packing” was brought to the center of campus on Palmer Lawn in September 2018. The exhibit was designed to end the silence that surrounds mental health and suicide.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The “Out of Darkness” walk was held on October 28, 2018 and brought 625 members of the Stevens and Hoboken community together to raise awareness about suicide prevention.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "On February 7, 2019, 350 students viewed a film, “What Made Maddy Run,” hosted by Athletics, about the struggles of Madison Holleran, a University of Pennsylvania student-athlete who took her life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identify Students at Risk - Weave a Tighter Safety Net",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A faculty-focused webinar on mental health is available to all faculty on Canvas, Stevens' learning platform.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Each August, new faculty meet with staff from Counseling, Disability Services and representatives from the CARE team to learn about wellness resources at Stevens; we will be emailing these training slides to all faculty and ensuring that training is provided to faculty in multiple ways.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In-person presentations for faculty and staff on the warning signs of emotional distress and suicide prevention.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Resident Assistants and all staff in Student Affairs are trained annually on mental health awareness by the staff in CAPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Dean of Students and Director of Counseling attend faculty meetings to discuss mental health warning signs and the availability of the CARE team.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increase Help-Seeking Behavior - Make Seeking Help Our Strength",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens opened a Student Wellness Center in March 2019 to bring together four key areas of student well-being: Health Services, Counseling and Psychological Services, Disability Services and Wellness Education. The Center has dedicated space for workshops, peer educators, group therapy and other new initiatives.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provide mental health and substance abuse services - Extend More Helping Hands",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In October 2018, Stevens hired a full-time Wellness Educator.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In October 2018, CAPS hired a full-time staff psychologist who is fluent in Mandarin.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A part-time drug and alcohol specialist was hired in February 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Follow Crisis Management Procedures",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens has a well-developed Emergency Operations Plan that addresses crisis management on campus. This plan is reviewed and approved by the Board of Trustees and filed with the State of New Jersey. The plan is reviewed each year and revisions and improvements are made.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Restrict Access to Potentially Lethal Means - Install Impulsivity Speed Bumps",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens' Risk and Compliance Steering Committee recommended that the University implement an environmental safety scan of the campus. Plans are underway to identify a company to conduct the scan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Develop Life Skills - Teach our Ducks to Swim",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Counseling and Psychological Services, the Career Center, Residential Education, Student Life, Wellness Education, and the Academic Support Center host a significant number of workshops to help students cope with the setbacks and challenges of college life.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "November 19, 2019 Update",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Promote Social Connectedness - No Duck Left Behind",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As of Fall 2019, Residential Education staff began developing a Residential Curriculum which will structure student learning experiences outside of the classroom and foster a more close-knit sense of community in our halls.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Residential Education purchased RoomPact software in Summer of 2019 to improve and increase connections between residential students and Residential Education staff.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The “Out of Darkness” walk was held on October 27, 2019 and 508 members of the Stevens and Hoboken communities came together to raise awareness of mental health resources.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "\"Name Your Story: How to Talk Openly About Mental Health,\" a talk by Lauren Cook, took place on October 22, 2019, co-sponsored by Alpha Phi Sorority and the CAPS office.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identify Students at Risk - Weave a Tighter Safety Net",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS and Wellness staff presented sessions about mental health awareness at New Faculty Orientation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Resident Assistants and all staff in Student Affairs participated in training on mental health awareness during Summer 2019 conducted by the staff in CAPS.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Dean of Students and Director of Counseling attended faculty meetings to discuss mental health warning signs and the availability of the CARE team. 182 out of 306 full-time faculty attended the October faculty meeting and were able to ask questions and receive guidance on this topic.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "QPR (Question Persuade Refer) is a research-supported suicide prevention training program. Four Stevens staff members (one fluent in Mandarin) have been trained as QPR instructors as of March 2019. These staff members will train additional Stevens faculty and staff during the 2019-2020 academic year.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increase Help-Seeking Behavior - Make Seeking Help Our Strength",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The first meeting of the Mental Health Task Force was held in September 2019, with a second meeting planned for December 2019. The Task Force is comprised of Stevens faculty, staff, students, alumni and a parent representative. The Task Force's charge is to identify ways to reduce the stigma surrounding mental illness and to encourage students to seek help.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Restrict Access to Potentially Lethal Means - Install Impulsivity Speed Bumps",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens' Risk and Compliance Steering Committee approved the commissioning of an environmental safety scan of the campus. A company has been hired and the scan will be conducted during the Spring 2020 semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Develop Life Skills - Teach our Ducks to Swim",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Counseling and Psychological Services, the Career Center, Residential Education, Student Life, Wellness Education, and the Academic Support Center continue to plan and host numerous workshops to help students cope with the setbacks and challenges of college life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Some examples of these workshops include training on resiliency, grief and loss, test anxiety, an “Adulting” series to develop life skills, fostering a good relationship with your advisor, managing stress, developing organizational skills, the annual THRIVE wellness fair, workshops about navigating the transition to college, time management and study skills, and academic success strategies.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "July 15, 2020 Update",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Promote Social Connectedness - No Duck Left Behind",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In December, 2019, Stevens opened the Stevens Student Center, which serves as the hub for campus life at Stevens. This space supports and promotes social and cultural engagement for students with student organization offices, meeting spaces, and a game room. The Student Center houses The Commons, which has quickly become an essential space for students to congregate, as well as the Intercultural Space which encourages dialogue about race and identity, and facilitates social justice education and community action.",
+            "url": "https://www.stevens.edu/page-right-nav/stevens-student-center",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/page-right-nav/stevens-student-center",
+              "anchor_text": "the Stevens Student Center"
+             }
+            ]
+           },
+           {
+            "text": "In the aftermath of the outbreak of the COVID-19 pandemic, the Student Affairs staff engaged in ‘Quack Chats,’ an ambitious telephone outreach to every enrolled undergraduate student to express care, offer support and provide resources if needed.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Student Life staff developed ‘Zoom Communities’ during the COVID-19 pandemic to facilitate social interaction between students sharing common interests and identities.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identify Students at Risk - Weave a Tighter Safety Net",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As of July 15, 2020, Stevens has provided QPR training (Question, Persuade & Refer) to 181 members of the EMSA division as well as to student employees (e.g. resident assistants). The following groups were trained: The CARE Team, Peer Leaders, Resident Assistants, staff in Residential Education, Athletics, Undergraduate Admissions, Student Life, Student Affairs, Career Center, Residential and Dining Services, STEP, Office of the VP of Enrollment Management and Student Affairs, University Events and DeBaun Performing Arts Center. 96% of attendees stated that they would recommend the training to others, and the training received an average rating of 4.3 on a 1-5 scale (1 = poor, 5 = excellent). The area of educational growth most often noted by participants was their increase in knowledge about how to ask a student about suicide.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In Summer, 2020, Stevens will launch mandatory mental health and suicide prevention training for all faculty and staff. After consultation with students, faculty and staff, including the Student Government Association (SGA), the Faculty Senate, members of the President’s Cabinet, among others, Stevens has selected Kognito and contracted to use their interactive training module. We believe that this best-in-class training module will assist our faculty and staff in providing useful information and help reduce the stigma of getting help for mental health issues.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "On Feb 12, 2020 the Director of CAPS met with the faculty of the School of Engineering and Science to provide information on student mental health, the CARE Team, and how to refer a student for support.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increase Help-Seeking Behavior - Make Seeking Help Our Strength",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As of July 15, 2020, The Mental Health Task Force has nearly completed its work. Formed in summer, 2019, The Task Force's charge is to identify ways to reduce the stigma surrounding mental illness and to encourage students to seek help. During the course of the 2019-2020 academic year, the full Task Force met three times. The three subgroups of the Task Force (Collaboration, Communication and Culture) each met for an additional four-to-five meetings.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provide mental health and substance abuse services - Extend More Helping Hands",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In April, 2020, following the onset of the COVID-19 pandemic, CAPS began offering telehealth to students engaged in remote learning.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As part of the University’s plans for the return to in-person learning in the Fall, 2020 semester CAPS has been approved to hire a new full-time staff psychologist. The rationale for this approval was tied to increases in enrollment as well as anticipation of student stress related to COVID-19.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Beginning in Fall, 2020 CAPS will pilot evening hours as a means of increasing access to care for students.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Restrict Access to Potentially Lethal Means - Install Impulsivity Speed Bumps",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens is taking steps to restrict access to lethal means on campus.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Develop Life Skills - Teach our Ducks to Swim",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Counseling and Psychological Services, the Career Center, Residential Education, Student Life, Wellness Education, and the Academic Support Center continue to plan and host numerous workshops to help students cope with the setbacks and challenges of college life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Since the November, 2019 update CAPS has provided more than 65 workshops and skill-based trainings to students. 31 of these trainings were provided online via Zoom. Some examples of these workshops include training on distress tolerance, resilience, mindfulness, and stress management.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "December 15, 2020 Update",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Promote Social Connectedness - No Duck Left Behind",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New Student Orientation, though held virtually, focused on supporting students in making social connections through small group activities led by Peer Leaders, virtual 'hangouts' throughout the summer months, and some in-person social events in late August 2020.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The staff in Student Affairs developed and implemented a significant amount of programming, events and outreach for students to promote engagement and connectedness during the isolation of the COVID-19 pandemic. This included quarantine & isolation virtual support groups, weekly connection groups, daily in-person events and workshops for on-campus students, and daily virtual events for all students.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Student Affairs staff coordinated ‘Quack Chats,’ a direct outreach via telephone to every first year student at the end of the Fall 2020 semester. Staff from Student Affairs, Athletics, and Undergraduate Academics assisted with making the calls to check-in on our newest students.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identify Students at Risk - Weave a Tighter Safety Net",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "In Fall of 2020, Stevens successfully rolled out a mandatory mental health training for all faculty and staff using the avatar-based 'Kognito' module. This training was well-received by the Stevens community.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "President Farvardin announced a Task Force on Equity and Inclusive Excellence in Fall 2020. Recognizing the unique mental health challenges for underrepresented students, a member of the CAPS clinical staff was selected to serve on the Task Force.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increase Help-Seeking Behavior - Make Seeking Help Our Strength",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As of December 15, 2020, The Mental Health Task Force has completed its work and has submitted a final report to President Farvardin.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provide mental health and substance abuse services - Extend More Helping Hands",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS was approved to hire a new full-time clinician with expertise in mental health for minority and underserved populations in Fall 2020.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS increased the number of weekly hours of psychiatric services offered to students in Fall 2020.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS has begun offering evening counseling hours to students in Fall 2020; these have been well-utilized.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Restrict Access to Potentially Lethal Means - Install Impulsivity Speed Bumps",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens is taking steps to restrict access to lethal means on campus.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Develop Life Skills - Teach our Ducks to Swim",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Counseling and Psychological Services, the Career Center, Residential Education, Student Life, Wellness Education, and the Academic Support Center continue to plan and host numerous workshops to help students cope with the setbacks and challenges of college life.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Since the July 2020 update, CAPS has provided nearly 100 workshops and skill-based trainings to students both virtually and in-person.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "March 15, 2023 Update",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 6,
+          "primary_content": [
+           {
+            "text": "Stevens has introduced a number of new living-learning communities with plans to add more in the future.",
+            "url": "https://www.stevens.edu/student-life/the-stevens-experience/housing/living-learning-communities/living-and-learning-communities",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-life/the-stevens-experience/housing/living-learning-communities/living-and-learning-communities",
+              "anchor_text": "living-learning communities"
+             }
+            ]
+           },
+           {
+            "text": "The University Center has created a space that organically facilitates and encourages social connection.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Residential Towers have significantly increased the number of students on campus and the opportunities and spaces for connection.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "New traditions (e.g., Fall Festival, Attila’s Spirit Day) expand opportunities for social connectedness within the Stevens community.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Identify Students at Risk",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hundreds of faculty and staff members have now received QPR training at Stevens since its introduction in 2019.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "30 staff have received Mental Health First Aid training, which CAPS began to offer in 2022. Trained staff now include members of the CARE team and many academic advisors",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Developed the Red Folder, which provides a quick and simple guide for faculty and staff to assess the level of support needed by a student and offers guidance for responding to mental health concerns.",
+            "url": "https://stevens-institute-of-technology.dcatalog.com/v/Red-Folder/",
+            "urls": [
+             {
+              "url": "https://stevens-institute-of-technology.dcatalog.com/v/Red-Folder/",
+              "anchor_text": "Red Folder"
+             }
+            ]
+           },
+           {
+            "text": "Launched a website to educate and guide students, faculty, staff, and families who have a concern about a student.",
+            "url": "https://www.stevens.edu/student-life/the-stevens-experience/mental-health-concerns-how-and-when-should-i-help-intro",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/student-life/the-stevens-experience/mental-health-concerns-how-and-when-should-i-help-intro",
+              "anchor_text": "website"
+             }
+            ]
+           },
+           {
+            "text": "In 2022, Send Silence Packing returned to campus with a powerful message on the importance of seeking help.",
+            "url": "https://www.activeminds.org/programs/send-silence-packing/",
+            "urls": [
+             {
+              "url": "https://www.activeminds.org/programs/send-silence-packing/",
+              "anchor_text": "Send Silence Packing"
+             }
+            ]
+           },
+           {
+            "text": "Also in 2022, Kevin Hines came to Stevens to tell his story of survival and the power of getting proper mental health help.",
+            "url": "https://www.kevinhinesstory.com/",
+            "urls": [
+             {
+              "url": "https://www.kevinhinesstory.com/",
+              "anchor_text": "Kevin Hines"
+             }
+            ]
+           },
+           {
+            "text": "CAPS enlisted the aid of a Stevens senior design team in 2021-2022 with the goal of strengthening CAPS’ marketing and advertisement of services to students. This partnership led to a number of actionable steps including improvements to CAPS’ social media presence.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Provide Mental Health Services",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS After Hours, a service that provides students with access to a live crisis counselor after hours, on weekends, and holidays, was introduced to the community in 2021.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens contracted with Uwill, a leading telehealth provider for university students, to provide telehealth for Stevens online students as well as any temporarily out-of-stateStevens student.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CAPS expanded its training program for doctoral interns, which has provided greater opportunities for students to meet with a counselor.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens has contracted with Point and Click, a leading electronic health record system, for use in Student Health Services, CAPS, and Sports Medicine. This software allows for online appointment scheduling, for students to access a secure patient portal for sharing of confidential health data, and for embedded telehealth capabilities.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens’ student health insurance provider now confirms student enrollment in the health insurance plan at multiple points throughout the academic year ensuring coverage for the entirety of a student’s enrollment.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens contracted with The Shrink Space/Welltrack Connect, a HIPAA-compliant online referral software that helps students locate and connect with local therapists that best fit their mental health needs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Establish Crisis Management Procedures",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens authored and adopted internal protocols that provide Student Affairs and Campus Police staff with clear procedures for addressing critical and non-critical medical and mental health incidents.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Student Affairs staff continue to offer a wide array of life skill workshops and trainings each year on topics such as resume writing and interviewing skills, conflict resolution, mindfulness, and meditation.",
+            "url": "https://www.stevens.edu/page-chapter/request-a-workshop",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/page-chapter/request-a-workshop",
+              "anchor_text": "life skill workshops and"
+             }
+            ]
+           },
+           {
+            "text": "In 2023 Stevens hosted Dr. Kevin Snyder for an evening address to students on the topics of cultivating resilience and a growth mindset.",
+            "url": "https://www.kevincsnyder.com/",
+            "urls": [
+             {
+              "url": "https://www.kevincsnyder.com/",
+              "anchor_text": "Dr. Kevin Snyder"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Promote Social Connectedness",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Increase Help-Seeking Behavior",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Develop Life Skills",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "President's Mental Health Task Force (2019)",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "One component of our campus-wide approach to mental health awareness and support was the 2019 establishment of the President's Mental Health Task Force. The Task Force focused on the goal to “Make Seeking Help Our Strength,” and worked to develop recommendations to lessen the stigma associated with mental illness and find ways to encourage help-seeking behavior among students. The Task Force met four times during the 2019-2020 academic year and completed its work by June 2020. The work of the Task Force occured within three subgroups focused on Communication, Collaboration, and Culture.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Members of the Task Force :",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Marybeth Murphy, Vice President for Enrollment Management and Student Affairs (Co-Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Kelland Thomas, Dean of the College of Arts and Letters (Co-Chair)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mx. Cay Berman, President, Active Minds Student Chapter",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Jason Chlus, President, Student Government Association",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Rosemary Dice, Associate Dean, Undergraduate Academics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Susan Gross, Assistant Vice President for Financial Aid and Undergraduate Admissions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Devesh Jain, President, Graduate Student Council",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Sara Klein, Assistant Vice President for Student Affairs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Ashley Lytle, Assistant Professor of Psychology, College of Arts and Letters",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Theresa MacPhail, Assistant Professor, College of Arts and Letters",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Coral Matar, Stevens Parent and Public Health Professional",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Beth McGrath, Vice President for Government and Community Relations/Chief of Staff",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Seth Moncrease, Director of Summer Pre-College Programs, Undergraduate Admissions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Warren Petty, Vice President for Human Resources",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Russ Rogers, Director, Department of Physical Education, Athletics, and Recreation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Eric Rose, Director of Student Counseling and Psychological Services",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Joelle Saad-Lesser, Teaching Associate Professor, School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Dibyendu Sarkar, Professor, School of Engineering and Science and Chair, Faculty Senate",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mr. Edward Stukane, Vice President for Communications and Marketing",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ms. Nathalie Waite Brown, Director, Office of Graduate Student Life",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. Ye Yang, Associate Professor, School of Systems and Enterprises",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Dr. David Zeng, Vice Provost for Academic Innovation and Faculty Affairs",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The final report representing the work and recommendations of the Task Force can be found here:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The work of the larger Task Force was completed in November of 2020; however, the work towards making seeking help our strength continues. Progress updates on the recommendations of Task Force are posted below:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Ms. Penelope Halkiadakis ’19",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mental Health Task Force Report",
+            "url": "https://assets.stevens.edu/mviowpldu823/2SPO0meVHKtqQMO73M67MY/25bcb9f4ce41a6056eb227e1aad04d52/Mental-Health-Task-Force-Report-FINAL-11.10.20-2__1_.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2SPO0meVHKtqQMO73M67MY/25bcb9f4ce41a6056eb227e1aad04d52/Mental-Health-Task-Force-Report-FINAL-11.10.20-2__1_.pdf",
+              "anchor_text": "Mental Health Task Force Report"
+             }
+            ]
+           },
+           {
+            "text": "Progress Update: April 2021",
+            "url": "https://assets.stevens.edu/mviowpldu823/2NqWdhJtqWKYwnUdXO3sIP/40a43eba63d940c79394c5abc4a80fde/Update-on-Progress-on-Task-Force-4.27.21__1_.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/2NqWdhJtqWKYwnUdXO3sIP/40a43eba63d940c79394c5abc4a80fde/Update-on-Progress-on-Task-Force-4.27.21__1_.pdf",
+              "anchor_text": "Progress Update: April 2021"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Jed Campus at Stevens",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Jed Campus at Stevens",
+          "main_title": "Jed Campus at Stevens",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

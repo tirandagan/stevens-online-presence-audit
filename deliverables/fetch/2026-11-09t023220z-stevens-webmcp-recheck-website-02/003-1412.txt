@@ -1,0 +1,222 @@
+Skip to content
+Navigation Menu
+Sign in
+Products
+Platform
+GitHubRepository hosting, code review, and collaboration
+CopilotAI coding agent for tasks, projects, and automated work
+Build & Ship
+ActionsCI/CD and automation
+Code QualityQuality analysis, fixes, and enforcement
+CodespacesCloud development environments
+Secure
+Code SecurityVulnerability detection and remediation
+Secret ProtectionSecret scanning and leak prevention
+All Features
+Developers
+Learn
+Documentation
+Training
+Certifications
+Build
+Build with Copilot
+Customize Copilot
+Integrations
+Explore
+Trending repos
+GitHub Sponsors
+Developer articles
+Changelog
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+Businesses
+By Stage
+Enterprises
+Team
+Startups
+Nonprofits
+By Industry
+Healthcare
+Financial services
+Manufacturing
+Government
+See all industries
+Evaluate GitHub
+Why GitHub
+Customer Stories
+Business insights
+Trust Center
+Add-ons
+GitHub Advanced SecurityEnterprise-grade code security
+Copilot for businessEnterprise-grade AI features
+Premium SupportEnterprise-grade 24/7 support
+Resources
+Learn & Connect
+Documentation
+Resource center
+Blog
+Events & webinars
+Community Forum
+Customer Stories
+Integrations
+Support
+Customer support
+Training
+GitHub Status
+Company
+About
+Partners
+Changelog
+GitHub Universe
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+Pricing
+Search
+Sign in
+Sign up
+mozilla
+standards-positions
+Repository navigation
+Code
+Issues (358)
+Pull requests (1)
+Actions
+Projects
+Security and quality
+Insights
+More items
+WebMCP #1412
+New issue
+New issue
+Closed
+Closed
+WebMCP#1412
+Labels
+position: neutralvenue: W3C CGSpecifications in W3C Community Groups (e.g., WICG, Privacy CG)
+Description
+domfarolino
+opened on May 28, 2026
+Specification title
+WebMCP
+Specification or proposal URL (if available)
+https://webmachinelearning.github.io/webmcp/
+Explainer URL (if available)
+https://github.com/webmachinelearning/webmcp/blob/main/README.md
+Proposal author(s)
+@domfarolino @bwalderman
+web-feature id
+No response
+MDN URL
+No response
+Caniuse.com URL
+No response
+Bugzilla URL
+No response
+Mozillians who can provide input
+@jakearchibald @bvandersloot-mozilla
+WebKit standards-position
+WebKit/standards-positions#670
+Other information
+I just want to call out the fact that WebMCP is designed for two distinct use cases:
+Built-in "native" browser agents actuating a site through WebMCP tools (things like Gemini in the sidebar in Chrome, ChatGPT Atlas, Co-pilot in Edge, you get it...)
+In-page agents written in JavaScript—possibly in cross-origin iframes—actuating content in another origin via its explicitly-exposed tools.
+WebMCP was conceived with only the first use case in mind, and we've been adapting to support (2), the agents-in-cross-origin-iframes case, due to developer demand. This demand came from wanting to democratize tools, so that they weren't only available to the "built-in" native agent running in your browser, but are available to in-page agent widgets that might want to use those same tools. This has led to things like webmachinelearning/webmcp#179, and webmachinelearning/webmcp#188, which are still under discussion. So we'd love your feedback!
+Anyways, we'd love if you reviewed the proposal with both use cases in mind.
+/cc @markafoltz, @bengreenstein, @khushalsagar, @bwalderman, @johannhof, @liady
+👍React with 👍3Reacted by CandelaGreen, Chris Roth and 林博仁 Buo-ren Lin
+👎React with 👎2Reacted by Aidar Fattakhov and Raura
+👀React with 👀1Reacted by Brian Kim
+Activity
+github-project-automation
+added this to standards-positions reviewon May 28, 2026
+github-project-automation
+moved this to Unscreened in standards-positions reviewon May 28, 2026
+bvandersloot-mozilla commented on Jun 1, 2026
+bvandersloot-mozilla
+on Jun 1, 2026
+Contributor
+WebMCP provides a way for websites to provide in-content actions with natural language descriptions and inputs as “tools” to automated browsing techniques.
+At its core, this API provides a way for websites to declare dedicated “lanes” for automated interaction with the site. With honest participants, the benefit is twofold: (1) it can provide a clear signal to any automated browser what actions are easily available on a given page, improving their user’s experience and (2) it reduces the need for web developers to design a single user interface for both automated browsers and humans (e.g. screen area and the accessibility tree).
+However, in an adversarial setting there is a risk that sites will provide tools that do not match the experience of a user on the page for a variety of reasons. This may be to tar pit automated browsers, provide prompt injection that is invisible to typical users, collect user data from the inputs of the tools, or otherwise manipulate a user’s browsing “agent” in a way that is to the user’s disadvantage. These are significant risks, though it is not clear to what extent they are exacerbated by this API or if they are inherent to LLMs consuming content from and driving a browser.
+One area of potential future direction for WebMCP would be to define standard tools or provide a mechanism for their definition. This API is a bit backward from normal: the site is providing an interface to the browser. It’s hopeless to standardize all websites into a single interface for browsers, and even probably hopeless to get even a single complex website to commit to one backward-compatible interface. Subsets of core functionality of classes of websites may be within reach and could open up a much more consistent web for stochastic assistants.
+The name is misleading, focusing on how tools are exposed rather than the capability granted and confusing developers that (reasonably) assume the MCP spec is involved in any way. There is no MCP here. While a tool like a headless browser might choose to expose page tools over the MCP protocol in order to be consumed by an MCP client, it’s a strange and unnecessary branding decision for a web API. Something like Website Tool API, or Agent Capability API, would be better and more future proof.
+Declarative WebMCP provides the site operator a chance to, in cooperation with the user, prevent malicious actions by a prompt-injected agent, by disallowing tool auto submit and carefully defining the form’s visible elements. However, this is no defense against a malicious site. Declarative WebMCP also lowers the bar for adoption, particularly in use cases where agents and users are being directed toward the same interfaces.
+This API, if successful, provides a mechanism for meaningful improvement of web browsing agents. As of now, use of this mechanism is restricted to browser developer’s own products and in-page agents. An important step to ensuring an open ecosystem of web browsing agents is opening up tool invocation to other consumers, by adding WebExtension and WebDriver BiDi integrations.
+Overall, WebMCP introduces a potentially valuable abstraction for aligning websites and web browsing agents, but it also opens a surface whose real-world dynamics leave too many open questions to wholeheartedly endorse. Given that, I propose we mark this as neutral and be willing to come back to revisit it once there is more evidence of how it will be used by sites.
+👍React with 👍9Reacted by Masataka Yakura, Jeffrey Yasskin, Johann Hofmann, Iben Van de Veire, 林博仁 Buo-ren Lin, Victor Huang, Thibaud Colas, John and Aidar Fattakhov
+zcorpan
+moved this from Unscreened to Position is proposed in standards-positions reviewon Jun 8, 2026
+zcorpan
+added
+venue: W3C CGSpecifications in W3C Community Groups (e.g., WICG, Privacy CG)
+position: neutral
+on Aug 3, 2026
+zcorpan
+closed this as completedon Aug 5, 2026
+domfarolino commented on Aug 24, 2026
+domfarolino
+on Aug 24, 2026
+Author
+By way of an update to this thread, we've had more discussions with Mozilla folks (Jake and Martin) who have expressed interest/support for the imperative API, and not the declarative API, and have some API shape recommendations and more, most of which I think we're supportive of!
+In that case, I hope it's OK if I ask for clarification here:
+Is Mozilla supportive of the imperative API? (My understanding is yes but I want to clarify here, not just private channels).
+Is Mozilla's support of WebMCP conditional on us not pursuing the declarative version?
+I.e., Does the existence of the declarative proposal influence Mozilla's position one way or another?
+Note, we see value in the declarative proposal simply for legacy websites, especially form-based, that are often not maintained, but could provide a lot of value to users by sprinkling some light-weight attributes on their forms. Then, your crappy "car registration" government website becomes super easy to actuate. Either way, let us know!
+Does any of this influence Mozilla's standards position? If not, let us know what we can do to collaborate on this more closely with you!
+jakearchibald commented on Aug 25, 2026
+jakearchibald
+on Aug 25, 2026
+Member
+To clarify, I haven't really looked at the declarative API. It sounds like a reasonable idea, but I don't think it should be instead of an imperative way to call functions between environments.
+martinthomson commented on Aug 26, 2026
+martinthomson
+on Aug 26, 2026
+Member
+webmachinelearning/webmcp#236 (your "and more") is pretty significant here. As is naming. But this position is not really based on the declarative variant. It's an interesting thing to contemplate, but, as Jake says, it's not a significant factor.
+domfarolino commented on Aug 26, 2026
+domfarolino
+on Aug 26, 2026
+Author
+But this position is not really based on the declarative variant.
+The reason I ask is because most of Mozilla's interest in the API has been in precisely the declarative variant (see #1412 (comment) for example). This seemed to have changed recently so I want to better understand the impact it'd have on the position.
+but I don't think it should be instead of an imperative way to webmachinelearning/webmcp#236.
+Oh yeah, declarative would never come at the cost of imperative. Our current thoughts are they'd co-exist. But that's what I want Mozilla's opinion on. I think the options are:
+Imperative + declarative
+Imperative only.
+webmachinelearning/webmcp#236 (your "and more") is pretty significant here.
+Agreed. I responded over there in webmachinelearning/webmcp#236 (comment) to tease out some of the specifics.
+Sign up for free to join this conversation on GitHub. Already have an account? Sign in to comment
+Metadata
+Metadata
+Assignees
+No one assigned
+Labels
+position: neutralvenue: W3C CGSpecifications in W3C Community Groups (e.g., WICG, Privacy CG)
+Type
+No type
+Fields
+Priority
+None yet
+Projects
+standards-positions review
+Status
+Position is proposed
+Milestone
+No milestone
+Relationships
+None yet
+Development
+No branches or pull requests
+Issue actions
+Open in GitHub Copilot app
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information

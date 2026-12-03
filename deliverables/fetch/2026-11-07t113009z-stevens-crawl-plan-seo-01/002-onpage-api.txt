@@ -1,0 +1,350 @@
+Your API for data-powered LLM Brand Monitoring >>
+API Docs
+Free Tools
+Top 1000 Websites By Ranking KeywordsTop 1000 KeywordsTop 1000 Websites By Domain RankTop 1000 Websites By Traffic TrendsSERP Volatility IndexDataForSEO TrendsAI Visibility Tracker
+About us
+Mission and visionOur dataUkrainian BraveryStatus Page
+AI Assistant
+Contact us
+Login
+Products
+APIs
+SERP API
+Keywords Data APIs
+Google Ads API
+Google Trends API
+Bing Ads API
+Clickstream Data API
+DataForSEO Trends API
+Backlinks API
+On-Page API
+DataForSEO Labs API
+Keyword Research API
+Market Analysis API
+Competitor Research API
+AI Optimization Data API
+LLM Mentions API
+Reviews API
+Google Reviews API
+Google Shopping Reviews API
+Trustpilot Reviews API
+Tripadvisor Reviews API
+Google Play Reviews API
+App Store Reviews API
+App Data API
+Google Play Store API
+App Store API
+Business Data API
+Google My Business API
+Google Hotels API
+Trustpilot API
+Tripadvisor API
+Business Listings API
+Merchant API
+Amazon
+Google Shopping
+Domain Analytics API
+Content Analysis API
+Databases
+Google Databases
+Historical Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Business Listings Database
+Domains’ Whois & HTML Databases
+Domains’ Backlink Stats Database
+Integrations
+Automation Platforms
+Google Sheets Connector
+n8n Integration
+Make Integration
+Airtable Integration
+Postman Integration
+Zapier integration
+Pabbly integration
+Lindy.ai integration
+AI / LLM Agents
+DataForSEO MCP
+Custom GPT
+Codex Plugin
+Solutions
+By industry
+Media
+Ecommerce
+Digital Marketing
+Marketing Tech
+AI Development
+By company type
+SEO Agency
+SEO Software
+Enterprise
+By application
+Backlink App
+Reputation Management
+Rank Tracking App
+Keyword Research App
+Keyword Trends Tool
+By use cases
+GEO
+SEO
+Lead Enrichment
+Lead Generation
+Local SEO
+Pricing
+Knowledge base
+Knowledge base
+Blog
+API Documentation
+DataForSEO Academy
+No-code Templates
+Help Center
+Product Updates
+FAQ
+SERP Features Guide
+White Papers
+Success Stories
+Developer Starter Kit
+Try for free
+API Docs
+Free Tools
+Top 1000 Websites By Ranking Keywords
+Top 1000 Keywords
+Top 1000 Websites By Domain Rank
+Top 1000 Websites By Traffic Trends
+SERP Volatility Index
+DataForSEO Trends
+AI Visibility Tracker
+About us
+Mission and vision
+Our data
+Ukrainian Bravery
+Status Page
+AI Assistant
+Contact us
+Login
+Try for free
+API Pricing
+Search API pricing
+APIs
+SERP API
+Google SERP API
+Google Organic SERP API
+Google AI Mode SERP API
+Google Maps SERP API
+Google Local Finder SERP API
+Google News SERP API
+Google Images SERP API
+Google Search by Image SERP API
+Google Jobs SERP API
+Google Autocomplete SERP API
+Google Ads Search SERP API
+Google Ads Advertisers SERP API
+Google Finance SERP API
+Google Dataset Search SERP API
+Google Dataset Info SERP API
+YouTube SERP API
+Bing Organic SERP API
+Yahoo Organic SERP API
+Baidu Organic SERP API
+Naver Organic SERP API
+Seznam Organic SERP API
+AI Optimization API
+LLM Mentions
+AI Keyword Search Volume
+LLM Responses
+LLM Scraper
+Backlinks API
+Content Analysis API
+DataForSEO Labs API
+DataForSEO Labs Google API
+DataForSEO Labs Amazon API
+DataForSEO Labs App Store API
+DataForSEO Labs Google Play API
+Keywords Data API
+Google Ads
+Google Trends
+Bing Ads
+DataForSEO Trends
+Clickstream Data
+OnPage API
+OnPage
+Lighthouse
+Merchant API
+Amazon
+Google Shopping
+App Data API
+Google Play API
+App Store API
+Business Data API
+Business Listings
+Google My Business
+Google Reviews
+Google Q&A
+Google Hotels
+Trustpilot Search
+Trustpilot Reviews
+Tripadvisor Reviews
+Tripadvisor Search
+Domain Analytics API
+Domain Analytics Whois API
+Domain Technologies API
+Reviews API
+Google Reviews
+Trustpilot Reviews
+Tripadvisor Reviews
+Google Play Reviews
+App Store Reviews
+Can’t find an answer?
+Ask support about your account, billing, or implementation.
+AI Chat
+Pricing
+On-Page API
+OnPage API
+OnPage API
+The OnPage API is designed to crawl any website according to customizable parameters and analyze its performance against a multitude of benchmarks.
+This API includes multiple endpoints that let you run advanced website health and performance analysis, spot duplicate tags and content on pages, assess keyword density, retrieve page-specific data, and more. Additionally, you can apply a broad set of crawl rules and parameters to control the crawl process and get more specific results.
+Your account will be billed based on the number of pages you need to crawl, as well as other paid parameters you specified in the API request.
+Try for free
+View docs
+Pricing by mode
+Endpoint
+Mode
+Turnaround time
+Billing unit
+Price
+Site Crawl
+/on_page/task_post
+Crawl modePOST + POST
+Depends on crawl size and settings
+Per crawled page
+$0.00015$0.15 per 1K pages
+Instant Pages
+/on_page/instant_pages
+Live modeSingle POST request
+Up to 2 seconds on average
+Per task
+$0.00015
+Content Parsing
+/on_page/content_parsing/live
+Live modeSingle POST request
+Up to 2 seconds on average
+Per task
+$0.00015
+Page Screenshot
+/on_page/page_screenshot
+Live modeSingle POST request
+Up to 2 seconds on average
+Per task
+$0.0048
+Parameter support differs by endpoint. Check the endpoint documentation before applying parameters.
+Turnaround times are averages and can vary slightly with load and task complexity.
+Parameters & per-page cost Each parameter adds a fixed amount on top of the $0.00015 base; they stack additively
+Parameter
+What it does
+Per page total
+Added cost
+load_resources
+Load images, stylesheets, scripts; detect broken resources
+$0.00045
++$0.0003
+enable_javascript
+Execute page scripts during crawl
+$0.0015
++$0.00135
+enable_browser_rendering
+Full browser emulation: styles, fonts, video. Required for Core Web Vitals (LCP, CLS, FID). Already bundles load_resources and enable_javascript; do not add those fees separately.
+$0.0051
++$0.00495
+enable_content_parsing
+Parse page content structure and extract plain text
+$0.0003
++$0.00015
+calculate_keyword_density
+Keyword density analysis per page
+$0.0003
++$0.00015
+FAQ
+Questions about OnPage API
+How do I know when a crawl is finished?
+Unlike most of our endpoints, a Site Crawl task runs over time rather than returning everything at once, so results become available progressively. Make a request to the OnPage Summary endpoint and check the crawl_progress field, which returns in_progress until the crawl completes and finished afterward, alongside crawl_status showing how many pages have been crawled and how many are still in the queue. You can also specify pingback_url when setting the task, and we will notify you as soon as the crawl is done.
+Can I set custom thresholds for on-page checks?
+Yes. The checks_threshold field in the Task Post request lets you customize the default threshold values for the parameters included in the checks array of OnPage API responses, so your crawl flags issues against your own benchmarks rather than our defaults. Note that only integer threshold values can be modified. Setting custom thresholds does not change the price of the crawl.
+How do I keep a crawl within a predictable budget?
+Since your account is billed per crawled page, the max_crawl_pages field is effectively the spending cap for the task: multiply it by the rate for your chosen parameter set to get the maximum you can be charged. You can narrow the crawl further with max_crawl_depth, crawl_sitemap_only, allowed_subdomains, and disallowed_subdomains.
+How is the price for OnPage API endpoints calculated?
+Your account is billed for each crawled page, and the rate depends on the parameters you set. The base rate is $0.00015 per crawled page, or $0.15 per 1,000 pages, and it covers 60+ on-page parameters, internal links, HTML, duplicate pages, page speed insights, non-indexable pages, and custom JavaScript.
+So a crawl of 10,000 pages with the base parameter set is calculated as follows:
+10,000 × 0.00015 = $1.50
+The same crawl with browser rendering enabled is calculated as follows:
+10,000 × 0.0051 = $51
+The instant endpoints are priced per page as well: Instant Pages and Content Parsing Live cost $0.00015 per page, while Page Screenshot costs $0.0048 per page.
+Built with love in Ukraine
+Vesivärava tn 50-201, Kesklinna linnaosa, Tallinn, Harju maakond, Republic of Estonia, 10152
+63 Profesora Otamanovskoho St , Kharkiv, Ukraine, 61166
+Email: [email protected]
+LinkedIn
+Facebook
+X
+YouTube
+APIs
+SERP API
+Google Ads API
+Backlinks API
+OnPage API
+DataForSEO Labs API
+Reviews API
+App Data API
+Business Data API
+Amazon API
+Google Shopping API
+Domain Analytics API
+Content Analysis API
+AI Optimization API
+Databases
+Google Databases
+Bing Databases
+Amazon Database
+App Store Database
+Google Play Database
+Domains Database
+Backlink Database
+Business Listings Database
+Solutions
+Backlink App
+SEO Agency
+SEO Software
+Media
+Ecommerce
+Market Research
+Digital Marketing
+Marketing Tech
+Scraping Services
+AI Development
+Knowledge Base
+Blog
+No-code Templates
+White Papers
+Help Center
+Updates
+Success Stories
+DataForSEO Academy
+Resources
+About us
+FAQ
+Ukrainian Bravery
+SERP Features
+Top 1000 Sites
+Google Sheets Connector
+Make Integration
+DataForSEO Trends Tool
+Our data
+Status Page
+DataForSEO AI Assistant
+Alternatives
+Affiliate program
+Legal information
+Privacy Policy
+Terms of Services
+Payment Methods:

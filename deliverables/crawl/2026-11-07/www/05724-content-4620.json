@@ -1,0 +1,1865 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.2156 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0961 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/mdaneshm",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:36:42 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (1976) University of California, Berkeley (Statistics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.A. (1973) UC Berkeley (Statistics )",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "He is a Data Scientist, expert in Big Data Analytics, Machine Learning, and Artificial Intelligence with extensive industry experience including with the Bell Laboratories as well as the Info Lab of the AT&T Shannon Labs – Research.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "27 Paper Publications in Journals with Impact Factors (IF):",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 62 Journal and Conference Publications:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "o 38 Journal Publications including: IEEE Internet of Things",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal (Impact Factor 12.96); IEEE",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Transactions on Big Data; IEEE Journal of Electrical and Computer Engineering; IEEE Wireless",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Communications, IEEE Transactions on Network Science and Engineering, etc.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "o 4 Major International Conferences including: GLOBECOM,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1 Best Paper Award, IEEE GLOBECOM 2019",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "He is well recognized within the academia and industry and holds key leadership roles in IEEE Journal Publications, Conferences, IEEE - Industry Partnership, and IEEE Future Direction Initiatives. He is Co-Founder and Chair of Steering Committee of IEEE Internet of Things (IoT) Journal; Member of Steering Committee of IEEE Transaction on Big Data; Advisory Board of the IEEE Blockchain Newsletter; Guest Editor of several IEEE Journal publications; Guest Editor of ITU Journal Special Issue on Data for Good; Co-Founder of the IEEE Big Data Initiative; Vice Chair of the IEEE Technical Community on Big Data.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Publication: 2025 to 2026 (August 2026)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IF 10.295 and IF 10.238",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Publications: 2020-2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ICC, etc.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "https://scholar.google.com/citations?hl=en&user=A0yUb5UAAAAJ&view_op=list_works&sortby=pubdate",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Mahmoud Daneshmand is Professor of Business Intelligence & Analytics at School of Business as well as Computer Science at School of Engineering and Science, Stevens Institute of Technology. He has more than 40 years of teaching, research & publications, consultation, and management experience in academia & industry including: Bell Laboratories, AT&T Shannon Labs – Research, University of California at Berkeley, University of Texas at Austin, Sharif University of Technology, University of Tehran, New York University, and Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "He has served as Distinguished Member of Technical Staff (DMTS) at Bell Labs as well as AT&T Shannon Labs -Research; Assistant Chief Scientist of AT&T Labs; Founder and Executive Director of the AT&T Labs university collaborations program. He is an Industry Professor at the School of Business and department of Computer Science, Co-Founder of the Business Intelligence & Analytics MS program at Stevens Institute of Technology. He is an expert in Big Data Analytics, Internet of Things (IoT)/Sensor & RFID Data Streams Analytics, Data Mining Algorithms, Machine Learning, Probability & Stochastic Processes, and Statistics. He is experienced in Risk Management, Quality and Reliability of IP-Based Services and Applications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mahmoud is well recognized within the academia and industry. He has published more than 300 Journal and conference papers; authored/co-authored three books; Holds two patents (2009 and 2010); Chair of New IEEE Journal of Internet of Things; Guest Editor of IEEE Communications Magazine (published in Feb 2011), Guest Editor of Journal of Networks and System Management (published September 2011); Guest Editor, IEEE Sensors Journal SI on Internet of Things (to be published September 2013); Keynote Speaker: ISITCE 2012 (South Korea), IEEE ISCC 2011 (Corfu), ICC 09 (Dresden), IEEE ISCC 2008 (Marrakesh), ICT 2008 (St. Petersburg), IMSEE 2000 (Tehran), and ICISTM 2008 (Dubai); Co-editor of three IEEE Proceedings on Computers and Communications with a total of more than 450 peer reviewed accepted technical papers (Seventh (2002), Eleventh (2006), and fifteenth (2010) ); innovated and led execution of more than 60 Bell Labs and AT&T Labs large-scale projects on computer and communications; served as analytics and statistics consultant in many research, business and operations projects; made extensive contributions to the Industry Standards and regulatory organizations including ITU, ANSI, and FCC (invented the well known standardized Networks Outage Index). He has chaired multiple international conferences including IEE 2003 (London), IEEE ISCC 2002 (Sicily), IEEE ISCC 2006 (Sardinia, Italy), WICON 2010 (Singapore), and IEEE ISCC 2010 (Riccione, Italy), and Cyber Security (China 2011). Organized and served as Keynote Chair and Panel Chair of many IEEE conference in including: ICC 2007 (Glasgow, Scotland), ICC 2009 (Dresden, Germany), GLOBECOM 2009 (Hawaii, US), NOMS 2010 (Osaka, Japan), GLOBECOM 2010 (Miami, US), GLOBECOM 2011 (Houston), NOMS 2012 (Hawaii), INFOCOM 2012 (New Orleans), and GLOBECOM 2012 (Anaheim) ; Held and chaired AT&T Labs annual Academia-Industry Joint Research Collaborations Symposiums (UC Symposiums 2005, 2006, 2007, 2008, 2009, and 2010).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "He served as an expert witness in several legal industrial courts and litigations and established scientific validity of several Bell Labs studies; designed and taught many graduate and undergraduate courses in areas of Data Mining, Machine Learning, Artificial Intelligence, Sampling Techniques, Probability and Stochastic Processes, Risk Management, and Inferential Statistical Techniques; advised many master and PhD dissertations; led more than 200 Data Mining case studies of graduate students working with high technology corporations such as AT&T, Lucent, Verizon, and Merck. He served as a member of Advisory Board of Center for Networked Systems at the University California San Diego; Advisory Board of SATM (Stevens Alliance for Technology Management); Editorial Board of the JNSM (Journal of Network and Systems Management).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As professor of the Howe School of Technology Management he has developed and taught new graduate courses on emerging areas of \"Risk Management\", \"Data Mining\", and Data Streams Analytics. He has contributed to proposal and establishment of two new graduate programs at Stevens: Financial Engineering, and Business Intelligence & Analytics. He is co-founded a new MS program on Business Intelligence & Analytics.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "As professor of the Department of Computer Science he teaches “Probability and Stochastic Processes\" and \"Data Mining & Knowledge Discovery\", and advises graduate students projects and Masters and PhD thesis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Prior to his position of DMTS, he has served as Technology Leader AT&T Labs, Technology Consultant AT&T Labs, Principal Technical Staff Member of the AT&T Labs, and a Distinguished Member of Technical Staff of the Bell Laboratories, Lucent Technologies.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Assistant Chief Scientist of AT&T Laboratories; Distinguished Member of Technical Staff (DMTS) at Bell Labs as well as AT&T Shannon Labs-Research; Founding Executive Director of the AT&T Labs university collaborations program; Technology Leader, and Member of Technical Staff, AT&T Labs.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Co-Founder and professor of the Business Intelligence & Analytics MS program at Stevens Institute of Technology; Professor of Computer Science and Financial Engineering; adjunct professor at NYU; Associate professor of Department of Statistics at UC, Berkeley; Co-founder and Dean of the School of Informatics & Management, Founding Chair of Department of Statistics, National University of Iran; and assistant professor of Mathematics at University of Texas, Austin.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Industry Experience",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University Experience",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Committee Member: NJBDA Entrepreneurship Committee (representing Stevens) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Board Member: New Jersey Big Data Alliance (NJBDA) Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SoB P&T Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BIA Bi-Weekly Faculty Meetings Committee Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MIS Bi-Weekly Faculty Meetings Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Editorial Board: IEEE Blockchain Newsletter Editorial Board",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editorial Board: Big Data Research, ELSEVIER Editorial Board: Big Data Research, ELSEVIER",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chair of Steering Committee: IEEE Internet of Things Journal (IoT -J), 2014-Present Chair of Steering Committee: IEEE Internet of Things Journal (IoT -J)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Executive Programs Chair, IEEE GLOBECOM 2019, December 2019, Hawaii, USA: Executive Programs Chair, IEEE GLOBECOM 2019, December 2019, Hawaii, USA:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "General Co-Chair, IEEE Technology Time Machine, October 2018 General Co-Chair, IEEE Technology Time Machine, October 2018",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "General Chair, IEEE 2019 International Conference on Smart Internet of Things, August 2019, Tianjin, China General Chair, IEEE 2019 International Conference on Smart Internet of Things",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Executive Committee, IEEE Summit on Communications Futures, 18 January 2020 // Honolulu, Hawaii, USA Executive Committee, IEEE Summit on Communications Futures, 18 January 2020 // Honolulu, Hawaii, USA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chair of Steering Committee: IEEE Transaction on Big Data Chair of Steering Committee: IEEE Transaction on Big Data",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Guest Editor: Data for Good, Special Issues, ITU Journal: ICT Discoveries, 2018 (to be published December 2018): Guest Editor: Data for Good, Special Issues, ITU Journal: ICT Discoveries, 2018 (to be published December 2018):",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Guest Editor: IEEE IoT Journal Special Issue: Nature-Inspired Approaches for IoT and Big Data, Guest Editor: IEEE IoT Journal Special Issue: Nature-Inspired Approaches for IoT and Big Data,",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Academic Coordinator of NCMS Program",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Coordinator of Course Data Analytics & Machine Learning",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Coordinator of the course IoT and Stream Data Analytics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Representative of NJ Big Data Alliance",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Co-Founder and Chair of Steering Committee : IEEE Internet of Things Journal (IoT -J), 2014-2019 (indexed by Thomson Reuters's SCI database since last June 2016), 2019 Initial Impact Factor 11.705 : http://iot-journal.weebly.com/steering-committee.html Editorial Board : IEEE Blockchain Newsletter, January 2018 – Present https://blockchain.ieee.org/newsletter",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Editorial Board : Big Data Research, ELSEVIER: http://www.journals.elsevier.com/big-data-research/editorial-board/m-daneshmand/",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chair of Steering Committee: IEEE Transaction on Big Data, January 2017 – January 2018: https://www.computer.org/web/tbd/about",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Steering Committee : IEEE Transaction on Big Data (January 2014 - 2017): https://www.computer.org/web/tbd/about Guest Editor : Next-generation IoT for FinTech: Trends and Challenges; IEEE IoT Journal Special Issue; 2020-2021",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Guest Editor: Intelligent Green communications with Mobile Edge-cloud and Fog-cloud computing for IIoT applications; Journal of Cloud Computing; 2020-2021",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Many More Recent Guest Editors and conferences keynote speaker (Please see my CV)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• IEEE Big Data Initiative Workshop 2014",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• 4th IT Convergence Symposium 2012",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "• The IoT week-Europe 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• GLOBECOM 2014",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• IEEE M2M 2014",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• BLOBECOM 2013",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• IEEE IoT 2013",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• IEEE ISCC 2012, ICC 2009",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• IEEE ISCC 2008",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "• ICT 2008",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "He is the recipient of several distinguished awards from Bell Labs, AT&T Labs, Standards Committee T1, and IEEE.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE Distinguished Lecturer 2021-2022, Artificial Intelligence and Machine Learning (AI & ML) IEEE Senior Member Grade Elevation Award: “For Making Significant Contributions to the Academia-Industry Collaborations”, October 2019 IEEE Computer Society Outstanding Service Award: “For the International Conference on Industrial Internet”, November 2019 Best Paper Award : “For the GLOBECOM 2019 Conference”, December 2019 IEEE Region 1 Technological Innovation & Academia Award: “For Significant Patents, Discovery of New Devices, Development of Applications and Contributions to Industry and Government”, August 2015 IEEE Computer Society Distinguished Recognition: “For Imparting Valuable Knowledge Through his Speech on the IoT Challenges”, April 2017 IEEE Standards Committee T1 Telecommunications OUSTANDING ACHIEVEMENT AWARD: “For Exemplary Contributions and Commitment to Committee T1 and Toward Meeting Its Objectives”, February 1995 IEEE Standards Committee T1 Telecommunications OUSTANDING ACHIEVEMENT AWARD: “For Development and External Dissemination of an Industry-Wide on Analyzing the FCC-Reportable Outage Data and its Documentation in a T1 Technical Report”, February 1996 AT&T and Bell Laboratories Awards:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Distinguished Member of Technical Staff Award: “For Sustained History of Outstanding Achievements on Security, and Quality & Reliability of Telecommunication Networks and Services”, August 1994 1997 AT&T Standards Recognition Award: “For Leadership and Contribution to National Outage Reporting and Network Reliability”, 1997 Bell Laboratories Recognition Award: “For Outstanding Contribution to Network Reliability”, April 1993 IEEE Recognition Awards:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE ComSoc Distinguished Lecturer (DL) 2021-2022 Executive Program Chair Recognition Award: GLOBECOM 2019 Distinguished Keynote Speech Recognition: Beijing University of Post and Telecommunications, October 2017 General Chair: IEEE Computer Society Recognition Award, ISCC 2006 Keynote Speaker: Certificates of Recognitions: IEEE ISCC 2011; IEEE International Conference on IoT, iThing 2013; IT CONNECT 2016 Keynote Chair Recognition Award: GLOBECOM 2014",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "IEEE Sensor – IEEE Sensor Council Senior member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE ComSoc – IEEE Communication Society Senior member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ASA – American Statistical Association Senior member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NJBDA – New Jersey Big Data Alliance Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "IEEE CS – IEEE Computer Society Senior member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "IEEE Senior member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "PI of the American Bureau of Shipping (“ABS”) Grant",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "M. Daneshmand, C. Wang, K. Sohraby, R. Jana, L. Ji, “System and Method for providing Network Selection in Cognitive Radio Systems,” Invention Disclosure, April 2009 (Pending).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M. Daneshmand and C. Wang, “Radio Frequency Identification Readers and Methods for Adjusting a Query Command Slot-Counter: Parameter Q,” Application No. 12/323996 (Pending).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Daneshmand, M. (2022). CACS: A Context-Aware and Anonymous Communication Framework for an Enterprise Network Using SDN,\" in IEEE Internet of Things Journal (IF=10.238), vol. 9, no. 14, pp. 11725-11736, 15 July15, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). \"SocialNet of Things: A Ubiquitous Relationship Network Inspired by Social Space,\" in IEEE Network (IF=10.294), vol. 36, no. 3, pp. 197-203, May/June 2022..",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). AI-Driven Data Monetization: The Other Face of Data in IoT-Based Smart and Connected Health,\" in IEEE Internet of Things Journal (IF=10.238), vol. 9, no. 8, pp. 5581-5599, April15, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). Guest Editorial Special Issue on AI-Driven IoT Data Monetization: A Transition From Value Islands to Value Ecosystems,\" in IEEE Internet of Things Journal (IF=10.238), vol. 9, no. 8, pp. 5578-5580, April15, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). Fuzzy Deep Neural Learning Based on Goodman and Kruskal's Gamma for Search Engine Optimization,\" in IEEE Transactions on Big Data (IF=4.271), vol. 8, no. 1, pp. 268-277, Feb. 1, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). A Survey on the Bottleneck Between Applications Exploding and User Requirements in IoT,\" in IEEE Internet of Things Journal, vol. 9, no. 1, pp. 261-273, Jan.1, 2022. doi: 10.1109/JIOT.2021.3097634 (IF=10.238).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2022). Measuring Similarity Between Any Pair of Passengers Using Smart Card Usage Data,\" in IEEE Internet of Things Journal (IF=10.238), vol. 9, no. 2, pp. 1458-1468, 15 Jan.15, 2022.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2021). [2] IoT-Enabled Social Relationships Meet Artificial Social Intelligence IEEE Internet of Things Journal, vol. 8, no. 24, pp. 17817-17828, Dec. 2021.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2021). [3] Harnessing the Power of Smart and Connected Health to Tackle COVID-19: IoT, AI, Robotics, and Blockchain for a Better World IEEE Internet of Things Journal, vol. 8, no. 16, pp. 12826-12846, Aug, 2021.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Daneshmand, M. (2021). [4] Ensemble Classification and IoT Based Pattern Recognition for Crop Disease Monitoring System IEEE Internet of Things Journal, vol. 8, no. 16, pp. 12847-12854, Aug. 2021.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "1. Data Analytics and Machine Learning",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2. IoT and Stream Data Analytics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3. Probability and Stochastic Process",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "5. Data Mining II: Advanced Algorithms",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "4. Data Mining I",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "6. Knowledge Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Mahmoud Daneshmand",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Industry Professor",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Babbio Center 303B",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-5385",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Mahmoud Daneshmand",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012165542",
+          "+12012165542"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

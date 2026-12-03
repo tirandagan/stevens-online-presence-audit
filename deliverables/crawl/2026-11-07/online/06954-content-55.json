@@ -1,0 +1,421 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0202 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0104 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/online-data-science-vs-computer-science/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:43 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Mastering Computer Science",
+           "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/mastering-computer-science/",
+             "anchor_text": "Mastering Computer Science"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The short answer: the two fields differ in emphasis. Computer science focuses on computational methods and the systems themselves, from algorithms and software to the infrastructure that runs them. Data science focuses on using data to build models, find patterns, and support decisions. They share a large foundation and overlap heavily, but the center of gravity of the day-to-day work sits in different places.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "So if you want to build software, design systems, and care about performance and architecture, computer science is the better fit. If you want to answer questions with data, build predictive models, and explain the results to the people who make decisions, data science is. The rest of this guide walks through the differences so you can tell which side you belong on.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "At a Glance",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Focus: CS is about computation itself, processing information efficiently, correctly, and at scale; DS is about the patterns in data and what they mean for a decision",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Core skills: CS means algorithms and data structures, systems programming, software engineering; DS means statistics and probability, machine learning, data processing and visualization",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Typical roles: CS leads to software engineer, systems architect, information security analyst; DS leads to data scientist, machine learning engineer, data analyst",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Graduate study: a CS master's leans toward engineering depth; a DS master's leans toward modeling and analytical methods",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Is Computer Science?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Computer science is the science of computation: which problems can be computed, how to compute them efficiently, and how to turn a solution into reliable software. Its core topics include algorithms and complexity, operating systems, databases, networks, distributed systems, and software engineering practice. A computer scientist might be optimizing a service that handles millions of requests per second, or designing the platform that lets a data scientist's model run at all. Computer science is the underlying language of almost every technical role.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Is Data Science?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data science is an interdisciplinary field that combines statistics, programming, and domain knowledge to draw conclusions from data. The typical workflow runs from defining the question, through collecting and cleaning data, building a model, and validating the result, to explaining what it means to non-technical decision makers. In 2026 there is an added layer: machine learning and generative AI have become everyday tools, and a growing share of data science roles now touch model deployment, monitoring, and generative AI applications, blurring the line between data science and ML engineering.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Where the Two Overlap",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Data science and computer science overlap heavily. Data science borrows programming, databases, and distributed computing from computer science, while also resting on statistics, mathematics, and domain knowledge. In the other direction, more and more computer science roles expect an understanding of data and models. That shared ground has produced a wave of fast-developing AI roles, such as machine learning engineer and AI engineer, which usually call for both software engineering and machine learning skills. If those roles are your goal, either path can get you there; the difference is whether you enter from the systems side or the data side.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What You Will Study",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The clearest way to see the difference is to compare what two master's programs actually teach. Using the Stevens Online programs as the example:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens M.S. in Computer Science : algorithms and data structures; systems programming and operating systems; database management systems; software architecture and enterprise software design; web and mobile application development",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "Stevens M.S. in Computer Science"
+             }
+            ]
+           },
+           {
+            "text": "Stevens M.Eng. in Applied Data Science : mathematical and statistical foundations of data science; machine learning and deep learning; big data technologies and data pipelines; generative AI and management of AI technologies; a capstone project on real data",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "Stevens M.Eng. in Applied Data Science"
+             }
+            ]
+           },
+           {
+            "text": "Both sides include programming, databases, and machine learning, but the emphasis usually differs: computer science leans toward algorithms, system design, and software engineering, while data science leans toward statistical modeling, data processing, and putting models to work on real problems.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Careers and Salary Outlook",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "U.S. Bureau of Labor Statistics projections for 2025 to 2035 show demand growing on both paths, at different rates:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Software developers : median annual wage of $135,980 (May 2025), projected growth of 10%",
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
+              "anchor_text": "Software developers"
+             }
+            ]
+           },
+           {
+            "text": "Data scientists : median annual wage of $120,230, projected growth of 35%, among the fastest of any occupation",
+            "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/math/data-scientists.htm",
+              "anchor_text": "Data scientists"
+             }
+            ]
+           },
+           {
+            "text": "Data scientists have the higher growth rate, while computer science occupations such as software development start from a much larger base, so even at a lower rate they generate a large number of opportunities: the BLS projects about 106,100 openings a year across software developers, quality assurance analysts, and testers, compared with about 24,800 a year for data scientists. The rapid growth in data science coincides with expanding demand for AI and analytics capability across industries. Neither path lacks opportunity; the question is which curve you want to be on.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Computer and information research scientists : median annual wage of $140,300, projected growth of 22%",
+            "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+              "anchor_text": "Computer and information research scientists"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "How to Choose",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "If you like building things that run, and care about performance, reliability, and architecture, choose computer science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you like finding answers in data and explaining them to the people who make decisions, choose data science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you already program and are aiming at ML or AI roles, both paths work: choose data science to build the models, computer science to build the systems that run them",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you have written little code so far, start with a foundational course or a certificate before committing to a master's",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Which Path at Stevens?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Online offers a master's degree on each path. The M.S. in Computer Science is built for professionals who want to go deep in software and systems; the M.Eng. in Applied Data Science is built for those who want to drive decisions with data and AI. Both are 30 credits, 10 courses, 100% online, at $800 per credit, and designed for working professionals. If you are not ready for a full master's, the Applied Data Science Professional Graduate Certificate builds Python, SQL, and machine learning foundations in 9 credits that stack into the MEADS degree.",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "M.S. in Computer Science"
+             },
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "M.Eng. in Applied Data Science"
+             },
+             {
+              "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+              "anchor_text": "Applied Data Science Professional Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Know which side you are on? Apply to the Stevens Online MSCS or MEADS program today, or schedule a call with an enrollment advisor.",
+            "url": "https://online.stevens.edu/admissions/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/admissions/",
+              "anchor_text": "Apply"
+             },
+             {
+              "url": "https://outlook.office.com/book/CPEAdmissionsStevensedu@stevens0.onmicrosoft.com/?ismsaljsauthenabled",
+              "anchor_text": "schedule a call"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Computer Science?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "main_title": "Data Science vs. Computer Science: What's the Difference and Which Should You Study?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

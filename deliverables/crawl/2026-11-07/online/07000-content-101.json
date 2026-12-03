@@ -1,0 +1,960 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0146 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0116 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/high-school/intro-to-applied-ai/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:30 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Intro to\nApplied AI",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "A digital learning experience for high school students from Stevens Institute of Technology that takes you from asking what AI actually is, all the way to building an AI system you can explain, test and defend.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Everyone can use AI. Very few can question it. This is where you learn the difference.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Naveen Mathews Renji",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "College of Professional Education, Stevens Institute of Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "At the College of Professional Education, he builds AI-focused, workforce-aligned programs, learning experiences and AI products. His background is in artificial intelligence systems, human-AI interaction and software engineering.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Naveen Mathews Renji with his AI avatar",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Understand it. Question it. Build with it.",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Where AI came from, why it suddenly took off, and why understanding it beats watching from the sidelines.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Phase 01: See AI Clearly (Concepts and Intuition), modules Modules 1 - 4",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "What is AI, how does it learn, and who is affected?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Build a practical mental model of AI before writing a line of code. You learn what AI is, how examples shape its behavior, how to inspect its mistakes, and why responsible use is part of technical quality.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 01, AI Hidden in Plain Sight. AI versus automation, algorithms and models, machine learning and generative AI, everyday applications, and why confident output can still be wrong. Topics: Narrow AI, Algorithms vs models, Pattern recognition, Confident but wrong.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 02, How AI Learns from Data. Datasets, features, labels, training and testing evidence, ground truth, data quality, and the effect of biased or incomplete examples. Topics: Features and labels, Train vs test, Ground truth, Data quality.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 03, No-Code AI Lab. Train and test a real classifier in the browser, separate false positives from false negatives, inspect class imbalance, improve the evidence, and document limitations. Topics: Train a classifier, False positives, Mistake analysis, Iteration.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 04, AI Ethics, Bias, and Safety. Fairness, unequal impact, hidden proxy variables, privacy, hallucinations, transparency, accountability, and meaningful human oversight. Topics: Fairness, Proxy variables, Privacy and consent, Human oversight.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Key terms: AI, narrow AI, automation, algorithm, model, machine learning, deep learning, generative AI, inference, input, output, dataset, training data, feature, label, validation set, test set, ground truth, classification, confusion matrix, false positive, false negative, class imbalance, model card, bias, fairness, disparate impact, proxy variable, privacy, consent, data minimization, hallucination, transparency, explainability, accountability, human oversight.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Phase 02: Work With the Foundations (Python, Data, and Machine Learning), modules Modules 5 - 9",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "How can we work with its code, data, and evidence?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Move from concepts to hands-on reasoning. Enough Python to work with data, enough statistics to question it, and enough machine learning to carry a beginner project from data preparation through evaluation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 05, Python Basics. Variables, collections, conditions, loops, functions, debugging, and the responsible use of AI coding assistance. Topics: Variables and lists, Loops and functions, Debugging, AI-assisted coding.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 06, Working With Data. Table structure, data types, missing values, filtering, sorting, summaries, provenance, and reproducible cleaning. Topics: Rows and columns, Missing values, Filtering and sorting, Provenance.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 07, Statistics for AI. Center, spread, distributions, outliers, base rates, sampling bias, and correlation versus causation. Topics: Mean and spread, Outliers, Sampling bias, Correlation vs causation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 08, Machine Learning. Supervised learning, features and targets, training loss, baselines, hyperparameters, overfitting, underfitting, and leakage. Topics: Supervised learning, Baselines, Overfitting, Data leakage.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 09, Machine-Learning Project. Build a beginner model, compare accuracy, precision, recall and F1, adjust thresholds, document the workflow, and explain the limitations clearly. Topics: Build a model, Precision and recall, Thresholds, Explain the limits.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Key terms: variable, list, condition, loop, function, parameter, argument, return value, syntax error, runtime error, logic error, schema, categorical data, numerical data, missing value, data provenance, reproducibility, distribution, variability, base rate, sampling bias, correlation, causation, supervised learning, unsupervised learning, feature, target, prediction, regression, classification, training, train-test split, loss, hyperparameter, baseline, generalization, overfitting, underfitting, data leakage, metric, accuracy, precision, recall, F1 score, decision threshold.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Phase 03: Inspect Modern AI (Modern AI Applications and Workflows), modules Modules 10 - 14",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "How do modern AI systems work, fail, and stay controlled?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Make modern AI understandable without treating it as magic. Learn the essential mechanism behind each system, then inspect outputs, test weaknesses, verify evidence, and design safeguards.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 10, Images and Vision. Pixels and features, neural networks, CNNs and learned weights, classification, detection, segmentation, and vision failure conditions. Topics: Neural networks, CNNs, Detection, Failure conditions.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 11, AI for Language. Tokenization, embeddings, text tasks, semantic similarity, retrieval, semantic search, ambiguity, tone, and context. Topics: Tokenization, Embeddings, Semantic search, Ambiguity and tone.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 12, Generative AI and LLMs. Transformers, context windows, multimodal models, hallucinations, grounding, retrieval-augmented generation, provenance, and verification. Topics: Transformers, Context windows, Hallucinations, RAG and grounding.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 13, Prompting and Evaluation. Task framing, constraints, zero-shot through few-shot prompting, acceptance criteria, rubrics, revision, prompt injection, red-teaming, and regression tests. Topics: Task framing, Few-shot prompting, Rubrics, Red-teaming.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 14, Agentic AI. Architecture, orchestration, tools and permissions, state and memory, execution traces, stopping conditions, escalation, and recovery. Topics: Tools and permissions, State and memory, Execution traces, Guardrails.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Key terms: pixel, feature, artificial neural network, convolutional neural network, weight, classification, detection, segmentation, natural language processing, token, tokenization, embedding, semantic similarity, retrieval, semantic search, transformer, next-token prediction, context window, multimodal model, hallucination, temperature, output variability, grounding, retrieval-augmented generation, provenance, prompt, role, context, constraint, format, zero-shot prompting, one-shot prompting, two-shot prompting, few-shot prompting, instruction hierarchy, acceptance criteria, rubric, prompt injection, red-teaming, regression test, chatbot, workflow, agent, guardrail, human-in-the-loop, architecture, orchestration, least privilege, state, memory, execution trace, stopping condition, escalation, recovery.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Phase 04: Build and Explain a System (Vibe Coding and Full-Stack AI Project Development), modules Modules 15 - 18",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "How do we build, test, document, and present one responsibly?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Turn knowledge into a coherent project. Specify an idea, understand the full-stack structure, build with guidance, test failure behavior, refine the experience, and present the result honestly.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 15, Vibe Coding Studio. Specifications, requirements, acceptance criteria, prototypes, code review, version control, refactoring, technical debt, and bug evidence. Topics: Build prompts, Reading generated code, Bug logs, Version control.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 16, Understand the System. System boundaries, frontend and backend, APIs and payloads, architecture, orchestration, data flow, control flow, and the user journey. Topics: Frontend and backend, APIs and payloads, Data flow, User journey.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 17, Guided Build. AI integration, input validation, access control, end-to-end testing, logging, timeouts, retries, fallbacks, and graceful degradation. Topics: AI integration, Input validation, End-to-end tests, Fallbacks.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Module 18, Refine and Showcase. Usability, accessibility, reliability, intended use, limitations, system documentation, monitoring, maintenance, residual risk, and presentation. Topics: Usability, System card, Residual risk, Final presentation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Key terms: specification, requirement, acceptance criteria, prototype, bug log, version control, refactoring, technical debt, system boundary, user interface, frontend, backend, server-side logic, API, endpoint, payload, architecture, orchestration, data flow, control flow, input validation, end-to-end test, authentication, authorization, timeout, retry, fallback, logging, testing evidence, graceful degradation, usability, accessibility, reliability, system card, intended use, out-of-scope use, deployment, monitoring, maintenance, residual risk.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Intro to\nApplied AI",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "AI Hidden in Plain Sight",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Narrow AI · Algorithms vs models",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "How AI Learns from Data",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Features and labels · Train vs test",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Train a classifier · False positives",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI Ethics, Bias, and Safety",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "No-Code AI Lab",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Fairness · Proxy variables",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "See AI Clearly",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "“What is AI, how does it learn, and who is affected?”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Build a practical mental model of AI before writing a line of code. You learn what AI is, how examples shape its behavior, how to inspect its mistakes, and why responsible use is part of technical quality.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "You finish with a system, not a summary.",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The final phase pulls the whole course together. You specify an idea, learn how the frontend, backend and AI layers fit, build it with guidance, test how it fails, then present it honestly.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Clear evidence it was tested",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A system explanation anyone can follow",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Honest limitations",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "A responsible-use boundary",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Every module runs on the same rhythm.",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The structure is intentionally predictable. Once you learn it, you can focus on the ideas and skills instead of figuring out where to go next.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Watch",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Begin with short readings, videos, examples, and visuals that introduce one key idea at a time.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Practice",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Try the concept through guided activities, prompt tasks, audits, sorting exercises, or applied examples.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Check",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Use quick checks to confirm what you understand and notice what may need another look.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Save",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Add your work to the portfolio so your growth is visible across the course.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Clear pacing",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Each module moves from introduction to practice to reflection, so the work feels manageable.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Active learning",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "You do more than read about AI. You test ideas, inspect examples, and apply concepts.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Visible progress",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Portfolio artifacts show how your AI literacy develops from the first module to the final project.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A working AI application",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Not a slide deck. A real full-stack, AI-enabled application you specified, built, tested and can demonstrate.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A portfolio of evidence",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Eighteen modules of saved artifacts: notebooks, datasets, bug logs, evaluation rubrics and written reflections.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Fluency you can defend",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "175 technical terms you can use correctly, plus the habit of asking what evidence sits behind an AI system.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "A Stevens certificate",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Proof of completion from the College of Professional Education at Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Finish the course. Then decide about college credit.",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Intro to Applied AI is a complete, self-contained course on its own. Students who complete it and meet all course requirements may be eligible to pursue undergraduate credit by examination from Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Full access to all 18 modules and the certificate of completion.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "All 4 phases and 18 modules",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Videos, labs, quizzes and assignments",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Full-stack AI capstone project",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For eligible students who want the work to count toward a Stevens undergraduate transcript.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sit the credit-by-examination assessment",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Undergraduate credit awarded by Stevens",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Requires full course completion",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Credit by examination is optional and separate from course enrollment. Eligibility, assessment requirements and the awarding of credit are determined by Stevens Institute of Technology. Completing the course does not by itself guarantee credit.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stevens Early Edge is the high school initiative of the College of Professional Education at Stevens Institute of Technology.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "The course",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Certificate of completion",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Self-paced, start anytime",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Credit by examination",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eligibility criteria apply",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For support, email [email protected].",
+            "url": "https://online.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Do I need prior coding experience?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "No. The first four modules contain no code. You will write your first line of Python in Module 5. Learners who have coded before may move faster, but the course is designed so beginners can build confidence step by step.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Am I permitted to use AI tools to assist with assignments?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes. Use course-linked or instructor-approved AI tools to support learning, test ideas, improve work, and debug problems, not to bypass thinking. Follow any school or account-age requirements, identify AI assistance when an activity asks, and make sure you can explain everything you submit.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How long should I expect each module to take?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Plan for approximately 4 to 5 hours per module. Phase 1 modules may feel lighter. Phase 4 build modules may take longer depending on your project idea. The course is self-paced, so consistency matters more than speed.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What software do I need to install?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Nothing. The course uses browser-based tools, including Google Colab for Python, no-code AI tools for early modules, and AI-assisted development platforms for the final build. A reliable internet connection is the main requirement.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What will this course prepare me for?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "This course gives you a practical foundation in AI: enough to understand key concepts, use AI tools effectively, evaluate outputs critically, and build a working AI-powered project.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What information should I never enter into an AI tool?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Do not enter passwords, account details, addresses, private messages, school records, identifying photos or recordings, confidential documents, or another person's personal information. Use fictional, public, or de-identified examples unless the course explicitly provides approved data.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Who do I contact for support?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Email [email protected]. That address is the support contact for this course, for questions about enrollment, access, and the work itself.",
+            "url": "https://online.stevens.edu/cdn-cgi/l/email-protection",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/cdn-cgi/l/email-protection",
+              "anchor_text": "[email protected]"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Do I need to create accounts for every tool?",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "No. Follow the instructions and links provided in the course. Do not create a new account, begin a paid trial, or share personal information merely because a tool appears in an activity. Ask the instructor when an account requirement is unclear.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Full course outline",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Full course outline",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "18 modules · 4 phases · 1 capstone project",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Discuss",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Connect the lesson to real situations through reflection and discussion prompts.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What you walk away with",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Common questions",
+          "main_title": "Intro to\nApplied AI",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": [
+         {
+          "name": null,
+          "price": 99,
+          "price_currency": "USD",
+          "price_valid_until": null
+         }
+        ],
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

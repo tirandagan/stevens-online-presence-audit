@@ -1,0 +1,486 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0167 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0116 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/which-management-jobs-at-risk-ai/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:51 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ AI & Emerging Technology",
+           "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/ai-emerging-technology/",
+             "anchor_text": "AI & Emerging Technology"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "The management jobs most at risk from AI are those defined primarily by coordination, information aggregation, and routine reporting: project coordinators, operations administrators, and middle managers whose primary output is status tracking and process compliance. The management roles most protected are those whose value comes from stakeholder alignment, strategic judgment, organizational change leadership, and people development. The honest picture is not that management is disappearing, but that the gap between high-risk and low-risk management roles is widening - and the determining factor is skill profile, not job title.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How Do Researchers Assess Which Management Jobs Are Most Exposed?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Two research frameworks are most useful for assessing management job risk from AI.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The first is the landmark 2013 automation probability study by Oxford researchers Carl Benedikt Frey and Michael Osborne (\"The Future of Employment\"), which analyzed hundreds of occupations by assessing the extent to which their tasks require social intelligence, creative intelligence, and manual perception - characteristics that AI systems find most difficult to replicate. Roles with low requirements across these dimensions scored higher automation probability. It is worth noting that subsequent OECD research by Arntz, Gregory and Zierahn (2016) found the occupation-level methodology likely overstates risk, since most jobs contain a mix of automatable and non-automatable tasks within the same role. The practical implication is that risk assessments should be read at the task level, not the job title level.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The second is McKinsey Global Institute's 2023 report \"Generative AI and the future of work in America,\" which estimates automation potential not by job title but by the specific activities within each job. McKinsey's approach is more nuanced for management because it recognizes that most management roles contain a mix of high-automation-potential activities (reporting, scheduling, information gathering) and low-automation-potential activities (managing people, applying expertise, stakeholder engagement).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The World Economic Forum's Future of Jobs Report 2025 adds further context, projecting that roles emphasizing reasoning, communication, and coordination with humans will see growing demand even as administrative and data-processing roles face displacement pressure.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Project Coordinators and Junior Project Managers - Highest Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Project coordinators whose primary responsibilities are maintaining tracking logs, generating status reports, updating project plans, and routing information between team members are in the highest-risk category. These activities - information aggregation, documentation, routine scheduling - are exactly the tasks that AI-assisted platforms are automating. Tools like Microsoft Project with Copilot, Asana AI, and Monday.com AI generate status updates, surface risks, and produce meeting summaries automatically from task data.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Operations Administrators and Process-Heavy Middle Managers - High Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Operations administrators and middle managers in organizations where management is primarily structured around process compliance, data collection, and report generation face significant role compression. This risk is particularly acute in industries with highly standardized workflows: manufacturing operations management, retail operations coordination, and financial operations administration.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Functional Managers in Early-Mid Career Without Deep Specialization - Moderate Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Marketing managers, finance managers, HR managers, and operations managers in mid-career who have solid functional execution skills but have not developed depth in strategic advisory work or AI tool governance occupy a transition zone. The administrative and reporting components of their roles are compressing; the strategic advisory and people management components are holding. The Professional Graduate Certificate in Enterprise AI is designed for professionals navigating this transition.",
+            "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/enterprise-ai/",
+              "anchor_text": "Professional Graduate Certificate in Enterprise AI"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Program Managers and Senior Project Managers Focused on Delivery Strategy - Low-to-Moderate Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Senior project managers and program managers whose work is concentrated in multi-stakeholder alignment, delivery strategy, executive communication, and change management are in a significantly stronger position. AI tools provide them with better data and reduce their administrative burden but do not automate the judgment and relationship work that defines their value at senior levels.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "HR Managers and People Operations Leaders - Low Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "HR managers whose work is concentrated in complex employee relations, organizational design, culture and inclusion strategy, and leadership development are among the most protected management roles. As the administrative layer of HR management automates, the strategic HR functions these professionals focus on become more central to organizational effectiveness, not less.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Transformation Leads and Change Management Professionals - Low Risk, Growing Demand",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Change management and transformation leadership are among the most human-essential management functions in any organization. The WEF Future of Jobs 2025 report highlights the scale of organizational transformation ahead, including skill gaps and organizational resistance to change as major barriers employers expect to manage. Transformation professionals who develop AI literacy alongside their change management expertise are entering a period of growing demand.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Strategy and Business Development Managers - Low Risk",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Managers whose work is concentrated in competitive strategy, business development, market analysis, and organizational planning operate in roles with low automation probability. The creative, judgment-intensive, and relationship-dependent nature of strategy work is a structural protection.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What Makes the Difference Between High-Risk and Low-Risk Within the Same Job Title?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The most important insight from both the Frey & Osborne and McKinsey research is that job title is a poor predictor of automation risk. The actual task composition of the role is what matters.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The practical question every manager should ask: if I removed all the AI-automatable tasks from my week - all the status report writing, meeting scheduling, document assembly, and routine compliance reporting - how much of my role remains? And is that remainder growing in organizational importance or shrinking?",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How Do You Shift From High-Risk to Protected?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Strategic advisory capability. The ability to walk into a leadership conversation with a data-backed recommendation and be treated as a strategic peer, not a support function.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AI tool evaluation and governance. Understanding what the AI tools in your management domain are doing - how they generate outputs, where they are reliable, where they require human override - and being able to govern those tools is a rapidly growing management competency.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stakeholder management and executive communication. The management skills with the lowest automation probability and the highest organizational value.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Change management skills. Every significant technology adoption, including AI, creates organizational change challenges. Managers who develop change management skills are building a competency in growing demand precisely because of the same transformation that is compressing administrative management roles.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is middle management being eliminated by AI?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Not eliminated, but significantly restructured. The middle management roles most at risk are those whose primary function is information aggregation and upward reporting. Middle managers who add genuine strategic advisory value, people leadership, and organizational judgment are in a fundamentally different position.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Are operations managers more at risk than other managers?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Operations managers in process-heavy, reporting-intensive roles have elevated automation risk compared to those focused on strategic resource allocation and organizational design. The distinction is the work, not the title.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "How quickly is the automation of management tasks actually happening?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "The administrative layer of management is already automating at organizations that have deployed AI-assisted workflow tools. The speed of adoption varies significantly by industry: technology companies and large enterprises are furthest along; smaller organizations and less technology-intensive industries are earlier in the transition.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Can a project coordinator pivot to a protected management role?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes, with deliberate skill investment. The skills that move a coordinator into protected management roles are stakeholder management, strategic communication, data interpretation, and change management. The path is a deliberate development sequence supported by structured learning and stretch assignments.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Does AI governance apply to management roles outside of technology?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Yes. AI governance is a management responsibility across every function that uses AI tools in decisions affecting employees, customers, or operations. Operations, finance, HR, and marketing managers all need to understand the limitations of AI tools in their function and maintain appropriate human oversight of AI-generated outputs.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore the M.S. Business Analytics & AI?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "What Is the Risk Level for Each Management Role?",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Frequently Asked Questions",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Explore the Professional Graduate Certificate in Enterprise AI",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Explore the program and see how Stevens Online can help you build AI-ready skills.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "main_title": "Which Management Jobs Are Most at Risk from AI (And Which Are Safest)",
+          "author": "Naveen Mathews Renji, College of Professional Education",
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

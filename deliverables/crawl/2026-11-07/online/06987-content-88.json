@@ -1,0 +1,656 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0147 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0111 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/certificates/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:19 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": null,
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Professional Graduate Certificates",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Three graduate courses. $5,250 tuition. Every credit counts toward a Stevens master's when you earn the required grades.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Degrees your 9 credits stack into",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "All 9 credits count toward your master's when you earn the required grades.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "How credits stack",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. in Computer Science 30 credits",
+            "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-computer-science-mscs/",
+              "anchor_text": "M.S. in Computer Science30 credits"
+             }
+            ]
+           },
+           {
+            "text": "M.Eng. in Applied Data Science 30 credits",
+            "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-applied-data-science/",
+              "anchor_text": "M.Eng. in Applied Data Science30 credits"
+             }
+            ]
+           },
+           {
+            "text": "M.Eng. in Engineering Management 30 credits",
+            "url": "https://online.stevens.edu/online-masters-engineering-management/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-masters-engineering-management/",
+              "anchor_text": "M.Eng. in Engineering Management30 credits"
+             }
+            ]
+           },
+           {
+            "text": "Online MBA 36-45 credits",
+            "url": "https://online.stevens.edu/online-mba/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/online-mba/",
+              "anchor_text": "Online MBA36-45 credits"
+             }
+            ]
+           },
+           {
+            "text": "Start a Master's",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "What do you want to accomplish?",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Start with a certificate, not a leap. Both options are 100% online with no GRE or GMAT required, and both stack toward a Stevens master's degree.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Not sure which certificate fits your goals?",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Answer 5 quick questions about your background and career goals. Our Program Recommender maps the right certificate to start with and the Stevens master's degree its 9 credits count toward.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1 Answer 5 questions Your goals, background, and pace",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2 Get a place to start A certificate, if it suits you",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "3 See your best-fit master's With the credits that carry over",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ends with a plan you can download",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Get a 9-credit head start on a master's",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Best if you want to start with 3 graduate courses before committing to the full degree.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Every credit counts toward the degree",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "9 credits | $5,250 tuition",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Build job-ready skills",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Best if you want skills you can use right away.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Job-ready skills now - credits can stack later",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "9 credits | $5,250",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Three courses now. Nine credits toward the master's.",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Each certificate is three graduate courses from one Stevens master's degree. Choose the degree you want to start below.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Python, SQL, and ML: 9 Credits Toward the M.Eng.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Computer Science Graduate Certificate",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Stacks to M.S. Computer Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Three MBA Courses: 9 Credits Toward the Online MBA",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Business Administration Graduate Certificate",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Stacks to Online MBA",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Technical Leadership: 9 Credits Toward the Online M.Eng.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Three courses now. Nine credits toward the master's.",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "As a graduate certificate $5,250",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Same 9 credits inside the M.S. or M.Eng. $7,200",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Same 9 credits inside the MBA $9,000",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Take your first 9 credits at the certificate rate.",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Same graduate courses, same credits. Tuition is about $583 per credit as a certificate, $800 in the M.S. and M.Eng., and $1,000 in the MBA. Fees are separate.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The $5,250 certificate tuition also matches the annual IRS Section 127 tax-free employer tuition assistance limit ($5,250 per calendar year), plus alumni and Hoboken resident discounts (15%) for eligible students.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Take three graduate courses",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "100% online, 16 to 24 weeks, no GRE or GMAT. Finish and you hold a Stevens graduate certificate.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Apply to the master's",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "The master's has its own application, and your certificate coursework becomes part of it. You start 9 credits ahead.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Build job-ready AI skills for your role",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Focused 9-credit graduate certificates built for working professionals who want applied AI fluency now, with graduate credits that can stack toward a Stevens master's degree later.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Build AI That Works at Work",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Take the next step",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Request information to learn more, or schedule a call with our admissions team to find the right certificate for your goals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Applied Data Science Graduate Certificate",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Nine Graduate Credits Toward the Online M.S.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Portfolio Projects",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Engineering Management Graduate Certificate",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Stacks to M.Eng. Engineering Management",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "How the credits stack",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Earn the required grades",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "All 9 credits count toward the matching Stevens master's degree.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Enterprise AI Certificate",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "From AI Tool Use to Production AI Systems",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Stackable to Masters",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Enterprise AI for Software Engineers",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "From Analytics Into Production AI",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For Software Engineers",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Enterprise AI for Data Scientists",
+          "main_title": "Professional Graduate Certificates",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "$5,250 Total Cost",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "9 Graduate Credits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Production AI & MLOps",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

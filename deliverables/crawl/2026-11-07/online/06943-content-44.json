@@ -1,0 +1,549 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0174 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071752-2176-0216-0000-4c467c92d231",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0137 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://online.stevens.edu/blog/graduate-certificate-vs-masters-degree/",
+    "target": "online.stevens.edu",
+    "start_url": "https://online.stevens.edu/",
+    "max_crawl_pages": 300,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 300,
+      "pages_in_queue": 0,
+      "pages_crawled": 122
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:53:39 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": null,
+         "secondary_content": [
+          {
+           "text": "/ Blog",
+           "url": "https://online.stevens.edu/blog/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/blog/",
+             "anchor_text": "Blog"
+            }
+           ]
+          },
+          {
+           "text": "/ Other Programs",
+           "url": "https://online.stevens.edu/topics/uncategorized/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/topics/uncategorized/",
+             "anchor_text": "Other Programs"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "The College of Professional Education at Stevens - market-driven learning for individuals and organizations.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology. All rights reserved.",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "A graduate certificate is a short program of graduate courses for people who already hold a bachelor's degree. A master's degree is longer and broader. At many universities, the two connect: the credits you earn in a graduate certificate can count toward a master's degree at the same school. This guide covers what a graduate certificate is, how it differs from a master's, what each costs, and what to check before you assume your credits will transfer.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What is a graduate certificate?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "The U.S. Department of Education's IPEDS glossary defines a postbaccalaureate certificate as an award that requires completion of an organized program of study beyond the bachelor's, designed for people who have completed a bachelor's degree but that does not meet the requirements of a master's degree.",
+            "url": "https://nces.ed.gov/ipeds/use-the-data/downloadsurveymaterialglossary?year=2025",
+            "urls": [
+             {
+              "url": "https://nces.ed.gov/ipeds/use-the-data/downloadsurveymaterialglossary?year=2025",
+              "anchor_text": "IPEDS glossary"
+             }
+            ]
+           },
+           {
+            "text": "That definition does not set a minimum number of credits, so the length is up to each school. Some graduate certificates are three courses; others are five or six. What makes it a graduate certificate is that the courses are graduate level, they carry graduate credit, and they appear on a transcript. That is the main difference from a non-credit professional certificate or a bootcamp, which can teach useful skills but usually cannot be applied toward a degree.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "At Stevens, each online graduate certificate is three graduate courses, or 9 credits, taken from the curriculum of a specific master's degree.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Graduate certificate vs. master's degree: the key differences",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Here is how the two compare, using Stevens' online programs as the example. Other schools will differ, so check each program's own numbers.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Length: a Stevens graduate certificate is 9 credits. The Online M.S. in Computer Science, M.Eng. in Engineering Management, and M.Eng. in Applied Data Science are 30 credits each, and the Online MBA is 36 to 45 credits, depending on concentration.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Time: a certificate takes about 16 to 24 weeks. The master's degrees take about 18 months to 2.5 years.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cost: a certificate is $5,250 in tuition, plus a general services fee. The 30-credit master's degrees are $24,000 at $800 per credit, and the MBA is $36,000 to $45,000 at $1,000 per credit.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "What you earn: the certificate is a Stevens graduate credential on your transcript. The master's is a full graduate degree.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Scope: a certificate goes deep on one area in three courses. A master's covers a field broadly, with core courses and electives.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Can a graduate certificate count toward a master's degree?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Often, yes, but only when the school designs it to. A certificate whose credits are built to apply toward a degree is usually called stackable. When a certificate is not designed that way, some or all of its credits may not transfer, even within the same university.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Before you enroll in any graduate certificate, ask the school these questions:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Are the courses graduate level, and do they appear on a transcript with credit?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Which master's degree do the credits count toward, and how many of them?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "What grade do I need in each course for the credits to count?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Do I have to apply to the master's separately, and is there a time limit for continuing?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Does the price per credit change when I move into the degree?",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "At Stevens, each online graduate certificate is built from courses in a specific master's degree. All 9 credits count toward that master's when you earn the required grades. The master's has its own application, and your certificate coursework becomes part of it. On a 30-credit degree, that leaves 21 credits to finish.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What it costs, and how an employer can help pay",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Price per credit is one reason to start with a certificate. At Stevens, the certificate is $5,250 for 9 credits, about $583 per credit, plus a general services fee. Taken inside the M.S. or M.Eng., the same 9 credits cost $7,200 at $800 per credit. Inside the MBA, they cost $9,000 at $1,000 per credit.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Employer tuition benefits can cover much of that. Under Section 127 of the Internal Revenue Code, an employer with a written educational assistance plan can pay up to $5,250 of an employee's education costs each calendar year without it counting as taxable income. According to the IRS FAQ on educational assistance programs, that limit is $5,250 for 2025 and 2026 and is adjusted for inflation for tax years beginning after 2026. The IRS also notes that the payments can be for graduate-level courses and do not have to be for work-related courses.",
+            "url": "https://www.law.cornell.edu/uscode/text/26/127",
+            "urls": [
+             {
+              "url": "https://www.law.cornell.edu/uscode/text/26/127",
+              "anchor_text": "Section 127 of the Internal Revenue Code"
+             },
+             {
+              "url": "https://www.irs.gov/newsroom/updates-to-frequently-asked-questions-about-educational-assistance-programs",
+              "anchor_text": "IRS FAQ on educational assistance programs"
+             }
+            ]
+           },
+           {
+            "text": "Three details matter when you plan. The limit covers tuition and fees together. It is per calendar year, and unused amounts do not carry over. And each employer's plan sets its own terms, such as who is eligible and which costs it covers, so read yours before you enroll. Our guide on how to ask your employer for tuition assistance walks through that conversation.",
+            "url": "https://online.stevens.edu/blog/talk-to-employer-about-tuition-assistance/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/blog/talk-to-employer-about-tuition-assistance/",
+              "anchor_text": "how to ask your employer for tuition assistance"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Is a graduate certificate worth it?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Usually, if it carries graduate credit you can use later and teaches something you need now. If you need one specific skill set now, a certificate gives you graduate coursework and a credential in a few months. If your goal is a master's degree, a stackable certificate is a lower-risk way to start: you find out whether the program, the workload, and the subject fit you before committing to the full degree, and the credits still count if you continue.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For context on the degree itself: in 2025, the U.S. Bureau of Labor Statistics reported median weekly earnings of $1,876 for full-time workers age 25 and over whose highest degree is a master's, compared with $1,578 for those with a bachelor's. The unemployment rate was 2.6% for master's degree holders and 2.8% for bachelor's degree holders. These are medians across all fields, not the effect of one degree on one person. BLS counts only the highest degree a person holds, so it does not report a separate figure for graduate certificates.",
+            "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+              "anchor_text": "U.S. Bureau of Labor Statistics"
+             }
+            ]
+           },
+           {
+            "text": "A graduate certificate tends to make sense when:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You want graduate-level skills in one area within a few months.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You are considering a master's but want to test the fit first.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Your employer's tuition benefit covers a certificate in one year but not a full degree.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You want a credential now that still counts toward a degree later.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Going straight into the master's tends to make sense when:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You already know you want the full degree and have the time to start it.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The role you want lists a master's degree as a requirement.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You want the breadth of a full curriculum rather than three focused courses.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Stevens online graduate certificates",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Four Stevens online graduate certificates are each built from the courses of one specific master's degree. Each is three graduate courses, 9 credits, and $5,250 in tuition, 100% online. Stevens' AI upskilling certificates also carry graduate credit that can count toward several master's degrees.",
+            "url": "https://online.stevens.edu/programs/ai-upskilling/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/programs/ai-upskilling/",
+              "anchor_text": "AI upskilling certificates"
+             }
+            ]
+           },
+           {
+            "text": "Engineering Management Graduate Certificate : technical leadership for engineers, counting toward the Online M.Eng. in Engineering Management.",
+            "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/engineering-management-pathway/",
+              "anchor_text": "Engineering Management Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Business Administration Graduate Certificate : three graduate MBA courses, counting toward the Stevens Online MBA.",
+            "url": "https://online.stevens.edu/certificates/mba-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/mba-pathway/",
+              "anchor_text": "Business Administration Graduate Certificate"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Computer Science Graduate Certificate : counts toward the Online M.S. in Computer Science.",
+            "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/computer-science-pathway/",
+              "anchor_text": "Computer Science Graduate Certificate"
+             }
+            ]
+           },
+           {
+            "text": "Applied Data Science Graduate Certificate : Python, SQL, and machine learning, counting toward the Online M.Eng. in Applied Data Science.",
+            "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+            "urls": [
+             {
+              "url": "https://online.stevens.edu/certificates/applied-data-science-foundations/",
+              "anchor_text": "Applied Data Science Graduate Certificate"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Sources",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "National Center for Education Statistics, IPEDS 2025 glossary : postbaccalaureate certificate.",
+            "url": "https://nces.ed.gov/ipeds/use-the-data/downloadsurveymaterialglossary?year=2025",
+            "urls": [
+             {
+              "url": "https://nces.ed.gov/ipeds/use-the-data/downloadsurveymaterialglossary?year=2025",
+              "anchor_text": "IPEDS 2025 glossary"
+             }
+            ]
+           },
+           {
+            "text": "Internal Revenue Service, FS-2026-10 : frequently asked questions about educational assistance programs (April 2026).",
+            "url": "https://www.irs.gov/newsroom/updates-to-frequently-asked-questions-about-educational-assistance-programs",
+            "urls": [
+             {
+              "url": "https://www.irs.gov/newsroom/updates-to-frequently-asked-questions-about-educational-assistance-programs",
+              "anchor_text": "FS-2026-10"
+             }
+            ]
+           },
+           {
+            "text": "26 U.S.C. 127, Educational assistance programs.",
+            "url": "https://www.law.cornell.edu/uscode/text/26/127",
+            "urls": [
+             {
+              "url": "https://www.law.cornell.edu/uscode/text/26/127",
+              "anchor_text": "26 U.S.C. 127"
+             }
+            ]
+           },
+           {
+            "text": "U.S. Bureau of Labor Statistics, Table 5.1 : Unemployment rates and earnings by educational attainment, 2025.",
+            "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+            "urls": [
+             {
+              "url": "https://www.bls.gov/emp/tables/unemployment-earnings-education.htm",
+              "anchor_text": "Table 5.1"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Ready to explore Stevens programs?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Build on what you just read with a 100% online, market-driven Stevens program designed for working professionals.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Start a master's with three courses",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Nine graduate credits for $5,250 in tuition, 100% online. Every credit counts toward a Stevens master's when you earn the required grades.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Take the next step",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "main_title": "Graduate Certificate vs. Master's Degree: What's the Difference, and Can One Count Toward the Other?",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": [
+           {
+            "text": "Last updated: October 30, 2026",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

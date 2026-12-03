@@ -1,0 +1,1860 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0193 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0144 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/travel-information",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 13:56:39 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Travel Outside the U.S.",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "You will find information below regarding traveling and reentering the U.S. and information about applying for a visa after it has expired. Click on the topic below that applies to you to expand the detailed travel information.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Remember, it is the discretion of the Customs and Border Protection (CBP) officer to determine your eligibility for reentry to the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Every time you travel, you should check your new I-94 Arrival/Departure Record for visa category, expiration date, etc. for accuracy. Make sure you print out or save your new I-94 Arrival/Travel Departure Record for your records, as the I-94 system only keeps track of 5 years of travel. You may need this information when obtaining future immigration benefits.",
+            "url": "https://i94.cbp.dhs.gov/I94/",
+            "urls": [
+             {
+              "url": "https://i94.cbp.dhs.gov/I94/",
+              "anchor_text": "check your new I-94 Arrival/Departure Record"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Travel Resources",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Below are links you will find useful regarding traveling:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Study in the States: Traveling as an International Student",
+            "url": "https://studyinthestates.dhs.gov/traveling-as-an-international-student",
+            "urls": [
+             {
+              "url": "https://studyinthestates.dhs.gov/traveling-as-an-international-student",
+              "anchor_text": "Study in the States: Traveling as an International Student"
+             }
+            ]
+           },
+           {
+            "text": "Immigration and Customs Enforcement (ICE)",
+            "url": "https://www.ice.gov/sevis/travel",
+            "urls": [
+             {
+              "url": "https://www.ice.gov/sevis/travel",
+              "anchor_text": "Immigration and Customs Enforcement (ICE)"
+             }
+            ]
+           },
+           {
+            "text": "Department of State (DOS)",
+            "url": "https://travel.state.gov/content/travel.html",
+            "urls": [
+             {
+              "url": "https://travel.state.gov/content/travel.html",
+              "anchor_text": "Department of State (DOS)"
+             }
+            ]
+           },
+           {
+            "text": "Customs and Border Protection (CBP)",
+            "url": "https://www.cbp.gov/travel/international-visitors",
+            "urls": [
+             {
+              "url": "https://www.cbp.gov/travel/international-visitors",
+              "anchor_text": "Customs and Border Protection (CBP)"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Are you eligible to travel and return to the U.S.?",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "You must be in valid F-1 status. If you depart during the fall or spring semester, you must be registered for a full-time course load.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You must have a valid F-1 visa to return to the U.S. If you changed your status to F-1 while inside the U.S., you will need to apply for an F-1 visa in your home country the first time you depart the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You must have been outside the U.S. for less than five months. If you are planning to take an academic leave of absence for one or more semesters, please contact an ISSS advisor for assistance.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Please note: As an F-1 requirement, students should be in the U.S. attending their in-person courses for the duration of the semester. If students are not traveling during school breaks (President’s Day Holiday, Spring Break, etc.) or taking a short trip (a few days) during the semester, students should be submitting an Authorized Early Withdrawal (AEW) for the semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ISSS cannot guarantee that you will not face issues in the future for traveling for long periods (not weekend or weeklong trips during scheduled school breaks) in the middle of the semester, leaving a semester early, or for arriving late, as the dates of the semester are reported to DHS every semester.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "It is up to you to determine the best course of action for your obligations and academics. Please let us know if you have questions re-garding the AEW.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What to bring to U.S. Ports of Entry:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Valid travel signature on page 2 of the Form I-20 signed by a Designated School Official (DSO) in the ISSS office within the last year. If you need a new travel signature, you can request one using the I-20 Reprint Request Form; reason: Travel found in your ISSS Student Portal.",
+            "url": "https://isss.stevens.edu/_portal/",
+            "urls": [
+             {
+              "url": "https://isss.stevens.edu/_portal/",
+              "anchor_text": "ISSS Student Portal"
+             }
+            ]
+           },
+           {
+            "text": "Valid F-1 visa, which must also be valid beyond the date you plan to return to the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Passport valid for at least 6 months at time of entry to the U.S. In certain instances, CBP extends passport validity for an additional six months after the passport's expiration date for passport holders of certain countries. To see if your country is permitted this option, visit the CBP website.",
+            "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+            "urls": [
+             {
+              "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+              "anchor_text": "CBP website"
+             }
+            ]
+           },
+           {
+            "text": "Academic transcripts and documentation of your financial support are also highly recommended, though not required.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you travel without all of the required documentation or you travel without a valid travel signature, you may receive a Form I-515A at the port of entry. You can read more about the Form I-515A You can read more about the Form I-515A at the bottom of this page.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Are you eligible to travel and return to the U.S.?",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "You must be in valid F-1 status.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You must have a valid F-1 visa to return to the U.S. If you changed your status to F-1 while inside the U.S., you will need to apply for an F-1 visa in your home country the first time you depart the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You must have been outside the U.S. for less than five months. If you are planning to engage in extended business travel overseas, please contact an ISSS advisor for assistance.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "You must have a valid OPT job or have been unemployed for less than the unemployment limit (90 days for post-completion OPT, with an additional 60 days for the STEM extension). It is highly recommended that you do not seek to reenter the U.S. unless you are employed or have a job offer in hand.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What to Bring to U.S. Ports of Entry:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Your Form I-20 signed for travel on page 2 by a Designated School Official (DSO) in the ISSS office. The DSO signature must be less than six months old. If you need a new travel signature, you can request one using the I-20 Reprint Request (reason: Travel) in your ISSS Student Portal.",
+            "url": "https://isss.stevens.edu/_portal/",
+            "urls": [
+             {
+              "url": "https://isss.stevens.edu/_portal/",
+              "anchor_text": "ISSS Student Portal"
+             }
+            ]
+           },
+           {
+            "text": "Valid F-1 visa, which must also be valid beyond the date you plan to return to the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Passport valid for at least 6 months at time of entry to the U.S. In certain instances, CBP extends passport validity for an additional six months after the passport's expiration date for passport holders of certain countries. To see if your country is permitted this option, visit the CBP website.",
+            "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+            "urls": [
+             {
+              "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+              "anchor_text": "CBP website"
+             }
+            ]
+           },
+           {
+            "text": "Offer letter/employment letter (this should be on letterhead with your employer's signature) and other proof of employment, if available (like pay stubs). Information regarding travel on OPT without employment is located on the ICE website.",
+            "url": "https://www.ice.gov/sevis/travel",
+            "urls": [
+             {
+              "url": "https://www.ice.gov/sevis/travel",
+              "anchor_text": "ICE website"
+             }
+            ]
+           },
+           {
+            "text": "If you travel without all of the required documentation or you travel without a valid travel signature, you may receive a Form I-515A at the port of entry. You can read more about the Form I-515A at the bottom of this page.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Note: If you are applying for post-completion OPT, please contact ISSS if you plan to travel during your grace period (after your program of study ends and before post-completion OPT begins). If you are applying for the STEM extension, it is not possible to travel after your post-completion OPT end date with a pending STEM extension application; you must wait until you receive the EAD.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "What to Bring to U.S. Ports of Entry:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Original DS-2019 signed for travel. Validity of signature depends on the program category and can be valid for 1 year or 6 months. If you need a new travel signature, you can request one using the Travel Endorsement Request Form.",
+            "url": "https://assets.stevens.edu/mviowpldu823/4QSQIZQfSWfQR6mABNCWYr/14656fee0501c038136850bcaa127394/Travel_Endorsement_Request_Form_2023.pdf",
+            "urls": [
+             {
+              "url": "https://assets.stevens.edu/mviowpldu823/4QSQIZQfSWfQR6mABNCWYr/14656fee0501c038136850bcaa127394/Travel_Endorsement_Request_Form_2023.pdf",
+              "anchor_text": "Travel Endorsement Request Form"
+             }
+            ]
+           },
+           {
+            "text": "Valid (unexpired) J-1 visa. If your visa has expired, plan for obtaining new visa at a U.S. Consulate abroad",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Passport valid for at least 6 months at time of entry to the U.S. In certain instances, CBP extends passport validity for an additional six months after the passport's expiration date for passport holders of certain countries. To see if your country is permitted this option, visit the CBP website.",
+            "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+            "urls": [
+             {
+              "url": "https://www.cbp.gov/document/bulletins/six-month-club-update",
+              "anchor_text": "CBP website"
+             }
+            ]
+           },
+           {
+            "text": "Scholars should carry the Stevens job offer letter in case it is requested at the Consulate or at the port of entry",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "If You Need to Renew Your J-1 Visa:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Carry approved Form I-797, H-1B Notice of Action (Approval Notice)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review visa stamp in passport and, if visa is expired, plan for obtaining new visa at a U.S. Consulate abroad",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Review passport expiration date; passport should be valid for 6 months at time of entry to the U.S. (However, if the country from which your passport was issued is listed here, the country extends passport validity for an additional six months after the passport's expiration date, so you may use your passport to enter the U.S. as long as it is unexpired.)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carry the Stevens job offer letter in case it is requested at the Consulate or at the port of entry",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consult ISSS director prior to travel to discuss any pending process of LPR, pending H-1B extensions, etc.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Information about getting the J-1 visa is located on the Department of State website in addition to information regarding current visa appointment wait times.",
+            "url": "https://travel.state.gov/content/travel/en/us-visas/study/exchange.html",
+            "urls": [
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/study/exchange.html",
+              "anchor_text": "Department of State website"
+             },
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wait-times.html",
+              "anchor_text": "current visa appointment wait times"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Special Considerations and FAQs",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Please be advised that Customs and Border Protection (CBP) has the ability to lawfully inspect electronic devices - including phones, laptops, tablets, and other electronic devices - at U.S. border crossings (land, sea, air, and pre-clearance locations abroad). The American Immigration Lawyers Association (AILA) has issued a handout with additional information regarding the types of searches and how to protect your data at the U.S. border.",
+            "url": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices",
+            "urls": [
+             {
+              "url": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices",
+              "anchor_text": "ability to lawfully inspect electronic devices"
+             },
+             {
+              "url": "https://www.nafsa.org/sites/default/files/media/document/Electronic-Device-Searches-at-U-S-Ports-of-Entry.pdf",
+              "anchor_text": "issued a handout"
+             }
+            ]
+           },
+           {
+            "text": "If you are in the process of applying to USCIS for reinstatement to F-1 status.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you have a pending Change of Status application.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you plan to be absent for five months or longer. F-1 students are not able to maintain F-1 status if they are outside the U.S. for a period of five months or more.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If you have a pending post-completion OPT application (in particular, after the program end date on your I-20) or STEM extension application.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "If your employer has filed an H-1B petition for you with USCIS (please consult your company’s immigration attorney about travel in this situation).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Citizens of certain countries must have a visa to enter Canada. To find out if you need a visa to obtain visa application instructions, please refer to the Citizenship and Immigration Canada (CIC) website. You may also visit the page for the Canadian Consulate in NYC.",
+            "url": "http://www.cic.gc.ca/english/visit/index.asp",
+            "urls": [
+             {
+              "url": "http://www.cic.gc.ca/english/visit/index.asp",
+              "anchor_text": "Citizenship and Immigration Canada (CIC) website"
+             },
+             {
+              "url": "https://www.international.gc.ca/world-monde/country-pays/united_states-etats_unis/new_york.aspx?lang=eng",
+              "anchor_text": "Canadian Consulate in NYC."
+             }
+            ]
+           },
+           {
+            "text": "Everyone who visits Mexico must have a tourist cards or visas; these may be obtained at the Mexican Consulate. For a list of required documents, please refer to the Mexican Consulate in NYC.",
+            "url": "http://consulmex.sre.gob.mx/nuevayork/",
+            "urls": [
+             {
+              "url": "http://consulmex.sre.gob.mx/nuevayork/",
+              "anchor_text": "Mexican Consulate in NYC."
+             }
+            ]
+           },
+           {
+            "text": "As an F or M student, if you arrive at a U.S. port of entry and do not have all your signed required documents, have not paid the I-901 SEVIS Fee on your current Form I-20, or have a Student and Exchange Visitor Information System (SEVIS) status issue, the U.S. Customs and Border Protection (CBP) officer may deny your entry into the United States. As an alternative, the officer has discretion to issue you a Form I-515A. This document allows you to have temporary admission into the United States for 30 days. To maintain your nonimmigrant student status, you must address your Form I-515A within the time provided to you.",
+            "url": "http://studyinthestates.dhs.gov/maintaining-your-status",
+            "urls": [
+             {
+              "url": "http://studyinthestates.dhs.gov/maintaining-your-status",
+              "anchor_text": "nonimmigrant student status"
+             }
+            ]
+           },
+           {
+            "text": "Every time you travel, you should check your new I-94 Arrival/Departure Record for visa category, expiration date, etc. for accuracy. If your I-94 record is incorrect, you will need to get it corrected by Customers and Border Protection (CBP) at a Deferred Inspection Site. The Deferred Inspection Site staff will be able to remedy errors related to improper non-immigrant classification (example: B-1/B-2 listed instead of F-1), inaccurate biographical information, incorrect period of admission, etc. Any Deferred Inspection Site, regardless of arrival port of entry, should be able to assist you. Please visit the CBP Deferred Inspection Site webpage for more information and a complete list of Sites in the U.S. Please note Newark, NJ is listed under New York. Deferred Inspections may be able to make the correction over the phone or you may need to make the correction in person. Please call the number listed on the CBP Deferred Inspection Site webpage for more information and further instruction.",
+            "url": "https://i94.cbp.dhs.gov/I94/",
+            "urls": [
+             {
+              "url": "https://i94.cbp.dhs.gov/I94/",
+              "anchor_text": "check your new I-94 Arrival/Departure Record"
+             },
+             {
+              "url": "https://www.cbp.gov/contact/ports/deferred-inspection-sites",
+              "anchor_text": "CBP Deferred Inspection Site webpage"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "For more detailed information about the I-515A, visit the Study in the States website and the instructions for replying to the I-515A.",
+            "url": "https://studyinthestates.dhs.gov/what-is-a-form-i-515a",
+            "urls": [
+             {
+              "url": "https://studyinthestates.dhs.gov/what-is-a-form-i-515a",
+              "anchor_text": "Study in the States website"
+             },
+             {
+              "url": "https://studyinthestates.dhs.gov/2015/03/i-received-a-form-i-515a-now-what",
+              "anchor_text": "instructions for replying to the I-515A"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Travelling and Visa Renewals",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "On June 18, 2025 the Department of State (DOS) announced \"new guidance\" on social media vetting for nonimmigrant (F, M, J) visa appointments. DOS requires that applicants \"set all social media accounts to \"public\" and that limited access to, or visibility of, online presence could be construed as an effort to evade or hide certain activity.\" According to news outlets, the cable sent to consular offices instructs consular officers to vet the social media presence and identify individuals that have \"hostile attitudes\" toward the United States. This new process applied to all F, M, J visa applicants, new or returning (visa renewals).",
+            "url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/06/announcement-of-expanded-screening-and-vetting-for-visa-applicants/",
+            "urls": [
+             {
+              "url": "https://www.state.gov/releases/office-of-the-spokesperson/2025/06/announcement-of-expanded-screening-and-vetting-for-visa-applicants/",
+              "anchor_text": "Department of State (DOS) announced"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "List of the documents you will need for the F-1 visa renewal:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Form I-20 signed for travel (travel signatures are valid for one year from the date your I-20 is signed). If you need a new travel signature, you can request one using the I-20 Reprint Request (reason: Travel) in the ISSS Student Portal.",
+            "url": "https://isss.stevens.edu/_portal/",
+            "urls": [
+             {
+              "url": "https://isss.stevens.edu/_portal/",
+              "anchor_text": "ISSS Student Portal"
+             }
+            ]
+           },
+           {
+            "text": "Official transcript from Stevens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Class schedule for the current semester or if you are applying over a break (summer or winter), your class schedule for the following semester. Your class schedule can be found in Workday.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Documentation of financial support for your first year of study and proof of renewable funds for the following years. The annual amount you need is found on the Financial Documentation Requirements Page",
+            "url": "https://www.stevens.edu/financial-documentation-requirements-newly-admitted",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/financial-documentation-requirements-newly-admitted",
+              "anchor_text": "Financial Documentation Requirements Page"
+             }
+            ]
+           },
+           {
+            "text": "Financial Information & Affidavit of Support from each of your financial sponsors. If you are being supported by the government of your home country, you do not need an affidavit. If your support comes entirely from Stevens (graduate assistantship, stipend,",
+            "url": "https://www.stevens.edu/financial-documentation-requirements-newly-admitted",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/financial-documentation-requirements-newly-admitted",
+              "anchor_text": "Financial Information & Affidavit of Support"
+             }
+            ]
+           },
+           {
+            "text": "etc.), you do not need an affidavit. Bills from the last year showing that you have paid your tuition.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Proof of permanent residence in your home country.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SEVIS fee receipt (if you cannot find your old one, you will need to reprint your SEVIS fee receipt ). Passport valid for six months into the future from the date you will return to the U.S.",
+            "url": "https://fmjfee.com/i901fee/index.html",
+            "urls": [
+             {
+              "url": "https://fmjfee.com/i901fee/index.html",
+              "anchor_text": "reprint your SEVIS fee receipt"
+             }
+            ]
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Information about getting the F-1 visa is located on the Department of State website in addition to information regarding current visa appointment wait times. You may also want to review this resource on 10 Points to Remember When Applying for a Student Visa.",
+            "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+            "urls": [
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+              "anchor_text": "Department of State website"
+             },
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wait-times.html",
+              "anchor_text": "current visa appointment wait times"
+             },
+             {
+              "url": "https://www.nafsa.org/professional-resources/browse-by-interest/10-points-remember-when-applying-student-visa",
+              "anchor_text": "10 Points to Remember When Applying for a Student Visa"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "List of the documents you will need for the F-1 visa renewal:",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Latest Form I-20 that says “OPT approved” on the second page, has your current employer’s name and address, and has been signed for travel in the last six (6) months. If you need a new travel signature, you can request one using the Reprint I-20 Request (reason: travel) found in the ISSS Student Portal.",
+            "url": "https://isss.stevens.edu/_portal/",
+            "urls": [
+             {
+              "url": "https://isss.stevens.edu/_portal/",
+              "anchor_text": "ISSS Student Portal"
+             }
+            ]
+           },
+           {
+            "text": "Employment Authorization Document (EAD) card.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Proof of employment in the form of both an offer letter/employment verification letter (on company letterhead, signed by your supervisor or Human Resources).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Proof of permanent residence in your home country.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Official transcript and copy of your diploma (certifying that you graduated) from Stevens.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Evidence of financial support (example: salary or paystubs).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SEVIS fee receipt (if you cannot find your old one, you will need to reprint your SEVIS fee receipt ).",
+            "url": "https://fmjfee.com/i901fee/index.html",
+            "urls": [
+             {
+              "url": "https://fmjfee.com/i901fee/index.html",
+              "anchor_text": "reprint your SEVIS fee receipt"
+             }
+            ]
+           },
+           {
+            "text": "Passport valid for six months into the future from the date you will return to the U.S.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Automatic Revalidation allows certain temporary visitors holding expired nonimmigrant visas who seek to return to the U.S. may be admitted at a U.S. port-of-entry by CBP, if they meet certain requirements:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nonimmigrants who departed the U.S. for brief travel to Canada, Mexico, or an adjacent island (F and J nonimmigrants) for less than 30 days.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Nonimmigrants with a valid (unexpired) admission stamp or Form I94 Arrival/Departure Record, endorsed by DHS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The policies and regulations regarding Automatic Visa Revalidation are located on the Department of State website and on the CBP website.",
+            "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html",
+            "urls": [
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-expiration-date/auto-revalidate.html",
+              "anchor_text": "Department of State website"
+             },
+             {
+              "url": "https://help.cbp.gov/s/article/Article-1218?language=en_US",
+              "anchor_text": "CBP website"
+             }
+            ]
+           },
+           {
+            "text": "Automatic revalidation is not the same as applying for a new visa. Please make sure you review the information on the Department of state and CBP website for eligibility of this benefit.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Information about getting the F-1 visa is located on the Department of State website in addition to information regarding current visa appointment wait times. You may also want to review this resource on 10 Points to Remember When Applying for a Student Visa.",
+            "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+            "urls": [
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html",
+              "anchor_text": "Department of State website"
+             },
+             {
+              "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/wait-times.html",
+              "anchor_text": "current visa appointment wait times"
+             },
+             {
+              "url": "https://www.nafsa.org/professional-resources/browse-by-interest/10-points-remember-when-applying-student-visa",
+              "anchor_text": "10 Points to Remember When Applying for a Student Visa"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Travel Information",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Travel Information as Per Your Category",
+          "main_title": "Travel Information",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

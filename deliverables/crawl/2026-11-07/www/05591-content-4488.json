@@ -1,0 +1,3008 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.0625 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0568 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/dcumming",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:29:52 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Education",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Other (2002) CFA, Chartered Financial Analyst Institute (Finance)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. (1999) University of Toronto (Economics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "J.D. (1998) University of Toronto (Law)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.A. (1993) Queen's University (Economics)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.B.A. (1992) McGill University (Economics and Finance)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "General Information",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Steven Shulman ’62 Endowed Chair for Digital Innovation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "European Corporate Governance Institute (ECGI)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CFA, Chartered Financial Analysts Institute 2000-2002",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ph.D. University of Toronto (Economics) 1995-1999",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "J.D. University of Toronto (Law) 1994-1998",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.A. Queen's University (Economics) 1992-1993",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "B.Com. (Hons.) McGill University (Economics & Finance) 1988-1992",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "CURRENT POSITIONS",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professor of Finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Florida Atlantic University College of Business 2018 - 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "DeSantis Distinguished Professor of Finance and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research chair granted in 2018; Research chair renewed in 2021",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "York University Schulich School of Business 2007-2018",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professor of Finance and Entrepreneurship (2010 – 2018)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Professor of Finance and Entrepreneurship (2007- 2010)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ontario Research Chair in Economics and Public Policy (2007 – 2018)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Chair was formally renewed for an additional 7-year term in starting in 2014.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Rensselaer Polytechnic Institute (RPI) 2005-2007",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Professor of Finance, Lally School of Management and Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of New South Wales 2004-2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Associate Professor of Finance, School of Banking and Finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Alberta School of Business 1999-2003",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Assistant Professor of Finance, Business Economics & Law",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Service",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Review of Corporate Finance Editor-in-Chief",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Alternative Investments Editor-in-Chief",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of International Business Studies Advisory Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Business Ethics, the Environment, and Responsibility Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Venture Capital: An Inernational Journal of Entrepreneurial Finance Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "European Journal of Finance Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Banking and Finance Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Studies in Economics and Finance Associate Editor",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academy of Management Entrepreneurship Division Representative at Large",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "I have served as an expert witness on numerous litigation cases involving matters that include but are not limited to tax evasion, improper disclosure, financial accounting fraud, market manipulation, hedge fund misconduct, mutual fund misconduct, valuation and disclosure in mergers and acquisitions, cancellation of dividends, market efficiency and damages, wrongful dismissal, and valuation of private enterprises backed by venture capital and private equity funds. Details available on request.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I have advised regulatory bodies in North America, Europe, and Australasia on financial market regulation, including matters pertaining to trading rules, surveillance, venture capital programs, taxation, and crowdfunding legislation. Details available on request.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Expert Witness:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Advisory work:",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Appointments",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Stevens Institute of Technology School of Business 2025–present",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Steven Shulman ’62 Endowed Chair for Digital Innovation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tenure and Promotions Committee Co-Chair 2026-2028",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "European Corporate Governance Institute (ECGI) 2023–present",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Professor of Finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Innovation and Entrepreneurship",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "My research, teaching, and service focus on how new ventures and new technologies are financed and governed. As the Steven Shulman ’62 Endowed Chair for Digital Innovation, I study venture capital, private equity, crowdfunding, fintech, and blockchain-based financing such as initial coin offerings and crypto funds. I have also published work on how governance, regulation, and ownership affect corporate innovation.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I have published 275 refereed papers on entrepreneurship, entrepreneurial finance, and related topics, which have been cited more than 39,000 times. I have also authored or edited more than a dozen books in this area. They include Crowdfunding: Fundamental Cases, Facts, and Insights (Elsevier, 2019), Venture Capital and Private Equity Contracting: An International Perspective (Elsevier, 2nd ed., 2013), The Economics of Crowdfunding (Palgrave Macmillan, 2018), and the Oxford Handbooks of Entrepreneurial Finance, Venture Capital, and Private Equity. I currently serve as Representative at Large on the Academy of Management Entrepreneurship Division Program Committee (2026–2028).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "I have advised governments and industry groups on entrepreneurship and innovation policy. These include the Ontario Minister of Finance's Technical Panel reviewing business support programs, Industry Canada, the Australian Private Equity and Venture Capital Association, the Canadian Venture Capital & Private Equity Association, and the National Crowdfunding and Fintech Association of Canada. In the classroom, I have developed new courses on crowdfunding and fintech.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Honors and Awards",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2025 PERC Oxford Research Symposium Best Paper",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "for the paper: Chen, Ruiyuan, Cumming, Douglas J., Zhao, Binru, & Zhao, Yijia",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Private Equity Sponsors, Law Firm Relationship, and Loan Contracts in Leveraged Buyouts",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Symposium in Finance and Economics 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best paper award for \"Contagion Effects of Equity Financing Announcements within",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Business Groups\" with Sanchit Jain and Varun Jindal",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CFA Society of South Florida Forecast Dinner January 2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ranked 1 st in the U.S. for research productivity (their formula of publications and citations) over the past 5 years among all scholars in finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ranked 11 th in the U.S. for research productivity for career lifetime regardless of age among all scholars in finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "European Corporate Governance Institute (ECGI) 2023-current",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Clarivate Highly Cited Scholars 2022",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Listed as one of the top 1% of scholars for citations from published papers",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Category: Business and Economics (92 top scholars in the world)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "British Academy of Management 2022-current",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Greater Fort Lauderdale Alliance 2022",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "World Class Faculty Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Helena Yli-Renko Research Impact Award 2021",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sponsored by the Lloyd Greif Center for Entrepreneurial Studies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "at the USC Marshall School of Business.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of International Business Studies 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Risk and Financial Management 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Small Business Management 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of International Business Studies 2019",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Silver Medal for 5 or more substantive contributions to JIBS in the first 50 years",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Financial Management & Accounting Research, Limassol, Cyprus 2019",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Award for “Public to Private Buyouts and Innovation”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "British Academy of Management Annual Conference 2018",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best paper award for Corporate Governance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Venture Capital and Disclosure of Material weakness in Control”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Reviewer of the Year Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "FMA Applied Finance Conference (NY) Best Paper Award for “M&A Rumors” 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Elsevier Award for Highly Cited Research 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "For “Public Policy, Entrepreneurship, and Venture Capital in the United States,”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Corporate Finance (JCF, 2013)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Top 5 most cited paper in JCF for Scopus citations in 2014-2016",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Open University of Hong Kong, Outstanding Research Paper Award 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Gender Diversity and Securities Fraud”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "United States Association for Small Business and Entrepreneurship (USASBE) 2016",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Award for Entrepreneurial Finance: “Government Venture Capital and",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cross-Border Investment”. I removed myself as a coauthor of this paper when I",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "discovered there was a problem with data collected by a coauthor. I then explained the data problems here: Cumming, D.J., and S.A. Johan, 2018. “Government Venture Capital Research: Fake Science and Bad Public Policy,” Venture Capital: An International Journal of Entrepreneurial Finance, 29(1): 121-131.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Eurasian Business and Economics Society (EBES) Conference Best Paper Award 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(2nd Place) 16th EBES Conference Istanbul 2015 for the paper",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Cameras Tracking Shoppers: The Economics of Retail Video Surveillance”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corporate Governance: An International Review Best Paper Award (2nd Place) 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Among all papers published in CGIR in 2014 for the paper “The Economic Impact of",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Entrepreneurship: Comparing International Datasets”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alternative Investment Management Association (AIMA) 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Award (“Dodd-Franking the Hedge Funds”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "British Council Links Conference on Emerging Markets, Madrid, 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "York University Research Leaders Award 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "York University Schulich School of Business Research Award 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "International Journal of Management Reviews 2014",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Australian Private Equity and Venture Capital Association (AVCAL) 2014",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Prize (“Equity Crowdfunding”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "11th Eurasian Business and Economics Society (EBES) Conference 2013",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "in Ekaterinburg, Russia, Best Paper Award (“Gender Diversity in Securities Fraud”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Australian Private Equity and Venture Capital Association (AVCAL) 2013",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Prize (“Venture’s Economic Impact in Australia”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bank of Canada Best Paper Award, Northern Finance Association 2011 Annual Conference, University of British Columbia, Vancouver,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "September 2011 (“The Role of Agents in Private Entrepreneurial Finance”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Journal of Business Venturing 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "The Canadian Institute of Chartered Business Valuators (CICBV) 2009",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Research Prize",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "“Private Equity Returns and Disclosure around the World”",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alternative Investment Management Association (AIMA) Canada Hillsdale 2008",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Prize (“Don’t Fence Them In: Hedge Fund Regulation and Performance”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "PWC Global Competency Centre Research Excellence Award 2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(with Uwe Walz) for the study of international accounting standards and reports",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "from private equity funds (“Private Equity Returns and Disclosure around the World”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Award at the Australian Graduate School of Entrepreneurship 2005",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Conference (“Bankruptcy Law and Entrepreneurship”)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "for the best paper published in the Journal of Banking and Finance (JBF) in 2003,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "for the paper entitled “A cross-country comparison of full and partial venture capital exits\"",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(with Jeffrey MacIntosh), published in JBF 27 (2003).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "British Accounting Review 2025",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Reviewer Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "European Financial Management 2024",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Panel Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ScholarGPS October 2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Reviewer Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Reviewer Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Reviewer Award",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Strategic Entrepreneurship Journal 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Best Paper Prize",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(university-wide recognition)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Iddo Sarnat Award 2004",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ECGI – European Corporate Governance Institute Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "BAM – British Academy of Management Fellow",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AOM – Academy of Management Senior member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Grants, Contracts and Funds",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Institute for Humane Studies, 2026-2027",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research grant on digital governance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, 2025-2027",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Grant on alternative finance $63,506",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(Co-applicant) with Yen Nguyen, Anh Pham, My Nguyen, and Bhavik Parikh",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, 2021-2023",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Grant on “Entrepreneurial Firms and Sources of Finance” $41,940",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(Co-applicant) with Tuan Ho, My Nguyen, Yen Nguyen",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, Research Grant",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "SWIFT Institute ($20,000) grant on mutual funds around the world 2014 – 2015",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, 2014 – 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Resear Grant on Family Firms and Venture Capital ($111,995) (Co-Applicant)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, 2012 – 2017",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Grant on Fraud ($250,420) (Principal Applicant)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada Conference 2011",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grant for Alternative Investments ($Can25,000) (Principal Applicant)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada, 2008 – 2012",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Grant on Innovation Centers ($155,500) (Principal Applicant)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Paolo Baffi Center for Central Banking and Financial Regulation, Research Fellow, 2008 – 2010",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bocconi University, Milan, Research Award on Market Surveillance €8,000",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Capital Markets CRC, Sydney, Research Grant on Market Surveillance 2006 – 2007",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research on Government Policy towards Investment Funds and Research and Development Tax Credits",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "AEI Brookings / Groupe d'Economie Mondiale at Sciences Po Research Grant 2005 – 2006",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(with Sofia Johan, €5,000) for the study of regulatory harmonization and the",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "development of private equity markets",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "U.K. Insolvency Office (with John Armour, £30,000) 2005-2006",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "for work on entrepreneurship and bankruptcy law across countries",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Social Sciences and Humanities Research Council of Canada Fellowship 2003 – 2006",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "($900,000) for work on Entrepreneurship and the Internet",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Alberta Center for Entrepreneurship and Family Enterprise Grant 2002 – 2003 ($5,000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Schulich School of Business National Research Program in Financial Services 2001 – 2003",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Venture Capital and Public Policy Fellowship (joint with Jeffrey G. MacIntosh, $25,000)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of Alberta School of Business SAS and Pearson Fellowships 2000 – 2004",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "University of British Columbia Entrepreneurship Research Alliance Scholarship ($5,000) 1999",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "on Crowdfunding ($196,225) (Co-applicant) 2015 – 2020",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Government of Australia 2005-2006",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Book",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D.; Hoque, H.; Pour, E. (2026). Cumming & Raising Finance: From Traditional to New Forms of Entrepreneurial Finance, World Scientific (pp. 1-500). World Scientific.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2025). Publishing in finance versus entrepreneurshipmanagement journals. How to Get Published in the Best Management Journals Third Edition (pp. 290-302).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hoque, H. (2025). Raising Finance: From Traditional to New Forms of Entrepreneurial Finance. Raising Finance from Traditional to New Forms of Entrepreneurial Finance (pp. 1-673).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Glatzer, Z. (2024). How Alternative Data Are Changing Finance. Emerald Handbook of Fintech Reshaping Finance (pp. 303-314).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Zhang, M. (2022). GOVERNMENT VENTURE CAPITAL PROGRAMS. Oxford Handbook of State Capitalism and the Firm (pp. 266-282).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Schwienbacher, A. (2021). Fintech venture capital. Routledge Handbook of Fintech (pp. 11-37).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Wood, G. (2021). INTRODUCING HEDGE FUNDS. Oxford Handbook of Hedge Funds (pp. 1-32).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Dannhauser, R.; Johan, S. (2021). Reputational Effects of Noncompliance with Financial Market Regulations. Cambridge Handbook of Compliance (pp. 245-276).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Wood, G. (2021). THE OXFORD HANDBOOK OF HEDGE FUNDS. Oxford Handbook of Hedge Funds (pp. 1-545).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "https://www.worldscientific.com/worldscibooks/10.1142/q0502?srsltid=AU7gw4WKDBlinu0ZSppf4hElMQXbUGVVX8W8Fao5o1LGzn5k2y3QiaIU#t=aboutBook.",
+            "url": "https://www.worldscientific.com/worldscibooks/10.1142/q0502?srsltid=AU7gw4WKDBlinu0ZSppf4hElMQXbUGVVX8W8Fao5o1LGzn5k2y3QiaIU",
+            "urls": [
+             {
+              "url": "https://www.worldscientific.com/worldscibooks/10.1142/q0502?srsltid=AU7gw4WKDBlinu0ZSppf4hElMQXbUGVVX8W8Fao5o1LGzn5k2y3QiaIU",
+              "anchor_text": "https://www.worldscientific.com/worldscibooks/10.1142/q0502?srsltid=AU7gw4WKDBlinu0ZSppf4hElMQXbUGVVX8W8Fao5o1LGzn5k2y3QiaIU#t=aboutBook"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Conference Proceeding",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Tapar, J.; Wood, N.; Cumming, D.; Pusino, V. (2024). Broadband MWIR Meta-absorbers using hybridized ENZ-plasmonic modes. Proceedings of SPIE the International Society for Optical Engineering (vol. 13204).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Vanacker, T.; Zahra, S. A. (2021). Equity crowdfunding and governance: Toward an integrative model and research agenda. Academy of Management Perspectives (1 ed., vol. 35, pp. 69-95).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Book",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D. (2025). Foreword by Douglas Cumming. Innovation in Banking and Financial Intermediaries the Disruptive Role of Esg Policies and Fintech Players (pp. xi-xix).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Book Series",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D. (2023). Foreword. Contributions to Management Science (vol. Part F1957, pp. v-vi).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Editorial, Journal",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D.; Gang, M.; Brouwer, D.; Shorland, S.; Adams, G.; Law, W.; Rowe, D.; Weaver, X. (2026). The Journal of Alternative Investments. Journal of Alternative Investments (3 ed., vol. 28, pp. 1-3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2026). Editor's Letter. Journal of Alternative Investments (1 ed., vol. 29, pp. 1-3).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2025). Editor's Letter. Journal of Alternative Investments (2 ed., vol. 28, pp. 1-2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Taylor, G.; Cumming, D.; Li, D.; Shi, J. (2025). The role of legal, regulatory and political reforms and institutions in influencing accounting and financial outcomes. British Accounting Review (3 ed., vol. 57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2025). Editor's Letter. Journal of Alternative Investments (4 ed., vol. 27, pp. 1-2).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Farag, H.; Johan, S. (2024). Sustainability, climate change and financial innovation: Future research directions. European Financial Management (2 ed., vol. 30, pp. 675-679).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Glatzer, Z.; Guedhami, O. (2023). Institutions, digital assets, and implications for economic and financial performance. Journal of Industrial and Business Economics (3 ed., vol. 50, pp. 487-513).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Khan, Z.; Meyer, M. (2023). E-Commerce Policy and International Business. Management International Review (1 ed., vol. 63, pp. 3-25).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Budhwar, P.; Cumming, D.; Wood, G. (2022). Editorial: Entrepreneurial Finance and the Legacy of Mike Wright. British Journal of Management (1 ed., vol. 33, pp. 3-8).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chakravarty, S.; Cumming, D.; Murtinu, S.; Scalera, V. G.; Schwens, C. (2021). Exploring the next generation of international entrepreneurship. Journal of World Business (5 ed., vol. 56).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2021). What does it take? Tips on research and publishing at the 25th anniversary of the Journal of Corporate Finance. Journal of Corporate Finance (vol. 66).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Journal Article",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D.; Hernandez, E.; Ji, S. (2026). Not All Family Firms Are Alike: How Founder-Led and Governance-Entrenched Family Control Shape the Trading Environment Around the Firm. Family Business Review (3 ed., vol. 39, pp. 261-278).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alexander, C.; Cumming, D. (2026). Coordinated journals, concentrated networks and citation growth: Evidence from finance. Journal of Banking and Finance (vol. 188).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bian, J.; Cumming, D.; Lei, J.; Wang, Y. (2026). Female board directorship and employee pay: International evidence from board gender diversity reforms. Journal of Corporate Finance (vol. 100).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; DeLisle, R. J.; Lei, J.; Yang, Z. (2026). Corporate governance and trade credit: International evidence from board reforms. Journal of Corporate Finance (vol. 99).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Borrelli, M.; Cumming, D.; Frye, M. B.; Whyte, A. M. (2026). The Effects of Foreign Directors on CEO and Director Compensation. Financial Review (2 ed., vol. 61, pp. 359-382).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Farag, H.; Koirala, S.; McGowan, D. (2026). How disruptive is financial technology?. Research Policy (3 ed., vol. 55).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Uzuegbunam, I. (2026). Poverty and Perceptions of Electoral Integrity in the USA. Economics and Politics (1 ed., vol. 38, pp. 216-230).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Nguyen, M.; Pham, A. V.; Samarasinghe, A. (2026). Banking system stability: a global analysis of cybercrime laws. Journal of International Business Studies.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S. (2026). Editorial networks, geography, and social responsibility: Alternative finance and the limits of finance. British Accounting Review.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Monteiro, P. (2026). Hedge Fund Investment in Exchange Traded Funds. European Financial Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Nguyen, G.; Pham, A. V.; Truong, C. (2026). Legitimacy Signals and Investor Protections: Top-Tier Law Firms in Global Venture Capital Investments. Entrepreneurship Theory and Practice.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Choi, H. K.; Cumming, D.; Du, Q.; Lee, J. H. (2026). The Agency Costs of Side-by-side Management: Evidence from the Hedge Fund and Private Equity Industry. British Journal of Management (1 ed., vol. 37).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Tan, W.; Chen, X. H.; Cumming, D. (2026). Unintended Consequences of Corporate Overtime: Spillover Effects on Consumer Voice. British Journal of Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Sun, R.; Xu, L.; Yu, C. F. (2026). Weather-Induced Positive Sentiment and Insider Trading. European Financial Management.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Coakley, J.; Cumming, D.; Lazos, A.; Vismara, S. (2025). Lead Investor Nominee in Equity Crowdfunding. British Journal of Management (4 ed., vol. 36, pp. 1524-1538).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Fuchs, J.; Momtaz, P. P. (2025). Market Reactions to Cryptocurrency Regulation: Risk, Return and the Role of Enforcement Quality. British Journal of Management (4 ed., vol. 36, pp. 1709-1745).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Wu, H.; Zhao, Y. (2025). The geography of environmental regulation: Plant-level emissions data. British Accounting Review (5 ed., vol. 57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Li, P.; Zhan, F.; Zhu, W. (2025). Changes in bank profitability Post-CEO succession: Does prior CEO experience improve bank performance?. British Accounting Review (4 ed., vol. 57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chowdhury, R.; Cumming, D.; Gorkhali, A. (2025). The US Individualism–Collectivism and Labor Investment Efficiency. Corporate Governance an International Review (4 ed., vol. 33, pp. 873-899).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Lan, Y.; Shan, Y. G.; Zhang, J. (2025). Discretionary tone in reward-based crowdfunding: Do project owners talk their way to success?. British Accounting Review (3 ed., vol. 57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Haider, Z. A.; J. Cumming, D.; Wu, Z. (2025). Groupthink in the Board of Family Firms: The Case of Institutional Investment. Entrepreneurship Theory and Practice (3 ed., vol. 49, pp. 916-958).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Nguyen, M. (2025). The impact of asset specificity on corporate tax avoidance: Do financial constraints and product market power matter?. British Accounting Review (3 ed., vol. 57).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Lu, F.; Xu, L.; Yu, C. F. (2025). Does stakeholder orientation mitigate shareholder-employee conflicts? Evidence from a quasi-natural experiment. Journal of Corporate Finance (vol. 91).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Sewaid, A. (2025). Crowdlending, Self-Employment, and Entrepreneurial Performance. Entrepreneurship Theory and Practice (2 ed., vol. 49, pp. 403-434).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Knill, A.; Syvrud, K. (2025). Government as a Source of Equity Capital for Entrepreneurs: Evidence From Entrepreneurial Exits. Corporate Governance an International Review (2 ed., vol. 33, pp. 326-348).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Sewaid, A. (2025). Culture, international stakeholders, and crowdfunding. Global Strategy Journal (1 ed., vol. 15, pp. 184-216).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Chen, S.; Cumming, D.; Liu, X.; Ma, H.; Yan, C. (2025). Alumni Network Centrality and Competitive Aggressiveness. British Journal of Management (1 ed., vol. 36, pp. 255-283).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Andres, C.; Bazhutov, D.; Cumming, D.; Köchling, G.; Limbach, P. (2025). Does Speculative News Hurt Productivity? Evidence from Takeover Rumors. Journal of Financial and Quantitative Analysis.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Drobetz, W.; Momtaz, P. P.; Schermann, N. (2025). Financing decentralized digital platform growth: The role of crypto funds in blockchain-based startups. Journal of Business Venturing (1 ed., vol. 40).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Johan, S.; Reardon, R. S. (2025). Institutional quality and success in U.S. equity crowdfunding. Research Policy (1 ed., vol. 54).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Basnet, A.; Blomkvist, M.; Cumming, D. (2025). Long-run IPO performance and the role of venture capital. British Accounting Review.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Lu, F.; Xu, L.; Yu, C. F. (2024). Are Companies Offloading Risk onto Employees in Times of Uncertainty? Insights from Corporate Pension Plans. Journal of Business Ethics (3 ed., vol. 195, pp. 579-598).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corbet, S.; Cumming, D.; Glatzer, Z.; Johan, S. (2024). Understanding the rapid development of CBDC in emerging economies. Finance Research Letters (vol. 70).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Browne, O.; Cumming, D.; Hutchinson, M. C.; Kirshner, S. N.; O'Reilly, P. (2024). Why Avoid Participating in an Accelerator? Countersignalling by High-Quality FinTech Ventures. British Journal of Management (4 ed., vol. 35, pp. 1822-1842).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hu, J.; Wu, H. (2024). Leaving a Legacy for my Children: The One-Child Policy Reform and Engagement in CSR Among Family Firms in China. Journal of Business Ethics (3 ed., vol. 193, pp. 611-632).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Guo, X.; Yang, L. (2024). REITs board gender diversity: the spillover effect of the Big Three campaign. Journal of Economics and Finance (3 ed., vol. 48, pp. 889-923).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Dai, N. (2024). Shadow capital in venture financing: Selection, valuation, and exit dynamic. Journal of Empirical Finance (vol. 78).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Javakhadze, D.; Rajkovic, T. (2024). Unlocking Dividends: The impact of managerial social capital on international corporate payouts. Journal of International Financial Markets Institutions and Money (vol. 95).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Carè, R.; Cumming, D. (2024). Technology and automation in financial trading: A bibliometric review. Research in International Business and Finance (vol. 71).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Ahmad, M. F.; Aktas, N.; Cumming, D.; Xu, G. (2024). Board reforms and M&A performance: international evidence. Journal of International Business Studies (5 ed., vol. 55, pp. 616-637).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alam, M. S.; Atif, M.; Cumming, D.; Islam, M. S. (2024). The impact of board gender composition on loan covenant violations. Corporate Governance an International Review (4 ed., vol. 32, pp. 703-731).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Köchling, G.; Neukirchen, D.; Posch, P. N. (2024). How does corporate culture affect IPO price formation?. Journal of Banking and Finance (vol. 163).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Khan, M. Z.; Khan, N. U.; Khan, Z. U. (2024). Size matters: Unpacking the relationship between institutional investor size and private equity asset allocation within diverse institutional contexts. Journal of International Financial Markets Institutions and Money (vol. 92).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Saurabh, K.; Rani, N.; Upadhyay, P. (2024). Towards AI ethics-led sustainability frameworks and toolkits: Review and research agenda. Journal of Sustainable Finance and Accounting (vol. 1).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Meles, A.; Sampagnaro, G.; Verdoliva, V. (2024). Corporate culture and IPOs. European Financial Management (1 ed., vol. 30, pp. 465-495).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Duppati, G.; Fernando, R.; Singh, S. P.; Tiwari, A. K. (2024). Dynamics of carbon risk, cost of debt and leverage adjustments. British Accounting Review.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Meoli, M.; Rossi, A.; Vismara, S. (2024). ESG and crowdfunding platforms. Journal of Business Venturing (1 ed., vol. 39).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Jindal, V.; Kumar, S.; Pandey, N. (2023). Mergers and acquisitions research in finance and accounting: Past, present, and future. European Financial Management (5 ed., vol. 29, pp. 1464-1504).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hass, L. H.; Myers, L. A.; Tarsalewska, M. (2023). Does Venture Capital Backing Improve Disclosure Controls and Procedures? Evidence from Management’s Post-IPO Disclosures. Journal of Business Ethics (3 ed., vol. 187, pp. 539-563).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Zhang, M. (2023). Bankruptcy law and angel investors around the world. Journal of International Business Studies (7 ed., vol. 54, pp. 1256-1277).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Monteiro, P. (2023). Sovereign wealth fund investment in venture capital, private equity, and real asset funds. Journal of International Business Policy (3 ed., vol. 6, pp. 330-355).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Amin, Q. A.; Cumming, D. (2023). The politician as a CEO, corporate governance and firm value. Journal of International Financial Markets Institutions and Money (vol. 87).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Firth, C.; Gathergood, J.; Stewart, N. (2023). Work-from-home and the risk of securities misconduct. European Financial Management (4 ed., vol. 29, pp. 1054-1077).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Akter, M.; Cumming, D.; Ji, S. (2023). Natural disasters and market manipulation. Journal of Banking and Finance (vol. 153).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Aitken, M.; Cumming, D.; Zhan, F. (2023). Algorithmic trading and market quality: International evidence of the impact of errors in colocation dates. Journal of Banking and Finance (vol. 151).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alsagr, N.; Cumming, D.; Davis, J. G.; Sewaid, A. (2023). Geopolitical risk and crowdfunding performance. Journal of International Financial Markets Institutions and Money (vol. 85).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Kumar, S.; Lim, W. M.; Pandey, N. (2023). Mapping the venture capital and private equity research: a bibliometric review and future research agenda. Small Business Economics (1 ed., vol. 61, pp. 173-221).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bernales, A.; Beuermann, D. W.; Cumming, D.; Olid, C. (2023). Blue-Collar Crime and Finance. Journal of International Financial Markets Institutions and Money (vol. 83).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hornuf, L.; Karami, M.; Schweizer, D. (2023). Disentangling Crowdfunding from Fraudfunding. Journal of Business Ethics (4 ed., vol. 182, pp. 1103-1128).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Reardon, R. S. (2023). COVID-19 and entrepreneurial processes in US equity crowdfunding. Journal of Small Business Management (5 ed., vol. 61, pp. 2326-2349).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Martinez-Salgueiro, A.; Reardon, R. S.; Sewaid, A. (2022). COVID-19 bust, policy response, and rebound: equity crowdfunding and P2P versus banks. Journal of Technology Transfer (6 ed., vol. 47, pp. 1825-1846).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Nguyen, G.; Nguyen, M. (2022). Product market competition, venture capital, and the success of entrepreneurial firms. Journal of Banking and Finance (vol. 144).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Farag, H.; Johan, S.; Mcgowan, D. (2022). The Digital Credit Divide: Marketplace Lending and Entrepreneurship. Journal of Financial and Quantitative Analysis (7 ed., vol. 57, pp. 2659-2692).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2022). Management Scholarship and the Russia–Ukraine War. British Journal of Management (4 ed., vol. 33, pp. 1663-1667).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Bellavitis, C.; Cumming, D.; Vanacker, T. (2022). Ban, Boom, and Echo! Entrepreneurship and Initial Coin Offerings. Entrepreneurship Theory and Practice (5 ed., vol. 46, pp. 1136-1169).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Monteiro, P. (2022). Hedge fund sales fees and the flow of funds around the world. Economic Modelling (vol. 112).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Basnet, A.; Blomkvist, M.; Cumming, D. (2022). Premature listing and post-IPO venture capital refinancing. Economics Letters (vol. 216).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hervé, F.; Manthé, E.; Schwienbacher, A. (2022). Testing-the-Waters Policy With Hypothetical Investment: Evidence From Equity Crowdfunding. Entrepreneurship Theory and Practice (4 ed., vol. 46, pp. 1019-1053).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Mohammadi, A.; Zambelli, S. (2022). Misconduct risks, legal enforcement and venture capital networks. European Financial Management (3 ed., vol. 28, pp. 607-650).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corbet, S.; Cumming, D.; Hou, Y. (.; Hu, Y.; Oxley, L. (2022). Have crisis-induced banking supports influenced European bank performance, resilience and price discovery?. Journal of International Financial Markets Institutions and Money (vol. 78).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Ge, Y. (2022). Trade facilitation costs and corruption: Evidence from China. Journal of International Financial Markets Institutions and Money (vol. 78).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Hornuf, L. (2022). Marketplace lending of small- and medium-sized enterprises. Strategic Entrepreneurship Journal (1 ed., vol. 16, pp. 32-66).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, G. D.; van der Velde, R.; Chafer, T. (2022). Understanding the public response: a strategic narrative perspective on France’s Sahelian operations. European Security (4 ed., vol. 31, pp. 617-638).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Alperovych, Y.; Cumming, D.; Czellar, V.; Groh, A. (2021). M&A rumors about unlisted firms. Journal of Financial Economics (3 ed., vol. 142, pp. 1324-1339).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Amin, Q. A.; Cumming, D. (2021). Blockholders and real earnings management-the emerging markets context. Journal of International Financial Markets Institutions and Money (vol. 75).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Tingle QC, B. C.; Zhan, F. (2021). For whom (and for when) is the firm governed? The effect of changes in corporate fiduciary duties on tax strategies and earnings management. European Financial Management (5 ed., vol. 27, pp. 775-813).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Girardone, C.; Śliwa, M. (2021). Corporate Governance in Extreme Institutional Environments. British Journal of Management (4 ed., vol. 32, pp. 919-946).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Allen, M. L.; Allen, M. M.; Cumming, D.; Johan, S. (2021). Comparative Capitalisms and Energy Transitions: Renewable Energy in the European Union. British Journal of Management (3 ed., vol. 32, pp. 611-629).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Leung, T. Y. (2021). Board diversity and corporate innovation: Regional demographics and industry context. Corporate Governance an International Review (3 ed., vol. 29, pp. 277-296).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Blaseg, D.; Cumming, D.; Koetter, M. (2021). Equity Crowdfunding: High-Quality or Low-Quality Entrepreneurs?. Entrepreneurship Theory and Practice (3 ed., vol. 45, pp. 505-530).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Verdoliva, V.; Zhan, F. (2021). New and future research in corporate finance and governance in China and emerging markets. Emerging Markets Review (vol. 46).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Meoli, M.; Vismara, S. (2021). Does equity crowdfunding democratize entrepreneurial finance?. Small Business Economics (2 ed., vol. 56, pp. 533-552).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D.; Fleming, G. (2016). Taking China private: The Carlyle Group, leveraged buyouts and financial capitalism in Greater China. Business History (3 ed., vol. 58, pp. 345-363). Informa UK Limited.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Letter, Journal",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D. (2026). Editors Letter. Journal of Alternative Investments (4 ed., vol. 28).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Cumming, D. (2025). Editor's Letter. Journal of Alternative Investments (1 ed., vol. 28, pp. 1-3).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Review, Journal",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Cumming, D.; Johan, S.; Reardon, R. (2023). Global fintech trends and their impact on international business: a review. Multinational Business Review (3 ed., vol. 31, pp. 413-436).",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Douglas Cumming",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "General Information",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Innovation and Entrepreneurship",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Honors and Awards",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Grants, Contracts and Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professor & Steven Shulman '62 Endowed Chair for Business Leadership",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "School of Business",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Babbio Center 427",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Financial Technology",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Entrepreneurship and Innovation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Entrepreneurial Finance",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Venture Capital",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Private Equity",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Hedge Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Mutual Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Sovereign Wealth Funds",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Corporate Misconduct",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Market Manipulation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Academic Publishing",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Climate Finance",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Tenure and Promotions Committee Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "PhD Committee Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Douglas Cumming",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Fin 426 Equity Valuation",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": null
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

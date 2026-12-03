@@ -1,0 +1,10 @@
+# command: dig @8.8.8.8 MX stevens.edu +noall +answer
+# time_utc: 2026-11-08T02:32:43Z
+
+
+; <<>> DiG 9.10.6 <<>> @8.8.8.8 MX stevens.edu +noall +answer
+; (1 server found)
+;; global options: +cmd
+stevens.edu.		600	IN	MX	0 stevens-edu.mail.protection.outlook.com.
+
+# exit: 0

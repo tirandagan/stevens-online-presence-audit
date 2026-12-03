@@ -1,0 +1,2219 @@
+{
+ "version": "0.1.20261103",
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "time": "0.1327 sec.",
+ "cost": 0,
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "11071345-2176-0216-0000-ea32135ab6c8",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.0451 sec.",
+   "cost": 0,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "on_page",
+    "content_parsing"
+   ],
+   "data": {
+    "api": "on_page",
+    "function": "content_parsing",
+    "url": "https://www.stevens.edu/profile/spodkolz",
+    "target": "www.stevens.edu",
+    "start_url": "https://www.stevens.edu/",
+    "max_crawl_pages": 6000,
+    "respect_sitemap": true,
+    "load_resources": true,
+    "enable_content_parsing": true,
+    "enable_javascript": false,
+    "enable_browser_rendering": false,
+    "allow_subdomains": false,
+    "robots_txt_merge_mode": "merge",
+    "crawl_delay": 2000
+   },
+   "result": [
+    {
+     "crawl_progress": "finished",
+     "crawl_status": {
+      "max_crawl_pages": 6000,
+      "pages_in_queue": 0,
+      "pages_crawled": 6000
+     },
+     "items_count": 1,
+     "items": [
+      {
+       "type": "content_parsing_element",
+       "fetch_time": "2026-11-07 17:32:34 +00:00",
+       "status_code": 200,
+       "page_content": {
+        "header": {
+         "primary_content": [
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens is driven by the idea of building a better future through innovation and technology. Our hands-on experiences, industry-leading internships and cooperative learning opportunities establish a strong foundation for our students’ success.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our vibrant campus sits across the river from New York City, opening the door to endless opportunity and adventure. There’s never a dull moment on campus — with fraternities and sororities, clubs, athletics and arts, every student can pursue their passions beyond the classroom.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Stevens Experience",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "From promising new classes of cancer medications to AI that detects falsehoods to 'green' filters that remove chemicals and poisons from drinking water, Stevens' research is making a difference to people and our world.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "With 35 undergraduate majors, 58 master’s degree programs and 20 Ph.D. programs, your potential is limitless. When you enroll at Stevens, your dreams are in reach and we’re here to help make them a reality.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Tuition and Financial Aid",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Relations",
+           "url": "https://www.stevens.edu/corporate-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/corporate-relations",
+             "anchor_text": "Corporate Relations"
+            }
+           ]
+          },
+          {
+           "text": "Future Students",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Future Students"
+            }
+           ]
+          },
+          {
+           "text": "Current Students",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Current Students"
+            }
+           ]
+          },
+          {
+           "text": "Faculty and Staff",
+           "url": "https://www.stevens.edu/hr",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr",
+             "anchor_text": "Faculty and Staff"
+            }
+           ]
+          },
+          {
+           "text": "Parents and Families",
+           "url": "https://www.stevens.edu/information-for-parents-and-families",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-parents-and-families",
+             "anchor_text": "Parents and Families"
+            }
+           ]
+          },
+          {
+           "text": "High School Counselors",
+           "url": "https://www.stevens.edu/information-for-high-school-counselors",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/information-for-high-school-counselors",
+             "anchor_text": "High School Counselors"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Request Info",
+           "url": "https://www.stevens.edu/admission-aid/request-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/request-information",
+             "anchor_text": "Request Info"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Schaefer School of Engineering and Science",
+           "url": "https://www.stevens.edu/school-engineering-science",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-engineering-science",
+             "anchor_text": "Schaefer School of Engineering and Science"
+            }
+           ]
+          },
+          {
+           "text": "School of Business",
+           "url": "https://www.stevens.edu/school-business",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-business",
+             "anchor_text": "School of Business"
+            }
+           ]
+          },
+          {
+           "text": "School of Humanities, Arts and Social Sciences",
+           "url": "https://www.stevens.edu/hass",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hass",
+             "anchor_text": "School of Humanities, Arts and Social Sciences"
+            }
+           ]
+          },
+          {
+           "text": "School of Computing",
+           "url": "https://www.stevens.edu/school-computing",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/school-computing",
+             "anchor_text": "School of Computing"
+            }
+           ]
+          },
+          {
+           "text": "College of Professional Education",
+           "url": "https://online.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://online.stevens.edu/",
+             "anchor_text": "College of Professional Education"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Majors and Minors",
+           "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder?degrees=Undergraduate",
+             "anchor_text": "Majors and Minors"
+            }
+           ]
+          },
+          {
+           "text": "General Education",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/general-education",
+             "anchor_text": "General Education"
+            }
+           ]
+          },
+          {
+           "text": "SUCCESS - The Stevens Core Curriculum",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/success-the-stevens-core-curriculum",
+             "anchor_text": "SUCCESS - The Stevens Core Curriculum"
+            }
+           ]
+          },
+          {
+           "text": "Special Programs",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/special-programs",
+             "anchor_text": "Special Programs"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Research",
+           "url": "https://www.stevens.edu/undergraduate-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/undergraduate-research",
+             "anchor_text": "Undergraduate Research"
+            }
+           ]
+          },
+          {
+           "text": "Study Abroad",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/study-abroad",
+             "anchor_text": "Study Abroad"
+            }
+           ]
+          },
+          {
+           "text": "Academic Resources",
+           "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study/academic-resources",
+             "anchor_text": "Academic Resources"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Discover Stevens",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "The Innovation University",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Our History",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-history",
+             "anchor_text": "Our History"
+            }
+           ]
+          },
+          {
+           "text": "Leadership & Vision",
+           "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/leadership-and-vision",
+             "anchor_text": "Leadership & Vision"
+            }
+           ]
+          },
+          {
+           "text": "Strategic Plan",
+           "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/strategic-plan",
+             "anchor_text": "Strategic Plan"
+            }
+           ]
+          },
+          {
+           "text": "Stevens By the Numbers",
+           "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/stevens-by-the-numbers",
+             "anchor_text": "Stevens By the Numbers"
+            }
+           ]
+          },
+          {
+           "text": "Office of Sustainability",
+           "url": "https://www.stevens.edu/discover-stevens/sustainability",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/discover-stevens/sustainability",
+             "anchor_text": "Office of Sustainability"
+            }
+           ]
+          },
+          {
+           "text": "Student Life",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "New Students",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Undergraduate New Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Undergraduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Graduate New Students",
+           "url": "https://www.stevens.edu/new-graduate-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/new-graduate-students",
+             "anchor_text": "Graduate New Students"
+            }
+           ]
+          },
+          {
+           "text": "Living at Stevens",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/living-at-stevens",
+             "anchor_text": "Living at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Student Groups and Activities",
+           "url": "https://ducklink.stevens.edu/club_signup",
+           "urls": [
+            {
+             "url": "https://ducklink.stevens.edu/club_signup",
+             "anchor_text": "Student Groups and Activities"
+            }
+           ]
+          },
+          {
+           "text": "Arts and Culture",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/arts-culture/arts-and-culture",
+             "anchor_text": "Arts and Culture"
+            }
+           ]
+          },
+          {
+           "text": "Supporting Your Journey",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Counseling and Psychological Services",
+           "url": "https://www.stevens.edu/counseling-psychological-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/counseling-psychological-services",
+             "anchor_text": "Counseling and Psychological Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Student Support",
+           "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/the-stevens-experience/student-support",
+             "anchor_text": "Office of Student Support"
+            }
+           ]
+          },
+          {
+           "text": "Student Health Services",
+           "url": "https://www.stevens.edu/student-life/student-health-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-health-services",
+             "anchor_text": "Student Health Services"
+            }
+           ]
+          },
+          {
+           "text": "Office of Disability Services",
+           "url": "https://www.stevens.edu/disability-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/disability-services",
+             "anchor_text": "Office of Disability Services"
+            }
+           ]
+          },
+          {
+           "text": "Meet Tillie",
+           "url": "https://www.stevens.edu/student-life/meet-tillie",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/meet-tillie",
+             "anchor_text": "Meet Tillie"
+            }
+           ]
+          },
+          {
+           "text": "Other Support Resources",
+           "url": "https://www.stevens.edu/student-life/student-support",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-support",
+             "anchor_text": "Other Support Resources"
+            }
+           ]
+          },
+          {
+           "text": "Office of Undergraduate Student Life",
+           "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/undergraduate-student-life",
+             "anchor_text": "Office of Undergraduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Student Life",
+           "url": "https://www.stevens.edu/student-life/graduate-student-life",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/graduate-student-life",
+             "anchor_text": "Graduate Student Life"
+            }
+           ]
+          },
+          {
+           "text": "Building Your Career",
+           "url": "https://www.stevens.edu/student-life/career-center",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/career-center",
+             "anchor_text": "Building Your Career"
+            }
+           ]
+          },
+          {
+           "text": "Student Affairs",
+           "url": "https://www.stevens.edu/student-life/student-affairs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/student-affairs",
+             "anchor_text": "Student Affairs"
+            }
+           ]
+          },
+          {
+           "text": "Technology With Purpose",
+           "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/technology-purpose/technology-with-purpose",
+             "anchor_text": "Technology With Purpose"
+            }
+           ]
+          },
+          {
+           "text": "Research Pillars",
+           "url": "https://www.stevens.edu/research/research-pillars",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-pillars",
+             "anchor_text": "Research Pillars"
+            }
+           ]
+          },
+          {
+           "text": "Faculty Research",
+           "url": "https://www.stevens.edu/research/faculty-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/faculty-research",
+             "anchor_text": "Faculty Research"
+            }
+           ]
+          },
+          {
+           "text": "Student Research",
+           "url": "https://www.stevens.edu/research/student-reseach/student-research",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/student-reseach/student-research",
+             "anchor_text": "Student Research"
+            }
+           ]
+          },
+          {
+           "text": "Research Centers & Labs",
+           "url": "https://www.stevens.edu/research/research-centers-and-labs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/research-centers-and-labs",
+             "anchor_text": "Research Centers & Labs"
+            }
+           ]
+          },
+          {
+           "text": "Partner with Us",
+           "url": "https://www.stevens.edu/research/partner-with-us",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/research/partner-with-us",
+             "anchor_text": "Partner with Us"
+            }
+           ]
+          },
+          {
+           "text": "Admission & Aid",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Why Stevens",
+           "url": "https://www.stevens.edu/info-for/why-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/info-for/why-stevens",
+             "anchor_text": "Why Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "How to Apply",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/how-to-apply",
+             "anchor_text": "How to Apply"
+            }
+           ]
+          },
+          {
+           "text": "Dates and Deadlines",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/admissions-timeline",
+             "anchor_text": "Dates and Deadlines"
+            }
+           ]
+          },
+          {
+           "text": "Visit Campus",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/visit-campus",
+             "anchor_text": "Visit Campus"
+            }
+           ]
+          },
+          {
+           "text": "Accepted Students",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/new-students",
+             "anchor_text": "Accepted Students"
+            }
+           ]
+          },
+          {
+           "text": "Meet Our Staff",
+           "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/meet-our-staff",
+             "anchor_text": "Meet Our Staff"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Admissions",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Apply to a Graduate Program",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/apply-grad/apply-to-a-grad-program",
+             "anchor_text": "Apply to a Graduate Program"
+            }
+           ]
+          },
+          {
+           "text": "Costs and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Costs and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Visits and Events",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/graduate-events-and-open-houses",
+             "anchor_text": "Visits and Events"
+            }
+           ]
+          },
+          {
+           "text": "Chat with a Student",
+           "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/graduate-admissions/chat-with-a-student",
+             "anchor_text": "Chat with a Student"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Cost of Attendance and Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/undergraduate-costs-and-aid",
+             "anchor_text": "Undergraduate Cost of Attendance and Aid"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Cost of Attendance and Funding",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/graduate-costs-and-funding",
+             "anchor_text": "Graduate Cost of Attendance and Funding"
+            }
+           ]
+          },
+          {
+           "text": "Applying for Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/applying-for-aid",
+             "anchor_text": "Applying for Aid"
+            }
+           ]
+          },
+          {
+           "text": "Student Enrollment Services",
+           "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/office-of-student-enrollment-services",
+             "anchor_text": "Student Enrollment Services"
+            }
+           ]
+          },
+          {
+           "text": "Student Resources",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/student-resources",
+             "anchor_text": "Student Resources"
+            }
+           ]
+          },
+          {
+           "text": "Contact Financial Aid",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/contact-financial-aid",
+             "anchor_text": "Contact Financial Aid"
+            }
+           ]
+          },
+          {
+           "text": "International Students",
+           "url": "https://www.stevens.edu/admission-aid/international-students",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/international-students",
+             "anchor_text": "International Students"
+            }
+           ]
+          },
+          {
+           "text": "Veterans and Military",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Military Education and Leadership Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/military-education-and-leadership-programs",
+             "anchor_text": "Military Education and Leadership Programs"
+            }
+           ]
+          },
+          {
+           "text": "Stevens ROTC Programs",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/stevens-rotc-programs",
+             "anchor_text": "Stevens ROTC Programs"
+            }
+           ]
+          },
+          {
+           "text": "Using Your GI Bill",
+           "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/veterans-and-military/using-gi-bill",
+             "anchor_text": "Using Your GI Bill"
+            }
+           ]
+          },
+          {
+           "text": "Pre-College Programs",
+           "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/pre-college-programs",
+             "anchor_text": "Pre-College Programs"
+            }
+           ]
+          },
+          {
+           "text": "Visit Us",
+           "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/visit-stevens",
+             "anchor_text": "Visit Us"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "footer": {
+         "primary_content": [
+          {
+           "text": "1 Castle Point Terrace, Hoboken, NJ 07030, 201.216.5000",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "Stevens Institute of Technology is a student-centric research university, with technology at its core. Our four schools and one college uniquely prepare students for bright futures in diverse fields including tech, finance, medicine, energy, engineering — even art and music.",
+           "url": null,
+           "urls": null
+          },
+          {
+           "text": "© 2026 Stevens Institute of Technology",
+           "url": null,
+           "urls": null
+          }
+         ],
+         "secondary_content": [
+          {
+           "text": "Make a Gift",
+           "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+           "urls": [
+            {
+             "url": "https://www.givecampus.com/campaigns/68402/donations/new",
+             "anchor_text": "Make a Gift"
+            }
+           ]
+          },
+          {
+           "text": "Log In",
+           "url": "https://login.stevens.edu/",
+           "urls": [
+            {
+             "url": "https://login.stevens.edu/",
+             "anchor_text": "Log In"
+            }
+           ]
+          },
+          {
+           "text": "Academics at Stevens",
+           "url": "https://www.stevens.edu/academics/academics-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academics-at-stevens",
+             "anchor_text": "Academics at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Find Your Program",
+           "url": "https://www.stevens.edu/academics/program-finder",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/program-finder",
+             "anchor_text": "Find Your Program"
+            }
+           ]
+          },
+          {
+           "text": "Our Schools",
+           "url": "https://www.stevens.edu/academics/our-schools",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/our-schools",
+             "anchor_text": "Our Schools"
+            }
+           ]
+          },
+          {
+           "text": "Undergraduate Study",
+           "url": "https://www.stevens.edu/academics/undergraduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/undergraduate-study",
+             "anchor_text": "Undergraduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Graduate Study",
+           "url": "https://www.stevens.edu/academics/graduate-study",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/graduate-study",
+             "anchor_text": "Graduate Study"
+            }
+           ]
+          },
+          {
+           "text": "Stevens Online",
+           "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/stevensonline/stevens-online",
+             "anchor_text": "Stevens Online"
+            }
+           ]
+          },
+          {
+           "text": "Corporate Education",
+           "url": "https://www.stevens.edu/graduate-corporate-education",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/graduate-corporate-education",
+             "anchor_text": "Corporate Education"
+            }
+           ]
+          },
+          {
+           "text": "Samuel C. Williams Library",
+           "url": "https://library.stevens.edu/home",
+           "urls": [
+            {
+             "url": "https://library.stevens.edu/home",
+             "anchor_text": "Samuel C. Williams Library"
+            }
+           ]
+          },
+          {
+           "text": "Academic Catalog",
+           "url": "https://www.stevens.edu/academics/academic-catalog",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/academics/academic-catalog",
+             "anchor_text": "Academic Catalog"
+            }
+           ]
+          },
+          {
+           "text": "Offices and Services",
+           "url": "https://www.stevens.edu/directory",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/directory",
+             "anchor_text": "Offices and Services"
+            }
+           ]
+          },
+          {
+           "text": "Policy Library",
+           "url": "https://www.stevens.edu/policies-library",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/policies-library",
+             "anchor_text": "Policy Library"
+            }
+           ]
+          },
+          {
+           "text": "Consumer Info",
+           "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/admission-aid/tuition-financial-aid/consumer-info",
+             "anchor_text": "Consumer Info"
+            }
+           ]
+          },
+          {
+           "text": "Campus Safety",
+           "url": "https://www.stevens.edu/campus-safety",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/campus-safety",
+             "anchor_text": "Campus Safety"
+            }
+           ]
+          },
+          {
+           "text": "Health Resources and Information",
+           "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-health-services/campus/health-resources-and-information",
+             "anchor_text": "Health Resources and Information"
+            }
+           ]
+          },
+          {
+           "text": "Work at Stevens",
+           "url": "https://www.stevens.edu/hr/careers-at-stevens",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/hr/careers-at-stevens",
+             "anchor_text": "Work at Stevens"
+            }
+           ]
+          },
+          {
+           "text": "Media Relations",
+           "url": "https://www.stevens.edu/media-relations",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/media-relations",
+             "anchor_text": "Media Relations"
+            }
+           ]
+          },
+          {
+           "text": "Privacy Notice",
+           "url": "https://www.stevens.edu/privacy-notice",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/privacy-notice",
+             "anchor_text": "Privacy Notice"
+            }
+           ]
+          },
+          {
+           "text": "Title IX Policy",
+           "url": "https://www.stevens.edu/student-life/title-ix",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/student-life/title-ix",
+             "anchor_text": "Title IX Policy"
+            }
+           ]
+          },
+          {
+           "text": "Emergency Info",
+           "url": "https://www.stevens.edu/emergency-information",
+           "urls": [
+            {
+             "url": "https://www.stevens.edu/emergency-information",
+             "anchor_text": "Emergency Info"
+            }
+           ]
+          }
+         ],
+         "table_content": null
+        },
+        "main_topic": [
+         {
+          "h_title": "Associate Professor",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 3,
+          "primary_content": [
+           {
+            "text": "Charles V. Schaefer, Jr. School of Engineering and Science",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Department of Chemical Engineering and Materials Science",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Burchard 426",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "(201) 216-8306",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Education",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Ph.D. (2001) University of Wisconsin – Madison, Madison, Wisconsin, United Stated (Chemical Engineering)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1991) University of London, London, United Kingdom (Intellectual Property)",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "M.S. (1988) State University of Oil & Gas, Moscow, Russia (Chemical Engineering)",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Research",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Chemical kinetics and reaction mechanisms on catalytic surfaces",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research in the Catalytic Nanoparticles Lab focuses on reaction mechanism studies on surfaces of solid catalysts for petroleum refining, chemical, pharmaceutical and related industries. The scale gap between observable reaction rates and catalytic surface reactions on the molecular level is bridged through iterative cycles of experimental catalyst characterization and testing in combination with quantum chemical calculations. Experimental information establishes the basis for the selection of models and the level of theory for quantum chemical calculations and then, in turn, computational results help to deconvolute and better interpret experimental data. In contrast with traditional catalyst models that assume a static surface, our approach of combining kinetic studies, IR and Raman spectroscopic measurements and quantum chemical calculations with vibrational analyses allows us to develop new methodologies for describing dynamic catalytic surface changes under reaction conditions and, consequently, for a transformational improvement in the description, control and further development of catalytic processes.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Experience",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "2009-Present Associate Professor, Department of Chemical Engineering and Materials Science, Stevens Institute of Technology, Hoboken, New Jersey.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2002-2008 Senior Research Engineer, Core Research and Development, The Dow Chemical Company, Midland, Michigan.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "1991-1995 Research Engineer, UOP, Guildford, Surrey, United Kingdom and Des Plaines, Illinois, United States.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Consulting Service",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "- CEMS Ph.D. Qualifying Examination Committee Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- CEMS Undergraduate Curriculum Committee Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- CEMS Research Committee Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Undergraduate and Graduate Program Student Advising.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Summer Research Undergraduate Student Advising.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Ph.D. Dissertation Committee Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- School of Engineering and Science Faculty Advisory Council Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Stevens Institute Intellectual Property Committee Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- University Faculty Senate Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- University Faculty Senate IT Subcommittee Chair.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "ACS – American Chemical Society Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CSNY – Catalysis Society of Metropolitan New York Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NACS – North American Catalysis Society Member.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Research Advisor for Project SEED by the American Chemical Society.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Served as a Technical Expert Reviewer and as a Research Funding Panelist for:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- U.S. Department of Energy, Advanced Research Projects Agency–Energy (ARPA-E).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- U.S. Department of Energy, Office of Clean Energy Demonstrations (OCED).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- National Science Foundation, Division of Chemistry (NSF-CHE).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- National Science Foundation, Division of Chemical, Bioengineering, Environmental and Transport Systems (NSF-CBET).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- National Science Foundation, Division of Materials Research, Designing Materials to Revolutionize and Engineer our Future (NSF-DMREF).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- American Chemical Society Petroleum Research Fund.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Netherlands Organization for Scientific Research (NWO).",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- ETH Zurich Research Commission, Switzerland.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Serve as a regular Peer Reviewer for the following scientific journals:",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Industrial & Engineering Chemistry Research,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Journal of Physical Chemistry,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Journal of the American Chemical Society,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Langmuir, Microporous & Mesoporous Materials,",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Ph.D. Thesis Advising.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- ACS Catalysis,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- ACS Nano,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Angewandte Chemie,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Applied Catalysis,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Applied Surface Science,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Catalysis Communications,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Catalysis Letters,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Catalysis Today,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Chemical Communications,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Chemical Engineering Journal,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Chemistry of Materials,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Fuel (Elsevier),",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Journal of Catalysis,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Materials Today - Chemistry,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Nature Catalysis,",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Nature Communications.",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "- Science.",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Professional Societies",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "ACS – American Chemical Society Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CSNY – Catalysis Society of Metropolitan New York Member",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "NACS – North American Catalysis Society Member",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Patents and Inventions",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Simon G. Podkolzin, Tao Chen, Yiteng Zheng, Muye Yang, Sunitha R. Tadepalli, Geatesh K. Tampy, John P. Cherkauskas. \"Palladium Catalysts Supported on Carbon for Hydrogenation of Aromatic Hydrocarbons\", 2020 United States Patent Application US20200001274 A1, https://patents.google.com/patent/US20200001274A1",
+            "url": "https://patents.google.com/patent/US20200001274A1",
+            "urls": [
+             {
+              "url": "https://patents.google.com/patent/US20200001274A1",
+              "anchor_text": "https://patents.google.com/patent/US20200001274A1"
+             }
+            ]
+           },
+           {
+            "text": "Eric E. Stangland, Daniel A. Hickman; Mark E. Jones; Simon G. Podkolzin; Shawn D. Feist. “Process and System for Production of Dichlorine”. 2011 United States Patent Application 20110268648 A1, https://patents.google.com/patent/US20150321915A1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "url": "https://patents.google.com/patent/US20150321915A1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "urls": [
+             {
+              "url": "https://patents.google.com/patent/US20150321915A1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+              "anchor_text": "https://patents.google.com/patent/US20150321915A1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin"
+             }
+            ]
+           },
+           {
+            "text": "Robert G. Bowman, Eric E. Stangland, Mark E. Jones, Dean M. Millar, Simon G. Podkolzin, Brien A. Stears, Richard M. Wehmeyer. “Oxidative Mono-Halogenation of Methane”, 2011 United States Patent Application 20110201841 A1. https://patents.google.com/patent/US8674149B2/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "url": "https://patents.google.com/patent/US8674149B2/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "urls": [
+             {
+              "url": "https://patents.google.com/patent/US8674149B2/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+              "anchor_text": "https://patents.google.com/patent/US8674149B2/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin"
+             }
+            ]
+           },
+           {
+            "text": "Simon G. Podkolzin, Eric E. Stangland, Albert E. Schweizer, Mark E. Jones. “Oxidative Halogenation of C1 Hydrocarbons to Halogenated C1 Hydrocarbons ”. 2008 United States Patent Application 20080275279 A1. https://patents.google.com/patent/EP1879840B1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "url": "https://patents.google.com/patent/EP1879840B1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+            "urls": [
+             {
+              "url": "https://patents.google.com/patent/EP1879840B1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin",
+              "anchor_text": "https://patents.google.com/patent/EP1879840B1/en?inventor=Simon+Podkolzin&oq=Simon+Podkolzin"
+             }
+            ]
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         },
+         {
+          "h_title": "Selected Publications",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Torres-Velasco, A.; Patil, B. S.; Zhu, H.; Qi, Y.; Podkolzin, S. G.; Bravo-Suárez, J. J., A general method for studying reactive surface species, CT-SKAn: Charge-transfer spectrokinetic analysis. Journal of Catalysis 2024, 434, 115508. https://doi.org/10.1016/j.jcat.2024.115508",
+            "url": "https://doi.org/10.1016/j.jcat.2024.115508",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1016/j.jcat.2024.115508",
+              "anchor_text": "https://doi.org/10.1016/j.jcat.2024.115508"
+             }
+            ]
+           },
+           {
+            "text": "Ezeonu, L.; Tang, Z.; Qi, Y.; Huo, F.; Zheng, Y.; Koel, B. E.; Podkolzin, S. G., Adsorption, Surface Reactions and Hydrodeoxygenation of Acetic Acid on Platinum and Nickel Catalysts. Journal of Catalysis 2023, 418, 190-202. http://dx.doi.org/10.1016/j.jcat.2023.01.013",
+            "url": "http://dx.doi.org/10.1016/j.jcat.2023.01.013",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.1016/j.jcat.2023.01.013",
+              "anchor_text": "http://dx.doi.org/10.1016/j.jcat.2023.01.013"
+             }
+            ]
+           },
+           {
+            "text": "Mai, A.; Hadnagy, E.; Shi, Q.; Ezeonu, L.; Robbins, J. P.; Podkolzin, S. G.; Koutsospyros, A.; Christodoulatos, C., Degradation and Fate of 2,4-Dinitroanisole (DNAN) and Its Intermediates Treated with Mg/Cu Bimetal: Surface Examination with XAS, DFT, and LDI-MS. Journal of Environmental Sciences 2023, 129, 161-173. http://dx.doi.org/10.1016/j.jes.2022.09.007",
+            "url": "http://dx.doi.org/10.1016/j.jes.2022.09.007",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.1016/j.jes.2022.09.007",
+              "anchor_text": "http://dx.doi.org/10.1016/j.jes.2022.09.007"
+             }
+            ]
+           },
+           {
+            "text": "Zheng, Y.; Qi, Y.; Tang, Z.; Tan, J.; Koel, B. E.; Podkolzin, S. G., Spectroscopic observation and structure-insensitivity of hydroxyls on gold. Chemical Communications 2022, 58 (25), 4036-4039. http://dx.doi.org/10.1039/D2CC00283C",
+            "url": "http://dx.doi.org/10.1039/D2CC00283C",
+            "urls": [
+             {
+              "url": "http://dx.doi.org/10.1039/D2CC00283C",
+              "anchor_text": "http://dx.doi.org/10.1039/D2CC00283C"
+             }
+            ]
+           },
+           {
+            "text": "Zheng, Y.; Qi, Y.; Tang, Z.; Hanke, F.; Podkolzin, S. G., Kinetics and Reaction Mechanisms of Acetic Acid Hydrodeoxygenation over Pt and Pt–Mo Catalysts. ACS Sustainable Chemistry & Engineering 2022, 10 (16), 5212-5224. https://doi.org/10.1021/acssuschemeng.2c00179",
+            "url": "https://doi.org/10.1021/acssuschemeng.2c00179",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/acssuschemeng.2c00179",
+              "anchor_text": "https://doi.org/10.1021/acssuschemeng.2c00179"
+             }
+            ]
+           },
+           {
+            "text": "Robbins, J. P.; Ezeonu, L.; Tang, Z.; Yang, X.; Koel, B. E.; Podkolzin, S. G., Propane Dehydrogenation to Propylene and Propylene Adsorption on Ni and Ni‐Sn Catalysts. ChemCatChem 2022, 14 (6), e202101546. https://doi.org/10.1002/cctc.202101546",
+            "url": "https://doi.org/10.1002/cctc.202101546",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1002/cctc.202101546",
+              "anchor_text": "https://doi.org/10.1002/cctc.202101546"
+             }
+            ]
+           },
+           {
+            "text": "Tang, Z.; Chen, T.; Liu, K.; Du, H.; Podkolzin, S. G., Atomic, Molecular and Hybrid Oxygen Structures on Silver. Langmuir 2021, 37, 11603-11610. https://doi.org/10.1021/acs.langmuir.1c01941",
+            "url": "https://doi.org/10.1021/acs.langmuir.1c01941",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/acs.langmuir.1c01941",
+              "anchor_text": "https://doi.org/10.1021/acs.langmuir.1c01941"
+             }
+            ]
+           },
+           {
+            "text": "Zheng, Y.; Tang, Z.; Podkolzin, S. G., Catalytic Platinum Nanoparticles Decorated with Subnanometer Molybdenum Clusters for Biomass Processing. Chemistry – A European Journal 2020, 26, 5174-5179. https://doi.org/10.1002/chem.202000139",
+            "url": "https://doi.org/10.1002/chem.202000139",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1002/chem.202000139",
+              "anchor_text": "https://doi.org/10.1002/chem.202000139"
+             }
+            ]
+           },
+           {
+            "text": "Yang, Y.; Robbins, J. P.; Ezeonu, L.; Ma, Y.; Sparta, N.; Kong, X.; Strauf, S.; Podkolzin, S. G.; Lee, S. S., Probing Lattice Vibrations of Stabilized CsPbI 3 Polymorphs Via Low-Frequency Raman Spectroscopy. Journal of Materials Chemistry C 2020, 8, 8896-8903. https://doi.org/10.1039/D0TC02123G",
+            "url": "https://doi.org/10.1039/D0TC02123G",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1039/D0TC02123G",
+              "anchor_text": "https://doi.org/10.1039/D0TC02123G"
+             }
+            ]
+           },
+           {
+            "text": "Jin, Y.; Zheng, Y.; Podkolzin, S. G.; Lee, W., Band Gap of Reduced Graphene Oxide Tuned by Controlling Functional Groups. Journal of Materials Chemistry C 2020, 8, 4885-4894. https://doi.org/10.1039/C9TC07063J",
+            "url": "https://doi.org/10.1039/C9TC07063J",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1039/C9TC07063J",
+              "anchor_text": "https://doi.org/10.1039/C9TC07063J"
+             }
+            ]
+           },
+           {
+            "text": "Hofman, M. S.; Scoullos, E. V.; Robbins, J. P.; Ezeonu, L.; Potapenko, D. V.; Yang, X.; Podkolzin, S. G.; Koel, B. E., Acetic Acid Adsorption and Reactions on Ni(110). Langmuir 2020, 36, 8705-8715. https://doi.org/10.1021/acs.langmuir.0c00713",
+            "url": "https://doi.org/10.1021/acs.langmuir.0c00713",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/acs.langmuir.0c00713",
+              "anchor_text": "https://doi.org/10.1021/acs.langmuir.0c00713"
+             }
+            ]
+           },
+           {
+            "text": "Zheng, Y.; Tang, Y.; Gallagher, J. R.; Gao, J.; Miller, J. T.; Wachs, I. E.; Podkolzin, S. G., Molybdenum Oxide, Oxycarbide, and Carbide: Controlling the Dynamic Composition, Size, and Catalytic Activity of Zeolite-Supported Nanostructures. The Journal of Physical Chemistry C 2019, 123, 22281-22292. https://doi.org/10.1021/acs.jpcc.9b05449",
+            "url": "https://doi.org/10.1021/acs.jpcc.9b05449",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/acs.jpcc.9b05449",
+              "anchor_text": "https://doi.org/10.1021/acs.jpcc.9b05449"
+             }
+            ]
+           },
+           {
+            "text": "Scoullos, E. V.; Hofman, M. S.; Zheng, Y.; Potapenko, D. V.; Tang, Z.; Podkolzin, S. G.; Koel, B. E., Guaiacol Adsorption and Decomposition on Platinum. The Journal of Physical Chemistry C 2018, 122, 29180-29189. https://doi.org/10.1021/acs.jpcc.8b06555",
+            "url": "https://doi.org/10.1021/acs.jpcc.8b06555",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/acs.jpcc.8b06555",
+              "anchor_text": "https://doi.org/10.1021/acs.jpcc.8b06555"
+             }
+            ]
+           },
+           {
+            "text": "Liu, K.; Chen, T.; He, S.; Robbins, J. P.; Podkolzin, S. G.; Tian, F., Observation and Identification of an Atomic Oxygen Structure on Catalytic Gold Nanoparticles. Angewandte Chemie 2017, 129, 13132–13137. http://doi.org/10.1002/ange.201706647",
+            "url": "http://doi.org/10.1002/ange.201706647",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1002/ange.201706647",
+              "anchor_text": "http://doi.org/10.1002/ange.201706647"
+             }
+            ]
+           },
+           {
+            "text": "Liu, K.; Chen, T.; He, S.; Robbins, J. P.; Podkolzin, S. G.; Tian, F., Observation and Identification of an Atomic Oxygen Structure on Catalytic Gold Nanoparticles. Angewandte Chemie International Edition 2017, 56, 12952-12957. http://doi.org/10.1002/anie.201706647",
+            "url": "http://doi.org/10.1002/anie.201706647",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1002/anie.201706647",
+              "anchor_text": "http://doi.org/10.1002/anie.201706647"
+             }
+            ]
+           },
+           {
+            "text": "Chen, T.; Kertalli, E.; Nijhuis, T. A.; Podkolzin, S. G., Effects of Hydrogen and Propylene Presence on Decomposition of Hydrogen Peroxide over Palladium Catalysts. Journal of Catalysis 2016, 341, 72-81. http://doi.org/10.1016/j.jcat.2016.06.012",
+            "url": "http://doi.org/10.1016/j.jcat.2016.06.012",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1016/j.jcat.2016.06.012",
+              "anchor_text": "http://doi.org/10.1016/j.jcat.2016.06.012"
+             }
+            ]
+           },
+           {
+            "text": "Gao, J.; Zheng, Y.; Tang, Y.; Jehng, J. M.; Grybos, R.; Handzlik, J.; Wachs, I. E.; Podkolzin, S. G., Spectroscopic and Computational Study of Cr Oxide Structures and Their Anchoring Sites on ZSM-5 Zeolites. ACS Catalysis 2015, 5, 3078-3092. http://doi.org/10.1021/acscatal.5b00333",
+            "url": "http://doi.org/10.1021/acscatal.5b00333",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/acscatal.5b00333",
+              "anchor_text": "http://doi.org/10.1021/acscatal.5b00333"
+             }
+            ]
+           },
+           {
+            "text": "Gao, J.; Zheng, Y.; Jehng, J. M.; Tang, Y.; Wachs, I. E.; Podkolzin, S. G., Identification of Molybdenum Oxide Nanostructures on Zeolites for Natural Gas Conversion. Science 2015, 348, 686-690. http://doi.org/10.1126/science.aaa7048",
+            "url": "http://doi.org/10.1126/science.aaa7048",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1126/science.aaa7048",
+              "anchor_text": "http://doi.org/10.1126/science.aaa7048"
+             }
+            ]
+           },
+           {
+            "text": "Chen, T.; Pal, A.; Gao, J.; Han, Y.; Chen, H.; Sukhishvili, S.; Du, H.; Podkolzin, S. G., Identification of Vertical and Horizontal Configurations for BPE Adsorption on Silver Surfaces. Journal of Physical Chemistry C 2015, 119, 24475–24488. http://doi.org/10.1021/acs.jpcc.5b07831",
+            "url": "http://doi.org/10.1021/acs.jpcc.5b07831",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/acs.jpcc.5b07831",
+              "anchor_text": "http://doi.org/10.1021/acs.jpcc.5b07831"
+             }
+            ]
+           },
+           {
+            "text": "Senturk-Ozer, S.; Chen, T.; Degirmenbasi, N.; Gevgilili, H.; Podkolzin, S. G.; Kalyon, D. M., A Nanobursa Mesh: A Graded Electrospun Nanofiber Mesh with Metal Nanoparticles on Carbon Nanotubes. Nanoscale 2014, 6, 8527-8530. http://doi.org/10.1039/c4nr01145g",
+            "url": "http://doi.org/10.1039/c4nr01145g",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1039/c4nr01145g",
+              "anchor_text": "http://doi.org/10.1039/c4nr01145g"
+             }
+            ]
+           },
+           {
+            "text": "Gao, J.; Zheng, Y.; Fitzgerald, G. B.; de Joannis, J.; Tang, Y.; Wachs, I. E.; Podkolzin, S. G., Structure of Mo 2 C x and Mo 4 C x Molybdenum Carbide Nanoparticles and Their Anchoring Sites on ZSM-5 Zeolites. Journal of Physical Chemistry C 2014, 118, 4670-4679. http://doi.org/10.1021/jp4106053",
+            "url": "http://doi.org/10.1021/jp4106053",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp4106053",
+              "anchor_text": "http://doi.org/10.1021/jp4106053"
+             }
+            ]
+           },
+           {
+            "text": "Gao, J.; Zhao, H.; Yang, X.; Koel, B. E.; Podkolzin, S. G., Geometric Requirements for Hydrocarbon Catalytic Sites on Platinum Surfaces. Angewandte Chemie International Edition 2014, 53, 3641-3644. http://doi.org/10.1002/anie.201309043",
+            "url": "http://doi.org/10.1002/anie.201309043",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1002/anie.201309043",
+              "anchor_text": "http://doi.org/10.1002/anie.201309043"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Fitzgerald, G. B.; Koel, B., E., Combining Vibrational Spectroscopies with Quantum Chemical Calculations for Molecular-Level Understanding of Reaction Mechanisms on Catalytic Surfaces. In Applications of Molecular Modeling to Challenges in Clean Energy, American Chemical Society: 2013; Vol. 1133, pp 153-176. http://doi.org/10.1021/bk-2013-1133.ch009",
+            "url": "http://doi.org/10.1021/bk-2013-1133.ch009",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/bk-2013-1133.ch009",
+              "anchor_text": "http://doi.org/10.1021/bk-2013-1133.ch009"
+             }
+            ]
+           },
+           {
+            "text": "Gao, J.; Zhao, H.; Yang, X.; Koel, B. E.; Podkolzin, S. G., Controlling Acetylene Adsorption and Reactions on Pt–Sn Catalytic Surfaces. ACS Catalysis 2013, 3, 1149-1153. http://doi.org/10.1021/cs400198f",
+            "url": "http://doi.org/10.1021/cs400198f",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/cs400198f",
+              "anchor_text": "http://doi.org/10.1021/cs400198f"
+             }
+            ]
+           },
+           {
+            "text": "Kim, J.; Welch, L. A.; Olivas, A.; Podkolzin, S. G.; Koel, B. E., Adsorption and Decomposition of Cyclohexanone (C 6 H 10 O) on Pt(111) and the (2 × 2) and (√3 × √3)R30°-Sn/Pt(111) Surface Alloys. Langmuir 2010, 26, 16401-16411. http://doi.org/10.1021/la102069a",
+            "url": "http://doi.org/10.1021/la102069a",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/la102069a",
+              "anchor_text": "http://doi.org/10.1021/la102069a"
+             }
+            ]
+           },
+           {
+            "text": "Kim, J.; Fu, J.; Podkolzin, S. G.; Koel, B. E., Studies of Ethylene Oxide Adsorption on Pt-Sn Alloys with TPD, HREELS, UPS, and DFT Calculations. Journal of Physical Chemistry C 2010, 114, 17238-17247. http://doi.org/10.1021/jp1051485",
+            "url": "http://doi.org/10.1021/jp1051485",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp1051485",
+              "anchor_text": "http://doi.org/10.1021/jp1051485"
+             }
+            ]
+           },
+           {
+            "text": "Hickman, D. A.; Jones, M. E.; Jovanovic, Z. R.; Olken, M. M.; Podkolzin, S. G.; Stangland, E. E.; Thompson, R. K., Reactor Scale-up for Fluidized Bed Conversion of Ethane to Vinyl Chloride. Industrial & Engineering Chemistry Research 2010, 49, 10674-10681. https://doi.org/10.1021/ie100423z",
+            "url": "https://doi.org/10.1021/ie100423z",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1021/ie100423z",
+              "anchor_text": "https://doi.org/10.1021/ie100423z"
+             }
+            ]
+           },
+           {
+            "text": "van der Heijden, A. W. A. M.; Podkolzin, S. G.; Jones, M. E.; Bitter, J. H.; Weckhuysen, B. M., Catalytic Hydrogen-Chlorine Exchange between Chlorinated Hydrocarbons under Oxygen-Free Conditions. Angewandte Chemie - International Edition 2008, 47, 5002-5004. https://doi.org/10.1002/anie.200800270",
+            "url": "https://doi.org/10.1002/anie.200800270",
+            "urls": [
+             {
+              "url": "https://doi.org/10.1002/anie.200800270",
+              "anchor_text": "https://doi.org/10.1002/anie.200800270"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Stangland, E. E.; Jones, M. E.; Peringer, E.; Lercher, J. A., Methyl Chloride Production from Methane over Lanthanum-Based Catalysts. Journal of the American Chemical Society 2007, 129, 2569-2576. http://doi.org/10.1021/ja066913w",
+            "url": "http://doi.org/10.1021/ja066913w",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/ja066913w",
+              "anchor_text": "http://doi.org/10.1021/ja066913w"
+             }
+            ]
+           },
+           {
+            "text": "Peringer, E.; Podkolzin, S. G.; Jones, M. E.; Olindo, R.; Lercher, J. A., LaCl 3 -Based Catalysts for Oxidative Chlorination of CH 4. Topics in Catalysis 2006, 38, 211-220. http://doi.org/10.1007/s11244-006-0085-7",
+            "url": "http://doi.org/10.1007/s11244-006-0085-7",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1007/s11244-006-0085-7",
+              "anchor_text": "http://doi.org/10.1007/s11244-006-0085-7"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Manoilova, O. V.; Weckhuysen, B. M., Relative Activity of La 2 O 3, LaoCl, and LaCl 3 in Reaction with CCl 4 Studied with Infrared Spectroscopy and Density Functional Theory Calculations. The Journal of Physical Chemistry B 2005, 109, 11634-11642. http://doi.org/10.1021/jp050680y",
+            "url": "http://doi.org/10.1021/jp050680y",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp050680y",
+              "anchor_text": "http://doi.org/10.1021/jp050680y"
+             }
+            ]
+           },
+           {
+            "text": "Barton, D. G.; Podkolzin, S. G., Kinetic Study of a Direct Water Synthesis over Silica-Supported Gold Nanoparticles. Journal of Physical Chemistry B 2005, 109, 2262-2274. http://doi.org/10.1021/jp048837u",
+            "url": "http://doi.org/10.1021/jp048837u",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp048837u",
+              "anchor_text": "http://doi.org/10.1021/jp048837u"
+             }
+            ]
+           },
+           {
+            "text": "van der Avert, P.; Podkolzin, S. G.; Manoilova, O.; De Winne, H.; Weckhuysen, B. M., Low-Temperature Destruction of Carbon Tetrachloride over Lanthamide Oxide Based Catalysts: From Destructive Adsorption to a Catalytic Reaction Cycle. Chemistry - A European Journal 2004, 10, 1637-1646. http://doi.org/10.1002/chem.200305442",
+            "url": "http://doi.org/10.1002/chem.200305442",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1002/chem.200305442",
+              "anchor_text": "http://doi.org/10.1002/chem.200305442"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Alcalá, R.; Dumesic, J. A., Density Functional Theory Studies of Acetylene Hydrogenation on Clean, Vinylidene- and Ethylidyne-Covered Pt(1 1 1) Surfaces. Journal of Molecular Catalysis A: Chemical 2004, 218, 217-227. http://doi.org/10.1016/j.molcata.2004.04.015",
+            "url": "http://doi.org/10.1016/j.molcata.2004.04.015",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1016/j.molcata.2004.04.015",
+              "anchor_text": "http://doi.org/10.1016/j.molcata.2004.04.015"
+             }
+            ]
+           },
+           {
+            "text": "Manoilova, O. V.; Podkolzin, S. G.; Tope, B.; Lercher, J.; Stangland, E. E.; Goupil, J.-M.; Weckhuysen, B. M., Surface Acidity and Basicity of La 2 O 3, LaOCl, and LaCl 3 Characterized by IR Spectroscopy, TPD, and DFT Calculations. The Journal of Physical Chemistry B 2004, 108, 15770-15781. http://doi.org/10.1021/jp040311m",
+            "url": "http://doi.org/10.1021/jp040311m",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp040311m",
+              "anchor_text": "http://doi.org/10.1021/jp040311m"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Alcala, R.; De Pablo, J. J.; Dumesic, J. A., Monte Carlo Simulations of Reaction Kinetics for Ethane Hydrogenolysis over Pt. Journal of Physical Chemistry B 2002, 106, 9604-9612. http://doi.org/10.1021/jp020345z",
+            "url": "http://doi.org/10.1021/jp020345z",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp020345z",
+              "anchor_text": "http://doi.org/10.1021/jp020345z"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Watwe, R. M.; Yan, Q.; de Pablo, J. J.; Dumesic, J. A., DFT Calculations and Monte Carlo Simulations of the Co-Adsorption of Hydrogen Atoms and Ethylidyne Species on Pt(111). The Journal of Physical Chemistry B 2001, 105, 8550-8562. http://doi.org/10.1021/jp0104076",
+            "url": "http://doi.org/10.1021/jp0104076",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp0104076",
+              "anchor_text": "http://doi.org/10.1021/jp0104076"
+             }
+            ]
+           },
+           {
+            "text": "Podkolzin, S. G.; Shen, J.; de Pablo, J. J.; Dumesic, J. A., Equilibrated Adsorption of CO on Silica-Supported Pt Catalysts. The Journal of Physical Chemistry B 2000, 104, 4169-4180. http://doi.org/10.1021/jp993833o",
+            "url": "http://doi.org/10.1021/jp993833o",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1021/jp993833o",
+              "anchor_text": "http://doi.org/10.1021/jp993833o"
+             }
+            ]
+           },
+           {
+            "text": "Shen, J.; Hill, J.; Watwe, R.; Podkolzin, S. G.; Dumesic, J. A., Ethylene Adsorption on Pt/Au/SiO 2 Catalysts. Catalysis Letters 1999, 60, 1-9. http://doi.org/10.1023/A%3A1019038503569",
+            "url": "http://doi.org/10.1023/A%3A1019038503569",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1023/A%3A1019038503569",
+              "anchor_text": "http://doi.org/10.1023/A%3A1019038503569"
+             }
+            ]
+           },
+           {
+            "text": "Natal-Santiago, M. A.; Podkolzin, S. G.; Cortright, R. D.; Dumesic, J. A., Microcalorimetric Studies of Interactions of Ethene, Isobutene, and Isobutane with Silica-Supported Pd, Pt, and PtSn. Catalysis Letters 1997, 45, 155-163. http://doi.org/10.1023/A%3A1019004720871",
+            "url": "http://doi.org/10.1023/A%3A1019004720871",
+            "urls": [
+             {
+              "url": "http://doi.org/10.1023/A%3A1019004720871",
+              "anchor_text": "http://doi.org/10.1023/A%3A1019004720871"
+             }
+            ]
+           },
+           {
+            "text": "2017 – 2017 – Graduate student travel awards for attending and presenting at the North American Catalysis Conference",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017 – Graduate student research award at the annual conference of the Catalysis Society of Metropolitan New York",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2017 – Discovery of a new oxygen-gold structure",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "2015 – Publication in Science on natural gas conversion into liquid fuels and chemical feedstocks",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "Google Scholar : https://scholar.google.com/citations?hl=en&user=dyNhX6IAAAAJ&view_op=list_works&sortby=pubdate",
+            "url": "https://scholar.google.com/citations?hl=en&user=dyNhX6IAAAAJ&view_op=list_works&sortby=pubdate",
+            "urls": [
+             {
+              "url": "https://scholar.google.com/citations?hl=en&user=dyNhX6IAAAAJ&view_op=list_works&sortby=pubdate",
+              "anchor_text": "https://scholar.google.com/citations?hl=en&user=dyNhX6IAAAAJ&view_op=list_works&sortby=pubdate"
+             }
+            ]
+           },
+           {
+            "text": "ORCID ID : https://orcid.org/0000-0002-9536-7176",
+            "url": "https://orcid.org/0000-0002-9536-7176",
+            "urls": [
+             {
+              "url": "https://orcid.org/0000-0002-9536-7176",
+              "anchor_text": "https://orcid.org/0000-0002-9536-7176"
+             }
+            ]
+           },
+           {
+            "text": "ResearcherID : http://www.researcherid.com/rid/M-3313-2013",
+            "url": "http://www.researcherid.com/rid/M-3313-2013",
+            "urls": [
+             {
+              "url": "http://www.researcherid.com/rid/M-3313-2013",
+              "anchor_text": "http://www.researcherid.com/rid/M-3313-2013"
+             }
+            ]
+           },
+           {
+            "text": "News Stories",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "https://www.stevens.edu/news/stevens-graduate-students-win-awards-research-catalysis",
+            "url": "https://www.stevens.edu/news/stevens-graduate-students-win-awards-research-catalysis",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/news/stevens-graduate-students-win-awards-research-catalysis",
+              "anchor_text": "https://www.stevens.edu/news/stevens-graduate-students-win-awards-research-catalysis"
+             }
+            ]
+           },
+           {
+            "text": "https://www.stevens.edu/news/stevens-graduate-student-wins-best-research-award-catalysis-conference",
+            "url": "https://www.stevens.edu/news/stevens-graduate-student-wins-best-research-award-catalysis-conference",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/news/stevens-graduate-student-wins-best-research-award-catalysis-conference",
+              "anchor_text": "https://www.stevens.edu/news/stevens-graduate-student-wins-best-research-award-catalysis-conference"
+             }
+            ]
+           },
+           {
+            "text": "https://personal.stevens.edu/~spodkolz/Oxygen-Gold_Discovery.htm",
+            "url": "https://personal.stevens.edu/~spodkolz/Oxygen-Gold_Discovery.htm",
+            "urls": [
+             {
+              "url": "https://personal.stevens.edu/~spodkolz/Oxygen-Gold_Discovery.htm",
+              "anchor_text": "https://personal.stevens.edu/~spodkolz/Oxygen-Gold_Discovery.htm"
+             }
+            ]
+           },
+           {
+            "text": "https://www.stevens.edu/news/critical-catalytic-reaction-understood-molecular-level",
+            "url": "https://www.stevens.edu/news/critical-catalytic-reaction-understood-molecular-level",
+            "urls": [
+             {
+              "url": "https://www.stevens.edu/news/critical-catalytic-reaction-understood-molecular-level",
+              "anchor_text": "https://www.stevens.edu/news/critical-catalytic-reaction-understood-molecular-level"
+             }
+            ]
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Courses",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "CHE-345 Process Control, Modeling and Simulation",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CHE-MT-CH-EN-NANO-555 Catalysis and Characterization of Nanoparticles http://www.podkolzin.com/Courses/555_Catalysis.htm",
+            "url": "http://www.podkolzin.com/Courses/555_Catalysis.htm",
+            "urls": [
+             {
+              "url": "http://www.podkolzin.com/Courses/555_Catalysis.htm",
+              "anchor_text": "http://www.podkolzin.com/Courses/555_Catalysis.htm"
+             }
+            ]
+           },
+           {
+            "text": "CHE-620/MT-603 Chemical Engineering Thermodynamics",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CHE 707 Curricular Practical Training",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CHE-800 Special Problem in Chemical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MT-800 Special Problem in Materials",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "CHE-960 Research in Chemical Engineering",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "MT-960 Research in Materials",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Exploring Career Options in Engineering and Science (ECOES) - Chemical Engineering",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": [
+           {
+            "text": "CHE-336 Fluid Mechanics",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         }
+        ],
+        "secondary_topic": [
+         {
+          "h_title": "Simon Podkolzin",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 1,
+          "primary_content": null,
+          "secondary_content": [
+           {
+            "text": "Institutional Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Consulting Service",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Professional Societies",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Patents and Inventions",
+            "url": null,
+            "urls": null
+           },
+           {
+            "text": "Selected Publications",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "table_content": null
+         },
+         {
+          "h_title": "Institutional Service",
+          "main_title": "Simon Podkolzin",
+          "author": null,
+          "language": "en",
+          "level": 2,
+          "primary_content": [
+           {
+            "text": "Faculty Senate IT Subcommittee Chair",
+            "url": null,
+            "urls": null
+           }
+          ],
+          "secondary_content": null,
+          "table_content": null
+         }
+        ],
+        "ratings": null,
+        "offers": null,
+        "comments": null,
+        "contacts": {
+         "telephones": [
+          "12012168074",
+          "+12012168074"
+         ],
+         "emails": null
+        }
+       },
+       "page_as_markdown": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
